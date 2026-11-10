@@ -2,10 +2,6 @@
 title: Homeowners Insurance
 created: 2026-11-03
 tags: [bills, insurance, home]
-type: bill
-premium: 2067.24
-currency: USD
-status: active
 category: Insurance
 payee: Branch Insurance
 account_number: "334509302-home-002-BX"
@@ -63,4 +59,4 @@ Electronic Data Recovery, Increased Fire Department Charges, Fair Rental Income,
 ## Notes
 
 - Renewal term effective 2026-11-13; prior term expired 2026-11-13.
-- Due date and payment status live in [[Calendar]]; payments in [[Paid Log]].
+- Update [[Bills Tracker]] row as payments occur.

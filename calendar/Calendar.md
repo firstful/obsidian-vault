@@ -8,9 +8,7 @@ is_calendar: true
 # Calendar
 
 Live view of dated notes in `calendar/`, sourced from their frontmatter.
-This folder is the **single source of truth for dates** — bill notes and
-`Bills Tracker` link here instead of copying due dates.
-See `calendar/AGENTS.md` for the field schema and ownership rules.
+See `calendar/AGENTS.md` for the field schema.
 
 ![[calendar/Calendar.base]]
 
