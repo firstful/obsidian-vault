@@ -53,3 +53,53 @@ tags: [email-triage, security-alerts]
 - **Summary:** Google Maps Timeline notification: a new smartphone recently signed in is now adding visits/routes to Timeline for emileesutliff@gmail.com. Informational security/privacy notice (review devices/activity controls, enable backup if desired). DKIM/SPF/DMARC pass in transit. Addressed to Emilee (not Reed).
 - **Action required:** yes (if unrecognized/new device not expected — review Google account devices & Timeline/location settings, turn off Timeline or secure account as needed), no (if recognized)
 
+## 2026-11-13 — Sam's Club sign-in from new device (UID 791)
+
+- **Date:** 2026-11-12 20:27:17 -0600 (2026-11-13 02:27:17Z, received)
+- **From:** Sam's Club <transaction@info.samsclub.com>
+- **To:** reedsut@gmail.com (routed to ingest@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Sign-in from new device
+- **Message-ID:** `<89f63ab5-531e-4bf2-ac7b-8f5385f95b76@dfw1s10mta1787.xt.local>`
+- **Classification:** relevant — transactional account-security notice (`X-Delivery: Transactional`), not marketing.
+- **Summary:** Sam's Club member notification that the account signed in from a different device: **Device: Chrome on Windows**; **Date and time: November 12, 18:27** (body labels it "PM PST" — the template timezone label conflicts with the -0600 send header, so the clock label is unreliable; send was 2026-11-12 20:27 CST / 02:27Z Nov 13); **Location: Reynoldsburg, Ohio, US** (approximate, derived from the login IP — ~10 mi from the household address in Pickerington). Legitimacy: DKIM pass for `info.samsclub.com` (s=10dkim1) and s10.y.mc.salesforce.com, `dmarc=pass (policy=reject) header.from=info.samsclub.com`, `spf=pass`, sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:232627:...:sfmktgcld`). Remedy if unrecognized: change the password at SamsClub.com account personal-info. No attachments. No `List-Unsubscribe` header → no unsubscribe action (transactional security mail, and the To mailbox is Reed's).
+- **Corroboration:** This is the second step of one login flow. Sibling email UID 790 (`No-reply@transaction.samsclub.com`, "Your Sam's Club verification code is 132786", 2026-11-13 02:26:12Z) delivered a one-time code **65 seconds before** this new-device notice — i.e. a code was requested and then used to sign in from Chrome/Windows. Then a Sam's Club order confirmation (UID 785, order **8000-0010-8326-586**, $119.94, card ending 4780) arrived 2026-11-12 21:46Z, ~1h19m later. A code-based sign-in followed by an order in the same account points to a household session rather than an unknown actor, but the code itself was only useful to whoever requested it — confirm it was Reed before dismissing. Cross-ref [[samsclub]], [[purchases/Sam's Club 8000-0010-8326-586]].
+- **Action required:** yes (if this sign-in was not Reed's — change the Sam's Club password immediately and review account/payment settings), no (if recognized — household Chrome/Windows session, which the same-evening order supports).
+
+## 2026-11-13 — Sam's Club sign-in from new device (UID 793, re-send of UID 791)
+
+- **Date:** 2026-11-12 20:34:33 -0600 (2026-11-13 02:34:33Z, received)
+- **From:** Sam's Club <transaction@info.samsclub.com>
+- **To:** reedsut@gmail.com (routed to ingest@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Sign-in from new device
+- **Message-ID:** `<582d7869-47fc-49d7-991a-27c23c45f1d5@dfw1s10mta1787.xt.local>`
+- **Classification:** relevant — transactional account-security notice (`X-Delivery: Transactional`), not marketing.
+- **Summary:** Second copy of the Sam's Club new-device notice, delivered **7 minutes after UID 791** with its own Message-ID (different MTA queue id, same `dfw1s10mta1787` host). Content is identical apart from the clock: **Device: Chrome on Windows**; **Date and time: November 12, 18:34** (body labels it "PM PST" — that label is unreliable; send header is -0600); **Location: Reynoldsburg, Ohio, US** (approximate, IP-derived, ~10 mi from the household address). Legitimacy: DKIM pass for `info.samsclub.com` (s=10dkim1) and `s10.y.mc.salesforce.com`, `spf=pass`, `dmarc=pass (policy=reject) header.from=info.samsclub.com`, sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:232627:128.245.4.2:sfmktgcld`). Remedy offered in the body: change the password at SamsClub.com account personal-info. No attachments. No `List-Unsubscribe` header → no unsubscribe action (transactional security mail, and To is Reed's mailbox).
+- **Corroboration:** Same login flow as [[samsclub]] UID 790 (verification code 132786, 02:26:12Z), UID 791 (first new-device notice, 02:27:17Z) and UID 785 (order 8000-0010-8326-586, $119.94, card ending 4780, placed ~1h19m later). No new sign-in event is implied by this copy — treat as a duplicate notification, not a second intrusion.
+- **Action required:** no (if the household Chrome/Windows sign-in is recognized — consistent with the same-evening order), yes (if unrecognized — change the Sam's Club password immediately and review account/payment settings).
+
+## 2026-11-13 — Sam's Club sign-in from new device (UID 795, third cycle)
+
+- **Date:** 2026-11-12 20:59:28 -0600 (2026-11-13 02:59:28Z, received)
+- **From:** Sam's Club <transaction@info.samsclub.com>
+- **To:** reedsut@gmail.com (routed to ingest@ffilt.us via Cloudflare Email Routing; `Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`)
+- **Subject:** Sign-in from new device
+- **Message-ID:** `<16c9f598-ca35-450c-890e-14d52a342e1d@dfw1s10mta1971.xt.local>`
+- **Classification:** relevant — transactional account-security notice (`X-Delivery: Transactional`), not marketing. No `List-Unsubscribe` header → no unsubscribe action.
+- **Summary:** Sam's Club new-device notice: **Device: Chrome on Windows**; **Date and time: November 12, 18:59** (body labels it "PM PST" — that label is unreliable; the send header is -0600, and 18:59 → 02:59Z matches the receipt time to the second, so this notice reports **its own fresh sign-in**, unlike UID 793 which was a re-send of UID 791's 18:27 clock); **Location: Reynoldsburg, Ohio, US** (approximate, IP-derived — ~10 mi from the household address in Pickerington). New Message-ID from a different MTA host (`dfw1s10mta1971` vs `...1787` for UID 791/793). Legitimacy: DKIM pass for `info.samsclub.com` (s=10dkim1) and `s10.y.mc.salesforce.com` (s=fbldkim10), `spf=pass`, `dmarc=pass (p=REJECT) header.from=info.samsclub.com`, sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:232627:13.111.115.228:sfmktgcld`). No attachments. Remedy offered: change the password at SamsClub.com account personal-info.
+- **Corroboration:** third code→new-device cycle in 33 minutes on this mailbox. UID 794 (`No-reply@transaction.samsclub.com`, "Your Sam's Club verification code is 456004", 02:58:32Z) arrived **56 seconds before** this notice — code requested, then used. Earlier cycles: UID 790 code 132786 (02:26:12Z) → UID 791 new-device (02:27:17Z); UID 792 code 651622 (02:34:13Z) → UID 793 new-device (02:34:33Z). All three sign-ins present the identical fingerprint (Chrome on Windows, Reynoldsburg OH) and each code was redeemed within ~1 minute, which requires live access to `reedsut@gmail.com`. Pattern matches one person repeatedly re-authenticating in a browser/app rather than an intruder, but three fresh-code cycles in one sitting is unusual. No new order has followed UID 795 so far (last known: UID 785, order 8000-0010-8326-586, $119.94, card ending 4780).
+- **Action required:** no (if Reed was signing in on Chrome/Windows at 02:27–02:59Z — household session), yes (if Reed was **not** active in Sam's Club during that window — change the Sam's Club password immediately, sign out all devices, and review account/payment settings, since three code redemptions would then mean mailbox or credential compromise).
+- **Flow status:** the sequence continued after this notice — UID 796 (`No-reply@transaction.samsclub.com`, verification code 226021, 03:03:06Z) followed by UID 797 "Sign-in from new device" (`transaction@info.samsclub.com`, 03:03:31Z): a **fourth** code→sign-in cycle, 37 minutes after the first. Detail lives in their own entries.
+- **Related notes:** [[samsclub]]
+
+## 2026-11-13 — Sam's Club sign-in from new device (UID 797)
+
+- **Date:** 2026-11-12 21:03:31 -0600 (2026-11-13 03:03:31Z, received)
+- **From:** Sam's Club <transaction@info.samsclub.com>
+- **To:** reedsut@gmail.com (routed to ingest@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Sign-in from new device
+- **Message-ID:** `<2f8be0b1-7357-43e3-8406-ad7a03035566@dfw1s10mta1788.xt.local>`
+- **Classification:** relevant — transactional account-security notice (`X-Delivery: Transactional`), not marketing.
+- **Summary:** Fourth Sam's Club new-device notice in one sitting. **Device: Chrome on Windows**; **Date and time: November 12, 19:03 PM PST** (body label; send header -0600, so UTC 03:03:31Z); **Location: Reynoldsburg, Ohio, US** (approximate, IP-derived, ~10 mi from the household address in Pickerington). Legitimacy: DKIM pass for `info.samsclub.com` (s=10dkim1) and `s10.y.mc.salesforce.com` (s=fbldkim10), `spf=pass`, `dmarc=pass (policy=reject) header.from=info.samsclub.com`, sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:232627:128.245.4.3:sfmktgcld`), from a different MTA host (`dfw1s10mta1788`) than UID 791/793 (`dfw1s10mta1787`). Remedy offered: change the password at SamsClub.com account personal-info. No attachments. No `List-Unsubscribe` header → no unsubscribe action (transactional security mail, To is Reed's mailbox).
+- **Corroboration:** Fourth code→new-device cycle of the sitting: UID 796 code 226021 (03:03:06Z, 25 s before this notice) → UID 797. Prior cycles: UID 790→791, UID 792→793, UID 794→795. Four fresh codes redeemed in ~37 minutes, all Chrome on Windows, all Reynoldsburg OH (~10 mi from home). Consistent with Reed re-authenticating on a new browser/device, but four rapid cycles is also the shape of repeated login retries or an attacker with the account password. Cross-ref [[samsclub]] (UID 796 code, UID 794/792/790 codes), [[purchases/Sam's Club 8000-0010-8326-586]].
+- **Action required:** yes (if any of these sign-ins was not Reed's — change the Sam's Club password immediately and review account/payment settings), no (if recognized — household Chrome/Windows session).
+
