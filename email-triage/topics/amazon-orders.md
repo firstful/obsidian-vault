@@ -24,3 +24,43 @@ tags: [email-triage, amazon-orders]
 - **Action required:** yes — reply to seller via Amazon messaging link accepting/refusing the refund; verify tracking on the order.
 - **Message-ID:** <010001a1c9a1d236-156e5e1a-6b7c-461d-8829-78014d05c1bc-000000@email.amazonses.com>
 - **UID:** 684
+
+## 2026-11-13 — Amazon delivery confirmation: 2 items (Kitchen Fixtures, Appliances) (UID 811)
+
+- **Date:** 2026-11-13T11:36:40Z
+- **Sender:** order-update@amazon.com (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered 2 items: Kitchen Fixtures, Appliances
+- **Summary:** Amazon delivery notification (order-update) reporting 2 items delivered, categories "Kitchen Fixtures" and "Appliances". Shipping/marketing notification, not an order status change requiring action. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational delivery confirmation; verify the package contents on arrival.
+- **Message-ID:** <010001a1d4b20a7c-406408f6-f647-4911-8670-e7b8c949cefb-000000@email.amazonses.com>
+- **UID:** 811
+
+## 2026-11-13 — Amazon order confirmation: 6 items (3D Printing Supplies) (UID 857)
+
+- **Date:** 2026-11-13T22:32:11Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Ordered 6 items: 3D Printing Supplies, Printing Supplies
+- **Summary:** Transactional Amazon order confirmation covering two orders/shipments: (1) Order #112-4821417-5355420, Grand Total $18.14 USD, arriving tomorrow (Emilee, PICKERINGTON OH). (2) Order #112-7026691-5399453, Grand Total $144.07 USD, arriving overnight 7:00 AM–10:00 AM (Emilee, PICKERINGTON OH). Subject/categories indicate 3D printing supplies (6 items total); item-level line details not fully extracted from HTML body. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational order confirmation; monitor deliveries/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d70a30d0-2beed8c0-a161-433c-96b1-ad0565d60671-000000@email.amazonses.com>
+- **UID:** 857
+
+## 2026-11-13 — Amazon order confirmation: 1 item (Industrial & Scientific) (UID 858)
+
+- **Date:** 2026-11-13T22:39:23Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Ordered 1 item: Industrial & Scientific
+- **Summary:** Transactional Amazon order confirmation (Order #112-2832694-4776216). Grand Total $10.66 USD. Arriving overnight 7:00 AM–10:00 AM (Emilee, PICKERINGTON, OH). Item-level details not fully extracted from body text; category indicated as Industrial & Scientific. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational order confirmation; monitor delivery and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d710c80b-b845baac-0fca-488b-a7b7-984a487f2aa0-000000@email.amazonses.com>
+- **UID:** 858
+
+## 2026-11-13 — Amazon order confirmation: 1 item (Magnets) (UID 859)
+
+- **Date:** 2026-11-13T22:40:22Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to reed@ffilt.us; original envelope from emilee.sutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Ordered 1 item: Magnets
+- **Summary:** Transactional Amazon order confirmation for 1 item (Magnets). Order #112-1851523-6991410, Grand Total $14.93 USD, arriving tomorrow (Emilee, PICKERINGTON OH). Item-level details not fully extracted from the HTML body.
+- **Action required:** no — informational order confirmation; monitor delivery/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d711ad28-c93bac27-7807-4f6c-a844-717807fa6010-000000@email.amazonses.com>
+- **UID:** 859
