@@ -5,6 +5,28 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-11-13 — Synchrony Google Store Financing statement ready (acct ending 2023) (UID 826)
+- **Date:** 2026-11-13T15:37:52Z
+- **From:** Synchrony for your Google Store Financing Account credit card <statements@mail.synchronybank.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Google Store Financing Account credit card monthly statement is ready to view online
+- **Message-ID:** `<0.3.2.225.1DD7384F1F2BC96.0@omptrans.mail.synchronybank.com>`
+- **Classification:** relevant (billing/statement notice)
+- **Summary:** Monthly statement available for Google Store Financing Account credit card (Synchrony, account ending 2023). Statement balance **$655.24**, minimum payment due **$22.21**, payment due date **2026-12-05**. Email prompts login to view/print statement, review payment options, and view recent transaction history. Addressed to Emilee's mailbox (forwarded to ingest); no List-Unsubscribe action taken (To not a Reed mailbox).
+- **Action required:** yes — review statement in Synchrony account and ensure at least minimum payment ($22.21) is made by 2026-12-05 (or pay preferred amount).
+- **Related notes:** [[billing]]
+
+## 2026-11-13 — Cloudflare invoice available (IN-88744770, $0.00, due 2026-11-13) (UID 816)
+- **Date:** 2026-11-13 13:12:50Z
+- **From:** Cloudflare <noreply@notify.cloudflare.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your invoice is available (Reedsut@gmail[.]com's Account)
+- **Message-ID:** `<piNuOova5UchEUt7X9aoHVSVz0jwqEHRzRCu@notify.cloudflare.com>`
+- **Classification:** relevant (billing/invoice notification)
+- **Summary:** Cloudflare notified that invoice **IN-88744770** for account **Reedsut@gmail[.]com's Account** is ready. Amount **$0.00**, due **2026-11-13**. No attachment in email; review in Cloudflare dashboard billing/invoices.
+- **Action required:** no (informational $0.00 invoice notice; review dashboard if desired)
+- **Related notes:** [[billing]]
+
 ## 2026-11-12 - Nationwide Children's Hospital upcoming autopay $225.00 (UID 745)
 - date: 2026-11-12T14:48:25Z
 - sender: donotreply@nationwidechildrens.org — to emileesutliff@gmail.com, forwarded via Cloudflare Email Routing to reed@ffilt.us
