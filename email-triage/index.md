@@ -11,6 +11,7 @@ tags: [email-triage, index]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, etc.)
+- [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations and CreditWise credit-score alerts
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
@@ -26,7 +27,8 @@ tags: [email-triage, index]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
-- [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
+- [freedom-mortgage](topics/freedom-mortgage.md)
+- [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
@@ -36,9 +38,11 @@ tags: [email-triage, index]
 - [google-merchant-center](topics/google-merchant-center.md) — Google Merchant Center onboarding/feature-adoption nudges (conversion tracking etc.; marketing)
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices
+- [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available) (transactional)
 - [intel-web](topics/intel-web.md) — Intel-web Playwright Tests GitHub Actions CI failures
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
+- [lykn](topics/lykn.md) — LYKN (lykn.io) AI agent/business marketing blasts (marketing)
 - [lendingclub](topics/lendingclub.md) — LendingClub / Happen (formerly LendingClub) personal-loan invitations and win-back promos (marketing)
 - [link-payments](topics/link-payments.md) -- Link (Stripe) payment-wallet account notices (email verification, etc.)
 - [linkedin](topics/linkedin.md) — LinkedIn engagement/marketing digests and LinkedIn News editorial roundups (search appearances, network updates, app-download nudges, AI/Anthropic news digests)
@@ -52,11 +56,13 @@ tags: [email-triage, index]
 - [personal-blog](topics/personal-blog.md) — Personal blog (firstful/personal-blog) GitHub Actions CI failures
 - [pet-cloud](topics/pet-cloud.md) — My PetCloud / Independence Pet Group (mypetinsurer.com) transactional account notices: login verification codes
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent communications (Project 256 video, etc.)
+- [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC OT appointment cancellations/reschedule (Elijah; Therabyte)
 - [postable](topics/postable.md) — Postable greeting-card sale promos (marketing)
 - [ramseyer-farms](topics/ramseyer-farms.md) — Ramseyer Farms (Wooster OH) Shopify store marketing: seasonal thanks/promo blasts (marketing)
 - [recruiter-outreach](topics/recruiter-outreach.md) — Recruiter outreach and LinkedIn connection requests (Robert Half, agency recruiters)
 - [resmed-myair](topics/resmed-myair.md) — ResMed myAir CPAP-therapy engagement blasts (myAir app coaching, nightly score/Streaks; marketing)
-- [samsclub](topics/samsclub.md) — Sam's Club transactional order confirmations and member marketing blasts
+- [rocket-loans](topics/rocket-loans.md) — Rocket Loans account notices and payment reminders
+- [samsclub](topics/samsclub.md) — Sam's Club transactional order confirmations, account login verification codes, and member marketing blasts
 - [security-alerts](topics/security-alerts.md) — Google/security account alerts
 - [service-deprecations](topics/service-deprecations.md) — API/service deprecations and shutdown notices requiring migration
 - [sherwin-williams](topics/sherwin-williams.md) — Sherwin-Williams paint marketing / Thumbtack painter-referral promos (marketing)
@@ -73,4 +79,5 @@ tags: [email-triage, index]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe actions ledger (marketing/promo senders, To noted; also records unsubscribe confirmations)
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily digests (mailpiece/package previews, informational)
 - [westerville-library](topics/westerville-library.md) — Westerville Public Library newsletters (events, collection news; marketing)
+- [what-to-expect](topics/what-to-expect.md) — What To Expect / Everyday Health parenting & pregnancy marketing newsletters (product promos, sponsored deals; marketing)
 
