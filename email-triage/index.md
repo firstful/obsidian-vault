@@ -27,8 +27,7 @@ tags: [email-triage, index]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
-- [freedom-mortgage](topics/freedom-mortgage.md)
-- [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
+- [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
@@ -61,7 +60,6 @@ tags: [email-triage, index]
 - [ramseyer-farms](topics/ramseyer-farms.md) — Ramseyer Farms (Wooster OH) Shopify store marketing: seasonal thanks/promo blasts (marketing)
 - [recruiter-outreach](topics/recruiter-outreach.md) — Recruiter outreach and LinkedIn connection requests (Robert Half, agency recruiters)
 - [resmed-myair](topics/resmed-myair.md) — ResMed myAir CPAP-therapy engagement blasts (myAir app coaching, nightly score/Streaks; marketing)
-- [rocket-loans](topics/rocket-loans.md) — Rocket Loans account notices and payment reminders
 - [samsclub](topics/samsclub.md) — Sam's Club transactional order confirmations, account login verification codes, and member marketing blasts
 - [security-alerts](topics/security-alerts.md) — Google/security account alerts
 - [service-deprecations](topics/service-deprecations.md) — API/service deprecations and shutdown notices requiring migration
