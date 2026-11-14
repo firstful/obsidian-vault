@@ -338,3 +338,142 @@ tags: [email-triage, job-applications]
 - **Message-Id:** <6af6959bb5531_8e4d5896620@prod-jben-web-89c676c4b-jwp6x.mail>
 - **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Affirm job application (uid 804). Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 87703637. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe header → no unsubscribe action (transactional mail).
 - **Action required:** yes — enter code 87703637 in the Affirm application security-code field and resubmit (if still pending)
+## 2026-11-13 — Senior Software Engineer, Backend (ML Feature Platform) at Affirm (uid 850)
+
+- **Date:** 2026-11-13T21:27:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Affirm Talent Team)
+- **To:** sutliff.reed@gmail.com (routed to reed@ffilt.us via ingest)
+- **Subject:** We’ve received your application for Senior Software Engineer, Backend (ML Feature Platform) at Affirm
+- **Message-Id:** <20261113212703.3505d956e53df984@us.greenhouse-mail.io>
+- **UID:** 850 (INBOX)
+- **Summary:** Application-received confirmation from Affirm Talent Team via Greenhouse for Senior Software Engineer, Backend (ML Feature Platform). Standard template: high application volume, review may take time; links to Affirm info/culture/recruiters/CEO; recruiting-scam notice (legit mail only from @affirm.com or @us.greenhouse-mail.io). Attachment: GM___Immi_one_pager.pdf (base64 PDF in message, ~155 KB). Auth: DKIM/SPF/DMARC pass (mailgun, us.greenhouse-mail.io). No List-Unsubscribe header value present. Transactional application acknowledgement, distinct role from other logged Affirm applications.
+- **Action required:** no (wait for follow-up from @affirm.com or @us.greenhouse-mail.io if selected)
+
+## 2026-11-13 — Staff Software Engineer, Fullstack (Auth Experiences) at Affirm (email id 848)
+
+- **Date:** 2026-11-13 (triage; message date not available — email-sync envelope/body fetch unavailable)
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** We’ve received your application for Staff Software Engineer, Fullstack (Auth Experiences) at Affirm
+- **Summary:** Greenhouse application-received confirmation for Staff Software Engineer, Fullstack (Auth Experiences) at Affirm (trigger metadata: inbound email #848). Classified as job-application/transactional confirmation from subject and sender; full envelope (To/headers) and body not fetched because email-sync GET /mail/848 was unreachable from this runtime and MCP email tools returned errors (email_search/email_message_meta). No unsubscribe performed (transactional, not promo/marketing). Action: none beyond waiting for follow-up from @affirm.com or @us.greenhouse-mail.io.
+- **Action required:** no
+- **Email id:** 848 (email-sync)
+
+## 2026-11-13 — Senior Software Engineer, Backend (ML Training and Serving) at Affirm (uid 851)
+
+- **Date:** 2026-11-13T21:30:12Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** We’ve received your application for Senior Software Engineer, Backend (ML Training and Serving) at Affirm
+- **Message-Id:** <20261113213012.25614d7d83ce25f6@us.greenhouse-mail.io>
+- **Summary:** Application-received confirmation via Greenhouse for Reed's application to Affirm for Senior Software Engineer, Backend (ML Training and Serving) (uid 851). Transactional acknowledgement (no body fetch beyond envelope/meta; email-sync MCP body/meta tools unavailable with TypeError). Attachment: GM___Immi_one_pager.pdf (155,634 B). No unsubscribe action (transactional, not marketing). Watch for follow-up from @affirm.com or @us.greenhouse-mail.io.
+- **Action required:** no
+
+## 2026-11-14 — Update on your application: AI Growth Engineer (uid 865)
+
+- **Date:** 2026-11-14T03:30:06Z
+- **Sender:** recruiting@cresta.ai (Cresta Recruiting; Mailgun, X-Mailgun-Tag ScheduledCandidateEmail)
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update on your application: AI Growth Engineer
+- **Message-Id:** <20261114033006.b7c6751ad2552967@gh-mail.cresta.ai>
+- **UID:** 865 (INBOX)
+- **Summary:** Rejection notice from Cresta for the AI Growth Engineer role: after reviewing the application, Cresta decided to move forward with other candidates whose skills and qualifications more closely align. Encourages future applications for better-fit roles. Transactional candidate notification (Mailgun; DKIM/SPF/DMARC pass per headers); not marketing. List-Unsubscribe header present but empty — no unsubscribe mechanism/action. No attachments.
+- **Action required:** no (no further action; optional: keep Cresta in mind for future better-fit roles)
+
+## 2026-11-14 — Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) at Affirm (uid 870)
+
+- **Date:** 2026-11-14T05:41:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Affirm Talent Team)
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We’ve received your application for Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) at Affirm
+- **Message-Id:** <20261114054103.4667ffd51154ed68@us.greenhouse-mail.io>
+- **UID:** 870 (INBOX)
+- **Summary:** Application-received confirmation from Affirm Talent Team via Greenhouse for Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences). Standard template: high application volume, review may take time; links to Affirm info/culture/recruiters/CEO; recruiting-scam notice (legit mail only from @affirm.com or @us.greenhouse-mail.io). Attachment: GM___Immi_one_pager.pdf (resume/immigration one-pager, 155,634 B). Auth: DKIM/SPF/DMARC pass (mailgun, us.greenhouse-mail.io). List-Unsubscribe header present but empty — no unsubscribe (transactional, not marketing). Distinct role from other logged Affirm applications.
+- **Action required:** no (wait for follow-up from @affirm.com or @us.greenhouse-mail.io if selected)
+
+## 2026-11-14 — Security code for Descript application (uid 871)
+
+- **Date:** 2026-11-14T05:42:10Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Descript
+- **Message-Id:** <6af7f4b2326a3_6b4c40760e8@prod-jben-web-89c676c4b-vknm6.mail>
+- **UID:** 871 (INBOX)
+- **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Descript job application (uid 871). Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 03459111. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe action taken (transactional).
+- **Action required:** yes — enter code 03459111 in the Descript application security-code field and resubmit (if still pending)
+
+
+## 2026-11-14 — Security code for Descript application (uid 872)
+
+- **Date:** 2026-11-14T05:43:39Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Descript
+- **Message-Id:** <6af7f50b6605c_268da6573028eb@prod-jben-web-89c676c4b-2hccd.mail>
+- **UID:** 872 (INBOX)
+- **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Descript job application (uid 872). Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 44233429. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe action taken (transactional).
+- **Action required:** yes — enter code 44233429 in the Descript application security-code field and resubmit (if still pending)
+
+## 2026-11-14 — Security code for Descript application (uid 873)
+
+- **Date:** 2026-11-14T05:45:57Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Security code for your application to Descript
+- **Message-Id:** <6af7f595677f3_264c184d6068658@prod-jben-web-89c676c4b-f8swk.mail>
+- **Summary:** Greenhouse security verification code for Reed's Descript application (uid 873). Code: 76885711. Copy/paste it into the security code field on the application, then resubmit. Time-sensitive. Delivered to sutliff.reed@gmail.com; Greenhouse/Mailgun via us.greenhouse-mail.io. Authentic: DKIM/SPF/DMARC pass. Attachment: Greenhouse Recruiting logo (image/png). Transactional verification mail; no unsubscribe.
+- **Action required:** yes
+
+## 2026-11-14 — Security code for Descript application (uid 874)
+
+- **Date:** 2026-11-14T05:48:26Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Descript
+- **Message-Id:** <6af7f62a45f66_2406b44d401239c3@prod-jben-web-89c676c4b-fv6zt.mail>
+- **UID:** 874 (INBOX)
+- **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Descript job application (uid 874). Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 24733388. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe action taken (transactional).
+- **Action required:** yes — enter code 24733388 in the Descript application security-code field and resubmit (if still pending)
+
+## 2026-11-14 — Thanks for applying to Descript! (uid 875)
+
+- **Date:** 2026-11-14T05:50:03Z
+- **Sender:** no-reply@descript.com
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for applying to Descript!
+- **Message-Id:** <20261114055003.628b520bb09177ef@gh-mail.descript.com>
+- **UID:** 875 (INBOX)
+- **Summary:** Application-received auto-reply from `Recruiting @Descript`, sent through Descript's Greenhouse-hosted mailer via Mailgun (`X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.descript.com:CandidateAutoReply:5ff313f111d18f0627d4872d:mailgun`, message-id `<20261114055003.628b520bb09177ef@gh-mail.descript.com>`). Body: "Thank you for applying for a position with us, we wanted to confirm that we received your application… we will reach out via email if we see a potential fit", plus careers-page / release-blog / Twitter links. No role title, requisition id, attachment, next step or deadline — no attachments. To `sutliff.reed@gmail.com`, forwarded via Cloudflare Email Routing (`sutliff.reed+caf_=ingest=ffilt.us@gmail.com` → `Delivered-To: reed@ffilt.us`). Authentic: DKIM pass (`gh-mail.descript.com` s=krs, `mailgun.org` s=mg), SPF pass, DMARC pass policy=reject. Unattended mailbox — do not reply. `List-Unsubscribe` header is present but empty; no unsubscribe performed (transactional mail). Distinct message-id from prior Descript auto-replies (uids 678/689) ⇒ separate acknowledgement.
+- **Action required:** no
+
+## 2026-11-14 — Security code for your application to Lithic (uid 876)
+
+- **Date:** 2026-11-14T05:54:20Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Lithic
+- **Message-Id:** <6af7f78c3e6d0_13a2f84d584738c@prod-jben-web-89c676c4b-qscnf.mail>
+- **UID:** 876 (INBOX)
+- **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Lithic job application (uid 876). Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 45305833. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe action taken (transactional, not marketing).
+- **Action required:** yes — enter code 45305833 in the Lithic application security-code field and resubmit (if still pending)
+
+## 2026-11-14 — Security code for your application to Lithic (uid 877)
+
+- **Date:** 2026-11-14T05:55:26Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Lithic
+- **Message-Id:** <6af7f7cec0d58_28ca074d40916bf@prod-jben-web-89c676c4b-mtphb.mail>
+- **UID:** 877 (INBOX)
+- **Summary:** Greenhouse security-code email (Mailgun) for an in-progress Lithic job application (uid 877), distinct follow-up to uid 876. Body instructs to copy/paste the 8-digit code into the security code field and resubmit the application; code: 27769535. Transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No List-Unsubscribe action taken (transactional, not marketing).
+- **Action required:** yes — enter code 27769535 in the Lithic application security-code field and resubmit (if still pending)
+
+## 2026-11-14 — Thank you for applying to Lithic (uid 878)
+
+- **Date:** 2026-11-14T05:57:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Lithic
+- **Message-Id:** <20261114055702.4e377bad65b58bea@us.greenhouse-mail.io>
+- **UID:** 878 (INBOX)
+- **Summary:** Application-received auto-reply from Lithic, sent through Greenhouse-hosted mailer via Mailgun (`X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, message-id `<20261114055702.4e377bad65b58bea@us.greenhouse-mail.io>`). Body: "Reed, Thanks for applying to Lithic. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." No role title, requisition id, attachment, or next step/deadline. Unattended mailbox — do not reply. `List-Unsubscribe` header present but empty; no unsubscribe performed (transactional mail). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass.
+- **Action required:** no
