@@ -34,3 +34,75 @@ tags: [email-triage, amazon-orders]
 - **Action required:** no — informational delivery confirmation; verify the package contents on arrival.
 - **Message-ID:** <010001a1d4b20a7c-406408f6-f647-4911-8670-e7b8c949cefb-000000@email.amazonses.com>
 - **UID:** 811
+
+## 2026-11-13 — Amazon order confirmation: 6 items (3D Printing Supplies) (UID 857)
+
+- **Date:** 2026-11-13T22:32:11Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Ordered 6 items: 3D Printing Supplies, Printing Supplies
+- **Summary:** Transactional Amazon order confirmation covering two orders/shipments: (1) Order #112-4821417-5355420, Grand Total $18.14 USD, arriving tomorrow (Emilee, PICKERINGTON OH). (2) Order #112-7026691-5399453, Grand Total $144.07 USD, arriving overnight 7:00 AM–10:00 AM (Emilee, PICKERINGTON OH). Subject/categories indicate 3D printing supplies (6 items total); item-level line details not fully extracted from HTML body. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational order confirmation; monitor deliveries/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d70a30d0-2beed8c0-a161-433c-96b1-ad0565d60671-000000@email.amazonses.com>
+- **UID:** 857
+
+## 2026-11-13 — Amazon order confirmation: 1 item (Industrial & Scientific) (UID 858)
+
+- **Date:** 2026-11-13T22:39:23Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Ordered 1 item: Industrial & Scientific
+- **Summary:** Transactional Amazon order confirmation (Order #112-2832694-4776216). Grand Total $10.66 USD. Arriving overnight 7:00 AM–10:00 AM (Emilee, PICKERINGTON, OH). Item-level details not fully extracted from body text; category indicated as Industrial & Scientific. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational order confirmation; monitor delivery and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d710c80b-b845baac-0fca-488b-a7b7-984a487f2aa0-000000@email.amazonses.com>
+- **UID:** 858
+
+## 2026-11-13 — Amazon order confirmation: 1 item (Magnets) (UID 859)
+
+- **Date:** 2026-11-13T22:40:22Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to reed@ffilt.us; original envelope from emilee.sutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Ordered 1 item: Magnets
+- **Summary:** Transactional Amazon order confirmation for 1 item (Magnets). Order #112-1851523-6991410, Grand Total $14.93 USD, arriving tomorrow (Emilee, PICKERINGTON OH). Item-level details not fully extracted from the HTML body.
+- **Action required:** no — informational order confirmation; monitor delivery/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d711ad28-c93bac27-7807-4f6c-a844-717807fa6010-000000@email.amazonses.com>
+- **UID:** 859
+
+## 2026-11-13 — Amazon order confirmation: 1 item (Industrial & Scientific) (UID 860)
+
+- **Date:** 2026-11-13T22:46:26Z
+- **Sender:** auto-confirm@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Ordered 1 item: Industrial & Scientific
+- **Summary:** Transactional Amazon order confirmation (Order #112-2276038-6004255). Grand Total $14.81 USD. Arriving overnight 7:00 AM–10:00 AM (Emilee, PICKERINGTON, OH). Item-level details not fully extracted from the HTML body; category indicated as Industrial & Scientific. To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational order confirmation; monitor delivery/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a1d7173b94-2f4ffa8e-e524-454f-b99d-5461da4ac676-000000@email.amazonses.com>
+- **UID:** 860
+
+## 2026-11-13 — Amazon payment declined / order on hold (UID 862)
+
+- **Date:** 2026-11-13T23:26:49Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Amazon reports payment was declined and the order is on hold pending updated payment information. Order #112-7026691-5399453 (Emilee, PICKERINGTON OH), total $144.07 USD. Follows order confirmation UID 857 (same order/amount). Prompt instructs to view/edit order and update payment method in Amazon.
+- **Action required:** yes — update payment method for Order #112-7026691-5399453 in Amazon so it can ship.
+- **Message-ID:** <010001a1d73c33a2-a31656ca-9bb3-4bbd-94ff-7b79daa7fd79-000000@email.amazonses.com>
+- **UID:** 862
+- **Related notes:** [[amazon-orders]] (see UID 857 for original order confirmation)
+
+
+## 2026-11-14 — Amazon shipping notification: 1 item (Industrial & Scientific) (UID 884)
+
+- **Date:** 2026-11-14T09:35:33Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Shipped 1 item: Industrial & Scientific
+- **Summary:** Amazon shipping notification (shipment-tracking) for Order #112-2832694-4776216 (Industrial & Scientific, $10.66 USD). Package shipped; arriving today 7 AM – 10 AM (Emilee, PICKERINGTON, OH). Tracking link available. Follows order confirmation UID 858 (same order/amount, arriving overnight 7:00 AM–10:00 AM). Transactional shipping notification; To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational shipping notification; monitor delivery and verify contents on arrival.
+- **Message-ID:** <010001a1d96982d3-cb6e3b0e-6a50-4ddc-af72-704016c65868-000000@email.amazonses.com>
+- **UID:** 884
+- **Related notes:** [[amazon-orders]] (see UID 858 for original order confirmation)
+## 2026-11-14 — Amazon order confirmation: 3 items (Printing Supplies, Power Tools, and more) (UID 911)
+
+- **Date:** 2026-11-14 (trigger metadata; exact envelope timestamp unavailable)
+- **Sender:** auto-confirm@amazon.com (Amazon.com)
+- **Subject:** Ordered 3 items: Printing Supplies, Power Tools, and more
+- **To:** unknown (envelope unavailable: `GET /mail/911` to email-sync API unreachable from host; MCP `email_*` tools errored `module not callable`)
+- **Summary:** Amazon order confirmation (auto-confirm) for 3 items (Printing Supplies, Power Tools, and more) per trigger subject. Full envelope/headers/body could not be fetched at triage time, so item-level details, order number(s), total, delivery ETA, and List-Unsubscribe headers are unknown. Classified relevant/transactional (order confirmation), not promo/marketing.
+- **Action required:** no (informational order confirmation; review order/delivery details in Amazon when convenient). Re-triage if full details become available.
+- **UID:** 911
