@@ -13,3 +13,30 @@ tags: [email-triage, freedom-mortgage]
 - Authenticity: SPF/DKIM/DMARC all pass (`dkim=pass header.d=email-freedommortgage.com header.s=200608`, second DKIM for `s1.y.mc.salesforce.com header.s=fbldkim1`, `dmarc=pass (policy=reject) header.from=email-freedommortgage.com`, arc=pass), Salesforce Marketing Cloud (`Feedback-ID …:sfmktgcld`), RFC 8058 `List-Unsubscribe` + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Genuine sender, advertising campaign.
 - Action required: no
 - Notes: Backfilled 2026-11-11 (message stored during a triage outage; original date 2026-11-10T20:02:42Z / header 14:02:42 -0600). **No unsubscribe performed (backfill run).** Related bookkeeping, not a triage record: `topics/unsubscribes.md` carries a 2026-11-10 row for the same sender under INBOX/541 ("View your FICO® Score in the Freedom Mortgage mobile app.", POST-candidate, not executed) — left untouched. Dup scan (anchored `\b665\b`, message-id tail `5cd3bd303e0c`, sender strings) found no prior entry; the only `665` match was inside an unrelated LinkedIn message-id `626655` in `topics/recruiter-outreach.md`.
+
+## 2026-11-13 — Freedom Mortgage follow-up: debt consolidation/home improvement opportunity (UID 845)
+
+- **Date:** 2026-11-13T19:57:56Z
+- **Sender:** Nickolas Stefanias <Nickolas.Stefanias@FreedomMortgage.com> (Senior Loan Advisor, Freedom Mortgage Customer Loyalty Team)
+- **To:** reedsut+fmort@gmail.com
+- **Folder/UID:** INBOX/845
+- **Message-ID:** <SN6PR07MB4608919BC163D35C754A48CB877F2@SN6PR07MB4608.namprd07.prod.outlook.com>
+- **Subject:** Freedom Mortgage Follow  Up: Debt Consolidation/Home Improvement Opportunity
+- **Summary:** Personal 1:1 follow-up from Nickolas Stefanias referencing an online inquiry and prior voicemail. He offers to discuss Reed's questions/goals and review possible options (debt consolidation/home improvement context per subject) and asks Reed to call him directly at 856-444-3031. No List-Unsubscribe header or unsubscribe mechanism found; 4 image attachments (signature/branding).
+- **Action required:** yes (respond/callback if interested; no stated deadline)
+- **Classification:** relevant (direct sales/advisor follow-up to inquiry), not bulk marketing
+- **Related notes:** [[freedom-mortgage]]
+
+## 2026-11-14 — Freedom Mortgage: "Take advantage of a weekend prequalification, Reed." (UID 897)
+
+- **Date:** 2026-11-14T17:04:37Z (header: Sat, 14 Nov 2026 11:04:37 -0600)
+- **Sender:** "Freedom Mortgage Corporation" <marketing.department@email-freedommortgage.com>
+- **To:** reedsut+fmort@gmail.com (delivered to reed@ffilt.us via ingest forwarding)
+- **Folder/UID:** INBOX/897
+- **Message-ID:** <4957480b-848f-413b-888f-62006cb41a05@ind1s01mta0083.xt.local>
+- **Subject:** Take advantage of a weekend prequalification, Reed.
+- **Summary:** Marketing email encouraging Reed to get prequalified over the weekend to shop for homes, with CTAs to "Get Prequalified" / contact Freedom Mortgage for assistance. No bill, statement, due date, account-specific action, or concrete appointment/event.
+- **Authenticity/headers:** SPF/DKIM pass indicators present in received headers (Salesforce/ESP path); `List-Unsubscribe` includes HTTPS subscription_center link and mailto; `List-Unsubscribe-Post: List-Unsubscribe=One-Click`.
+- **Action required:** no
+- **Classification:** promo/marketing (bulk marketing; unsubscribe-eligible). To contains "reed" (reedsut+fmort@gmail.com) — auto-unsubscribe policy applies.
+- **Unsubscribe:** attempted logging only — RFC 8058 one-click HTTPS URL present but JWT token was truncated in fetched envelope/body data, so exact POST could not be executed safely; recorded in [[unsubscribes]] (INBOX/897). Mailto present but not sent.
