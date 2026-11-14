@@ -63,3 +63,58 @@ tags: [email-triage, capital-one]
 - **Summary:** CreditWise from Capital One alert — Reed's FICO® Score 8 (TransUnion data) **improved by 5 points**, monitored over the window **November 07, 2026 – November 10, 2026**. The delta is the only number in the message: it is rendered as an image whose alt text and tracking parameter read `5`, and the body carries **no absolute score value** (only a "See my score" link to the CreditWise dashboard), so the resulting score is unknown from the mail. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; sent via SparkPost. No attachment. No `List-Unsubscribe` header — the footer instead says to "unenroll from CreditWise" if unwanted, consistent with a transactional alert rather than bulk marketing. No unsubscribe performed (transactional account fact).
 - **Context / cross-reference:** the improvement window covers the **$194.57 payment dated November 7, 2026** (uid 554) posting to Quicksilver ...4809, which is the likely cause (on-time payment / reduced balance are the two CreditWise factors in play). It does **not** clear the account: the same trade line was in Collections (uid 544/652, minimum $157.00 due **November 16, 2026**) and was flagged **"could be reported as late"** the same day this alert arrived (uid 701, 2026-11-11T16:18Z). A score bump is not evidence that the late-reporting risk has passed — the ~30-day past-due threshold and the Nov 16 due date still govern.
 - **Action required:** no
+
+## 2026-11-13 — Important past-due notice: We’re here to help
+
+- **Date:** 2026-11-13T16:31:01Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us)
+- **Subject:** Important past-due notice: We’re here to help
+- **UID:** 831 (INBOX, message-id `<F0.88.58045.54B37FA6@i-085c6caeb07f174a2.mta2vrest.sd.prd.sparkpost>`)
+- **Summary:** Capital One past-due/collections reminder for Quicksilver Credit Card ending 4809 (Reed Sutliff). Message urges Reed to sign in and pay the missed/past-due amount to bring the account caught up and back in good standing. Body reviewed via email-sync triage fetch; specific current amount due, minimum payment, and due date were not clearly extractable from the parsed plain-text snippet in this triage pass, so verify current balance/due details in the Capital One app/online account or full message. DKIM/DMARC/SPF pass (notification.capitalone.com, SparkPost). Continues prior late-payment/collections sequence for ...4809 (see UID 652/701; Nov 16, 2026 minimum $157.00 context noted previously).
+- **Action required:** yes
+- **Related notes:** [[capital-one]], [[security-alerts]] (n/a)
+
+## 2026-11-13 — Your Quicksilver Credit Card statement is ready
+
+- **Date:** 2026-11-13T16:56:29Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Quicksilver Credit Card statement is ready
+- **UID:** 834 (INBOX, message-id `<20.5A.45767.D3147FA6@i-0960891294fa5ba3d.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** Capital One Quicksilver credit card statement is ready (account holder context per recipient). Statement balance $1,262.41; minimum payment $25.00; payment due date December 7, 2026 (per statement/cutoff times may vary). Message indicates enrollment in AutoPay (selected amount will be debited as configured). Review full statement in Capital One app/online for account-specific details and confirm AutoPay/payment status.
+- **Action required:** yes
+- **Related notes:** [[capital-one]]
+
+## 2026-11-14 — Reed, you're current on an account
+
+- **Date:** 2026-11-14T15:15:00Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Reed, you're current on an account
+- **UID:** 895 (INBOX, message-id `<49.30.10562.4FA78FA6@i-0c36e294c77caf93c.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise from Capital One notice: a lender reported that the status of one of Reed's accounts is now current. The message states keeping an account current requires making at least the minimum payments on time and directs Reed to review the recent change in the Alerts section of CreditWise. No specific creditor, account, amount, or score value included in the email body. No List-Unsubscribe header present (transactional/account notice).
+- **Action required:** no
+- **Related notes:** [[capital-one]] — see ongoing Quicksilver ...4809 past-due/collections sequence (UIDs 652/701/831); this "current" status may reflect a different tradeline or an update on that account; verify in CreditWise/Capital One for which account changed.
+
+## 2026-11-14 — ⚠️ Capital One alert: Action required to prevent another missed payment
+
+- **Date:** 2026-11-14T16:23:03Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us)
+- **Subject:** ⚠️ Capital One alert: Action required to prevent another missed payment
+- **UID:** 896 (INBOX, message-id `<FD.3E.42723.7EA88FA6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** Collections/late-payment reminder for Quicksilver Credit Card ...4809 (Reed Sutliff). Account is past due; another payment is due **November 16, 2026**; new minimum payment amount **$157.00** (includes missed payments and fees). Pay at least the minimum now to return the account to good standing. Card may be reported late to credit bureaus if more than 30 days past due and the minimum is not received by the statement due date. Help: 800-955-6600 (Mon-Fri 8 a.m.-11 p.m. ET, Sat-Sun 8 a.m.-5 p.m. ET). Information accurate as of 2026-11-12. Continues prior past-due/collections sequence for ...4809 (see uid 652/701/831; uid 895 noted a CreditWise "current on an account" alert — verify in Capital One/CreditWise which tradeline changed).
+- **Action required:** yes
+- **Related notes:** [[capital-one]]
+
+## 2026-11-14 — Emilee, the payment status of one of your accounts changed (CreditWise)
+
+- **Date:** 2026-11-14T22:32:38Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded to ingest/rewritten headers show delivery path; original recipient per envelope: emileesutliff@gmail.com)
+- **Subject:** Emilee, the payment status of one of your accounts changed
+- **UID:** 913 (INBOX, message-id `<11.C6.39372.681E8FA6@i-092ea41f4fa76cf64.mta2vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise/Capital One notification that payment status changed for one of Emilee’s accounts. Body is minimal/link-driven (“Please visit the Alerts section of CreditWise…”); no specific creditor, account ending, amount, or due date exposed in the fetched text (links to CreditWise/Capital One alerts). Treat as account-status alert requiring review in CreditWise/Capital One app (not a marketing promo). No List-Unsubscribe header present (transactional-style alert).
+- **Action required:** yes (review CreditWise alerts/sign in to confirm which account and what changed)
+- **Related notes:** [[capital-one]] (ongoing Reed/Quicksilver ...4809 sequence also tracked here; this alert is addressed to Emilee — verify account context in Capital One/CreditWise)
