@@ -1,0 +1,72 @@
+---
+title: Walmart Orders
+tags: [email-triage, walmart-orders, purchases]
+---
+
+# Walmart Orders
+
+## 2026-11-15 — Walmart payment authorization successful (UID 942, Order 2000155-34939411)
+
+- **Date:** 2026-11-15T16:57:39Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Payment authorization for your order was successful 👍
+- **Summary:** Transactional Walmart order/payment notice. Order date Sun, Nov 15, 2026; Order number 2000155-34939411. Payment authorized successfully and Walmart is processing the order. Delivery from store: 6 items, arrives Sun, Nov 15, 3pm–5pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Additional delivery: 1 item, arrives Mon, Nov 16 to 12703 Stonecreek Dr, Pickerington, OH 43147, USA. (Item-level details not fully extracted from body.)
+- **Action required:** no — informational payment/order confirmation; monitor deliveries and verify items on arrival.
+- **Message-ID:** <20261115165739.f06a77be13df7671@prod.walmart.com>
+- **UID:** 942
+- **Folder:** INBOX
+
+
+## 2026-11-15 — Walmart payment authorization successful (UID 943, Order 2000155-34939411)
+
+- **Date:** 2026-11-15T17:07:40Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Payment authorization for your order was successful 👍
+- **Summary:** Transactional Walmart order/payment notice. Order date Sun, Nov 15, 2026; Order number 2000155-34939411. Payment authorized successfully and Walmart is processing the order. Delivery from store: 6 items, arrives Sun, Nov 15, 3pm–5pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Additional delivery: 1 item, arrives Mon, Nov 16 to 12703 Stonecreek Dr, Pickerington, OH 43147. Order total $89.50 (includes fees, taxes, discounts, driver tip). Same order as UID 942; separate payment-authorization confirmation message (distinct Message-ID).
+- **Action required:** no — informational payment/order confirmation; monitor deliveries and verify items on arrival.
+- **Message-ID:** <20261115170740.25bb61ea47bcd469@prod.walmart.com>
+- **UID:** 943
+- **Folder:** INBOX
+## 2026-11-15 — Walmart payment authorization successful (UID 944, Order 2000155-34939411)
+
+- **Date:** 2026-11-15T17:22:42Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Payment authorization for your order was successful 👍
+- **Summary:** Transactional Walmart payment/order authorization notice (duplicate confirmation). Order 2000155-34939411 (Sun, Nov 15, 2026) — payment authorized, order processing. Same order as UID 942/943; delivery details not fully extracted from body. To: emilee.sutliff@gmail.com.
+- **Action required:** no — informational duplicate confirmation; monitor deliveries for order 2000155-34939411.
+- **Message-ID:** <953bc2094771cd795d3fd380429dc77323209f21a7d9c859d597f767305c2ee9@walmart.com>
+- **UID:** 944
+- **Folder:** INBOX
+
+## 2026-11-15 — Walmart payment authorization successful (UID 945, Order 2000155-34939411)
+
+- **Date:** 2026-11-15T17:52:42Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Payment authorization for your order was successful 👍
+- **Summary:** Transactional Walmart payment/order authorization notice (duplicate/sibling confirmation). Order 2000155-34939411 (Sun, Nov 15, 2026) — payment authorized successfully and order is being processed. Order total shown $0.91. Delivery: 6 items arriving Sun, Nov 15, 3pm–5pm and 1 item arriving Mon, Nov 16 to 12703 Stonecreek Dr, Pickerington, OH 43147. Same order as UID 942/943/944 (distinct Message-ID). To: emilee.sutliff@gmail.com.
+- **Action required:** no — informational duplicate confirmation; monitor deliveries for order 2000155-34939411.
+- **Message-ID:** <20261115175242.c1b87f2e40987bf9@prod.walmart.com>
+- **UID:** 945
+- **Folder:** INBOX
+
+## 2026-11-15 — Walmart delivery canceled (UID 946, 7 items)
+
+- **Date:** 2026-11-15T18:10:45Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Canceled: delivery of Goodnites Boys Absorbe... +6 items 🔴
+- **Summary:** Transactional Walmart notice: delivery order canceled due to payment processing issues; you won't be charged for these items. 7 items canceled (includes Goodnites Boys Absorbent Disposable Nighttime Bedwetting product; full item/order details not fully extracted from body). Order number referenced in email but not fully parsed from HTML.
+- **Action required:** yes — if these items are still needed, review payment method and reorder/check the Walmart app or order details.
+- **Message-ID:** <20261115181045.c1b4a5f1478c5e69@prod.walmart.com>
+- **UID:** 946
+- **Folder:** INBOX
+
+## 2026-11-15 — Walmart delivery order confirmed (UID 947, Order 2000157-84565479)
+
+- **Date:** 2026-11-15T18:35:13Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000157-84565479 (order date Sun, Nov 15, 2026). Delivery from store: 8 items arriving Sun, Nov 15, 1:46pm–4:35pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Additional delivery: 1 item arriving Tue, Nov 17 to same address. Order total $110.65 (saved $10.86); payment ending 4780 with temporary hold $111.46.
+- **Action required:** no — informational order confirmation; monitor deliveries and verify items on arrival.
+- **Message-ID:** <efe3a7abf1e88400d4c06b7ac0d19ead352fef0e31368d69982ba11c54a6975e@walmart.com>
+- **UID:** 947
+- **Folder:** INBOX
