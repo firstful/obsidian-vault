@@ -5,6 +5,16 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-15 — Reddit application received: Software Engineer, Ad Signals (uid 958)
+
+- **Date:** 2026-11-15T22:59:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/958)
+- **Message-Id:** <20261115225903.c8c4bd49b1e01d35@us.greenhouse-mail.io>
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Software Engineer, Ad Signals. Notes hiring team review is in progress and will follow up if there is a match (aims to respond within a few business days). No attachments. Informational/transactional; no unsubscribe action.
+- **Action required:** no
+
 ## 2026-11-08 — Senior Staff Software Engineer, Backend (Cards) at Affirm
 
 - **Date:** 2026-11-08
@@ -477,3 +487,25 @@ tags: [email-triage, job-applications]
 - **UID:** 878 (INBOX)
 - **Summary:** Application-received auto-reply from Lithic, sent through Greenhouse-hosted mailer via Mailgun (`X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, message-id `<20261114055702.4e377bad65b58bea@us.greenhouse-mail.io>`). Body: "Reed, Thanks for applying to Lithic. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." No role title, requisition id, attachment, or next step/deadline. Unattended mailbox — do not reply. `List-Unsubscribe` header present but empty; no unsubscribe performed (transactional mail). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass.
 - **Action required:** no
+
+## 2026-11-15 — Principal Software Engineer, Infrastructure at Reddit (uid 926)
+
+- **Date:** 2026-11-15T06:30:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261115063003.ab5ef1605532a8a9@us.greenhouse-mail.io>
+- **UID:** 926 (INBOX)
+- **Summary:** Application-received auto-reply (Greenhouse/Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, org_id 2781, person_id 511340655) for the Principal Software Engineer, Infrastructure role at Reddit (uid 926, to sutliff.reed@gmail.com). Body: application received, hiring team reviewing; will reach out about next steps only if there is a match, "within a few business days". Marketing-lite footer links (what makes Reddit different, company values, r/RedditEng, blog, LinkedIn, Life at Reddit, 2023 recap). Explicit "do not reply — unattended mailbox". No attachments (14,657 B, multipart/alternative). Routed via Cloudflare Email Routing (`sutliff.reed+caf_=ingest=ffilt.us@gmail.com` → `ingest@ffilt.us` → `Delivered-To: reed@ffilt.us`). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. `List-Unsubscribe` header present but empty — no unsubscribe performed (transactional mail). Sibling, not duplicate: same generic subject as other Reddit application acknowledgements but different role and different message-id ⇒ distinct acknowledgement, journalled separately. No action required beyond waiting.
+- **Action required:** no
+
+## 2026-11-15 — Security code for Reddit application (uid 960)
+
+- **Date:** 2026-11-15T23:01:06Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Reddit
+- **Message-Id:** <6afa39b264e47_17b2ad4d583143f@prod-jben-web-89c676c4b-qz669.mail>
+- **UID:** 960 (INBOX)
+- **Summary:** Greenhouse security verification code for Reed's Reddit job application (uid 960). Body instructs to copy/paste the code into the security code field on the application, then resubmit. Code: 12040519. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No unsubscribe action taken (transactional).
+- **Action required:** yes — enter code 12040519 in the Reddit application security-code field and resubmit (if still pending)
