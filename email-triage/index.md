@@ -7,10 +7,12 @@ tags: [email-triage, index]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
-- [amazon-orders](topics/amazon-orders.md) — Amazon order seller messages and delivery/refund issues
+- [amazon-orders](topics/amazon-orders.md)
+- [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
+- [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, etc.)
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
@@ -53,6 +55,7 @@ tags: [email-triage, index]
 - [meta-for-developers](topics/meta-for-developers.md) — Meta for Developers product/model launch announcements (Muse Ember, Meta Model API; marketing)
 - [microsoft-azure](topics/microsoft-azure.md) — Microsoft Azure marketing promos (App Service plan offers, discounts; Microsoft/Azure bills stay in billing)
 - [namecheap](topics/namecheap.md) — Namecheap Private Email product announcements and mobile-app marketing (marketing)
+- [notion](topics/notion.md) — Notion dormant-account deletion notice (free account unused 5+ years; deleted 2027-02-13 unless logged in)
 - [openai](topics/openai.md) — OpenAI / ChatGPT product marketing (feature promos, e.g. ChatGPT Images style presets; marketing)
 - [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments)
 - [personal-blog](topics/personal-blog.md) — Personal blog (firstful/personal-blog) GitHub Actions CI failures
@@ -65,10 +68,12 @@ tags: [email-triage, index]
 - [resmed-myair](topics/resmed-myair.md) — ResMed myAir CPAP-therapy engagement blasts (myAir app coaching, nightly score/Streaks; marketing)
 - [rocket-loans](topics/rocket-loans.md) — Rocket Loans account notices and payment reminders
 - [samsclub](topics/samsclub.md) — Sam's Club transactional order confirmations, account login verification codes, and member marketing blasts
+- [seamless](topics/seamless.md) — Seamless (Grubhub) food delivery order receipts
 - [security-alerts](topics/security-alerts.md) — Google/security account alerts
-- [service-deprecations](topics/service-deprecations.md) — API/service deprecations and shutdown notices requiring migration
+- [service-deprecations](topics/service-deprecations.md) — API/service deprecations and shutdown notices requiring migration; Todoist pre-2019 activity-history deletion
 - [sherwin-williams](topics/sherwin-williams.md) — Sherwin-Williams paint marketing / Thumbtack painter-referral promos (marketing)
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) Gift Shop gift-guide / sponsored product-recommendation blasts (marketing)
+- [singlekey-id](topics/singlekey-id.md) — SingleKey ID (Robert Bosch) account security/verification codes and sign-in notices
 - [slowdive](topics/slowdive.md) — Slowdive app marketing / re-engagement mail (promos)
 - [spendr](topics/spendr.md) — Spendr rewards-app weekly dispensary deals blasts (marketing)
 - [substack-post](topics/substack-post.md) — Substack's own Post publication essays/excerpts (news-and-views, the-weekender, unstacked sections; marketing)

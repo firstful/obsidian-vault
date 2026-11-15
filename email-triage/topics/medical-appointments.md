@@ -5,6 +5,17 @@ tags: [email-triage, medical-appointments]
 
 # Medical Appointments
 
+## 2026-11-15 — Nationwide Children's automatic payment processed (UID 937)
+
+- **Date:** 2026-11-15T14:00:57Z
+- **UID:** 937 (INBOX) · message-id: <e6a027d8-062e-4607-a6ea-545fa2a1a117@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Your automatic payment has been processed
+- **To:** emilee.sutliff@gmail.com
+- **Classification:** relevant (medical payment-plan autopay confirmation)
+- **Summary:** Nationwide Children's MyChart automatic payment processed for the payment plan (greeting to Reed, sent to Emilee's mailbox): **$225.00** charged **2026-11-15 (Nov 15)** to **Checking x9145** (authorization code **009606**, account ******5519**). Remaining balance **$3,426.11**, of which **$150.00 is not on the payment plan**. MyChart links provided to view payment/balance details.
+- **Action required:** no (autopay succeeded; review remaining balance / $150.00 not on plan in MyChart if needed)
+
 ## 2026-11-13 — New MyChart message (OSU Wexner Medical Center, Emilee)
 
 - **Date:** 2026-11-13T14:20:29Z
@@ -64,5 +75,16 @@ tags: [email-triage, medical-appointments]
 - **Subject:** MyChart - New Appointment Reminder.  Please preregister.
 - **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us via forwarding)
 - **Summary:** MyChart appointment reminder for Emilee at Ohio State University Hospitals: **2026-11-16 15:15 EST** with **Jordan Bulcher, PA-C** at **Neurology Outpatient Care New Albany**. Email requests completing online preregistration before visit (insurance, meds/allergies/family history, consent forms, co-pay, provider questionnaires). Preregistration: https://mychart.osu.edu/osumc/s/XBIHPAH7TKI4DYBHNJMZZB75OU/echeckin (also https://mychart.osu.edu/osumc/). Support/preferences noted in footer (866-966-6975).
+- **Action required:** yes (complete MyChart preregistration before 2026-11-16 15:15 EST appointment)
+- **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]]
+
+## 2026-11-15 — MyChart appointment reminder, preregister (OSU Wexner, Emilee)
+
+- **Date:** 2026-11-15T20:57:15Z (Sun 15:57:15 -0500)
+- **UID:** 953 (INBOX) · message-id: <f5fa3165-9c40-4a25-bfff-3730f3ac01ea@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Appointment Reminder.  Please preregister.
+- **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us via forwarding; original envelope ingest@ffilt.us)
+- **Summary:** Follow-up MyChart reminder for Emilee at Ohio State University Hospitals: **2026-11-16 15:15 EST** with **Jordan Bulcher, PA-C** at **Neurology Outpatient Care New Albany**. Requests completing online preregistration before visit (insurance, meds/allergies/family history, consent forms, co-pay, provider questionnaires). Preregistration: https://mychart.osu.edu/osumc/s/Q62UAUWPSZ4DNVSMNLZKRQGBJE/echeckin (also https://mychart.osu.edu/osumc/).
 - **Action required:** yes (complete MyChart preregistration before 2026-11-16 15:15 EST appointment)
 - **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]]
