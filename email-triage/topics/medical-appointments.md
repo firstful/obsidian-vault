@@ -88,3 +88,86 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Follow-up MyChart reminder for Emilee at Ohio State University Hospitals: **2026-11-16 15:15 EST** with **Jordan Bulcher, PA-C** at **Neurology Outpatient Care New Albany**. Requests completing online preregistration before visit (insurance, meds/allergies/family history, consent forms, co-pay, provider questionnaires). Preregistration: https://mychart.osu.edu/osumc/s/Q62UAUWPSZ4DNVSMNLZKRQGBJE/echeckin (also https://mychart.osu.edu/osumc/).
 - **Action required:** yes (complete MyChart preregistration before 2026-11-16 15:15 EST appointment)
 - **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]]
+
+## 2026-11-16 — OSU Wexner Medical Center MyChart login security verification code (UID 977)
+
+- **Date:** 2026-11-16T03:50:02Z
+- **UID:** 977 (INBOX) · message-id: <4a86a645-d803-4955-bb43-420fbcd44131@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Message
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (MyChart login security verification code)
+- **Summary:** OSU Wexner Medical Center MyChart message addressed to Emilee Sutliff with subject "MyChart - New Message" but body is a login security verification code: **635127**, to be entered on the Additional Security Verification screen. Code expires at **11:00 PM EST** (2026-11-15, ~10 minutes after send); now expired. No message content included; login to https://mychart.osu.edu/osumc/ to read any actual MyChart message. Support: 614-366-6975 / 1-866-966-6975.
+- **Action required:** no (code expired; if a login is still needed, request a new code; if the login was not initiated by Emilee, treat as a security concern)
+- **Related notes:** [[medical-appointments]]
+
+## 2026-11-16 — New MyChart message (OSU Wexner, Reed)
+
+- **Date:** 2026-11-16T16:15:02Z (Mon 11:15:02 -0500)
+- **UID:** 994 (INBOX) · message-id: <88249acb-d443-4cd4-8941-5ee90371710f@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Message
+- **To:** reedsut@gmail.com
+- **Classification:** relevant (transactional healthcare portal notification)
+- **Summary:** OSU Wexner Medical Center MyChart notification addressed to Reed ("Dear Reed") indicating a new message is available in the MyChart account. Body contains no message content and no verification code — it directs the recipient to log in at https://mychart.osu.edu with MyChart ID/password to retrieve the message. Distinct from UID 977 (same day, OSU MyChart login security verification code) — this one is a plain "new message" notice. No List-Unsubscribe header. Support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays).
+- **Action required:** yes (log in to OSU MyChart to read/respond to the new message)
+- **Related notes:** [[medical-appointments]]
+
+## 2026-11-16 — OSU Wexner MyChart payment plan overdue (UID 995)
+
+- **Date:** 2026-11-16T16:20:22Z (Mon 11:20:22 -0500)
+- **UID:** 995 (INBOX) · message-id: <5f3efc0e-06f0-4636-9e72-5497834db0e3@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Action Needed: Your payment plan is overdue
+- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via forwarding; envelope-received reed@ffilt.us)
+- **Classification:** relevant (medical bill / payment-plan delinquency notice; transactional, no List-Unsubscribe)
+- **Summary:** OSU Wexner Medical Center MyChart statement for account ending in **1929** addressed to Reed: payment plan is **overdue**. **$90.00 is not on the payment plan**; **Amount Due $158.00**. Payment plan details: remaining balance **$395.08**, monthly payment **$34.00**, overdue **$34.00**, payment plan due **$68.00**. **Auto Pay suspended** — last payment declined on **2026-10-16**; email prompts updating payment method / making a payment. Financial assistance option offered. Contact 614-293-2100. Distinct from same-day MyChart UIDs 977 (login OTP) and 994 (new-message notice) — this is a billing/Collections notice.
+- **Action required:** yes (log in to OSU MyChart to make the overdue payment / update the declined payment method and restore Auto Pay; consider $90.00 off-plan balance and financial-assistance options)
+- **Related notes:** [[calendar/2026-11-16 - OSU Wexner payment plan overdue]], [[medical-appointments]]
+
+## 2026-11-16 — MyChart appointment reminder (3rd notice, OSU Wexner, Emilee; UID 1000)
+
+- **Date:** 2026-11-16T19:37:59Z (Mon 14:37:59 -0500)
+- **UID:** 1000 (INBOX) · message-id: <a9958853-45f1-4561-8582-68178c113561@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Appointment Reminder.  Please preregister.
+- **To:** emileesutliff@gmail.com (original envelope ingest@ffilt.us; Delivered-To reed@ffilt.us via forwarding)
+- **Classification:** relevant (transactional healthcare appointment reminder; no List-Unsubscribe)
+- **Summary:** Third reminder in the series for Emilee's **2026-11-16 15:15 EST** neurology appointment with **Jordan Bulcher, PA-C** at Ohio State University Hospitals (Neurology Outpatient Care New Albany). Sent ~37 min before the appointment; again requests online preregistration (insurance, meds/allergies/family history, consent forms, co-pay, provider questionnaires). Newest eCheck-in link: https://mychart.osu.edu/osumc/s/YYD5OAQFP3ARYYYX766TMAJLJY/echeckin (prior: UID 953 Q62UAUWPSZ4DNVSMNLZKRQGBJE, UID 892 XBIHPAH7TKI4DYBHNJMZZB75OU). Same event as UIDs 892/953 — no new appointment detail.
+- **Action required:** yes (complete MyChart preregistration — appointment is 2026-11-16 15:15 EST, ~37 min after this reminder)
+- **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]], [[medical-appointments]]
+
+## 2026-11-16 — MyChart video visit check-in reminder (OSU Wexner, Emilee; UID 1002)
+
+- **Date:** 2026-11-16T20:05:11Z (Mon 15:05:11 -0500)
+- **UID:** 1002 (INBOX) · message-id: <52faf78a-96e3-4471-a672-0bc007ac984c@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Reminder of your upcoming video visit
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (transactional same-day video-visit check-in reminder; no List-Unsubscribe)
+- **Summary:** Same-day check-in reminder for Emilee's **2026-11-16 15:15 EST** neurology appointment (Jordan Bulcher, PA-C, OSU Wexner) — sent ~10 min before the visit. This reminder specifies the visit is a **video visit**: check in at https://mychart.osu.edu with MyChart username/password to join; no separate eCheck-in/preregistration link is included in this notice. Fourth MyChart reminder for the same 2026-11-16 appointment (after UIDs 892/953 and UID 1000 preregister notices); this one is the video-visit check-in variant and carries no new appointment detail. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m.).
+- **Action required:** yes (check in to MyChart to join the video visit — appointment 2026-11-16 15:15 EST, ~10 min after this reminder)
+- **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]], [[medical-appointments]]
+
+## 2026-11-16 — Video visit join-now notification (OSU Wexner, Emilee; UID 1004)
+
+- **Date:** 2026-11-16T20:25:08Z (Mon 15:25:08 -0500)
+- **UID:** 1004 (INBOX) · message-id: <9c6ca452-cc44-49c8-8e4a-1cd48dd0dd40@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** You may now join your video visit
+- **To:** emileesutliff@gmail.com (original recipient; forwarded to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional video-visit join-now notification; no List-Unsubscribe)
+- **Summary:** Join-now notification addressed to Emilee ("Dear Emilee"): "You may now join your video visit. Check in before joining if you haven't done so already." Directs the patient to sign in at https://mychart.osu.edu (or the Sign In button, https://mychart.osu.edu/osumc/) with MyChart username/password to join. No separate appointment date/time or eCheck-in token is included in the body — it is the join-now variant of the same 2026-11-16 15:15 EST neurology video visit with Jordan Bulcher, PA-C (OSU Wexner, Neurology Outpatient Care New Albany), ~20 min after the visit's scheduled start. Fifth MyChart notice for this appointment (after UIDs 892/953/1000 preregister reminders and UID 1002 video-visit check-in reminder); carries no new appointment detail. Support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m.).
+- **Action required:** yes (check in at MyChart and join the video visit — the visit is now open; appointment 2026-11-16 15:15 EST)
+- **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]], [[medical-appointments]]
+
+## 2026-11-16 — MyChart provider running late (video visit, OSU Wexner, Emilee; UID 1006)
+
+- **Date:** 2026-11-16T20:35:04Z (Mon 15:35:04 -0500)
+- **UID:** 1006 (INBOX) · message-id: <5de7457a-1b3d-406b-8498-d4b143e008cf@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **To:** emileesutliff@gmail.com (original recipient; forwarded to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional video-visit provider-delay notice; no List-Unsubscribe)
+- **Summary:** Addressed to Emilee ("Dear Emilee"): "Your provider is running late and will join shortly. If they haven't joined in five minutes, please call 614-366-2050." Directs the patient to sign in at https://mychart.osu.edu with MyChart username/password to join the visit. No appointment date/time in the body — this is the provider-delay follow-up to the same 2026-11-16 15:15 EST neurology video visit with Jordan Bulcher, PA-C (OSU Wexner, Neurology Outpatient Care New Albany), arriving ~10 min after the join-now notice (UID 1004) and ~20 min after the visit's scheduled start. Sixth MyChart notice for this appointment (after UIDs 892/953/1000 preregister reminders, UID 1002 video-visit check-in reminder, UID 1004 join-now); carries no new appointment detail. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m.).
+- **Action required:** yes (stay signed in / ready in MyChart; provider is running late — if they do not join within 5 minutes, call 614-366-2050)
+- **Related:** [[calendar/2026-11-16 - Emilee neurology appointment OSU (Jordan Bulcher PA-C)]], [[medical-appointments]]
