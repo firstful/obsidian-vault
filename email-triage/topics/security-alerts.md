@@ -103,3 +103,44 @@ tags: [email-triage, security-alerts]
 - **Corroboration:** Fourth code→new-device cycle of the sitting: UID 796 code 226021 (03:03:06Z, 25 s before this notice) → UID 797. Prior cycles: UID 790→791, UID 792→793, UID 794→795. Four fresh codes redeemed in ~37 minutes, all Chrome on Windows, all Reynoldsburg OH (~10 mi from home). Consistent with Reed re-authenticating on a new browser/device, but four rapid cycles is also the shape of repeated login retries or an attacker with the account password. Cross-ref [[samsclub]] (UID 796 code, UID 794/792/790 codes), [[purchases/Sam's Club 8000-0010-8326-586]].
 - **Action required:** yes (if any of these sign-ins was not Reed's — change the Sam's Club password immediately and review account/payment settings), no (if recognized — household Chrome/Windows session).
 
+
+## 2026-11-16 — Microsoft account unusual sign-in activity (UID 969)
+
+- **Date:** 2026-11-16T01:05:08Z (email Date 2026-11-15 17:05:08 -0800)
+- **Sender:** Microsoft account team <account-security-noreply@accountprotection.microsoft.com>
+- **To:** emileesutliff@gmail.com (routed to ingest@ffilt.us via Gmail → Namecheap; Delivered-To reed@ffilt.us)
+- **Subject:** Microsoft account unusual sign-in activity
+- **UID:** 969 (INBOX, message-id <TH5L4L7BUUU4.XQM4H8Z6UOLR1@bl02epf00024f30>, 20390 B, no attachments)
+- **Summary:** Microsoft security alert reporting an unusual sign-in to the Microsoft account em**f@gmail.com: Country/region Morocco, IP 160.178.240.113, Date 11/16/2026 1:05 AM (GMT), Platform Windows, Browser Microsoft Edge. DKIM/SPF/DMARC pass (accountprotection.microsoft.com, selector1). Links to https://account.microsoft.com/activity to confirm whether it was you; security-notification opt-out at https://account.live.com/SecurityNotifications/Update. Transactional security mail (not marketing); no List-Unsubscribe header. To is Emilee's Gmail (not Reed), so no auto-unsubscribe attempted.
+- **Action required:** yes (if unrecognized — secure the Microsoft account via the recent-activity page and change the password; if recognized, mark as trusted)
+
+## 2026-11-16 — Microsoft account security alert (UID 970)
+
+- **Date:** 2026-11-16T01:08:11Z (email Date 2026-11-15 17:08:11 -0800)
+- **Sender:** Microsoft account team <account-security-noreply@accountprotection.microsoft.com>
+- **To:** emileesutliff@gmail.com (routed to ingest@ffilt.us via Gmail → Namecheap; Delivered-To reed@ffilt.us)
+- **Subject:** Microsoft account security alert
+- **UID:** 970 (INBOX, message-id <587IAF8BUUU4.DM3H97HDJD6B@ph1pepf00017370>, 19443 B, no attachments)
+- **Summary:** Microsoft security alert stating someone else might have accessed the Microsoft account em**f@gmail.com (emileesutliff@gmail.com). Requires identity verification with a security challenge and password change on next sign-in. DKIM/SPF/DMARC pass (accountprotection.microsoft.com, selector1). Links to https://account.live.com to recover account and https://go.microsoft.com/fwlink/?LinkID=263818 for security tips. Transactional security mail (not marketing); no List-Unsubscribe header. To is Emilee's Gmail (not Reed), so no auto-unsubscribe attempted.
+- **Action required:** yes (verify identity and change password via account.live.com if the access was unauthorized; if recognized, no action needed)
+
+## 2026-11-16 — Microsoft account unusual sign-in activity (UID 971)
+
+- **Date:** 2026-11-16T01:07:38Z (email Date 2026-11-15 17:07:38 -0800)
+- **Sender:** Microsoft account team <account-security-noreply@accountprotection.microsoft.com>
+- **To:** emileesutliff@gmail.com (routed to ingest@ffilt.us via Gmail → Namecheap; Delivered-To reed@ffilt.us)
+- **Subject:** Microsoft account unusual sign-in activity
+- **UID:** 971 (INBOX, message-id <DSIPS98BUUU4.FZB5058M17RO@ph1pepf00017370>, 20392 B, no attachments)
+- **Summary:** Microsoft security alert reporting an unusual sign-in to the Microsoft account em**f@gmail.com: Country/region Germany, IP 91.96.79.181, Date 11/16/2026 1:07 AM (GMT), Platform Windows, Browser Microsoft Edge. DKIM/SPF/DMARC pass (accountprotection.microsoft.com, selector1). Links to https://account.microsoft.com/activity to confirm whether it was you; security-notification opt-out at https://account.live.com/SecurityNotifications/Update. Transactional security mail (not marketing); no List-Unsubscribe header. To is Emilee's Gmail (not Reed), so no auto-unsubscribe attempted. Follows earlier Microsoft account alerts UID 969 (Morocco, 160.178.240.113) and UID 970 (possible unauthorized access).
+- **Action required:** yes (if unrecognized — secure the Microsoft account via the recent-activity page and change the password; if recognized, mark as trusted)
+
+## 2026-11-16 — MyChart new device linked (OSU Wexner, Emilee) (UID 978)
+
+- **Date:** 2026-11-16T03:50:30Z (email Date Sun 15 Nov 2026 22:50:30 -0500)
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **To:** emileesutliff@gmail.com (routed to ingest@ffilt.us via Gmail → Namecheap; Delivered-To reed@ffilt.us)
+- **Subject:** MyChart - New Device Linked
+- **UID:** 978 (INBOX) · message-id: <d79936d9-a7b8-44ec-9e54-c3658397519e@SVR-EXCH19-VP01.OSUMC.EDU> · 30066 B · no attachments
+- **Classification:** relevant — transactional account-security notice (new mobile device linked to MyChart account); not marketing. No List-Unsubscribe header; To is Emilee's Gmail (not Reed), so no auto-unsubscribe attempted.
+- **Summary:** OSU Wexner Medical Center MyChart notification addressed to Emilee Sutliff that a new mobile device has been linked to her MyChart account. If the change was made by Emilee, no further action is needed. If not, contact MyChart Customer Support: 614-366-6975 or toll-free 1-866-966-6975 (Mon–Fri 9 a.m.–6 p.m., excluding holidays). Support mailbox not monitored (do not reply). DKIM/SPF/DMARC pass (osumc.edu, p=REJECT); Proofpoint scanned (notspam, score 0). No attachments.
+- **Action required:** yes (if the new device was not linked by Emilee — contact MyChart Customer Support 614-366-6975 / 1-866-966-6975), no (if recognized)
