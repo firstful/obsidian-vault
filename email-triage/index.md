@@ -35,7 +35,7 @@ tags: [email-triage, index]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices; via financial institution)
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
-- [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations (transactional) + home-financing/refi marketing (promo)
+- [freedom-mortgage](topics/freedom-mortgage.md)
 - [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
@@ -55,11 +55,10 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) -- Link (Stripe) payment-wallet account notices (email verification, etc.)
 - [linkedin](topics/linkedin.md) — LinkedIn engagement/marketing digests and LinkedIn News editorial roundups (search appearances, network updates, app-download nudges, AI/Anthropic news digests)
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (order/store, item totals, card last-4)
-- [medical-appointments](topics/medical-appointments.md) — Medical appointments, check-ins, and MyChart billing/payment-plan notices (Nationwide Children's, OSU Wexner)
+- [medical-appointments](topics/medical-appointments.md) — Medical appointments and check-ins (Nationwide Children's, etc.)
 - [meta-for-developers](topics/meta-for-developers.md) — Meta for Developers product/model launch announcements (Muse Ember, Meta Model API; marketing)
 - [microsoft-azure](topics/microsoft-azure.md) — Microsoft Azure marketing promos (App Service plan offers, discounts; Microsoft/Azure bills stay in billing)
 - [namecheap](topics/namecheap.md) — Namecheap Private Email product announcements and mobile-app marketing (marketing)
-- [nextdoor](topics/nextdoor.md) — Nextdoor notifications on the household's own posts (e.g. new comments on a lost-pet post)
 - [notion](topics/notion.md) — Notion dormant-account deletion notice (free account unused 5+ years; deleted 2027-02-13 unless logged in)
 - [openai](topics/openai.md) — OpenAI / ChatGPT product marketing (feature promos, e.g. ChatGPT Images style presets; marketing)
 - [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments, account statements)
@@ -83,7 +82,6 @@ tags: [email-triage, index]
 - [spendr](topics/spendr.md) — Spendr rewards-app weekly dispensary deals blasts (marketing)
 - [substack-post](topics/substack-post.md) — Substack's own Post publication essays/excerpts (news-and-views, the-weekender, unstacked sections; marketing)
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices: payment receipts and billing
-- [starbucks](topics/starbucks.md) — Starbucks Card auto-reload confirmations (transactional)
 - [tacobell](topics/tacobell.md) — Taco Bell pickup order confirmations and receipts (transactional)
 - [temu](topics/temu.md) — Temu order/reshipment notices and automatic refunds (transactional)
 - [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (new onsales / upcoming concert, comedy, family-show listings; marketing)
@@ -96,4 +94,3 @@ tags: [email-triage, index]
 - [westerville-library](topics/westerville-library.md) — Westerville Public Library newsletters (events, collection news; marketing)
 - [what-to-expect](topics/what-to-expect.md) — What To Expect / Everyday Health parenting & pregnancy marketing newsletters (product promos, sponsored deals; marketing)
 
-- [robinhood](topics/robinhood.md) — Robinhood Credit Card / Gold Card rewards & credit-card application marketing (promo)
