@@ -47,7 +47,7 @@ tags: [email-triage, index]
 - [google-merchant-center](topics/google-merchant-center.md) — Google Merchant Center onboarding/feature-adoption nudges (conversion tracking etc.; marketing)
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices
-- [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available, biometric Touch ID/Face ID security alerts, verification-code requests, agreement updates) (transactional)
+- [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available, biometric Touch ID/Face ID security alerts) (transactional)
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
 - [intel-web](topics/intel-web.md) — Intel-web Playwright Tests GitHub Actions CI failures
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
@@ -63,7 +63,6 @@ tags: [email-triage, index]
 - [microsoft-azure](topics/microsoft-azure.md) — Microsoft Azure marketing promos (App Service plan offers, discounts; Microsoft/Azure bills stay in billing)
 - [namecheap](topics/namecheap.md) — Namecheap Private Email product announcements and mobile-app marketing (marketing)
 - [nextdoor](topics/nextdoor.md) — Nextdoor notifications on the household's own posts (e.g. new comments on a lost-pet post)
-- [oracle](topics/oracle.md) — Oracle security notices (Critical Patch Updates / Critical Security Patch Updates; transactional/security, not marketing)
 - [notion](topics/notion.md) — Notion dormant-account deletion notice (free account unused 5+ years; deleted 2027-02-13 unless logged in)
 - [openai](topics/openai.md) — OpenAI / ChatGPT product marketing (feature promos, e.g. ChatGPT Images style presets; marketing)
 - [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments, account statements)
@@ -83,7 +82,6 @@ tags: [email-triage, index]
 - [sherwin-williams](topics/sherwin-williams.md) — Sherwin-Williams paint marketing / Thumbtack painter-referral promos (marketing)
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) Gift Shop gift-guide / sponsored product-recommendation blasts (marketing)
 - [singlekey-id](topics/singlekey-id.md) — SingleKey ID (Robert Bosch) account security/verification codes and sign-in notices
-- [synchrony](topics/synchrony.md) — Synchrony account-servicing notices (new sign-in / account access; transactional)
 - [slowdive](topics/slowdive.md) — Slowdive app marketing / re-engagement mail (promos)
 - [spendr](topics/spendr.md) — Spendr rewards-app weekly dispensary deals blasts (marketing)
 - [substack-post](topics/substack-post.md) — Substack's own Post publication essays/excerpts (news-and-views, the-weekender, unstacked sections; marketing)
