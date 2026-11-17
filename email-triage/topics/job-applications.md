@@ -5,6 +5,36 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1026)
+
+- **Date:** 2026-11-17T07:49:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1026)
+- **Message-Id:** <20261117074904.e5588b3eb2ef1cf1@us.greenhouse-mail.io>
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; no unsubscribe action (List-Unsubscribe header empty). Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Note: separate submission from uid 1023 (07:46:03Z, different Message-Id) for the same role.
+- **Action required:** no
+
+## 2026-11-17 — Security code for Reddit application (uid 1027)
+
+- **Date:** 2026-11-17T07:49:10Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Security code for your application to Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1027)
+- **Message-Id:** <6afc06f68ffbb_3be7084c78869bb@prod-jben-web-89c676c4b-9nlhd.mail>
+- **Summary:** Greenhouse security verification code for Reed's Reddit application (Principal Data Scientist, Ads). Code: 65122233. Copy/paste it into the security code field on the application, then resubmit. Time-sensitive. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Transactional; no unsubscribe action.
+- **Action required:** yes
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1023)
+
+- **Date:** 2026-11-17T07:46:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1023)
+- **Message-Id:** <20261117074603.a7234ec0e39dd6bf@us.greenhouse-mail.io>
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; no unsubscribe action (List-Unsubscribe header empty). Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us.
+- **Action required:** no
+
 ## 2026-11-15 — Reddit application received: Software Engineer, Ad Signals (uid 958)
 
 - **Date:** 2026-11-15T22:59:03Z
@@ -540,3 +570,89 @@ tags: [email-triage, job-applications]
 - **UID:** 983 (INBOX)
 - **Summary:** Application-received auto-reply from Discord via Greenhouse/Mailgun (X-Mailgun-Tag: CandidateAutoReply, org_id 4000123002, person_id 293502362002) for the Engineering Manager, Machine Learning (Safety) role (uid 983, to sutliff.reed@gmail.com). Body: "Hey Reed, Thanks so much for your interest in Discord! We successfully received your application for the Engineering Manager, Machine Learning (Safety) role and are pumped to look over it. Our team will review your application and be in touch if your experiences are a fit for our role(s)." Signed "Thank you for applying! Discord". No attachments (0). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=NONE), ARC pass. List-Unsubscribe header present but empty — no unsubscribe performed (transactional application acknowledgement, not marketing). Unattended mailbox — do not reply.
 - **Action required:** no (wait for follow-up from Discord/Greenhouse if selected)
+
+## 2026-11-16 — Engineering Manager, Machine Learning (Safety) at Discord (uid 984)
+
+- **Date:** 2026-11-16T07:28:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Discord)
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us; INBOX/984)
+- **Subject:** Thank you for applying to Discord!
+- **Message-Id:** <20261116072803.545d17d3724009e7@us.greenhouse-mail.io>
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for the Engineering Manager, Machine Learning (Safety) role at Discord. Hiring team reviewing; will be in touch if experiences are a fit. No attachments (multipart/alternative text+html). Unattended mailbox — do not reply. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. List-Unsubscribe header present but empty — no unsubscribe mechanism; transactional mail, no unsubscribe performed.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1024)
+
+- **Date:** 2026-11-17T07:47:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1024)
+- **Message-Id:** <20261117074703.2c568969444feb20@us.greenhouse-mail.io>
+- **UID:** 1024 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; List-Unsubscribe header empty — no unsubscribe action. Sibling of uid 1023 (same role, one minute earlier; distinct Message-Id). Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Unattended mailbox — do not reply.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1025)
+
+- **Date:** 2026-11-17T07:48:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1025)
+- **Message-Id:** <20261117074804.5bce8d8adda0e8cc@us.greenhouse-mail.io>
+- **UID:** 1025 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; List-Unsubscribe header empty — no unsubscribe action. Sibling of uid 1023/1024 (same role, one minute later; distinct Message-Id). Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Unattended mailbox — do not reply.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1028)
+
+- **Date:** 2026-11-17T08:01:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Reddit Talent Acquisition)
+- **To:** sutliff.reed@gmail.com (INBOX/1028)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261117080105.647c57b7e1bbf614@us.greenhouse-mail.io>
+- **UID:** 1028 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; List-Unsubscribe header present but empty — no unsubscribe action. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Sibling of uids 1023-1027 (same role, distinct Message-Id). Unattended mailbox — do not reply.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1029)
+
+- **Date:** 2026-11-17T08:02:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Reddit Talent Acquisition)
+- **To:** sutliff.reed@gmail.com (INBOX/1029)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261117080204.e0096a5585d5989b@us.greenhouse-mail.io>
+- **UID:** 1029 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments. Informational/transactional; List-Unsubscribe header present but empty — no unsubscribe action. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Sibling of uids 1023–1028 (same role, distinct Message-Id). Unattended mailbox — do not reply.
+- **Action required:** no
+
+## 2026-11-17 — Principal Data Scientist, Ads at Reddit (uid 1032)
+
+- **Date:** 2026-11-17T08:05:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Reddit Talent Acquisition)
+- **To:** sutliff.reed@gmail.com (routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us; INBOX/1032)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261117080505.ba72f7b564f1a99c@us.greenhouse-mail.io>
+- **Summary:** Application-received auto-reply (Greenhouse/Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, org_id 2781, person_id 511340655) for the Principal Data Scientist, Ads role at Reddit (uid 1032, to sutliff.reed@gmail.com). Body: application received, hiring team reviewing; will reach out about next steps only if there is a match, "within a few business days". Marketing-lite footer links (what makes Reddit different, company values, r/RedditEng, blog, LinkedIn, Life at Reddit, 2023 recap). Explicit "do not reply — unattended mailbox". No attachments (14,622 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. `List-Unsubscribe` header present but empty — no unsubscribe performed (transactional application acknowledgement, not marketing). Sibling, not duplicate: same generic subject as other Reddit application acknowledgements but different role and different message-id ⇒ distinct acknowledgement, journalled separately. No action required beyond waiting.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1030)
+
+- **Date:** 2026-11-17T08:03:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Reddit Talent Acquisition)
+- **To:** sutliff.reed@gmail.com (INBOX/1030)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261117080304.4c5b710382df4f50@us.greenhouse-mail.io>
+- **UID:** 1030 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Hiring team reviewing; will follow up if a match (aims to respond within a few business days). No attachments (14,628 B, multipart/alternative). Informational/transactional; List-Unsubscribe header present but empty — no unsubscribe action. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Sibling of uids 1023–1029 (same role, distinct Message-Id). Unattended mailbox — do not reply.
+- **Action required:** no
+
+## 2026-11-17 — Reddit application received: Principal Data Scientist, Ads (uid 1055)
+
+- **Date:** 2026-11-17T16:48:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse/Reddit Talent Acquisition)
+- **Subject:** Thank you for your interest in joining Reddit
+- **To:** sutliff.reed@gmail.com (INBOX/1055; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Message-Id:** <20261117164805.ddc7c47c3adcee74@us.greenhouse-mail.io>
+- **UID:** 1055 (INBOX)
+- **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Body: application received, hiring team reviewing, will reach out about next steps only if there is a match ("within a few business days"), plus marketing-lite footer links (what makes Reddit different, company values, r/RedditEng, blog, LinkedIn, Life at Reddit, 2023 recap). Explicit "do not reply — unattended mailbox". No attachments (14,626 B). Informational/transactional application acknowledgement; no bulk/marketing signals, `List-Unsubscribe` header empty — no unsubscribe performed. Sibling, not duplicate: same generic subject and role as uids 1023–1032 but distinct Message-Id and a much later timestamp (16:48Z vs 07:46–08:05Z) — a separate submission acknowledgement, journalled on its own.
+- **Action required:** no
