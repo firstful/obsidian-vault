@@ -17,6 +17,7 @@ tags: [email-triage, index]
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, etc.)
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
+- [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations and CreditWise credit-score alerts
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
@@ -31,21 +32,23 @@ tags: [email-triage, index]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
-- [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices; via financial institution)
+- [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
-- [freedom-mortgage](topics/freedom-mortgage.md)
+- [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations (transactional) + home-financing/refi marketing (promo)
 - [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
 - [google-account](topics/google-account.md) — Google Account security alerts and verification notices
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
+- [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
 - [google-health](topics/google-health.md) — Automated Google Health weekly fitness/activity digests (steps, floors) with Google Health Premium upsell (marketing)
 - [google-merchant-center](topics/google-merchant-center.md) — Google Merchant Center onboarding/feature-adoption nudges (conversion tracking etc.; marketing)
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices
-- [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available) (transactional)
+- [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available, biometric Touch ID/Face ID security alerts, verification-code requests, agreement updates) (transactional)
+- [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
 - [intel-web](topics/intel-web.md) — Intel-web Playwright Tests GitHub Actions CI failures
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
@@ -54,16 +57,19 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) -- Link (Stripe) payment-wallet account notices (email verification, etc.)
 - [linkedin](topics/linkedin.md) — LinkedIn engagement/marketing digests and LinkedIn News editorial roundups (search appearances, network updates, app-download nudges, AI/Anthropic news digests)
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (order/store, item totals, card last-4)
-- [medical-appointments](topics/medical-appointments.md) — Medical appointments and check-ins (Nationwide Children's, etc.)
+- [mychart-central](topics/mychart-central.md) — MyChart Central (Epic) account-welcome and authentication/verification-code notices (noreply@mychart.org)
+- [medical-appointments](topics/medical-appointments.md) — Medical appointments, check-ins, and MyChart billing/payment-plan notices (Nationwide Children's, OSU Wexner)
 - [meta-for-developers](topics/meta-for-developers.md) — Meta for Developers product/model launch announcements (Muse Ember, Meta Model API; marketing)
 - [microsoft-azure](topics/microsoft-azure.md) — Microsoft Azure marketing promos (App Service plan offers, discounts; Microsoft/Azure bills stay in billing)
 - [namecheap](topics/namecheap.md) — Namecheap Private Email product announcements and mobile-app marketing (marketing)
+- [nextdoor](topics/nextdoor.md) — Nextdoor notifications on the household's own posts (e.g. new comments on a lost-pet post)
+- [oracle](topics/oracle.md) — Oracle security notices (Critical Patch Updates / Critical Security Patch Updates; transactional/security, not marketing)
 - [notion](topics/notion.md) — Notion dormant-account deletion notice (free account unused 5+ years; deleted 2027-02-13 unless logged in)
 - [openai](topics/openai.md) — OpenAI / ChatGPT product marketing (feature promos, e.g. ChatGPT Images style presets; marketing)
 - [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments, account statements)
 - [personal-blog](topics/personal-blog.md) — Personal blog (firstful/personal-blog) GitHub Actions CI failures
 - [pet-cloud](topics/pet-cloud.md) — My PetCloud / Independence Pet Group (mypetinsurer.com) transactional account notices: login verification codes
-- [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent communications (Project 256 video, etc.)
+- [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) communications (Project 256 video, school closures, Student Opportunity Fund, etc.)
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC OT appointment cancellations/reschedule (Elijah; Therabyte)
 - [postable](topics/postable.md) — Postable greeting-card sale promos (marketing)
 - [ramseyer-farms](topics/ramseyer-farms.md) — Ramseyer Farms (Wooster OH) Shopify store marketing: seasonal thanks/promo blasts (marketing)
@@ -72,17 +78,19 @@ tags: [email-triage, index]
 - [rocket-loans](topics/rocket-loans.md) — Rocket Loans account notices and payment reminders
 - [samsclub](topics/samsclub.md) — Sam's Club transactional order confirmations, account login verification codes, and member marketing blasts
 - [seamless](topics/seamless.md) — Seamless (Grubhub) food delivery order receipts
-- [security-alerts](topics/security-alerts.md) — Google/security account alerts
+- [security-alerts](topics/security-alerts.md) — Account/security alerts: new sign-ins, verification codes, and account-recovery notices (Google, GitHub, Battle.net, MyChart Central, etc.)
 - [service-deprecations](topics/service-deprecations.md) — API/service deprecations and shutdown notices requiring migration; Todoist pre-2019 activity-history deletion
 - [sherwin-williams](topics/sherwin-williams.md) — Sherwin-Williams paint marketing / Thumbtack painter-referral promos (marketing)
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) Gift Shop gift-guide / sponsored product-recommendation blasts (marketing)
 - [singlekey-id](topics/singlekey-id.md) — SingleKey ID (Robert Bosch) account security/verification codes and sign-in notices
+- [synchrony](topics/synchrony.md) — Synchrony account-servicing notices (new sign-in / account access; transactional)
 - [slowdive](topics/slowdive.md) — Slowdive app marketing / re-engagement mail (promos)
 - [spendr](topics/spendr.md) — Spendr rewards-app weekly dispensary deals blasts (marketing)
 - [substack-post](topics/substack-post.md) — Substack's own Post publication essays/excerpts (news-and-views, the-weekender, unstacked sections; marketing)
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices: payment receipts and billing
+- [starbucks](topics/starbucks.md) — Starbucks Card auto-reload confirmations (transactional)
 - [tacobell](topics/tacobell.md) — Taco Bell pickup order confirmations and receipts (transactional)
-- [temu](topics/temu.md) — Temu order/reshipment notices and automatic refunds (transactional)
+- [temu](topics/temu.md) — Temu order/reshipment notices, automatic refunds and Terms/Privacy legal notices (transactional)
 - [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (new onsales / upcoming concert, comedy, family-show listings; marketing)
 - [tinybeans](topics/tinybeans.md) — Tinybeans parenting-app marketing/newsletters (gift guides, Little Tikes promos; marketing)
 - [uber-eats](topics/uber-eats.md) — Uber Eats order receipts (Wendy's, etc.) plus Uber / Uber One marketing blasts: 30%-off delivery promos, hotel-credit and premium airport-ride member deals (marketing)
@@ -90,6 +98,9 @@ tags: [email-triage, index]
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare member benefit marketing (Real Appeal/Wellos weight-loss promos)
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe actions ledger (marketing/promo senders, To noted; also records unsubscribe confirmations)
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily digests (mailpiece/package previews, informational)
+- [wendys](topics/wendys.md) — Wendy's Digital Order receipts (transactional; order confirmations, item totals, card last-4)
 - [westerville-library](topics/westerville-library.md) — Westerville Public Library newsletters (events, collection news; marketing)
 - [what-to-expect](topics/what-to-expect.md) — What To Expect / Everyday Health parenting & pregnancy marketing newsletters (product promos, sponsored deals; marketing)
 
+- [robinhood](topics/robinhood.md) — Robinhood Credit Card / Gold Card rewards & credit-card application marketing (promo)
+- [advance-auto-parts](topics/advance-auto-parts.md) — Advance Auto Parts marketing win-back ("We Miss You!") (marketing; unsubscribe attempted, not completed)
