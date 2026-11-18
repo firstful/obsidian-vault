@@ -5,58 +5,6 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
-## 2026-11-18 — Affirm application decision: not moving forward (uid 1145)
-
-- **Date:** 2026-11-18T20:44:22Z
-- **Sender:** no-reply@affirm.com (Greenhouse / Affirm Talent Team; per-employer `gh-mail.affirm.com`)
-- **To:** sutliff.reed@gmail.com (INBOX/1145; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** Your Application to Affirm
-- **Message-Id:** <20261118204422.69f25b18d40ac368@gh-mail.affirm.com>
-- **UID:** 1145 (INBOX)
-- **Summary:** Greenhouse (Mailgun) hiring DECISION / rejection notice for Reed's application for **Staff Software Engineer, Backend (Ledger Engineering)** at Affirm — "thank you for your interest ... unfortunately, we are not moving forward with your application at this time ... genuinely value your interest ... wishing you the best of luck on your job search." Notes the update applies only to the Ledger Engineering role if Reed applied to multiple positions at Affirm. Same decision-notice subtype as the [[job-applications|Discord decision, uid 1122]]: `X-Mailgun-Tag: ScheduledCandidateEmail` (NOT CandidateAutoReply), `X-Feedback-Id: ...:ScheduledCandidateEmail:...:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`, no attachments (13,796 B, multipart/alternative). Authentic: DKIM pass (gh-mail.affirm.com s=krs, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application decision; auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"). Dedupe: Message-Id hex tail `69f25b18d40ac368` and `14-digit` prefix `20261118204422` not previously in topic → distinct event, own section. Do not reply (unattended mailbox).
-- **Action required:** no — informational hiring decision (no code, deadline, or next step). Follow-up: this closes the Affirm Staff SWE Backend (Ledger Engineering) track; earlier Affirm applications (e.g. [[job-applications|uid 1109/850]]) are separate roles.
-
-## 2026-11-18 — Discord application decision: not moving forward (uid 1122)
-
-- **Date:** 2026-11-18T14:53:45Z
-- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse)
-- **To:** sutliff.reed@gmail.com (INBOX/1122; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** Thanks for your interest in Discord!
-- **Message-Id:** <20261118145345.d9388b4bcfa42d18@us.greenhouse-mail.io>
-- **UID:** 1122 (INBOX)
-- **Summary:** Greenhouse (Mailgun) hiring decision notice for Reed's Engineering Manager, Machine Learning (Safety) application at Discord — "Thanks for applying... we've decided not to move forward with your candidacy ... love to reach back out if another role comes up." A NEW 4th Greenhouse subtype: decision/rejection notice, distinct from the CandidateAutoReply "Thank you for your interest in joining <company>" receipt ack, the security-code interstitial, and the "We've received your application" confirmation. `X-Mailgun-Tag: ScheduledCandidateEmail` (NOT CandidateAutoReply), `X-Feedback-Id: no-reply@us.greenhouse-mail.io:ScheduledCandidateEmail:...:mailgun`, org_id 4000123002, person_id 293502362002, silo_id 2. No attachments (11,024 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. `List-Unsubscribe` header present but empty → no unsubscribe (transactional application decision). Dedupe: Message-Id hex tail `d9388b4bcfa42d18` not previously in topic → distinct event, own section. `X-Jellyfish-No-Auto-Response: 1`; do not reply.
-- **Action required:** no — informational hiring decision (no code, deadline, or next step; unattended mailbox)
-
-## 2026-11-18 — Application received: Senior Software Engineer II - Agentic Intelligence at Honeycomb (uid 1110)
-
-- **Date:** 2026-11-18T09:52:02Z
-- **Sender:** no-reply@honeycomb.io (Honeycomb Talent Acquisition; Greenhouse `CandidateAutoReply` via Mailgun)
-- **Subject:** Thank you for applying to Honeycomb!
-- **To:** sutliff.reed@gmail.com (INBOX/1110; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
-- **Message-Id:** <20261118095202.3f9d446a1a052eff@gh-mail.honeycomb.io>
-- **Summary:** Greenhouse `CandidateAutoReply` confirming receipt of Reed's application for Senior Software Engineer II - Agentic Intelligence at Honeycomb. Body: thanks for applying, hiring team will review and be in touch if qualifications match, otherwise keep an eye on the careers page. Marketing-lite footer (Honeycomb product blurb, X/LinkedIn/YouTube links, ToS/AUP/Privacy) but the message is transactional — a submission acknowledgement, not a newsletter. Explicit "do not reply — unattended mailbox". No attachments (14,629 B, multipart/alternative). Authentic: DKIM pass (gh-mail.honeycomb.io s=krs, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass. `List-Unsubscribe` header present but empty — no unsubscribe performed (transactional, not marketing; gating would not apply regardless). Distinct Message-Id (Mailgun 14-digit timestamp prefix `20261118095202`) → own entry, deduped by Message-Id not subject. First Honeycomb application ack in this topic (job-application family: Affirm, Reddit, Cresta, Descript, ZoomInfo, now Honeycomb). No calendar/bills note — no date, deadline, or next step.
-- **Action required:** no — confirmation only; wait for recruiter follow-up.
-
-## 2026-11-18 — Application received: Senior Software Engineer, Backend (Continuous Delivery) at Affirm (uid 1109)
-
-- **Date:** 2026-11-18T09:49:04Z
-- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
-- **Subject:** We've received your application for Senior Software Engineer, Backend (Continuous Delivery) at Affirm
-- **To:** sutliff.reed@gmail.com (INBOX/1109)
-- **Message-Id:** <20261118094904.00f6b67a2e763a8d@us.greenhouse-mail.io>
-- **Summary:** Greenhouse `CandidateAutoReply` confirming receipt of Reed's Affirm application for Senior Software Engineer, Backend (Continuous Delivery). Pure acknowledgement — thanks for applying, notes high application volume and a thoughtful review process, links to Affirm investor/recruiter/culture/CEO material, and a recruiting-scam warning (legit mail only from @affirm.com or @us.greenhouse-mail.io). Time-sensitive? No — no code, deadline, or next step requested. Attachment: `GM___Immi_one_pager.pdf` (application/pdf, ~114 KB) — Affirm immigration/sponsorship info one-pager. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. Distinct Message-Id -> own entry (dedupe by Message-Id, not subject). Sibling of uid 1108 (Affirm security code 23451724 at 09:44:49Z, 5 min earlier) — this is the post-code submission confirmation; also distinct from the 2026-11-08/11-09/11-13 Affirm codes. No unsubscribe action (transactional, no List-Unsubscribe).
-- **Action required:** no — confirmation only; wait for recruiter follow-up (if still pending, confirm the uid 1108 security code was entered and application resubmitted)
-
-## 2026-11-18 — Security code for Affirm application (uid 1108)
-
-- **Date:** 2026-11-18T09:44:49Z
-- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io>
-- **Subject:** Security code for your application to Affirm
-- **To:** sutliff.reed@gmail.com (INBOX/1108)
-- **Message-Id:** <6afd7391526ee_9c7b44d20892bc@prod-jben-web-5f67897745-d6dnd.mail>
-- **Summary:** Greenhouse security verification code for Reed's Affirm job application (uid 1108). Body instructs to copy/paste the 8-digit code into the security code field on the application, then resubmit. Code: 23451724. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. Routed sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us. No unsubscribe action taken (transactional, no List-Unsubscribe). Distinct from earlier Affirm codes (38425863 on 2026-11-08, 55074233 on 2026-11-09 uid 578, 87703637 on 2026-11-13 uid 804).
-- **Action required:** yes — enter code 23451724 in the Affirm application security-code field and resubmit (if still pending)
-
 ## 2026-11-18 — Security code for Reddit application (uid 1098)
 
 - **Date:** 2026-11-18T01:27:34Z
