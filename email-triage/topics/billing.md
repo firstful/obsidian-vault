@@ -5,6 +5,30 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-11-18 — Columbia Gas of Ohio bill ready: $265.00 due 2026-12-10 (UID 1105, sibling of 1106)
+
+- **Date:** 2026-11-18T08:01:26Z
+- **UID:** 1105 (INBOX) · message-id: <734014120.168234.1794988887042@107f9da8a0ef>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com>
+- **To:** REEDSUT+CGOO@gmail.com (Gmail alias; forwarded via Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (utility bill notice — concrete amount + due date)
+- **Summary:** Distinct delivery of the same Columbia Gas bill as sibling UID 1106, to the `REEDSUT+CGOO@gmail.com` alias instead of `REEDSUT@gmail.com` (different message-id, same date/amount/account). **Current charges due: $265.00**, **due 12/10/2026**, account ****02850010006**. "Do Not Reply" sender; transactional billing notice — no `List-Unsubscribe` header, no marketing content, no attachments. SPF/DKIM/DMARC/ARC pass, sender domain `columbiagasohio.com` — consistent with the utility's own billing system.
+- **Action required:** yes — same bill as UID 1106; review and pay $265.00 by 2026-12-10 via the Columbia Gas online account (open the site directly, do not reply to the sender). Due date tracked in [[calendar/2026-12-10 - Columbia Gas of Ohio bill due]]; account/cadence details in [[Columbia Gas of Ohio]]. One payment covers both notices — do not pay twice.
+- **ledger-note:** no unsubscribe (transactional bill; not marketing). Distinct message-id from UID 1106 → logged as a sibling entry, not a duplicate.
+
+## 2026-11-18 — Columbia Gas of Ohio bill ready: $265.00 due 2026-12-10 (UID 1106)
+
+- **Date:** 2026-11-18T08:01:26Z
+- **UID:** 1106 (INBOX) · message-id: <330709835.177256.1794988887008@6b3ffe30ffa5>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com>
+- **To:** REEDSUT@gmail.com
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (utility bill notice — concrete amount + due date)
+- **Summary:** Columbia Gas of Ohio notified Reed that a new bill is ready to view and pay online. **Current charges due: $265.00**, **due 12/10/2026**, for account ending **02850010006** (full account shown in email as `****02850010006`). Greeting: "Hi Reed Sutliff." "Do Not Reply" sender; contact via ColumbiaGasOhio.com or 1-800-344-4077. Transactional billing notice — no `List-Unsubscribe` header, no marketing content, no attachments. HTML-only body.
+- **Action required:** yes — review and pay the $265.00 bill by 2026-12-10 via the Columbia Gas online account (open the site directly rather than clicking the email link). Due date tracked in [[calendar/2026-12-10 - Columbia Gas of Ohio bill due]]; account/cadence details in [[Columbia Gas of Ohio]].
+- **ledger-note:** no unsubscribe (transactional bill; not marketing)
+
 ## 2026-11-15 — OSU Wexner Medical Center MyChart automatic payment processed (UID 933)
 
 - **Date:** 2026-11-15T13:02:12Z
@@ -16,6 +40,17 @@ tags: [email-triage, billing]
 - **Summary:** OSU Wexner Medical Center MyChart (Emilee Sutliff) automatic payment processed for her payment plan: **$81.00** charged **2026-11-15** to checking account ending **x9145** (authorization code **T0F2ZLYTAA1**; account # ****6016). Remaining balance **$3,679.21**, of which **$770.47 is not on the payment plan**. Payment can be viewed in MyChart. Support: 614-293-2100.
 - **Action required:** no (autopay succeeded; review remaining balance and the $770.47 not on the plan in MyChart if needed)
 - **Related notes:** [[medical-appointments]]
+
+## 2026-11-18 - Payment issue notice: Slowdive Premium $29.99 (UID 1101)
+
+- date: 2026-11-18T03:49:37Z
+- sender: support@slowdive.app (Ascetix inc) — to emileesutliff@gmail.com, forwarded via Cloudflare Email Routing to reed@ffilt.us
+- subject: [Action required] Issue with your recent payment for Ascetix inc
+- summary: Fifth repeat of the identical Slowdive dunning notice (same Invoice #392381, $29.99, "Slowdive Premium Upgrade – 1 Month", Nov 2 – Dec 2, 2026; billing address 12703 Stonecreek Drive, Pickerington OH 43147; OH tax 6.75% ($0.00); Paid $0.00 / Total Due $29.99). Same SendGrid click-tracking links and support@slowdive.app reply address. No attachments, no List-Unsubscribe header. Prior repeats: UID 415 (2026-11-06, not in ledger), UID 571 (2026-11-09, journaled), UID 733 (2026-11-12, journaled), UID 920 (2026-11-15, journaled). Message-id differs from UID 920; same slowdive.app sender, SPF/DKIM/ARC pass — consistent with the app's own billing system. Addressed to Emilee's mailbox, not Reed's.
+- account: last-4 not stated anywhere in the message
+- action-required: yes (Emilee: update the payment method or cancel — the premium subscription lapses otherwise. Do not click links unless the Slowdive subscription is actually wanted.)
+- ledger-note: no unsubscribe performed (none offered; transactional billing notice)
+- message-id: <6afd20513b07c_124c82269602@emaily-consumer-7694b9759d-wps4n.mail>
 
 ## 2026-11-15 - Payment issue notice: Slowdive Premium $29.99 (UID 920)
 
