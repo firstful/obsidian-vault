@@ -5,9 +5,11 @@ tags: [email-triage, index]
 
 # Email Triage Index
 
+- [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
+- [american-express](topics/american-express.md) — American Express website Terms of Service / account legal & servicing notices (transactional, not marketing)
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
 - [amazon-orders](topics/amazon-orders.md)
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
@@ -15,11 +17,12 @@ tags: [email-triage, index]
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
-- [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, etc.)
+- [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and other utilities, etc.)
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
-- [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations and CreditWise credit-score alerts
+- [book-review-requests](topics/book-review-requests.md) — Personalized one-to-one book/manuscript review requests (publishers, editors, authors)
+- [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations/holds & funds-availability alerts, and CreditWise credit-score alerts
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications)
@@ -40,10 +43,12 @@ tags: [email-triage, index]
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
+- [github-dependabot-pr](topics/github-dependabot-pr.md) — GitHub Dependabot pull-request activity notifications (PR comments/state changes; transactional, informational)
 - [google-account](topics/google-account.md) — Google Account security alerts and verification notices
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
 - [google-health](topics/google-health.md) — Automated Google Health weekly fitness/activity digests (steps, floors) with Google Health Premium upsell (marketing)
+- [google-home](topics/google-home.md) — Google Home hardware/feature marketing (Nest Thermostat 4th gen updates, Gemini Live improvements, Google Wallet home key) (marketing)
 - [google-merchant-center](topics/google-merchant-center.md) — Google Merchant Center onboarding/feature-adoption nudges (conversion tracking etc.; marketing)
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices
@@ -59,6 +64,7 @@ tags: [email-triage, index]
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (order/store, item totals, card last-4)
 - [mychart-central](topics/mychart-central.md) — MyChart Central (Epic) account-welcome and authentication/verification-code notices (noreply@mychart.org)
 - [medical-appointments](topics/medical-appointments.md) — Medical appointments, check-ins, and MyChart billing/payment-plan notices (Nationwide Children's, OSU Wexner)
+- [vet-appointments](topics/vet-appointments.md) — Veterinary appointment notifications for household pets (Cross Creeks Animal Hospital / IDEXX Vello; Suki, Maxine)
 - [meta-for-developers](topics/meta-for-developers.md) — Meta for Developers product/model launch announcements (Muse Ember, Meta Model API; marketing)
 - [microsoft-azure](topics/microsoft-azure.md) — Microsoft Azure marketing promos (App Service plan offers, discounts; Microsoft/Azure bills stay in billing)
 - [namecheap](topics/namecheap.md) — Namecheap Private Email product announcements and mobile-app marketing (marketing)
@@ -66,7 +72,8 @@ tags: [email-triage, index]
 - [oracle](topics/oracle.md) — Oracle security notices (Critical Patch Updates / Critical Security Patch Updates; transactional/security, not marketing)
 - [notion](topics/notion.md) — Notion dormant-account deletion notice (free account unused 5+ years; deleted 2027-02-13 unless logged in)
 - [openai](topics/openai.md) — OpenAI / ChatGPT product marketing (feature promos, e.g. ChatGPT Images style presets; marketing)
-- [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments, account statements)
+- [paypal](topics/paypal.md) — PayPal account notices (negative balance / collections reminders, failed automatic payments, account statements, terms/privacy policy updates)
+- [paystubs](topics/paystubs.md) — Reed's paystubs / income-payroll documents emailed in from Foxen Solutions for ingest (personal, action required)
 - [personal-blog](topics/personal-blog.md) — Personal blog (firstful/personal-blog) GitHub Actions CI failures
 - [pet-cloud](topics/pet-cloud.md) — My PetCloud / Independence Pet Group (mypetinsurer.com) transactional account notices: login verification codes
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) communications (Project 256 video, school closures, Student Opportunity Fund, etc.)
@@ -90,8 +97,10 @@ tags: [email-triage, index]
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices: payment receipts and billing
 - [starbucks](topics/starbucks.md) — Starbucks Card auto-reload confirmations (transactional)
 - [tacobell](topics/tacobell.md) — Taco Bell pickup order confirmations and receipts (transactional)
+- [tax-documents](topics/tax-documents.md) — Personal tax forms (W-2, 1095-C, tip/compensation reports) from Foxen; important documents filed to vault
 - [temu](topics/temu.md) — Temu order/reshipment notices, automatic refunds and Terms/Privacy legal notices (transactional)
 - [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (new onsales / upcoming concert, comedy, family-show listings; marketing)
+- [tim-hortons](topics/tim-hortons.md) — Tim Hortons delivery order receipts (transactional; order confirmations, item totals)
 - [tinybeans](topics/tinybeans.md) — Tinybeans parenting-app marketing/newsletters (gift guides, Little Tikes promos; marketing)
 - [uber-eats](topics/uber-eats.md) — Uber Eats order receipts (Wendy's, etc.) plus Uber / Uber One marketing blasts: 30%-off delivery promos, hotel-credit and premium airport-ride member deals (marketing)
 - [uber-one](topics/uber-one.md) — Uber One membership account notices (payment-method failures, renewal/billing) (transactional)
@@ -104,3 +113,4 @@ tags: [email-triage, index]
 
 - [robinhood](topics/robinhood.md) — Robinhood Credit Card / Gold Card rewards & credit-card application marketing (promo)
 - [advance-auto-parts](topics/advance-auto-parts.md) — Advance Auto Parts marketing win-back ("We Miss You!") (marketing; unsubscribe attempted, not completed)
+- [lottiefiles](topics/lottiefiles.md) — LottieFiles product marketing (Lottie AI & Creator MCP launch) (marketing)
