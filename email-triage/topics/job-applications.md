@@ -738,3 +738,58 @@ tags: [email-triage, job-applications]
 - **UID:** 1055 (INBOX)
 - **Summary:** Greenhouse auto-reply confirming receipt of Reed's application for Reddit Principal Data Scientist, Ads. Body: application received, hiring team reviewing, will reach out about next steps only if there is a match ("within a few business days"), plus marketing-lite footer links (what makes Reddit different, company values, r/RedditEng, blog, LinkedIn, Life at Reddit, 2023 recap). Explicit "do not reply — unattended mailbox". No attachments (14,626 B). Informational/transactional application acknowledgement; no bulk/marketing signals, `List-Unsubscribe` header empty — no unsubscribe performed. Sibling, not duplicate: same generic subject and role as uids 1023–1032 but distinct Message-Id and a much later timestamp (16:48Z vs 07:46–08:05Z) — a separate submission acknowledgement, journalled on its own.
 - **Action required:** no
+
+## 2026-11-19 — DataGrail application submission acknowledgement (uid 1194)
+
+- **Date:** 2026-11-19T19:15:09Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:...:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1194; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to DataGrail
+- **Message-Id:** <20261119191509.b2482ef0d6f84704@us.greenhouse-mail.io>
+- **UID:** 1194 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` submission acknowledgement for Reed's DataGrail application — "Thanks for applying to DataGrail. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." Signed "Regards, DataGrail" + "Do not reply ... unattended mailbox." First DataGrail entry in this topic. Pure acknowledgement — no code, deadline, or next step (contrast the Greenhouse security-code interstitials, e.g. [[job-applications|uid 1108]], which are action YES). No attachments (10,865 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass, ARC pass; `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but EMPTY → no unsubscribe performed (transactional submission ack; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"). No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id hex tail `b2482ef0d6f84704` and 14-digit Mailgun timestamp prefix `20261119191509`, plus `UID 1194`, not previously in the topic → distinct event, own section (dedupe by Message-Id, never subject).
+- **Action required:** no — informational submission acknowledgement; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+## 2026-11-19 — Security code for PlanetScale application (uid 1195)
+
+- **Date:** 2026-11-19T19:17:56Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1195; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to PlanetScale
+- **Message-Id:** <6aff4b64130f4_5756b84f6@prod-jben-web-65c9ff89c-dgbw6.mail>
+- **UID:** 1195 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's PlanetScale job application (uid 1195). Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 45477767. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). First PlanetScale entry in this topic. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header -> no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"). No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6aff4b64130f4_5756b84f6@prod-jben-web-65c9ff89c-dgbw6`, code `45477767`, and `UID 1195` not previously in the topic -> distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Sibling to uid 1194 (DataGrail CandidateAutoReply ack at 19:15:09Z, ~3 min earlier) but a different company/application — distinct message, not a duplicate.
+- **Action required:** yes — enter code 45477767 in the PlanetScale application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+## 2026-11-19 — Security code for PlanetScale application (uid 1197)
+
+- **Date:** 2026-11-19T19:20:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1197; routed via Cloudflare Email Routing → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to PlanetScale
+- **Message-Id:** <6aff4be3ac83f_a3504d2030263@prod-jben-web-65c9ff89c-d2f87.mail>
+- **UID:** 1197 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's PlanetScale job application (uid 1197). Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 72859400. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header -> no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"). No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6aff4be3ac83f_a3504d2030263@prod-jben-web-65c9ff89c-d2f87.mail`, code `72859400`, and `UID 1197` not previously in the topic -> distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Sibling of uid 1195 (PlanetScale security code 45477767, Message-Id `6aff4b64130f4_5756b84f6@...` at 19:17:56Z, ~2 min earlier) — same campaign (`X-Feedback-Id` hash `5ff5c19deab70c1acacf09a2`) but a fresh resubmission with a new code and new Message-Id, so NOT a duplicate; cross-link [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1195)]].
+- **Action required:** yes — enter code 72859400 in the PlanetScale application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+
+## 2026-11-19 — Security code for PlanetScale application (uid 1198)
+
+- **Date:** 2026-11-19T19:22:01Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1198; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to PlanetScale
+- **Message-Id:** <6aff4c59f384c_10cf64d58260a5@prod-jben-web-65c9ff89c-d2f87.mail>
+- **UID:** 1198 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's PlanetScale job application (uid 1198). Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 44158183. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B). Third PlanetScale security-code interstitial of the evening — siblings to uid 1195 (code 45477767, 19:17:56Z) and uid 1197 (code 72859400, 19:20:03Z), both ~2-4 min earlier, same campaign (`X-Feedback-Id` hash `5ff5c19deab70c1acacf09a2`) but a DISTINCT resubmission: different code, different Message-Id, so not a duplicate (Greenhouse dedupes by Message-Id, never subject). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header -> no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"). No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6aff4c59f384c_10cf64d58260a5@prod-jben-web-65c9ff89c-d2f87.mail`, code `44158183`, and `UID 1198` not previously in the topic -> distinct event, own section (Greenhouse security-code subtype, action YES).
+- **Action required:** yes — enter code 44158183 in the PlanetScale application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+## 2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)
+
+- **Date:** 2026-11-19T22:50:58Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:ScheduledCandidateEmail:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1212; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update from Reddit
+- **Message-Id:** <20261119225058.e8a9980a324a1de0@us.greenhouse-mail.io>
+- **UID:** 1212 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring DECISION/rejection notice for Reed's Reddit "Staff Software Engineer, DevPlatform" application. Body: "The team has reviewed your application ... we have decided not to move forward in the process at this time," plus boilerplate about high application volume and well-wishing. Fourth decision-sub-type subject shape seen for this family ("Update from Reddit"), after "Thanks for your interest in X!" (Discord uid 1122), "Your Application to X" (Affirm uid 1145), and generic decision wording — classify by `X-Mailgun-Tag: ScheduledCandidateEmail` + body text, NEVER by subject alone (a "Thank you for your interest in joining Reddit" CandidateAutoReply ack is a different sub-type). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass, ARC pass; `X-Jellyfish-No-Auto-Response: 1`; no attachments (11,316 B). `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional decision; recipient-based gate does not apply even though To contains "reed"). No calendar/bills/purchases/money note — no date or deadline. Dedupe: Message-Id hex tail `e8a9980a324a1de0`, 14-digit Mailgun prefix `20261119225058`, and `UID 1212` not previously in topic → distinct event, own section. First Reddit Staff SWE, DevPlatform entry; distinct from the Reddit Principal Data Scientist, Ads auto-reply cluster (uids 1023–1032, 1055) — different role and different sub-type (decision vs ack).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
