@@ -126,3 +126,54 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Transactional security notice: a verification code was requested using Reed's Huntington username and password as an additional security step for an unregistered device. No code is included in the email itself. If the request was Reed's, disregard; if unaware of it, call (800) 480-2265. Carries a Salesforce Marketing Cloud `Feedback-ID: ...:sfmktgcld` bulk signal but content is an account security alert, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. Authentic: DKIM/SPF/ARC/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No account number, balance, last-4, or code disclosed.
 - **Action required:** no (informational) — verify the code request was Reed's; if unrecognized, call (800) 480-2265.
 - **Related:** [[Huntington Bank]] (money/institutions); same security-notice family as UID 1046 (biometric-login alert).
+
+## 2026-11-21 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com)
+
+- **Date:** 2026-11-21T00:04:25Z (email dated 2026-11-20 18:04:25 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com
+- **Subject:** Statement Available
+- **UID:** 1267 (INBOX, message-id `<08739479-166f-4f00-84fc-7d5cf6792103@ind1s01mta0117.xt.local>`)
+- **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...3792 (checking); statement may contain important information including account changes. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Carries Salesforce Marketing Cloud bulk signals (`Feedback-ID: ...:sfmktgcld`, DKIM `s1.y.mc.salesforce.com`, `X-SFMC-Stack: 1`) but content is a transactional account notice, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No balance, statement period, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in and review the new statement (account ending ...3792) for changes.
+- **Related:** [[Huntington Bank]] (money/institutions)
+
+## 2026-11-21 — Statement Available (account ...3792, REEDSUT@gmail.com)
+
+- **Date:** 2026-11-21T00:04:22Z (email dated 2026-11-20 18:04:22 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@gmail.com (delivered to reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Statement Available
+- **UID:** 1268 (INBOX, message-id `<377b68a9-be63-4b36-bacc-2eaa4c15de81@ind1s01mta0118.xt.local>`)
+- **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...3792 (checking); statement may contain important information including account changes. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Cross-mailbox sibling of UID 1267 — same account (...3792) and statement, this copy delivered directly to REEDSUT@gmail.com ~3s earlier. Carries a Salesforce Marketing Cloud `Feedback-ID: ...:sfmktgcld` bulk signal but content is a transactional account notice, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No balance, statement period, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in and review the new statement (account ending ...3792) for changes; one review covers both mailbox copies.
+- **Related:** [[Huntington Bank]] (money/institutions); cross-mailbox sibling of UID 1267 (EMILEESUTLIFF@gmail.com copy).
+
+## 2026-11-21 — Your new Huntington debit card is on the way.
+
+- **Date:** 2026-11-21T11:34:18Z (email dated 2026-11-21 05:34:18 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Your new Huntington debit card is on the way.
+- **UID:** 1276 (INBOX, message-id `<2a4c6ef2-6dce-4172-9516-81a493566cfd@ind1s01mta0117.xt.local>`)
+- **Summary:** Transactional follow-up to the 2026-11-13 debit-card expiration notices (UIDs 809/810): the replacement Huntington debit card has been mailed and should arrive soon. On receipt, activate via huntington.com Service Center → Debit & ATM Cards → Activate Card, the Huntington Mobile app (More → Manage Cards → Activate Card), or (800) 462-6260 (24/7). Replacement card has a new expiration date and 3-digit security code — update online retailers and automatic bill-pay accounts with the new card details. Activating deactivates the old card; if the new card is not activated within 90 days, the old card is deactivated. Questions: 1-800-480-2265. Carries Salesforce Marketing Cloud bulk signals (`Feedback-ID: …:sfmktgcld`, DKIM `s1.y.mc.salesforce.com`, `X-SFMC-Stack: 1`, `x-job`, `List-Help` subscription-center URL) but content is a transactional account notice, NOT marketing — no `List-Unsubscribe` header, never unsubscribe. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No card last-4, account number, balance, or exact delivery date disclosed. HTML-only body. Cross-delivery sibling of UID 1277 — same subject/content, distinct message-id, 10s later. One activation/update covers both.
+- **Action required:** yes — watch mailbox for the replacement card, activate on arrival and update card details with online retailers/autopay; the old card deactivates on activation or after 90 days.
+- **Related:** [[Huntington Bank]] (money/institutions); follow-up to debit-card expiration notices UIDs 809/810; sibling of UID 1277 (same notice, distinct delivery).
+
+- **Date:** 2026-11-21T11:34:28Z (email dated 2026-11-21 05:34:28 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** emileesutliff@gmail.com (forwarded ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your new Huntington debit card is on the way.
+- **UID:** 1277 (INBOX, message-id `<0c1df13e-080c-42a8-8fbe-fc4c23dcb3e0@ind1s01mta0116.xt.local>`)
+- **Summary:** Duplicate delivery of the UID 1276 replacement-debit-card notice — same subject/content, distinct message-id, received ~10s later. New/replacement Huntington debit card mailed, "should arrive soon"; activate via huntington.com (Service Center → Debit & ATM Cards → Activate Card), the Huntington Mobile app (More → Manage Cards → Activate Card), or (800) 462-6260 (24/7). New expiration date and 3-digit security code — update online retailers and automatic bill-pay accounts. Activating the new card deactivates the old one; if not activated within 90 days the old card is deactivated anyway. Huntington Card Lock lets you lock/unlock from the phone app. Questions: 1-800-480-2265. Carries Salesforce Marketing Cloud bulk signals (`Feedback-ID: ...:sfmktgcld`, DKIM `s1.y.mc.salesforce.com`, `X-SFMC-Stack: 1`) but content is a transactional account notice, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe (also non-Reed To). Authentic: DKIM/SPF/DMARC/ARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No card last-4 or account number disclosed. No new facts vs UID 1276. HTML-only body.
+- **Action required:** no — cross-delivery duplicate of UID 1276; activation/update action already tracked there (one activation covers all deliveries).
+- **Related:** [[Huntington Bank]] (money/institutions); cross-delivery sibling of UID 1276 (and UID 1278); follow-up to UIDs 809/810 (2026-11-13 debit card replacement notices).
+
+- **Date:** 2026-11-21T11:34:28Z (email dated 2026-11-21 05:34:28 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com (Delivered-To reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Your new Huntington debit card is on the way.
+- **UID:** 1278 (INBOX, message-id `<30239248-8967-4fa1-87d0-1d456600cbef@ind1s01mta0117.xt.local>`)
+- **Summary:** Cross-delivery duplicate of the UID 1276 replacement-debit-card notice — same subject/content, distinct message-id. Transactional notice: a replacement debit card has been mailed and should arrive soon. On receipt, activate via huntington.com Service Center → Debit & ATM Cards → Activate Card, the Huntington Mobile app (More → Manage Cards → Activate Card), or (800) 462-6260 (24/7). Replacement card has a new expiration date and 3-digit security code — update online retailers and automatic bill-pay accounts. Once the new card is activated the old card is deactivated; if not activated within 90 days the old card is deactivated. Questions: 1-800-480-2265. Promotional footer for Huntington Card Lock carries social links + Privacy Policy + subscription-center unsubscribe (not one-click). Carries Salesforce Marketing Cloud bulk signals (`X-SFMC-Stack: 1`, `x-job`, `Feedback-ID: …:sfmktgcld`, second DKIM `s1.y.mc.salesforce.com`, `List-Help` subscription-center URL) but the content is a transactional account notice, NOT marketing — no `List-Unsubscribe` header, never unsubscribe. Authentic: DKIM/SPF/ARC/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No card last-4 or account number disclosed. Same replacement-card family as UID 809 (2026-11-13).
+- **Action required:** no — cross-delivery duplicate of UID 1276; one activation/update covers all deliveries.
+- **Related:** [[Huntington Bank]] (money/institutions); cross-delivery sibling of UIDs 1276/1277; follow-up to the earlier debit-card replacement notice UID 809 (2026-11-13).
