@@ -28,3 +28,35 @@ tags: [email-triage, ebay]
 - **Subject:** Offer expired for Narwal Freo Z Ultra ...
 - **Summary:** eBay notice that Reed's $250.00 counteroffer to buyer ri_543132 expired without a sale — "Unfortunately you did not make a sale this time... your counteroffer was unsuccessful." Listing Buy It Now $350.00. Terminal event in the offer thread ([[ebay|UID 762]] new $230 offer → [[ebay|UID 780]] $250 counteroffer expiring Nov 16 → this expiry). No sale, no money changed hands. Transactional notice with no List-Unsubscribe header; no unsubscribe action.
 - **Action required:** no — informational; relist or await new offers only if Reed wants to pursue the sale.
+
+## 2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)
+- **Date:** 2026-11-20T18:55:32Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** 📩 You have a new offer: $200.00 for Narwal Freo Z Ultra ... (267822716429)
+- **Summary:** Buyer `chubs230` (15 feedback, 100% positive) submitted a new offer of $200.00 for the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (eBay item 267822716429; Buy It Now $350.00). Offer valid 23 hours, expires Sat, Nov 21 10:55 AM; listing ends in 4 days 20 hours. New buyer and new offer in the same listing thread as [[ebay|UID 762]] $230 offer → [[ebay|UID 780]] $250 counteroffer → [[ebay|UID 1005]] expired (that thread closed with no sale) — this is a fresh offer, not a resend. Transactional seller notice with no List-Unsubscribe header; no unsubscribe action (also action-relevant, so recipient gate does not apply).
+- **Action required:** yes — review the offer in eBay and accept, decline, or counter before it expires Sat, Nov 21 10:55 AM.
+
+## 2026-11-20 — eBay counteroffer submitted: $300.00 to buyer for Narwal Freo Z Ultra (item 267822716429) (UID 1259)
+- **Date:** 2026-11-20T21:19:05Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Counteroffer submitted to buyer: $300.00 for Narwal Freo Z Ultra ... (267822716429)
+- **Summary:** eBay confirmation that a counteroffer of $300.00 was submitted to buyer `chubs230` (15 feedback, 100% positive, shipping to LA) for the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (eBay item 267822716429; Buy It Now $350.00, $50 below listing). Reed's message to buyer: "Shipping 43lb robot vac from ohio to LA is 200 min." Counteroffer expires Tue, Nov 24 06:28 AM; listing ends in 4 days 17 hours. This is Reed's counter to [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)|UID 1245's $200 offer]] from the same buyer chubs230 — no sale yet, awaiting buyer response. Transactional seller notice with no List-Unsubscribe header; no unsubscribe action (also action-relevant, so recipient gate does not apply).
+- **Action required:** yes — monitor buyer response (accept/decline/counter) before the counteroffer expires Tue, Nov 24 06:28 AM.
+
+## 2026-11-20 — eBay offer retracted: $300.00 counteroffer to chubs230 for Narwal Freo Z Ultra (item 267822716429) (UID 1262)
+- **Date:** 2026-11-20T22:27:01Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your offer has been retracted
+- **Summary:** eBay notice that the $300.00 counteroffer to buyer `chubs230` for the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267822716429; Buy It Now $350.00) was retracted — terminal event closing the chubs230 thread ([[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)|UID 1245]] $200 offer → [[ebay#2026-11-20 — eBay counteroffer submitted: $300.00 to buyer for Narwal Freo Z Ultra (item 267822716429) (UID 1259)|UID 1259]] $300 counteroffer → this retraction). No sale, no money changed hands; listing still active (ends in 3 days 16 hours, 4 watchers). Transactional seller notice with no List-Unsubscribe header (only Feedback-ID); no unsubscribe action (also not marketing, so recipient gate does not apply).
+- **Action required:** no — informational; listing remains active, await new offers only if Reed wants to pursue the sale.
+
+## 2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)
+- **Date:** 2026-11-20T22:40:53Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** 🏷️ Narwal Freo Z... has been listed
+- **Summary:** eBay seller-side confirmation that Reed's OWN listing is live — "Reed, your listing is live" for "Narwal Freo Z Ultra - Manufacture Restore -..." at item price $150.00. Listed Fri, Nov 20, 2026; renews Sun, Dec 20, 2026; duration 29d 23h. Email Reference ID #64c77ba4-d475-3565-9536-22f22f978cc5 (dedupe token 22f22f978cc5). Auth clean (dkim/spf/dmarc p=reject/arc pass), 0 attachments. Auto-renewal is informational, not a household obligation — no calendar/bills/purchases note. This is transactional seller mail, NOT the offers thread on item 267822716429 ([[ebay#2026-11-20 — eBay offer retracted: $300.00 counteroffer to chubs230 for Narwal Freo Z Ultra (item 267822716429) (UID 1262)|UID 1262]] and siblings): no sale, no money moved. Although To contains "reed" and the mail carries an RFC 8058 one-click List-Unsubscribe header, this is transactional — no unsubscribe action.
+- **Action required:** no — informational; listing is live and auto-renews Sun, Dec 20, 2026.
