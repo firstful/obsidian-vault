@@ -394,3 +394,58 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a1f6fba347-13e11e64-f59c-4200-bc41-e69c663cf762-000000@email.amazonses.com>
 - **UID:** 1221
 - **Related notes:** [[amazon-orders]] (see UID 1184 — original order confirmation for #112-4101541-3070660, Pet Supplies $19.20)
+
+## 2026-11-20 — Amazon order confirmation: 1 item (Soldering Equipment) (UID 1237)
+
+- **Date:** 2026-11-20T15:53:55Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us)
+- **Subject:** Ordered 1 item: Soldering Equipment
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`) for Order #112-0810705-5611445, Grand Total 10.66 USD, 1 item in category "Soldering Equipment" (item-level detail not present in the body). Recipient Emilee - PICKERINGTON, OH. ETA prose "Arriving tomorrow" (soft, relative to 2026-11-20) — no hard date, so no calendar/purchase note (cf. UID 916/1126/1188/1193 soft-ETA rule). Relevant/transactional order confirmation → `topics/amazon-orders.md`. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.27), DMARC pass header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"), no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk header → no auto-unsubscribe. Inline "Black Friday Deals" nav links are site chrome, not an order fact. No sibling status/payment notices found for this order number yet.
+- **Action required:** no — informational order confirmation; monitor for shipment/delivery follow-ups.
+- **Message-ID:** <010001a1f9aa1442-741ea7be-4e7b-4800-90f2-b1228b1b0b0c-000000@email.amazonses.com>
+- **UID:** 1237
+- **Related notes:** [[amazon-orders]]
+
+## 2026-11-20 — Amazon payment declined (repeat) / payment revision needed (UID 1241)
+
+- **Date:** 2026-11-20T17:20:50Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Repeat transactional Amazon payment-declined notice. Order #112-9187917-4535404, Total $17.07 USD (Emilee - PICKERINGTON, OH); "Your order is on hold because your payment was declined" / "Payment revision needed" / "Please update your payment method" / "View or edit order." TeleCheck FCRA notice (800-366-2425) included — normal boilerplate for genuine declines. This is a RE-SEND of the SAME order declined earlier at UID 1185 (2026-11-19 16:47:54Z) and UID 1186 (2026-11-19 17:01:26Z) — ~2 days later, new Message-ID, SPF client-ip 54.240.13.177 (vs 54.240.13.110 / 54.240.13.165 on the earlier deliveries) — all legit SES relays; underlying held order unchanged. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com, DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe gating; transactional and no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk header present. No calendar/purchase note (held order, no hard date or shipping event).
+- **Action required:** yes — Emilee must update/repair the payment method with Amazon (verify card details with bank, or resolve the TeleCheck issue) to release the held order; no action for Rook. Repeat delivery does not change the required action.
+- **Message-ID:** <010001a1f9f9a73b-f6848112-f4d3-466e-823c-87a0b4552eee-000000@email.amazonses.com>
+- **UID:** 1241
+- **Related notes:** [[amazon-orders]] (repeat of UID 1185/1186 declines; original order confirmation UID 1182 — order #112-9187917-4535404, Pet Supplies $17.07; underlying held order unchanged)
+
+## 2026-11-20 — Amazon cancellation failed: item could not be cancelled (Soldering Iron Kits) (UID 1250)
+
+- **Date:** 2026-11-20T19:46:06Z
+- **Sender:** "amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Item could not be cancelled: Soldering Iron Kits
+- **Summary:** Transactional Amazon order-status notice: a cancellation attempt for this order did not succeed — body reads "Unfortunately, your items could not be cancelled." Order #112-0810705-5611445, recipient Emilee - PICKERINGTON, OH, ETA prose "Arriving tomorrow" (soft, relative to 2026-11-20) with a "Track package" link. This is the same order as UID 1237 (order confirmation, "Soldering Equipment", $10.66 USD); this subject names the concrete item "Soldering Iron Kits." The item is still on its way, so a retry of the cancellation (or accepting the shipment) is outstanding. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.179), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"), no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe. Soft ETA ⇒ no calendar/purchase note.
+- **Action required:** yes — Emilee should retry the cancellation in Your Orders (or accept the incoming shipment) since the prior cancellation did not go through; no action for Rook.
+- **Message-ID:** <010001a1fa7ea80a-6618e458-a0ad-49b2-89fb-59bbfab22d05-000000@email.amazonses.com>
+- **UID:** 1250
+- **Related notes:** [[amazon-orders]] (same order #112-0810705-5611445 as UID 1237 — order confirmation "Soldering Equipment", $10.66; cancellation failed here, item still arriving)
+
+## 2026-11-20 — Amazon shipping notification: 1 item (Soldering Iron Kits) (UID 1253)
+
+- **Date:** 2026-11-20T20:46:59Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Soldering Iron Kits
+- **Summary:** Amazon shipping notification (`shipment-tracking@amazon.com`): "Emilee, your package was shipped!" for Order #112-0810705-5611445, Total 10.66 USD, recipient Emilee - PICKERINGTON, OH. ETA prose "Arriving tomorrow" (soft, relative to 2026-11-20) — no hard date, so no calendar/purchase note. This is the "Shipped" status step for the same order as the original confirmation UID 1237 ("Ordered 1 item: Soldering Equipment", $10.66 USD) and the cancellation-failure notice UID 1250 (whose subject named the concrete item "Soldering Iron Kits") — the item shipped despite the failed cancellation attempt. Shipping/status notification → promo/marketing, action-required no; logged as a compact paper-trail entry per household convention (same treatment as other Shipped / Out-for-delivery / Delivered notices). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.158), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") and no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational shipping notification; monitor for out-for-delivery/delivery follow-ups. (Cancellation-retry context lives in UID 1250.)
+- **Message-ID:** <010001a1fab66516-d37ba24b-6278-4516-b1fb-6e8fbddff4af-000000@email.amazonses.com>
+- **UID:** 1253
+- **Related notes:** [[amazon-orders]] (same order #112-0810705-5611445 as UID 1237 — original confirmation "Soldering Equipment", $10.66, and UID 1250 — cancellation failed; item nonetheless shipped)
+
+## 2026-11-20 — Amazon out-for-delivery notification: 1 item (Pet Supplies) (UID 1261)
+
+- **Date:** 2026-11-20T22:13:11Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Out for delivery 1 item: Pet Supplies
+- **Summary:** Amazon out-for-delivery notification (`shipment-tracking@amazon.com`) for Order #112-4101541-3070660 (Pet Supplies). "Emilee, your package is out for delivery!" / "Arriving today" (Emilee - PICKERINGTON, OH); recipient and city present. This out-for-delivery body carries no Total line — the $19.20 USD amount comes from the sibling order confirmation UID 1184 (auto-confirm, #112-4101541-3070660, Pet Supplies). Next status step in this order's chain: UID 1184 order confirmation → UID 1221 "Shipped" notice → UID 1261 out for delivery. Shipping/status notification → promo/marketing, action-required no; logged as a compact paper-trail entry per household convention (same treatment as UID 1181 "Out for delivery" and other shipping notices). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.31), DMARC pass (quarantine), ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") and no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk header → no auto-unsubscribe. Soft "Arriving today" ETA ⇒ no calendar/purchase note.
+- **Action required:** no — informational out-for-delivery notification; monitor delivery and verify contents on arrival.
+- **Message-ID:** <010001a1fb054dd5-f120f345-7b10-4358-9b8d-ab6b0304f457-000000@email.amazonses.com>
+- **UID:** 1261
+- **Related notes:** [[amazon-orders]] (see UID 1184 — original order confirmation for #112-4101541-3070660, Pet Supplies $19.20; UID 1221 — "Shipped" notice, same order)
