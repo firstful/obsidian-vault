@@ -48,6 +48,7 @@ tags: [email-triage, index]
   - 2026-11-19 — Sam's Club sign-in from new device (Firefox/Linux, Columbus OH; action conditional) → [[security-alerts#2026-11-19 — Sam's Club sign-in from new device (UID 1204)]]
   - 2026-11-20 — Instagram login verification code 8764024907 (UID 1218, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1218)]]
   - 2026-11-20 — Instagram login verification code 5906356821 (UID 1219, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1219)]]
+  - 2026-11-20 — Instagram login verification code 5161922522 (UID 1224, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1224)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-19 — Sign-in from new device (UID 1204) → [[samsclub#2026-11-19 — Sign-in from new device (UID 1204)]]
 - [github-dependabot-pr](topics/github-dependabot-pr.md) — GitHub Dependabot pull-request activity notifications (PR comments/state changes; transactional, informational)
@@ -73,4 +74,6 @@ tags: [email-triage, index]
   - 2026-11-19 — Reddit hiring decision, not moving forward (Staff SWE, DevPlatform; uid 1212) → [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
+- [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
+- [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
