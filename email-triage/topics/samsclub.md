@@ -7,6 +7,25 @@ tags: [email-triage, samsclub]
 
 Sam's Club emails: member marketing blasts and transactional order confirmations.
 
+## 2026-11-22 — In-store purchase receipt (UID 1327)
+
+- **Date:** 2026-11-22T22:20:49Z (receipt time Sun, Nov 22 5:20 pm -0600)
+- **Sender:** Sam's Club <transaction@info.samsclub.com> · **To:** reedsut@gmail.com
+- **Subject:** Here's your Sam's Club receipt
+- **Message-ID:** <05b09551-cd0d-46e6-b5ca-1360aee6110e@dfw1s10mta1789.xt.local>
+- **Summary:** Transactional in-store purchase receipt (not marketing). **Store:** Reynoldsburg Sam's Club #6326, 2675 Taylor Road Ext, Reynoldsburg OH 43068. **Checkout:** Scan & Go. **TC#:** 7738058687663000896056. **99 purchased items** — a household stock-up trip spanning household goods (4× 27-gal totes, batteries AA/AAA, first aid, aluminum foil), personal care (body washes, deodorant, shampoo/conditioner, cetirizine/fexofenadine/acetaminophen, Pepcid, Tums, Olay, Old Spice), and groceries/snacks (M&M's, nuts, cheese, pepperoni, crackers, yeast, crockpot 7 qt, Ghirardelli wafers), with several instant-save discounts noted. **No grand total / payment line is present in the email body** — the itemized list only; the full receipt with totals lives in order history on SamsClub.com. HTML-only (189 KB derived text, 479 KB raw), no attachments. Auth forwarded via Cloudflare Email Routing (`Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`); sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:231932:...:sfmktgcld`, MTA dfw1s10mta1789). No `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` headers; transactional receipt, no unsubscribe action despite To containing "reed". Not a new-device/security event — distinct from the same-day sign-in notice ([[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]).
+- **Action required:** no (receipt only; no charge dispute, bill, or dated follow-up).
+- **Related notes:** none (no total or dated future event to warrant a calendar/ or purchases/ note; earlier Sam's Club order with total recorded at [[purchases/Sam's Club 8000-0010-8326-586]]).
+
+## 2026-11-22 — Sign-in from new device (UID 1321)
+
+- **From:** Sam's Club <transaction@info.samsclub.com> · **To:** reedsut@gmail.com · **Date:** 2026-11-22T21:02:37Z
+- **Message-ID:** <6f2b2bc1-1cbc-4936-b960-65677bd3d996@dfw1s10mta1786.xt.local>
+- **Classification:** relevant (transactional account-security new-device sign-in notice; not marketing). No `List-Unsubscribe` / `List-Unsubscribe-Post` / `List-Id` / `Precedence: bulk` headers (only `List-Help`); no promo content. Auth clean: DKIM pass (d=info.samsclub.com s=10dkim1; d=s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (p=reject, header.from=info.samsclub.com), ARC pass — sent via Salesforce Marketing Cloud (`Feedback-ID: 100027498:232627:...:sfmktgcld`, MTA dfw1s10mta1786), Cloudflare Email Routing forward to ingest (`Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`). To contains "reed" but transactional security mail + no unsubscribe mechanism ⇒ no unsubscribe action.
+- **Summary:** Sam's Club new-device sign-in notice: **Device: Android 17 on Pixel 8a**; **Date and time: November 22, 13:02 PM PST** (body label; send header -0600 → 21:02:37Z, "PM PST" label unreliable as with prior notices); **Location: Detroit, Michigan, US** (approximate, IP-derived). Distinct fingerprint from the Nov 13 cluster (Chrome on Windows / Reynoldsburg OH) and UID 1204 (Firefox on Linux / Columbus OH): this is Android 17 on a Pixel 8a — a Pixel 8a appears in other household sign-ins ([[security-alerts]] Threads UID 703, Google UIDs 704/705/725, Pickerington OH) — but the reported location is **Detroit MI (~330 mi from the Pickerington home)**, which is anomalous and worth confirming. Body remedy: if unrecognized, change the Sam's Club password at account personal-info. No attachments, no charge/order content. Full detail: [[security-alerts]].
+- **Action required:** yes (confirm the Android/Pixel 8a sign-in was the household's given the out-of-state Detroit location — if unrecognized, change the Sam's Club password immediately and review account/payment settings)
+- **Related notes:** [[security-alerts]]
+
 ## 2026-11-19 — Sign-in from new device (UID 1204)
 
 - **From:** Sam's Club <transaction@info.samsclub.com> · **To:** reedsut@gmail.com · **Date:** 2026-11-19T20:58:14Z
