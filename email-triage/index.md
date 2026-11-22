@@ -7,6 +7,7 @@ tags: [email-triage, index]
 
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
+- [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
 - [american-express](topics/american-express.md) — American Express website Terms of Service / account legal & servicing notices (transactional, not marketing)
@@ -66,6 +67,7 @@ tags: [email-triage, index]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
   - 2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275) → [[gitea-mirror#2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275)]]
+  - 2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1305) → [[gitea-mirror#2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1305)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
   - 2026-11-19 — Sam's Club sign-in from new device (Firefox/Linux, Columbus OH; action conditional) → [[security-alerts#2026-11-19 — Sam's Club sign-in from new device (UID 1204)]]
@@ -108,6 +110,8 @@ tags: [email-triage, index]
   - 2026-11-20 — Elastic application received (Principal, Agentic Engineering Platform; uid 1225) → [[job-applications#2026-11-20 — Application received: Principal, Agentic Engineering Platform at Elastic (uid 1225)]]
   - 2026-11-20 — Tebra Greenhouse CandidateAutoReply submission ack (Staff SWE, AI Engineering; uid 1254) → [[job-applications#2026-11-20 — Application submission acknowledgement: Staff Software Engineer, AI Engineering at Tebra (uid 1254)]]
   - 2026-11-21 — Pinterest Greenhouse CandidateAutoReply submission ack (Sr. Staff SWE, AI Platform; uid 1280) → [[job-applications#2026-11-21 — Application received: Sr. Staff Software Engineer, AI Platform at Pinterest (uid 1280)]]
+  - 2026-11-21 — Samsara Greenhouse CandidateAutoReply submission ack (Staff SWE; uid 1282) → [[job-applications#2026-11-21 — Application received: Staff Software Engineer at Samsara (uid 1282)]]
+  - 2026-11-21 — Clover Health Greenhouse CandidateAutoReply submission ack (Senior Data Scientist; uid 1284) → [[job-applications#2026-11-21 — Application received: Senior Data Scientist at Clover Health (uid 1284)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
@@ -119,6 +123,7 @@ tags: [email-triage, index]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
+  - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
   - 2026-11-20 — Run failed: Deploy to Azure Static Web Apps - main (68a0887) (UID 1227) → [[personal-blog#2026-11-20 — Run failed: Deploy to Azure Static Web Apps - main (68a0887)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
@@ -126,4 +131,5 @@ tags: [email-triage, index]
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily mail/package preview digests (informational, not marketing; never unsubscribed)
   - 2026-11-20 — Fri 11/20 digest, Reed mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1231) → [[usps-informed-delivery#2026-11-20 12:57 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view"]]
   - 2026-11-21 — Sat 11/21 digest, Reed mailbox: 2 mailpieces, 1 inbound package (Amazon, expected today), action no (UID 1279) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view"]]
+  - 2026-11-21 — Sat 11/21 digest, Emilee mailbox: 2 mailpieces, 1 inbound package (USPS Postal Store / Amazon expected today), action no (UID 1283) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view" (Emilee copy)]]
   - 2026-11-20 — Fri 11/20 digest, Emilee mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1230) → [[usps-informed-delivery#2026-11-20 12:56 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view" (Emilee copy)]]
