@@ -19,8 +19,6 @@ tags: [email-triage, index]
   - 2026-11-20 — Amazon shipping notification: 1 item (Soldering Iron Kits), order #112-0810705-5611445, $10.66, action no (UID 1253) → [[amazon-orders#2026-11-20 — Amazon shipping notification: 1 item (Soldering Iron Kits) (UID 1253)]]
   - 2026-11-20 — Amazon out-for-delivery notification: 1 item (Pet Supplies), order #112-4101541-3070660, $19.20, action no (UID 1261) → [[amazon-orders#2026-11-20 — Amazon out-for-delivery notification: 1 item (Pet Supplies) (UID 1261)]]
   - 2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies), order #112-4101541-3070660, $19.20, action no — final delivery step (UID 1269) → [[amazon-orders#2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies) (UID 1269)]]
-  - 2026-11-22 — Amazon order confirmation: 2 items (Clothing), $17.06, order #112-5592681-2159457, action no (UID 1319) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 2 items (Clothing) (UID 1319)]]
-  - 2026-11-22 — Amazon order confirmation: 1 item (Clothing), $17.22, order #112-0374832-6921816, action no (UID 1317) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 1 item (Clothing) (UID 1317)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
@@ -28,7 +26,6 @@ tags: [email-triage, index]
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
-  - 2026-11-22 — Columbia Gas $265.00 payment confirmed 11/22, shut-off avoided, action NO (UID 1313) → [[billing#2026-11-22 — Columbia Gas of Ohio payment confirmed: $265.00 paid 11/22 (UID 1313)]]
   - 2026-11-21 — Slowdive Premium $29.99 payment issue, 6th repeat, action YES (Emilee) (UID 1271) → [[billing#2026-11-21 - Payment issue notice: Slowdive Premium $29.99 (UID 1271)]]
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [backblaze](topics/backblaze.md) — Backblaze Privacy Notice / DPA / Cookie Notice / Subprocessor List legal policy updates (transactional, not marketing)
@@ -38,7 +35,6 @@ tags: [email-triage, index]
 - [book-review-requests](topics/book-review-requests.md) — Personalized one-to-one book/manuscript review requests (publishers, editors, authors)
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations/holds & funds-availability alerts, and CreditWise credit-score alerts
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
-  - 2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage, 0 new accounts, 0 credit checks, window Sep 26–Nov 14; action no (UID 1316) → [[chase-credit-journey#2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage (UID 1316)]]
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications; RELEVANT local safety facts — do NOT unsubscribe)
   - 2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting" (1999 E Hudson St, NE Columbus), action no (UID 1249) → [[citizen#2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting"]]
@@ -72,18 +68,14 @@ tags: [email-triage, index]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
   - 2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275) → [[gitea-mirror#2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275)]]
   - 2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1305) → [[gitea-mirror#2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1305)]]
-  - 2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1314) → [[gitea-mirror#2026-11-22 — Run failed: Gitea mirror - main (9d37763) (UID 1314)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
-  - 2026-11-22 — Sam's Club sign-in from new device (Android 17 / Pixel 8a, Detroit MI — out-of-state; action conditional) → [[security-alerts#2026-11-22 — Sam's Club sign-in from new device (UID 1321)]]
   - 2026-11-19 — Sam's Club sign-in from new device (Firefox/Linux, Columbus OH; action conditional) → [[security-alerts#2026-11-19 — Sam's Club sign-in from new device (UID 1204)]]
   - 2026-11-20 — Instagram login verification code 8764024907 (UID 1218, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1218)]]
   - 2026-11-20 — Instagram login verification code 5906356821 (UID 1219, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1219)]]
   - 2026-11-20 — Instagram login verification code 5161922522 (UID 1224, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1224)]]
   - 2026-11-20 — New remembered device added to Venmo account ("Generic Smartphone via Venmo App", 06:00 PST; action conditional) (UID 1234) → [[security-alerts#2026-11-20 — New remembered device added to Venmo account (UID 1234)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
-  - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
-  - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
   - 2026-11-19 — Sign-in from new device (UID 1204) → [[samsclub#2026-11-19 — Sign-in from new device (UID 1204)]]
 - [github-dependabot-pr](topics/github-dependabot-pr.md) — GitHub Dependabot pull-request activity notifications (PR comments/state changes; transactional, informational)
 - [google-account](topics/google-account.md) — Google Account security alerts and verification notices
@@ -121,8 +113,6 @@ tags: [email-triage, index]
   - 2026-11-21 — Samsara Greenhouse CandidateAutoReply submission ack (Staff SWE; uid 1282) → [[job-applications#2026-11-21 — Application received: Staff Software Engineer at Samsara (uid 1282)]]
   - 2026-11-21 — Clover Health Greenhouse CandidateAutoReply submission ack (Senior Data Scientist; uid 1284) → [[job-applications#2026-11-21 — Application received: Senior Data Scientist at Clover Health (uid 1284)]]
   - 2026-11-22 — Tebra hiring decision, not moving forward (Staff SWE, AI Engineering; uid 1310) → [[job-applications#2026-11-22 — Tebra hiring decision (not moving forward): Staff Software Engineer, AI Engineering (uid 1310)]]
-  - 2026-11-22 — Cribl Greenhouse CandidateAutoReply submission ack (Staff SWE, Agentic Tools; uid 1324) → [[job-applications#2026-11-22 — Application submission acknowledgement: Staff Software Engineer, Agentic Tools at Cribl (uid 1324)]]
-  - 2026-11-22 — Databricks Greenhouse CandidateAutoReply submission ack (AI Engineer – Forward Deployed Engineering; uid 1325) → [[job-applications#2026-11-22 — Application submission acknowledgement: AI Engineer – Forward Deployed Engineering at Databricks (uid 1325)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
@@ -133,7 +123,6 @@ tags: [email-triage, index]
   - 2026-11-20 — Order summary: domain registration arewebfucked.xyz, $1.70, order #220122484, action no (UID 1264) → [[namecheap#2026-11-20 — Namecheap order summary: domain registration, order #220122484]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
-  - 2026-11-22 — Negative balance $522.00 (116 days), 11/26 collections deadline, action YES (UID 1318) → [[paypal#2026-11-22 - PayPal negative balance $522.00 (116 days) - UID 1318]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
@@ -148,4 +137,3 @@ tags: [email-triage, index]
 
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
-  - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
