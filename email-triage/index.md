@@ -104,7 +104,6 @@ tags: [email-triage, index]
   - 2026-11-21 — Statement Available (account ...3792, reedsut) (UID 1268) → [[huntington-bank#2026-11-21 — Statement Available (account ...3792, REEDSUT@gmail.com)]]
   - 2026-11-21 — New Huntington debit card on the way; activate on arrival + update online retailers/autopay, action YES (UID 1277) → [[huntington-bank#2026-11-21 — Your new Huntington debit card is on the way.]]
   - 2026-11-21 — New debit card on the way (replacement; activate on arrival, update autopay), action YES (Emilee) (UID 1276) → [[huntington-bank#2026-11-21 — Your new Huntington debit card is on the way.]]
-  - 2026-11-23 — Huntington card ending 4772 added to Google Pay, action no (UID 1342) → [[huntington-bank#2026-11-23 — Your Huntington card ending in 4772 has been added to Google Pay]]
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
 - [intel-web](topics/intel-web.md) — Intel-web Playwright Tests GitHub Actions CI failures
   - 2026-11-20 — Run failed: Playwright Tests - main (4018ba5) (UID 1226) → [[intel-web#2026-11-20 — Run failed: Playwright Tests - main (4018ba5) (UID 1226)]]
@@ -113,7 +112,6 @@ tags: [email-triage, index]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
-  - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
@@ -152,7 +150,6 @@ tags: [email-triage, index]
   - 2026-11-20 — Fri 11/20 digest, Reed mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1231) → [[usps-informed-delivery#2026-11-20 12:57 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view"]]
   - 2026-11-21 — Sat 11/21 digest, Reed mailbox: 2 mailpieces, 1 inbound package (Amazon, expected today), action no (UID 1279) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view"]]
   - 2026-11-23 — Mon 11/23 digest, Reed mailbox: 3 mailpieces, 0 inbound packages (Meijer, Wayfair, JPMorganChase), action no (UID 1339) → [[usps-informed-delivery#2026-11-23 13:01 — USPS Informed Delivery: "Your Daily Digest for Mon, 11/23 is ready to view"]]
-  - 2026-11-23 — Mon 11/23 digest, Emilee mailbox: 3 mailpieces, 0 inbound packages (Meijer, Wayfair, JPMorganChase), action no (UID 1341) → [[usps-informed-delivery#2026-11-23 13:03 — USPS Informed Delivery: "Your Daily Digest for Mon, 11/23 is ready to view" (Emilee copy)]]
   - 2026-11-21 — Sat 11/21 digest, Emilee mailbox: 2 mailpieces, 1 inbound package (USPS Postal Store / Amazon expected today), action no (UID 1283) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view" (Emilee copy)]]
   - 2026-11-20 — Fri 11/20 digest, Emilee mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1230) → [[usps-informed-delivery#2026-11-20 12:56 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view" (Emilee copy)]]
 
