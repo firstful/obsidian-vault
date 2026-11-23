@@ -7,6 +7,7 @@ carrier: "UnitedHealthcare"
 patient: "Elijah"
 status: "open"
 claim_numbers: ["FA86699769", "FA86978471", "FA86978473", "FA87047371", "FA87125266", "FD01760055", "FG35608843", "FG35608844", "FG35608845", "FG35608846", "FG35608847", "FG35608848", "FG35608849", "FG35608850", "FG85985816", "FH54808680", "FH90285482", "FL39202133", "FL39202136"]
+submission_ids: ["a2bed2d1-098a-475f-a514-c1c7526ba6d0", "6bc651f5-f599-450b-b5cb-0a9a26b15cc3"]
 ---
 
 # UHC Specialized Therapy Claim
@@ -29,5 +30,12 @@ Working packet assembled from UHC EOBs for Elijah's specialized therapy and comm
 - [[Explanation of Benefits - October 22, 2025]] — 2025-10-22 — FG35608843, FG35608844, FG35608845, FG35608846, FG35608847, FG35608848, FG35608849, FG35608850
 - [[Explanation of Benefits - November 14, 2025]] — 2025-11-14 — FH54808680
 - [[Explanation of Benefits - February 03, 2026]] — 2026-02-03 — FL39202133, FL39202136
+
+## Submission receipts
+
+Both confirmations received 2026-11-23; neither receipt states what was submitted.
+
+- `a2bed2d1-098a-475f-a514-c1c7526ba6d0` — UHC submission confirmation; follow-up email promised within one business day if more information is needed.
+- `6bc651f5-f599-450b-b5cb-0a9a26b15cc3` — second UHC submission confirmation with the same follow-up language.
 
 See [[Health Insurance]] for the full document index and [[UHC]] for plan details.
