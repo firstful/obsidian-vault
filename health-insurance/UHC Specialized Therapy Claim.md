@@ -33,9 +33,9 @@ Working packet assembled from UHC EOBs for Elijah's specialized therapy and comm
 
 ## Submission receipts
 
-Receipt dates are not stated in the pasted confirmation text; confirm from email headers. Neither receipt states what was submitted.
+Neither receipt states what was submitted. The confirmation emails came from `uhcdigitalform@uhc.com`.
 
-- `a2bed2d1-098a-475f-a514-c1c7526ba6d0` — UHC submission confirmation; follow-up email promised within one business day if more information is needed.
-- `6bc651f5-f599-450b-b5cb-0a9a26b15cc3` — second UHC submission confirmation with the same follow-up language.
+- `a2bed2d1-098a-475f-a514-c1c7526ba6d0` — received Sun 2025-10-12 22:47; follow-up email promised within one business day if more information was needed. No follow-up found as of 2026-11-23.
+- `6bc651f5-f599-450b-b5cb-0a9a26b15cc3` — received Mon 2025-04-21 16:08; same one-business-day follow-up language. No follow-up found as of 2026-11-23.
 
 See [[Health Insurance]] for the full document index and [[UHC]] for plan details.
