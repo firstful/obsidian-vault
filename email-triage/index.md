@@ -8,6 +8,8 @@ tags: [email-triage, index]
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
 - [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
+- [cloudflare](topics/cloudflare.md) — Cloudflare account notifications — zone activation confirmations, invoices, and service notices (transactional)
+  - 2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan), action no (UID 1344) → [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
 - [american-express](topics/american-express.md) — American Express website Terms of Service / account legal & servicing notices (transactional, not marketing)
@@ -21,6 +23,11 @@ tags: [email-triage, index]
   - 2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies), order #112-4101541-3070660, $19.20, action no — final delivery step (UID 1269) → [[amazon-orders#2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies) (UID 1269)]]
   - 2026-11-22 — Amazon order confirmation: 2 items (Clothing), $17.06, order #112-5592681-2159457, action no (UID 1319) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 2 items (Clothing) (UID 1319)]]
   - 2026-11-22 — Amazon order confirmation: 1 item (Clothing), $17.22, order #112-0374832-6921816, action no (UID 1317) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 1 item (Clothing) (UID 1317)]]
+  - 2026-11-23 — Amazon order confirmation: 1 item (Toys & Games), $16.54, order #112-8806787-5341019, action no (UID 1345) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Toys & Games) (UID 1345)]]
+  - 2026-11-23 — Amazon order confirmation: 1 item (Makeup), $24.98, order #112-9989467-5816226, action no (UID 1346) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Makeup) (UID 1346)]]
+  - 2026-11-23 — Amazon order confirmation: 1 item (Supplements), $16.57, order #112-5825406-8859457, action no (UID 1347) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Supplements) (UID 1347)]]
+  - 2026-11-23 — Amazon order confirmation: 1 item (Activewear), $26.30, order #112-4094759-8624262, action no (UID 1348) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Activewear) (UID 1348)]]
+  - 2026-11-23 — Amazon order confirmation: 1 item (Lip Care), $11.96, order #112-5192310-6480222, action no (UID 1349) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Lip Care) (UID 1349)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
