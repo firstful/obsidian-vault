@@ -494,3 +494,113 @@ tags: [email-triage, amazon-orders]
 - **UID:** 1319
 - **Related notes:** [[amazon-orders]] (new order #112-5592681-2159457, $17.06, Clothing — no sibling status entries yet)
 
+## 2026-11-23 — Amazon order confirmation: 1 item (Toys & Games) (UID 1345)
+
+- **Date:** 2026-11-23T14:40:51Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Toys & Games
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, you scored some great Black Friday Deals!" Order #112-8806787-5341019, Grand Total 16.54 USD, recipient Emilee - PICKERINGTON, OH. Category "Toys & Games" from Subject; item-level detail not extractable. ETA prose "Arriving Sunday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Note order #112-2983352-0481806 was a separate $16.54 Toys & Games order confirmed in UID 1127 and delivered in UID 1160 — same amount/category but a DIFFERENT order number, not this one. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.13), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-8806787-5341019. No action for Rook.
+- **Message-ID:** <010001a208da44b7-4b2dde00-8507-4d5a-9e5a-1c3472e42a74-000000@email.amazonses.com>
+- **UID:** 1345
+- **Related notes:** [[amazon-orders]] (new order #112-8806787-5341019, $16.54, Toys & Games — no sibling status entries yet; distinct same-day sibling UID 1346, Makeup $24.98, different order #112-9989467-5816226)
+
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Makeup) (UID 1346)
+
+- **Date:** 2026-11-23T14:41:37Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Makeup
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, you scored some great Black Friday Deals!" Order #112-9989467-5816226, Grand Total 24.98 USD, recipient Emilee - PICKERINGTON, OH. Category "Makeup" from Subject; item-level detail not extractable. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.53), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-9989467-5816226. No action for Rook.
+- **Message-ID:** <010001a208daf767-535c8b10-47ca-4fb2-a5d3-aadd2a53040b-000000@email.amazonses.com>
+- **UID:** 1346
+- **Related notes:** [[amazon-orders]] (new order #112-9989467-5816226, $24.98, Makeup — no sibling status entries yet)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Supplements) (UID 1347)
+
+- **Date:** 2026-11-23T14:42:46Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Supplements
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" Order #112-5825406-8859457, Grand Total 16.57 USD, recipient Emilee - PICKERINGTON, OH. Category "Supplements" from Subject; item-level detail not extractable. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.105), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-5825406-8859457. No action for Rook.
+- **Message-ID:** <010001a208dc0651-d1053b18-0d28-487e-8b5f-f93c65f7f6d2-000000@email.amazonses.com>
+- **UID:** 1347
+- **Related notes:** [[amazon-orders]] (new order #112-5825406-8859457, $16.57, Supplements — no sibling status entries yet)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Activewear) (UID 1348)
+
+- **Date:** 2026-11-23T14:45:55Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Activewear
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" Order #112-4094759-8624262, Grand Total 26.3 USD, recipient Emilee - PICKERINGTON, OH. Category "Activewear" from Subject; item-level detail not extractable. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com (client-ip 54.240.13.160), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-4094759-8624262. No action for Rook.
+- **Message-ID:** <010001a208dee69d-1aa7ab1e-0b62-466e-8e7b-169abe7dc025-000000@email.amazonses.com>
+- **UID:** 1348
+- **Related notes:** [[amazon-orders]] (new order #112-4094759-8624262, $26.30, Activewear — no sibling status entries yet; distinct same-day sibling orders UIDs 1345/1346/1347, all different order numbers)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Lip Care) (UID 1349)
+
+- **Date:** 2026-11-23T14:49:40Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Lip Care
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" Order #112-5192310-6480222, Grand Total 11.96 USD, recipient Emilee - PICKERINGTON, OH. Category "Lip Care" from Subject; item-level detail not extractable from the HTML body (Amazon renders line items as images). ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.45; SES client-ip 54.240.13.34), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-5192310-6480222. No action for Rook.
+- **Message-ID:** <010001a208e2577e-1a4155a7-7d6a-4c37-bba3-240b7b459a9b-000000@email.amazonses.com>
+- **UID:** 1349
+- **Related notes:** [[amazon-orders]] (new order #112-5192310-6480222, $11.96, Lip Care — no sibling status entries yet; distinct same-day sibling orders UIDs 1345/1346/1347/1348, all different order numbers)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies) (UID 1350)
+
+- **Date:** 2026-11-23T14:50:27Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: 3D Printing Supplies
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" Order #112-2477685-8396267, Grand Total 19.2 USD, recipient Emilee - PICKERINGTON, OH. Category "3D Printing Supplies" from Subject; item-level detail not extractable from the HTML body (Amazon renders line items as images). ETA prose "Arriving December 2 - December 7" (a soft date range, not a single hard date) — no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com, DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-2477685-8396267. No action for Rook.
+- **Message-ID:** <010001a208e30e77-f808efa9-6fb8-4f0d-b946-d58245e05d96-000000@email.amazonses.com>
+- **UID:** 1350
+- **Related notes:** [[amazon-orders]] (new order #112-2477685-8396267, $19.20, 3D Printing Supplies — no sibling status entries yet; distinct same-day sibling orders UIDs 1345/1346/1347/1348/1349, all different order numbers)
+
+## 2026-11-23 — Amazon item cancelled successfully: Printing (UID 1351)
+
+- **Date:** 2026-11-23T14:52:59Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Item cancelled successfully: Printing
+- **Summary:** Successful-cancellation notice: "Your items were cancelled" — "Your order was cancelled. You have not been charged for this order." Order #112-2827365-7966626, recipient Emilee - PICKERINGTON, OH. Item/category "Printing" from the Subject; no itemized line detail or price in the body ( View order details link to amazon.com/your-orders/order-details?orderID=112-2827365-7966626 ). Note this is the `order-update@amazon.com` sender with the "Item cancelled successfully:" subject — a new variant of the successful-cancellation class (cf. UID 1308, which was `payments-update@amazon.com`, subject `Item cancelled: "<item>"`). It is NOT the cancellation-failure class ("Item could not be cancelled:", e.g. UID 1250, RELEVANT/action-YES): here the cancellation succeeded, the order is dead and uncharged. No sibling status notices (confirmation/decline/shipping) found for order #112-2827365-7966626 in the topic — distinct from the same-day 3D Printing Supplies order #112-2477685-8396267 (UID 1350). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.53; SES client-ip 54.240.13.24), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe. No charge posted, so no purchase/money note; no hard date, so no calendar note.
+- **Action required:** no — order already cancelled and uncharged; re-ordering is optional if the item is still wanted. No action for Rook.
+- **Message-ID:** <010001a208e56034-122d6a72-a2e5-4ce4-9bd3-0d47c8ec12f1-000000@email.amazonses.com>
+- **UID:** 1351
+- **Related notes:** [[amazon-orders]] (successful cancellation of order #112-2827365-7966626, "Printing" — no sibling status entries; same-class precedent UID 1308, different sender/subject form; distinct from cancellation-failure UID 1250)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies) (UID 1352)
+
+- **Date:** 2026-11-23T14:54:41Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: 3D Printing Supplies
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, you scored some great Black Friday Deals!" Order #112-2262393-6845053, Grand Total 23.58 USD, recipient Emilee - PICKERINGTON, OH. Category "3D Printing Supplies" from Subject; item-level detail not extractable from the HTML body (Amazon renders line items as images). Promo "Black Friday Deals" greeting/links do NOT change class — sender is `auto-confirm@` and body has Order # + Grand Total, so this is RELEVANT/transactional. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Same SUBJECT as sibling UID 1350 ("Ordered 1 item: 3D Printing Supplies") but a DIFFERENT order number (#112-2262393-6845053 vs #112-2477685-8396267) and amount ($23.58 vs $19.20) — distinct orders, not a re-send. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.48; SES client-ip 54.240.13.153), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-2262393-6845053. No action for Rook.
+- **Message-ID:** <010001a208e6edc2-73d8d41f-9eec-49bc-96b9-eff5037dc549-000000@email.amazonses.com>
+- **UID:** 1352
+- **Related notes:** [[amazon-orders]] (new order #112-2262393-6845053, $23.58, 3D Printing Supplies — no sibling status entries yet; same-subject but DISTINCT sibling UID 1350, different order #/$19.20)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Office Supplies) (UID 1354)
+
+- **Date:** 2026-11-23T15:17:34Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Office Supplies
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" Order #112-5029181-6787416, Grand Total 13.6 USD, recipient Emilee - PICKERINGTON, OH. Category "Office Supplies" from Subject; item-level detail not extractable from the HTML body (Amazon renders line items as images). Promo "Black Friday Deals" nav links in body do NOT change class — sender is `auto-confirm@` and body has Order # + Grand Total, so this is RELEVANT/transactional. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.52; SES client-ip 54.240.13.168), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-5029181-6787416. No action for Rook.
+- **Message-ID:** <010001a208fbe293-65727d54-acb3-41c1-813a-99aa5c848c1a-000000@email.amazonses.com>
+- **UID:** 1354
+- **Related notes:** [[amazon-orders]] (new order #112-5029181-6787416, $13.60, Office Supplies — no sibling status entries yet; distinct same-day sibling orders UIDs 1345/1346/1347/1348/1349/1350/1352, all different order numbers)
+
+## 2026-11-23 — Amazon order confirmation: 1 item (Hair Care) (UID 1357)
+
+- **Date:** 2026-11-23T15:29:32Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Hair Care
+- **Summary:** Transactional Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, you scored some great Black Friday Deals!" Order #112-3213619-4258628, Grand Total 33.57 USD, recipient Emilee - PICKERINGTON, OH. Category "Hair Care" from Subject; item-level detail not extractable from the HTML body (Amazon renders line items as images). Promo "Black Friday Deals" greeting/links do NOT change class — sender is `auto-confirm@` and body has Order # + Grand Total, so this is RELEVANT/transactional. ETA prose "Arriving Wednesday" (soft, relative to 2026-11-23) — no hard date, so no calendar/purchase note. No sibling status notices found for this order yet (new standalone order). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.182; SES client-ip 54.240.13.64), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links to amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe.
+- **Action required:** no — informational order confirmation; monitor for shipped/out-for-delivery/delivery follow-ups on order #112-3213619-4258628. No action for Rook.
+- **Message-ID:** <010001a20906d704-1ae38841-31ee-44b6-894e-a8f60ba9025d-000000@email.amazonses.com>
+- **UID:** 1357
+- **Related notes:** [[amazon-orders]] (new order #112-3213619-4258628, $33.57, Hair Care — no sibling status entries yet; distinct same-day sibling orders UIDs 1345/1346/1347/1348/1349/1350/1352/1354, all different order numbers)
