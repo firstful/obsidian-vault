@@ -8,8 +8,6 @@ tags: [email-triage, index]
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
 - [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
-- [cloudflare](topics/cloudflare.md) — Cloudflare account notifications — zone activation confirmations, invoices, and service notices (transactional)
-  - 2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan), action no (UID 1344) → [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
 - [american-express](topics/american-express.md) — American Express website Terms of Service / account legal & servicing notices (transactional, not marketing)
@@ -23,16 +21,6 @@ tags: [email-triage, index]
   - 2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies), order #112-4101541-3070660, $19.20, action no — final delivery step (UID 1269) → [[amazon-orders#2026-11-21 — Amazon delivery confirmation: 1 item (Pet Supplies) (UID 1269)]]
   - 2026-11-22 — Amazon order confirmation: 2 items (Clothing), $17.06, order #112-5592681-2159457, action no (UID 1319) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 2 items (Clothing) (UID 1319)]]
   - 2026-11-22 — Amazon order confirmation: 1 item (Clothing), $17.22, order #112-0374832-6921816, action no (UID 1317) → [[amazon-orders#2026-11-22 — Amazon order confirmation: 1 item (Clothing) (UID 1317)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Toys & Games), $16.54, order #112-8806787-5341019, action no (UID 1345) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Toys & Games) (UID 1345)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Makeup), $24.98, order #112-9989467-5816226, action no (UID 1346) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Makeup) (UID 1346)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Supplements), $16.57, order #112-5825406-8859457, action no (UID 1347) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Supplements) (UID 1347)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Activewear), $26.30, order #112-4094759-8624262, action no (UID 1348) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Activewear) (UID 1348)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Lip Care), $11.96, order #112-5192310-6480222, action no (UID 1349) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Lip Care) (UID 1349)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies), $19.20, order #112-2477685-8396267, action no (UID 1350) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies) (UID 1350)]]
-  - 2026-11-23 — Amazon item cancelled successfully: Printing, order #112-2827365-7966626, uncharged, action no (UID 1351) → [[amazon-orders#2026-11-23 — Amazon item cancelled successfully: Printing (UID 1351)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies), $23.58, order #112-2262393-6845053, action no (UID 1352) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (3D Printing Supplies) (UID 1352)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Office Supplies), $13.60, order #112-5029181-6787416, action no (UID 1354) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Office Supplies) (UID 1354)]]
-  - 2026-11-23 — Amazon order confirmation: 1 item (Hair Care), $33.57, order #112-3213619-4258628, action no (UID 1357) → [[amazon-orders#2026-11-23 — Amazon order confirmation: 1 item (Hair Care) (UID 1357)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
@@ -46,8 +34,6 @@ tags: [email-triage, index]
 - [backblaze](topics/backblaze.md) — Backblaze Privacy Notice / DPA / Cookie Notice / Subprocessor List legal policy updates (transactional, not marketing)
   - 2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (effective 2026-12-01), action no (UID 1255) → [[backblaze#2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (UID 1255)]]
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
-- [rocket-loans](topics/rocket-loans.md) — Rocket Loans personal loan servicing: upcoming-payment reminders, payment-processed confirmations, and forwarded hardship/modification threads (transactional)
-  - 2026-11-23 — Payment processed: $153.61 withdrawn from bank ••••3792, action no (UID 1359) → [[rocket-loans#2026-11-23 — Payment processed: $153.61 withdrawn (UID 1359)]]
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
 - [book-review-requests](topics/book-review-requests.md) — Personalized one-to-one book/manuscript review requests (publishers, editors, authors)
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations/holds & funds-availability alerts, and CreditWise credit-score alerts
@@ -67,18 +53,14 @@ tags: [email-triage, index]
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
 - [roosters](topics/roosters.md) — Roosters (Pickerington) Toast pickup-order confirmations and receipts
 - [tim-hortons](topics/tim-hortons.md) — Tim Hortons itemized delivery-order receipts (Tims Rewards; transactional)
-- [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices (payment receipts, monthly bill-ready notices; transactional billing)
-  - 2026-11-23 — Bill ready: $22.60 due, AutoPay 12/10/2026, acct XXXXX2020, card 4772, action no (UID 1367) → [[t-mobile#2026-11-23 — Your bill is ready (UID 1367)]]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
   - 2026-11-20 — New buyer offer $200.00 for Narwal Freo Z Ultra (item 267822716429) from chubs230, expires Sat Nov 21 10:55 AM, action YES (UID 1245) → [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)]]
   - 2026-11-20 — Seller counteroffer $300.00 to chubs230 for Narwal Freo Z Ultra (item 267822716429), expires Tue Nov 24 06:28 AM, action YES — monitor response (UID 1259) → [[ebay#2026-11-20 — eBay counteroffer submitted: $300.00 to buyer for Narwal Freo Z Ultra (item 267822716429) (UID 1259)]]
   - 2026-11-20 — $300.00 counteroffer to chubs230 retracted (item 267822716429), no sale — terminal event closing the thread, action NO (UID 1262) → [[ebay#2026-11-20 — eBay offer retracted: $300.00 counteroffer to chubs230 for Narwal Freo Z Ultra (item 267822716429) (UID 1262)]]
   - 2026-11-20 — Own listing live: Narwal Freo Z Ultra (Manufacture Restore) at $150.00, auto-renews Sun Dec 20 2026, action NO — transactional, no unsubscribe (UID 1263) → [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)]]
-  - 2026-11-23 — Buyer lakboh33 asks lowest price (citing shipping) + does everything work, item 267849469808, action YES — reply via eBay (UID 1368) → [[ebay#2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)]]
 - [ebay-orders](topics/ebay-orders.md) — eBay buyer-side purchase confirmations and order receipts
   - 2026-11-21 — eBay order confirmation: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM, order #24-15446-45567, $32.01, action no (UID 1270) → [[ebay-orders#2026-11-21 — eBay order confirmation: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM (UID 1270)]]
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
-  - 2026-11-23 — DSN: ingest@ffilt.us blocked, 554 5.7.1 DMARC policy rejected (Atlas Obscura newsletter forwarded via Gmail), action YES (UID 1343) → [[email-delivery#2026-11-23 | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
@@ -102,7 +84,6 @@ tags: [email-triage, index]
   - 2026-11-20 — Instagram login verification code 5906356821 (UID 1219, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1219)]]
   - 2026-11-20 — Instagram login verification code 5161922522 (UID 1224, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1224)]]
   - 2026-11-20 — New remembered device added to Venmo account ("Generic Smartphone via Venmo App", 06:00 PST; action conditional) (UID 1234) → [[security-alerts#2026-11-20 — New remembered device added to Venmo account (UID 1234)]]
-  - 2026-11-23 — Meta passkey created (Pixel 8a / Android, Pickerington OH — household device; action conditional) (UID 1361) → [[security-alerts#2026-11-23 — Meta passkey created (UID 1361)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
@@ -148,8 +129,6 @@ tags: [email-triage, index]
   - 2026-11-22 — Tebra hiring decision, not moving forward (Staff SWE, AI Engineering; uid 1310) → [[job-applications#2026-11-22 — Tebra hiring decision (not moving forward): Staff Software Engineer, AI Engineering (uid 1310)]]
   - 2026-11-22 — Cribl Greenhouse CandidateAutoReply submission ack (Staff SWE, Agentic Tools; uid 1324) → [[job-applications#2026-11-22 — Application submission acknowledgement: Staff Software Engineer, Agentic Tools at Cribl (uid 1324)]]
   - 2026-11-22 — Databricks Greenhouse CandidateAutoReply submission ack (AI Engineer – Forward Deployed Engineering; uid 1325) → [[job-applications#2026-11-22 — Application submission acknowledgement: AI Engineer – Forward Deployed Engineering at Databricks (uid 1325)]]
-  - 2026-11-23 — Natera Greenhouse CandidateAutoReply submission ack (uid 1356) → [[job-applications#2026-11-23 — Application received: Natera (uid 1356)]]
-  - 2026-11-23 — Thank you for applying to 6sense (UID 1358)
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
@@ -168,10 +147,6 @@ tags: [email-triage, index]
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
-
-- [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)
-  - 2026-11-23 — "Direct Medical Reimbursement Form" is actually an email-verification OTP (code 613686, 6h expiry), action YES if Reed initiated the form (UID 1353) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (email verification OTP)]]
-  - 2026-11-23 — "Direct Medical Reimbursement Form" submission confirmation (submission ID 4d36a9e3…), post-OTP receipt, action no (UID 1355) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (submission confirmation)]]
 
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily mail/package preview digests (informational, not marketing; never unsubscribed)
   - 2026-11-20 — Fri 11/20 digest, Reed mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1231) → [[usps-informed-delivery#2026-11-20 12:57 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view"]]
