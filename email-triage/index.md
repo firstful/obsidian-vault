@@ -59,6 +59,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories), orders #112-2262393-6845053 / #112-8398424-0591455, Total $36.50, action no (UID 1465) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories) (UID 1465)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
+  - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
@@ -242,6 +243,10 @@ tags: [email-triage, index]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
+  - 2026-11-25 — MyChart video visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1480, action YES) → [[medical-appointments#2026-11-25 — MyChart video visit check-in reminder (OSU Wexner, Reed; UID 1480)]]
+  - 2026-11-25 — MyChart video-visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1481, action YES) → [[medical-appointments#2026-11-25 — MyChart video-visit check-in reminder (OSU Wexner, Reed; UID 1481)]]
+  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1483, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1483)]]
+  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1484, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1484)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
