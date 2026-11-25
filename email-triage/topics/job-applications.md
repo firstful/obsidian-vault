@@ -5,6 +5,99 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)
+
+- **Date:** 2026-11-25T17:16:55Z
+- **Sender:** no-reply@ashbyhq.com (Hex Hiring Team; **Ashby ATS** via Amazon SES — `X-Ashby-Stage: 1a357d27-b43a-481c-a28f-17d923f3e46d`, `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`, `X-SES-Outgoing: 2026.11.25-54.240.78.44`; NOT Greenhouse/Gem — first Ashby-family entry in this topic)
+- **To:** sutliff.reed@gmail.com (INBOX/1495; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your application to Hex has been received
+- **Message-Id:** <010001a213b5dba9-9fb9cc6c-28fc-470c-9e92-0a37bc3e3968-000000@email.amazonses.com>
+- **UID:** 1495 (INBOX)
+- **Summary:** Ashby (Amazon SES) application-submission acknowledgement for Reed's application to **Staff Software Engineer, Infrastructure** at **Hex**. Body: "Hi Reed, We are confirming that we have received your application for the Staff Software Engineer, Infrastructure role at Hex. We are grateful for your interest. We'll be in touch if there's a promising fit! Best Regards, The Hex Team." Pure submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,418 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy, amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step ("we'll be in touch" is not a date). Dedupe: Message-Id hex tail `9fb9cc6c-28fc-470c-9e92-0a37bc3e3968`, `X-Ashby-Stage` UUID `1a357d27-b43a-481c-a28f-17d923f3e46d`, and `UID 1495` not previously in the topic → distinct event, own section (dedupe by Message-Id, never subject). Do not reply (unattended mailbox).
+- **Action required:** no — application received; no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-11-25 — Thank you for applying to Sumo Logic (UID 1469)
+
+- **Date:** 2026-11-25T08:57:02Z
+- **Sender:** no-reply@sumologic.com (Sumo Logic Recruiting Team; Greenhouse `JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker` via Amazon SES, `X-GH-Messaging-Service-Client: Greenhouse`, `X-GH-Email-Transport: messaging-service`, `X-GH-Mailer: Email::CustomSmtpClient::SmtpMailer#send_with_body`)
+- **To:** sutliff.reed@gmail.com (INBOX/1469; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Sumo Logic
+- **Message-Id:** <010001a211ec34d0-eeaebcb4-44c5-41b3-b105-463960e00faf-000000@email.amazonses.com>
+- **UID:** 1469 (INBOX)
+- **Summary:** Greenhouse (Amazon SES) application-submission acknowledgement for Reed's application to **Sumo Logic**. Body: "Hi Reed, Thank you for taking the time to apply to Sumo Logic. We're glad you're interested in joining our team, and we want you to know your application has been received and is in good hands. Our team will be reviewing your application soon. If we'd like to move forward, someone from our recruiting team will be in touch to discuss next steps. We appreciate your patience during the review process and wish you the very best! Regards, Sumo Logic Recruiting Team" + "This message was sent from a mailbox that isn't monitored — please don't reply directly to this email, as responses won't be received." No specific role named anywhere in the email — do not infer one. Pure submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,816 B, multipart/alternative). Authentic: DKIM pass (sumologic.com s=jk2747enduzvl5kiqlvlhntjuhwws5sv, amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=reject), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`, `X-GH-Mailer-Variables-Org-Id: 772`, `X-GH-Mailer-Variables-Silo-Id: 1`, `X-GH-Messaging-Service-Version: ff8dcea4e34b6e77b168ab6f97f99de847c2005b`, `X-GH-Messaging-Service-Provider: smtp`, `X-SES-Outgoing: 2026.11.25-54.240.9.40`. No `List-Unsubscribe` header → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id `<010001a211ec34d0-eeaebcb4-44c5-41b3-b105-463960e00faf-000000@email.amazonses.com>` and `UID 1469` not previously in the topic → distinct event, own section (dedupe by Message-Id, never subject). Sibling in time to the Sumo Logic security codes [[job-applications#2026-11-25 — Security code for Sumo Logic application (uid 1468)]] (08:54:47Z, ~2.25 min earlier, code 37145191) and [[job-applications#2026-11-25 — Security code for Sumo Logic application (uid 1467)]] (08:53:40Z, ~3.5 min earlier, code 38077089) — same employer/campaign, but a DIFFERENT sub-type (submission ack via Amazon SES, not code interstitial via Mailgun) and a fresh Message-Id: this is the post-code submission confirmation, not a resend of the code. First Sumo Logic ack in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("will be in touch" is not a date). Do not reply (unmonitored mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unmonitored mailbox).
+
+## 2026-11-25 — Security code for Sumo Logic application (uid 1468)
+
+- **Date:** 2026-11-25T08:54:47Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1468; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Sumo Logic
+- **Message-Id:** <6b06a257218f1_cf7fd4c9046c@prod-jben-web-58d7f587bc-r9kvq.mail>
+- **UID:** 1468 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **Sumo Logic** job application (resubmission after UID 1467). Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 37145191. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,301 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b06a257218f1_cf7fd4c9046c@prod-jben-web-58d7f587bc-r9kvq.mail` (prod-jben-web security-code form), code `37145191`, and `UID 1468` not previously in the topic → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Second Sumo Logic security code (resubmission after UID 1467); same campaign hash (`5ff5c19deab70c1acacf09a2`) as the CoreWeave/Mercury security-code cluster, but a fresh Message-Id and code — not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 37145191 in the Sumo Logic application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+## 2026-11-25 — Security code for Sumo Logic application (uid 1467)
+
+- **Date:** 2026-11-25T08:53:40Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1467; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Sumo Logic
+- **Message-Id:** <6b06a21431899_c6ef94d28119174@prod-jben-web-58d7f587bc-s29d7.mail>
+- **UID:** 1467 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **Sumo Logic** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 38077089. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,328 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass, ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b06a21431899_c6ef94d28119174@prod-jben-web-58d7f587bc-s29d7.mail` (prod-jben-web security-code form), code `38077089`, and `UID 1467` not previously in the topic → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). First Sumo Logic entry in this topic; same campaign hash (`5ff5c19deab70c1acacf09a2`) as the CoreWeave/Mercury security-code cluster, but a different employer and a fresh Message-Id — not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 38077089 in the Sumo Logic application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+
+## 2026-11-25 — Thank you for applying to GitLab (UID 1455)
+
+- **Date:** 2026-11-25T00:38:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (GitLab Recruiting team; Greenhouse `CandidateAutoReply` via Mailgun, shared `us.greenhouse-mail.io`)
+- **To:** sutliff.reed@gmail.com (INBOX/1455; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Thank you for applying to GitLab
+- **Message-Id:** <20261125003803.1dd08934d1384b06@us.greenhouse-mail.io>
+- **UID:** 1455 (INBOX)
+- **Summary:** Greenhouse (Mailgun) submission ACK (`CandidateAutoReply`) for Reed's application to **Senior Applied AI Engineer, Enterprise AI** at **GitLab**. Body: "Thanks for applying to GitLab! We're thrilled you'd consider joining us, and wanted to confirm that we have received your application for the Senior Applied AI Engineer, Enterprise AI role. ... our team is working hard to evaluate applications and we will be in touch if your experience is a good match ... it may take some time for us to get back to you." + GitLab values/team/culture/handbook links and a "add @gitlab.com as a safe sender" note + Recruitment Privacy Policy footer. Marketing-lite company-culture footer does NOT make an ack promo. NOT marketing: no `Precedence: bulk`, no footer unsubscribe link, `List-Unsubscribe` header present but EMPTY -> no unsubscribe (transactional ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No attachments (14,514 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables: {\"org_id\": \"4001209002\", \"person_id\": \"294632675002\", \"silo_id\": \"2\", \"user_id\": \"\"}`, `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`. Dedupe: Message-Id hex tail `1dd08934d1384b06`, 14-digit Mailgun timestamp prefix `20261125003803`, and `UID 1455` not previously in the topic -> distinct event, own section (dedupe by Message-Id, never subject). First GitLab entry. No calendar/bills/purchases/money note — no date, deadline, or next step ("will be in touch" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — application received; no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-11-24 — Lithic hiring decision (not selected): Senior Software Engineer, Issuing (UID 1449)
+
+- **Date:** 2026-11-24T23:07:19Z
+- **Sender:** no-reply@lithic.com (Lithic Talent Acquisition Team; Greenhouse `ScheduledCandidateEmail` via Mailgun, `gh-mail.lithic.com`)
+- **To:** sutliff.reed@gmail.com (INBOX/1449; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Follow-up about your application to Lithic
+- **Message-Id:** <20261124230719.81d5aeb895a3584f@gh-mail.lithic.com>
+- **UID:** 1449 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring DECISION / rejection notice for Reed's application to **Senior Software Engineer, Issuing** at **Lithic**. Body: "Hi Reed, Thank you for submitting an application for the Senior Software Engineer, Issuing position at Lithic. ... Unfortunately, you were not selected to the next stage of the hiring process, but we will hold onto your application for any future openings that you may be a good fit for." + "We wish you the best of luck in your search." Signed Lithic Talent Acquisition Team. This is a REJECTION despite the neutral "Follow-up about your application" subject shape — distinguish from the `CandidateAutoReply` ack by `X-Mailgun-Tag: ScheduledCandidateEmail` (NOT CandidateAutoReply) and the decision body. New subject shape for the decision sub-type (cf. "Thanks for your interest in X!", "Your Application to X", "Update from X", "Update on Your Application for ..."). NOT marketing: no `Precedence: bulk`, no footer unsubscribe link, `List-Unsubscribe` header present but EMPTY -> no unsubscribe (transactional decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Note: an OLDER unsubscribes.md row (2026-11-10, INGEST/750, same subject) was a "Not processed — MCP outage" placeholder for a different UID, not this message. No attachments (11,890 B, multipart/alternative). Authentic: DKIM pass (gh-mail.lithic.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (p=reject), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`, `X-Feedback-Id: postmaster@gh-mail.lithic.com:ScheduledCandidateEmail:613bad6267c9caa2f45315d3:mailgun`, `X-Mailgun-Variables: {\"org_id\": \"4002412004\", \"person_id\": \"171567259004\", \"silo_id\": \"4\", \"user_id\": \"\"}`, `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`. Dedupe: Message-Id hex tail `81d5aeb895a3584f`, 14-digit Mailgun timestamp prefix `20261124230719`, and `UID 1449` not previously in the topic -> distinct event, own section (dedupe by Message-Id, never subject). First entry to NAME the Lithic role; closes the Lithic track opened by the submission ACK [[job-applications#2026-11-14 — Thank you for applying to Lithic (uid 878)]] (and security codes [[job-applications#2026-11-14 — Security code for your application to Lithic (uid 876)]] / [[job-applications#2026-11-14 — Security code for your application to Lithic (uid 877)]]) — same company, different sub-type (decision vs ack/code) and fresh Message-Id, not a duplicate. No calendar/bills/purchases/money note — no date, deadline, or next step. Do not reply (unattended mailbox).
+- **Action required:** no — application outcome recorded; no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-11-24 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Agentic Intelligence (UID 1447)
+
+- **Date:** 2026-11-24T23:01:01Z
+- **Sender:** no-reply@honeycomb.io (Honeycomb Talent Team; Greenhouse `ScheduledCandidateEmail` via Mailgun, `gh-mail.honeycomb.io`)
+- **To:** sutliff.reed@gmail.com (INBOX/1447; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Thanks for your interest in Honeycomb
+- **Message-Id:** <20261124230101.3427a2b96bc1d255@gh-mail.honeycomb.io>
+- **UID:** 1447 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring DECISION / rejection notice for Reed's application to **Senior Software Engineer II - Agentic Intelligence** at **Honeycomb**. Body: "Hi Reed, Thank you for your interest in Honeycomb and for your patience while we reviewed your application. After looking over your experience, we have made the decision not to move forward for the Senior Software Engineer II - Agentic Intelligence role." + curated investor job boards (Insight Partners, Scale Venture Partners), careers-page nudge, and a marketing-lite Honeycomb product/social footer (X/LinkedIn/YouTube, ToS/AUP/Privacy). This is a REJECTION despite the "Thanks for your interest in X!" subject shape — distinguish from the `CandidateAutoReply` ack by `X-Mailgun-Tag: ScheduledCandidateEmail` (NOT CandidateAutoReply) and the decision body (cf. Discord uid 1122). NOT marketing: no `Precedence: bulk`, no footer unsubscribe, `List-Unsubscribe` header present but EMPTY -> no unsubscribe (transactional decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No attachments (15,855 B, multipart/alternative). Authentic: DKIM pass (gh-mail.honeycomb.io s=krs, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`, `X-Feedback-Id: postmaster@gh-mail.honeycomb.io:ScheduledCandidateEmail:66c682b2aeedb7b5074187e5:mailgun`, `X-Mailgun-Variables: {"org_id": "4001403008", "person_id": "81567179008", "silo_id": "8", "user_id": ""}`. Dedupe: Message-Id hex tail `3427a2b96bc1d255`, 14-digit Mailgun timestamp prefix `20261124230101`, and `UID 1447` not previously in the topic -> distinct event, own section (dedupe by Message-Id, never subject). Closes the Honeycomb Agentic Intelligence track opened by the submission ACK [[job-applications#2026-11-18 — Application received: Senior Software Engineer II - Agentic Intelligence at Honeycomb (uid 1110)]] — same role, different sub-type (decision vs ack) and different Message-Id, not a duplicate. No calendar/bills/purchases/money note — no date, deadline, or next step (job-board suggestions are not obligations). Do not reply (unattended mailbox).
+- **Action required:** no — application outcome recorded; no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-24 — Application received: Staff Platform Engineer at Gemini (uid 1415)
 
 - **Date:** 2026-11-24T16:24:14Z
