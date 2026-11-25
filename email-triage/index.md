@@ -49,8 +49,28 @@ tags: [email-triage, index]
   - 2026-11-24 — Amazon payment declined / order on hold, $16.22, order #112-5130203-3571450 (same as UID 1424), action yes (Emilee, no Rook action) (UID 1435) → [[amazon-orders#2026-11-24 — Amazon payment declined / order on hold (UID 1435)]]
   - 2026-11-24 — Amazon payment declined (repeat), $16.22, order #112-5130203-3571450 (same held order as UID 1435/1424), action yes (Emilee, no Rook action) (UID 1436) → [[amazon-orders#2026-11-24 — Amazon payment declined (repeat) / order on hold (UID 1436)]]
   - 2026-11-24 — Amazon payment declined / order on hold, $32.03, order #112-3892735-4604262 (same as UID 1426), action yes (Emilee, no Rook action) (UID 1438) → [[amazon-orders#2026-11-24 — Amazon payment declined / order on hold (UID 1438)]]
+  - 2026-11-24 — Amazon delivery confirmation: 4 items (Toys & Games, Makeup, and more), order #112-9989467-5816226 (Makeup, UID 1346), action no (UID 1450) → [[amazon-orders#2026-11-24 — Amazon delivery confirmation: 4 items (Toys & Games, Makeup, and more) (UID 1450)]]
+  - 2026-11-24 — Amazon shipping notification: 1 item (3D Printing Supplies), order #112-2477685-8396267, Total $19.20, action no (UID 1451) → [[amazon-orders#2026-11-24 — Amazon shipping notification: 1 item (3D Printing Supplies) (UID 1451)]]
+  - 2026-11-25 — Amazon shipping notification: 6 items (Hair Care, Water Bottles, and more), order #112-5130203-3571450, Total $138.94, action no (UID 1454) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 6 items (Hair Care, Water Bottles, and more) (UID 1454)]]
+  - 2026-11-25 — Amazon shipping notification: 2 items (Supplements, Lip Care), order #112-5825406-8859457, Total $28.53, action no (UID 1462) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 2 items (Supplements, Lip Care) (UID 1462)]]
+  - 2026-11-25 — Amazon delivery estimate update: Tumbler Lids delayed, order #112-3121388-2298647, action no (UID 1458) → [[amazon-orders#2026-11-25 — Amazon delivery estimate update: Tumbler Lids delayed (UID 1458)]]
+  - 2026-11-25 — Amazon shipping notification: 1 item (Toys & Games), order #112-2252383-1309852, Total $18.23, action no (UID 1461) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 1 item (Toys & Games) (UID 1461)]]
+  - 2026-11-25 — Amazon shipping notification: 1 item (Tumbler Lids), order #112-3121388-2298647, Total $12.92, action no (UID 1463) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 1 item (Tumbler Lids) (UID 1463)]]
+  - 2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories), orders #112-2262393-6845053 / #112-8398424-0591455, Total $36.50, action no (UID 1465) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories) (UID 1465)]]
+  - 2026-11-25 — Amazon payment declined / order on hold, $32.03, order #112-0739342-5069068 (same as UID 1425), action yes (Emilee, no Rook action) (UID 1486) → [[amazon-orders#2026-11-25 — Amazon payment declined / order on hold (UID 1486)]]
+  - 2026-11-25 — Amazon delivery update: Educational Audio Figure Sets, Car Cleaning Gels delayed, order #112-0843072-6493854, action no (UID 1490) → [[amazon-orders#2026-11-25 — Amazon delivery update: Educational Audio Figure Sets, Car Cleaning Gels delayed (UID 1490)]]
+  - 2026-11-25 — Amazon shipping notification: 1 item (Storytelling Toys), order #112-7421320-7345022, Total $18.24, action no (UID 1497) → [[amazon-orders#2026-11-25 - Amazon shipping notification: 1 item (Storytelling Toys) (UID 1497)]]
+  - 2026-11-25 — Amazon delivery confirmation: 2 items (Supplements, Lip Care), order #112-5825406-8859457, combined shipment $28.53, action no (UID 1499) → [[amazon-orders#2026-11-25 — Amazon delivery confirmation: 2 items (Supplements, Lip Care) (UID 1499)]]
+  - 2026-11-25 — Amazon delivery confirmation: 1 item (Water Bottle Accessories), order #112-7547514-8993055, action no — final Delivered step (UID 1500) → [[amazon-orders#2026-11-25 - Amazon delivery confirmation: 1 item (Water Bottle Accessories) (UID 1500)]]
+  - 2026-11-25 — Amazon delivery confirmation: 2 items (3D Printing Supplies, Water Bottle Accessories), order #112-8398424-0591455 (combined shipment, $36.50), action no (UID 1501) → [[amazon-orders#2026-11-25 — Amazon delivery confirmation: 2 items (3D Printing Supplies, Water Bottle Accessories) (UID 1501)]]
+  - 2026-11-25 — Amazon delivery confirmation: 6 items (Hair Care, Water Bottles, and more), order #112-3213619-4258628, action no — terminal delivery step (UID 1502) → [[amazon-orders#2026-11-25 - Amazon delivery confirmation: 6 items (Hair Care, Water Bottles, and more) (UID 1502)]]
+  - 2026-11-25 — Amazon shipping notification: 1 item (Kitchen & Dining), order #112-0739342-5069068, Total $32.03, action no (UID 1509) → [[amazon-orders#2026-11-25 - Amazon shipping notification: 1 item (Kitchen & Dining) (UID 1509)]]
+  - 2026-11-25 — Amazon delivery confirmation: 1 item (Storytelling Toys), order #112-7421320-7345022, action no — final Delivered step (UID 1511) → [[amazon-orders#2026-11-25 - Amazon delivery confirmation: 1 item (Storytelling Toys) (UID 1511)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
+  - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
+  - 2026-11-25 — Walmart unavailable items / act by 6:59pm: 5 unavailable on order #2000155-34096682, 2 deliverable later free (Melatonin), action YES for Emilee (UID 1503) → [[walmart-orders#2026-11-25 — Walmart unavailable items / take action by 6:59pm (UID 1503, Order 2000155-34096682)]]
+  - 2026-11-25 — Walmart order delivered: 3 items arrived (Zicam RapidMelts, Rold Gold pretzels, porcelain ramekins), 6 unavailable, order #2000155-34096682, action no (UID 1506) → [[walmart-orders#2026-11-25 — Walmart order delivered (UID 1506, Order 2000155-34096682)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
@@ -79,8 +99,10 @@ tags: [email-triage, index]
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications; RELEVANT local safety facts — do NOT unsubscribe)
   - 2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting" (1999 E Hudson St, NE Columbus), action no (UID 1249) → [[citizen#2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting"]]
-- [discord](topics/discord.md) — Discord Nitro marketing/announcement emails (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1383)
+- [discord](topics/discord.md) — Discord Nitro marketing (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1383) + legal/policy notices (notifications@discord.com; transactional)
   - 2026-11-24 — Discord Nitro 2026 year-in-review promo ("Everything new in Nitro in 2026"), action no (UID 1383) → [[discord#2026-11-24 — Discord Nitro 2026 year-in-review promo (UID 1383)]]
+  - 2026-11-24 — Discord Terms of Service / Privacy Policy / Paid Services Terms update, effective 2026-12-15, action no (UID 1445) → [[discord#2026-11-24 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (UID 1445)]]
+  - 2026-11-25 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (2nd delivery, to emileesutliff@gmail.com), effective 2026-12-15, action no (UID 1496) → [[discord#2026-11-25 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (UID 1496)]]
 - [consulting-guidepoint](topics/consulting-guidepoint.md) — Guidepoint expert-network consultation requests
   - 2026-11-24 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973) [re-send of UID 1374], action YES (Reed accept/decline) (UID 1437) → [[consulting-guidepoint#2026-11-24 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973) [re-send]]]
   - 2026-11-23 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973), action YES (Reed accept/decline) (UID 1374) → [[consulting-guidepoint#2026-11-23 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973)]]
@@ -91,6 +113,7 @@ tags: [email-triage, index]
 - [lowes](topics/lowes.md) — Lowe's Credit Services (Synchrony) credit-card promos (marketing)
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
 - [donatos](topics/donatos.md) — Donatos Pizza pickup order confirmations and receipts
+- [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (transactional)
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
 - [papajohns](topics/papajohns.md) — Papa John's pizza order confirmations and delivery receipts (transactional)
@@ -103,6 +126,8 @@ tags: [email-triage, index]
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices (payment receipts, monthly bill-ready notices; transactional billing)
   - 2026-11-23 — Bill ready: $22.60 due, AutoPay 12/10/2026, acct XXXXX2020, card 4772, action no (UID 1367) → [[t-mobile#2026-11-23 — Your bill is ready (UID 1367)]]
 - [teamviewer](topics/teamviewer.md) — TeamViewer marketing/promo newsletters (Black Friday/sale offers; marketing; auto-unsub one-click returns form page, not confirmed — UID 1407)
+- [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (Salesforce Marketing Cloud; always advertising, never action-required)
+  - 2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456) → [[ticketmaster#2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456)]]
   - 2026-11-24 — Black Friday 30% off first year, offer ends 2026-12-04, action no (UID 1407) → [[teamviewer#2026-11-24 — "Black Friday is here. 30% off your real work setup" (UID 1407)]]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
   - 2026-11-20 — New buyer offer $200.00 for Narwal Freo Z Ultra (item 267822716429) from chubs230, expires Sat Nov 21 10:55 AM, action YES (UID 1245) → [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)]]
@@ -137,6 +162,9 @@ tags: [email-triage, index]
   - 2026-11-23 — Run failed: Gitea mirror - main (9d37763) (UID 1335) → [[gitea-mirror#2026-11-23 — Run failed: Gitea mirror - main (9d37763) (UID 1335)]]
   - 2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1382) → [[gitea-mirror#2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1382)]]
   - 2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1403) → [[gitea-mirror#2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1403)]]
+  - 2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1446) → [[gitea-mirror#2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1446)]]
+  - 2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1473) → [[gitea-mirror#2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1473)]]
+  - 2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1512) → [[gitea-mirror#2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1512)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
@@ -154,6 +182,9 @@ tags: [email-triage, index]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
   - 2026-11-19 — Sign-in from new device (UID 1204) → [[samsclub#2026-11-19 — Sign-in from new device (UID 1204)]]
 - [github-dependabot-pr](topics/github-dependabot-pr.md) — GitHub Dependabot pull-request activity notifications (PR comments/state changes; transactional, informational)
+  - 2026-11-25 — Dependabot bot comment on ci-dependencies group PR #4 (UID 1471) → [[github-dependabot-pr#2026-11-25 — Dependabot bot comment on ci-dependencies group PR #4 (UID 1471)]]
+  - 2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (closed), firstful/quartz, action no (UID 1472) → [[github-dependabot-pr#2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (UID 1472)]]
+
 - [google-account](topics/google-account.md) — Google Account security alerts and verification notices
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
@@ -179,7 +210,10 @@ tags: [email-triage, index]
   - 2026-11-21 — Run failed: Playwright Tests - main (4018ba5) (UID 1273) → [[intel-web#2026-11-21 — Run failed: Playwright Tests - main (4018ba5) (UID 1273)]]
   - 2026-11-23 — Run failed: Playwright Tests - main (4018ba5) (UID 1331) → [[intel-web#2026-11-23 — Run failed: Playwright Tests - main (4018ba5) (UID 1331)]]
   - 2026-11-24 — Run failed: Playwright Tests - main (4018ba5) (UID 1396) → [[intel-web#2026-11-24 — Run failed: Playwright Tests - main (4018ba5) (UID 1396)]]
+  - 2026-11-25 — Run failed: Playwright Tests - main (4018ba5) (UID 1464) → [[intel-web#2026-11-25 — Run failed: Playwright Tests - main (4018ba5) (UID 1464)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
+  - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
+  - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
@@ -188,6 +222,7 @@ tags: [email-triage, index]
   - 2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS), compensation open / resume requested, action YES (UID 1406) → [[recruiter-outreach#2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS) — compensation open / resume requested]]
   - 2026-11-24 — LinkedIn InMail reply: Wesley King (Stafford Technology), 3:30pm call plan today, action YES (UID 1409) → [[recruiter-outreach#2026-11-24 — LinkedIn InMail reply: Wesley King (Stafford Technology) — 3:30pm call plan today]]
   - 2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS), comp ceiling $175K + bonus, action YES (UID 1412) → [[recruiter-outreach#2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS) — comp ceiling $175K + bonus]]
+  - 2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.), Review Editor, action YES (UID 1476) → [[recruiter-outreach#2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
@@ -214,26 +249,48 @@ tags: [email-triage, index]
   - 2026-11-24 — Mercury Greenhouse application submission ack (uid 1400) → [[job-applications#2026-11-24 — Application submission acknowledgement: Mercury (uid 1400)]]
   - 2026-11-24 — Affirm hiring decision, not moving forward (Staff SWE, Backend (Search); uid 1410) → [[job-applications#2026-11-24 — Affirm hiring decision (not moving forward): Staff Software Engineer, Backend (Search) (uid 1410)]]
   - 2026-11-24 — Gemini (gemini.com) Greenhouse CandidateAutoReply submission ack (Staff Platform Engineer; uid 1415) → [[job-applications#2026-11-24 — Application received: Staff Platform Engineer at Gemini (uid 1415)]]
+  - 2026-11-24 — Honeycomb hiring decision, not moving forward (Senior SWE II - Agentic Intelligence; UID 1447) → [[job-applications#2026-11-24 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Agentic Intelligence (UID 1447)]]
+  - 2026-11-24 — Lithic hiring decision, not selected (Senior SWE, Issuing; UID 1449) → [[job-applications#2026-11-24 — Lithic hiring decision (not selected): Senior Software Engineer, Issuing (UID 1449)]]
+  - 2026-11-25 — GitLab Greenhouse CandidateAutoReply submission ack (Senior Applied AI Engineer, Enterprise AI; UID 1455) → [[job-applications#2026-11-25 — Thank you for applying to GitLab (UID 1455)]]
+  - 2026-11-25 — Sumo Logic Greenhouse security code (38077089, action YES; uid 1467) → [[job-applications#2026-11-25 — Security code for Sumo Logic application (uid 1467)]]
+  - 2026-11-25 — Sumo Logic Greenhouse security code (37145191, action YES; uid 1468) → [[job-applications#2026-11-25 — Security code for Sumo Logic application (uid 1468)]]
+  - 2026-11-25 — Sumo Logic application submission ack (no role named; UID 1469) → [[job-applications#2026-11-25 — Thank you for applying to Sumo Logic (UID 1469)]]
+  - 2026-11-25 — Hex application received (Ashby ATS; Staff SWE, Infrastructure; UID 1495) → [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
+  - 2026-11-25 — MyChart video visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1480, action YES) → [[medical-appointments#2026-11-25 — MyChart video visit check-in reminder (OSU Wexner, Reed; UID 1480)]]
+  - 2026-11-25 — MyChart video-visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1481, action YES) → [[medical-appointments#2026-11-25 — MyChart video-visit check-in reminder (OSU Wexner, Reed; UID 1481)]]
+  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1483, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1483)]]
+  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1484, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1484)]]
+  - 2026-11-25 — MyChart "Sorry for the wait!" provider running late for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1488, action YES) → [[medical-appointments#2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1488)]]
+  - 2026-11-25 — MyChart "Sorry for the wait!" provider running late for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1489, action YES) → [[medical-appointments#2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1489)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
   - 2026-11-20 — Verify contact info for arewefucked.xyz by 2026-12-05 or domain suspended (re-send of UID 1265, same verification key), action YES (UID 1266) → [[namecheap#2026-11-20 — Verify contact information for domain(s) — arewefucked.xyz (UID 1266, re-send of UID 1265)]]
   - 2026-11-20 — Verify contact info for arewefucked.xyz by 2026-12-05 or domain suspended, action YES (UID 1265) → [[namecheap#2026-11-20 — Verify contact information for domain(s) — arewefucked.xyz (UID 1265)]]
   - 2026-11-20 — Order summary: domain registration arewebfucked.xyz, $1.70, order #220122484, action no (UID 1264) → [[namecheap#2026-11-20 — Namecheap order summary: domain registration, order #220122484]]
+- [nationwide-pet](topics/nationwide-pet.md) — Nationwide Pet pet insurance marketing (Salesforce Marketing Cloud; auto-unsubscribe attempted)
+  - 2026-11-25 — Nationwide Pet pet insurance promo "Your pet's healthcare plan", action no (UID 1457) → [[nationwide-pet#2026-11-25 — Your pet's healthcare plan (UID 1457)]]
 - [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices (sales tax/VAT/GST on invoices)
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
+- [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
+  - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
   - 2026-11-22 — Negative balance $522.00 (116 days), 11/26 collections deadline, action YES (UID 1318) → [[paypal#2026-11-22 - PayPal negative balance $522.00 (116 days) - UID 1318]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
+  - 2026-11-25 — Run failed: Deploy to Azure Static Web Apps - main (694e769) (UID 1470) → [[personal-blog#2026-11-25 — Run failed: Deploy to Azure Static Web Apps - main (694e769)]]
   - 2026-11-24 — Run failed: Deploy to Azure Static Web Apps - main (57badeb) (UID 1402) → [[personal-blog#2026-11-24 — Run failed: Deploy to Azure Static Web Apps - main (57badeb)]]
   - 2026-11-23 — Run failed: Deploy to Azure Static Web Apps - main (037e892) (UID 1334) → [[personal-blog#2026-11-23 — Run failed: Deploy to Azure Static Web Apps - main (037e892)]]
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
+  - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
+
+- [period-cramp-simulator](topics/period-cramp-simulator.md) — Period Cramp Simulator product-marketing promos (Shopify; marketing)
+  - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]
 
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)
   - 2026-11-23 — "Direct Medical Reimbursement Form" is actually an email-verification OTP (code 613686, 6h expiry), action YES if Reed initiated the form (UID 1353) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (email verification OTP)]]
@@ -249,7 +306,14 @@ tags: [email-triage, index]
   - 2026-11-20 — Fri 11/20 digest, Emilee mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1230) → [[usps-informed-delivery#2026-11-20 12:56 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view" (Emilee copy)]]
   - 2026-11-24 — Amazon order confirmation: 1 item (Building Supplies), $16.22, order #112-5130203-3571450, action no (UID 1424) → [[amazon-orders#2026-11-24 — Amazon order confirmation: 1 item (Building Supplies) (UID 1424)]]
   - 2026-11-24 — Tue 11/24 digest, Reed mailbox: 1 mailpiece, 0 packages, action no (UID 1405) → [[usps-informed-delivery#2026-11-24 13:07 — USPS Informed Delivery: "Your Daily Digest for Tue, 11/24 is ready to view"]]
+  - 2026-11-25 — Wed 11/25 digest, Emilee mailbox: 1 mailpiece (US Bank), 1 inbound package (SHIPBOB, awaiting from sender), action no (UID 1474) → [[usps-informed-delivery#2026-11-25 12:51 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view" (Emilee copy)]]
 
+  - 2026-11-25 — Wed 11/25 digest, Reed mailbox: 1 mailpiece, 1 inbound package (US Bank mailpiece; SHIPBOB package awaiting from sender), action no (UID 1475) → [[usps-informed-delivery#2026-11-25 12:52 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view"]]
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
+
+- [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
+  - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
+  - 2026-11-25 — Evite: host replied to your RSVP — Kip's First Birthday & Doljanchi (UID 1493), action yes → [[evite#2026-11-25 — Evite: host replied to your RSVP — Kip's First Birthday & Doljanchi (UID 1493)]]
+  - 2026-11-25 — Evite: Jessi Middleton liked your RSVP — Kip's First Birthday & Doljanchi (UID 1498), action no → [[evite#2026-11-25 — Evite: Jessi Middleton liked your RSVP — Kip's First Birthday & Doljanchi (UID 1498)]]
