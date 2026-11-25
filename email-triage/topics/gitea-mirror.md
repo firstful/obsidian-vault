@@ -369,3 +369,36 @@ tags: [email-triage, gitea-mirror]
 - **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed with 2 annotations; workflow duration 21m7s (job reported "Failed in 21 minutes and 7.0 seconds"), finished 2026-11-24 10:26:17 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/45371343481. Recurring failure — 33rd recorded failure on the unchanged commit 9d37763 (failing since 2026-11-08); the mirror workflow itself is broken rather than a transient flake, and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private, so unauthenticated GitHub REST endpoints return 404 and job logs require admin rights; the email body's annotation count (2) is the best-available detail. No List-Unsubscribe header (GitHub List-Id + notification-management link only); To is a noreply GitHub address with no "reed", so no auto-unsubscribe.
 - **Action required:** yes — investigate Gitea mirror workflow failure on firstful/gitea-mirror main (9d37763), review the failing step/annotations in GitHub Actions, and restore successful mirroring. Given 33 consecutive failures on an unchanged commit, treat the mirror workflow itself as broken.
 - **Classification:** relevant — CI failure, recurring mirror breakage
+
+## 2026-11-24 — Run failed: Gitea mirror - main (9d37763) (UID 1446)
+
+- **UID / Message-ID:** 1446 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAcqrsnYQ/1795560981@github.com>`
+- **Date:** 2026-11-24T22:56:41Z (email; run finished 2026-11-24T22:56:21Z UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** "firstful/gitea-mirror" <gitea-mirror@noreply.github.com> (cc: "Ci activity" <ci_activity@noreply.github.com>)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed with 2 annotations; workflow duration 20m34s (job reported "Failed in 20 minutes and 30 seconds"), finished 2026-11-24 22:56:21 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/45502404659. Recurring failure — 34th recorded failure on the unchanged commit 9d37763 (failing since 2026-11-08); the mirror workflow itself is broken rather than a transient flake, and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private, so unauthenticated GitHub REST endpoints return 404 and job logs require admin rights; the email body's annotation count (2) is the best-available detail. No List-Unsubscribe header (GitHub List-Id + notification-management link only); To is a noreply GitHub address with no "reed", so no auto-unsubscribe.
+- **Action required:** yes — investigate Gitea mirror workflow failure on firstful/gitea-mirror main (9d37763), review the failing step/annotations in GitHub Actions, and restore successful mirroring. Given 34 consecutive failures on an unchanged commit, treat the mirror workflow itself as broken.
+- **Classification:** relevant — CI failure, recurring mirror breakage
+
+## 2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1473)
+
+- **UID / Message-ID:** 1473 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAActt5tHg/1795598216@github.com>`
+- **Date:** 2026-11-25T09:17:16Z (email; run finished 2026-11-25T09:16:56Z UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** "firstful/gitea-mirror" <gitea-mirror@noreply.github.com> (cc: "Ci activity" <ci_activity@noreply.github.com>)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed with 2 annotations; workflow duration 26m15s, finished 2026-11-25 09:16:56 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/45579860582. Recurring failure — 35th recorded failure on the unchanged commit 9d37763 (failing since 2026-11-08); the mirror workflow itself is broken rather than a transient flake, and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private, so unauthenticated GitHub REST endpoints return 404 and job logs require admin rights; the email body's annotation count (2) is the best-available detail. No List-Unsubscribe header (GitHub List-Id + notification-management link only); To is a noreply GitHub address with no "reed", so no auto-unsubscribe.
+- **Action required:** yes — investigate Gitea mirror workflow failure on firstful/gitea-mirror main (9d37763), review the failing step/annotations in GitHub Actions, and restore successful mirroring. Given 35 consecutive failures on an unchanged commit, treat the mirror workflow itself as broken.
+- **Classification:** relevant — CI failure, recurring mirror breakage
+
+## 2026-11-25 — Run failed: Gitea mirror - main (9d37763) (UID 1512)
+
+- **UID / Message-ID:** 1512 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAcy2w4dA/1795644606@github.com>`
+- **Date:** 2026-11-25T22:10:27Z (email; run finished 2026-11-25T22:10:06Z UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** "firstful/gitea-mirror" <gitea-mirror@noreply.github.com> (cc: "Ci activity" <ci_activity@noreply.github.com>)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed with 2 annotations (HTML heading "Gitea mirror: All jobs have failed"); workflow duration 20m22s per the text/plain body ("20 minutes and 22.0 seconds", HTML job line "Failed in 20 minutes and 17 seconds"), finished 2026-11-25 22:10:06 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/45707874267. Recurring failure — 36th recorded failure on the unchanged commit 9d37763 (failing since 2026-11-08, still stuck as of 2026-11-18); the mirror workflow itself is broken rather than a transient flake, and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private, so unauthenticated GitHub REST endpoints return 404 and job logs require admin rights; the email body's per-job annotation count (2) is the best-available detail. No List-Unsubscribe / List-Unsubscribe-Post header (GitHub List-Id + notification-management link only); To is a noreply GitHub address with no "reed", so no auto-unsubscribe.
+- **Action required:** yes — investigate Gitea mirror workflow failure on firstful/gitea-mirror main (9d37763), review the failing step/annotations in GitHub Actions, and restore successful mirroring. Given 36 consecutive failures on an unchanged commit, treat the mirror workflow itself as broken.
+- **Classification:** relevant — CI failure, recurring mirror breakage
