@@ -57,11 +57,8 @@ tags: [email-triage, index]
   - 2026-11-25 — Amazon shipping notification: 1 item (Toys & Games), order #112-2252383-1309852, Total $18.23, action no (UID 1461) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 1 item (Toys & Games) (UID 1461)]]
   - 2026-11-25 — Amazon shipping notification: 1 item (Tumbler Lids), order #112-3121388-2298647, Total $12.92, action no (UID 1463) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 1 item (Tumbler Lids) (UID 1463)]]
   - 2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories), orders #112-2262393-6845053 / #112-8398424-0591455, Total $36.50, action no (UID 1465) → [[amazon-orders#2026-11-25 — Amazon shipping notification: 2 items (3D Printing Supplies, Water Bottle Accessories) (UID 1465)]]
-  - 2026-11-25 — Amazon payment declined / order on hold, $32.03, order #112-0739342-5069068 (same as UID 1425), action yes (Emilee, no Rook action) (UID 1486) → [[amazon-orders#2026-11-25 — Amazon payment declined / order on hold (UID 1486)]]
-  - 2026-11-25 — Amazon delivery update: Educational Audio Figure Sets, Car Cleaning Gels delayed, order #112-0843072-6493854, action no (UID 1490) → [[amazon-orders#2026-11-25 — Amazon delivery update: Educational Audio Figure Sets, Car Cleaning Gels delayed (UID 1490)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
-  - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
@@ -245,12 +242,6 @@ tags: [email-triage, index]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
-  - 2026-11-25 — MyChart video visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1480, action YES) → [[medical-appointments#2026-11-25 — MyChart video visit check-in reminder (OSU Wexner, Reed; UID 1480)]]
-  - 2026-11-25 — MyChart video-visit check-in reminder for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1481, action YES) → [[medical-appointments#2026-11-25 — MyChart video-visit check-in reminder (OSU Wexner, Reed; UID 1481)]]
-  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1483, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1483)]]
-  - 2026-11-25 — MyChart "you may now join your video visit" for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1484, action YES) → [[medical-appointments#2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1484)]]
-  - 2026-11-25 — MyChart "Sorry for the wait!" provider running late for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1488, action YES) → [[medical-appointments#2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1488)]]
-  - 2026-11-25 — MyChart "Sorry for the wait!" provider running late for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1489, action YES) → [[medical-appointments#2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1489)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
@@ -271,7 +262,6 @@ tags: [email-triage, index]
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
-  - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
 
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)
   - 2026-11-23 — "Direct Medical Reimbursement Form" is actually an email-verification OTP (code 613686, 6h expiry), action YES if Reed initiated the form (UID 1353) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (email verification OTP)]]
