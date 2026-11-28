@@ -309,6 +309,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Ping Identity Greenhouse security code (71815945, action YES; UID 1599) → [[job-applications#2026-11-28 — Security code for your application to Ping Identity (UID 1599)]]
   - 2026-11-28 — Ping Identity Greenhouse CandidateAutoReply submission ack (no role named; UID 1600) → [[job-applications#2026-11-28 — Thank you for applying to Ping Identity (UID 1600)]]
   - 2026-11-28 — Chainguard Greenhouse security code (04469591, action YES; UID 1607) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1607)]]
+  - 2026-11-28 — Chainguard Greenhouse security code (02172576, action YES; UID 1608) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
