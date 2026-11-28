@@ -130,3 +130,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1506
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-11-25 - Walmart order 2000155-34096682 delivered]]
+
+
+## 2026-11-28 — Walmart order delivered (second drop-off, UID 1618, Order 2000155-34096682)
+
+- **Date:** 2026-11-28T16:53:12Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Equate Children's Mela... +1 item
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-34096682 (order date Wed, Nov 25, 2026) — a SECOND drop-off on Sat, Nov 28 for items that were unavailable in the first delivery. Distinct Message-ID and different items from the earlier delivered notice [[email-triage/topics/walmart-orders#2026-11-25 — Walmart order delivered (UID 1506, Order 2000155-34096682)|UID 1506]], not a re-send. Driver Ousmane completed the delivery from store at 11:53am on Sat, Nov 28; refrigerate perishables, returns/refunds from order details. 2 items arrived: Equate Children's Melatonin Dietary Supplement Liquid for Sleep Support, Natural Mixed Berry Flavor, 1 mg, 1 fl oz (Qty 2) — the item flagged as deliverable-later-for-free in [[email-triage/topics/walmart-orders#2026-11-25 — Walmart unavailable items / take action by 6:59pm (UID 1503, Order 2000155-34096682)|UID 1503]]. 6 items still unavailable: 84x54 Autumn Harvest Paper Table Cover (Way To Celebrate), 84x54 Turkey Activity Paper Table Cover (Way To Celebrate), and Better Homes & Gardens White Porcelain Square Serving Bowl 6 oz (Qty 4) — overlapping the earlier unavailable set. Same order as [[email-triage/topics/walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)|order confirmed UID 1479]]. Payment ending 4780 charged the final total (no explicit dollar amount in email); temporary hold to clear within ~7 days. Estimated Walmart Cash $4.00. No List-Unsubscribe / bulk / Precedence headers; To is non-Reed ⇒ no unsubscribe.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. No deadline. Tracked in [[calendar/2026-11-28 - Walmart order 2000155-34096682 second delivery]].
+- **Message-ID:** <050d5f7fc9c59d40666a35fc58144217c019d86336356bcea70e9ae9cb6f429f@walmart.com>
+- **UID:** 1618
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-11-28 - Walmart order 2000155-34096682 second delivery]]
