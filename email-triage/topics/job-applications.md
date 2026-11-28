@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-28 — Thank you for applying to Chainguard! (UID 1610)
+
+- **Date:** 2026-11-28T12:53:03Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1610; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Chainguard!
+- **Message-Id:** <20261128125303.a5f763a09bfb9bfc@us.greenhouse-mail.io>
+- **UID:** 1610 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-application submission ACK for Reed's **Chainguard** application — the post-code confirmation that closes the 2026-11-28 Chainguard security-code track. Body: "Thanks for throwing your hat in the ring at Chainguard! We've got your application in hand and are diving in to take a closer look. If it looks like a great match, you'll be hearing from us soon!" No role named in the body (do not fabricate one). Plain submission-ack sub-type: `X-Mailgun-Tag: CandidateAutoReply` and `X-Feedback-Id: ...:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language. 11,244 B, multipart/alternative, 0 attachments. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("hearing from us soon" is not a date). Dedupe: Message-Id `20261128125303.a5f763a09bfb9bfc@us.greenhouse-mail.io` (Mailgun 14-digit-timestamp ACK form, hex tail `a5f763a09bfb9bfc` — distinct in form from the `prod-jben-web-*` security-code Message-Ids), and `UID 1610` not previously in the topic → distinct event. Sibling-in-time to the three Chainguard security codes [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1609)]] (12:51:41Z, ~80 s earlier), [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]] (12:48:05Z) and [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1607)]] (12:46:31Z) — same employer + same campaign hash (`5ff5c19deab70c1acacf09a2`), but a different sub-type (ack vs code) and a fresh Message-Id → the acknowledgement of that application, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — pure confirmation, recruiter review pending; no code, deadline, or next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Security code for your application to Chainguard (UID 1609)
 
 - **Date:** 2026-11-28T12:51:41Z
