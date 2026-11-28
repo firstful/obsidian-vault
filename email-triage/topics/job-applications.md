@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-28 — Thank you for applying to Elation Health (UID 1626)
+
+- **Date:** 2026-11-28T21:15:02Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables` org_id 3930 / person_id 515031100 / silo_id 1)
+- **To:** sutliff.reed@gmail.com (INBOX/1626; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Elation Health
+- **Message-Id:** <20261128211502.35ef4e36fac5c618@us.greenhouse-mail.io>
+- **UID:** 1626 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-application submission ACK for Reed's **Elation Health** application. Body: "Thanks for applying to Elation Health! We will review your application and be in touch soon if we find you are a good match for any of our openings." plus a link to elationhealth.com/blog. No role named in the body (do not fabricate one); 0 attachments. Plain submission-ack sub-type: `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language. The marketing-lite elationhealth.com/blog link does NOT make this promo — the message is transactional application mail. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("in touch soon" is not a date). Dedupe: Message-Id `20261128211502.35ef4e36fac5c618@us.greenhouse-mail.io` (Mailgun 14-digit-timestamp ACK form, prefix `20261128211502`, hex tail `35ef4e36fac5c618`) and `UID 1626` not previously in the topic → distinct event. First Elation Health entry in this topic (verified against live head — no prior Elation Health section). Sibling-in-time to [[job-applications#2026-11-28 — Thank you for applying to Life360 (UID 1625)]] (21:07:06Z, ~8 min earlier) — different employer + fresh Message-Id, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — plain submission ACK, recruiter review pending; no code, deadline, or next step ("in touch soon" is not a concrete date). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Thank you for applying to Life360 (UID 1625)
 
 - **Date:** 2026-11-28T21:07:06Z
