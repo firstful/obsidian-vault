@@ -116,6 +116,8 @@ tags: [email-triage, index]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
   - 2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage, 0 new accounts, 0 credit checks, window Sep 26–Nov 14; action no (UID 1316) → [[chase-credit-journey#2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage (UID 1316)]]
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
+- [chuck-e-cheese](topics/chuck-e-cheese.md) — Chuck E. Cheese membership account notices — automatic monthly charge reminders (transactional, not marketing)
+  - 2026-11-28 — Upcoming Membership Charge Reminder: $7.99 monthly fee charged Dec 3, action no (UID 1623) → [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications; RELEVANT local safety facts — do NOT unsubscribe)
   - 2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting" (1999 E Hudson St, NE Columbus), action no (UID 1249) → [[citizen#2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting"]]
 - [discord](topics/discord.md) — Discord Nitro marketing (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1383) + legal/policy notices (notifications@discord.com; transactional)
