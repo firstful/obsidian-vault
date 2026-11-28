@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-28 — Security code for your application to Chainguard (UID 1609)
+
+- **Date:** 2026-11-28T12:51:41Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1609; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Chainguard
+- **Message-Id:** <6b0ace5d26b12_954cd8133a@prod-jben-web-58d7f587bc-8pqs7.mail>
+- **UID:** 1609 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **Chainguard** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 37858815. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,299 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b0ace5d26b12_954cd8133a@prod-jben-web-58d7f587bc-8pqs7.mail` (prod-jben-web security-code form, hex tail `954cd8133a`), code `37858815`, and `UID 1609` not previously in the topic → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Third Chainguard security code of the day: sibling-in-time to [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]] (12:48:05Z, ~3.6 min earlier, code 02172576) and [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1607)]] (12:46:31Z, code 04469591) — same employer + same campaign hash (`5ff5c19deab70c1acacf09a2`), but a DIFFERENT code and a fresh Message-Id → a new resubmission, not a duplicate (dedupe by Message-Id, never subject/hash). Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 37858815 in the Chainguard application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Security code for your application to Chainguard (UID 1608)
 
 - **Date:** 2026-11-28T12:48:05Z
