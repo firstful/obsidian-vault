@@ -1095,3 +1095,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2238723ba-87a3881a-2a59-478e-8378-15a743d890b0-000000@email.amazonses.com>
 - **UID:** 1622 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step for order #112-2065686-4002636, $7.46, Toys & Games; original confirmation UID 1572; distinct from the same-subject sibling shipped notice UID 1620, order #112-9837654-0927460, $7.68 — different order, not a re-send)
+
+## 2026-11-28 — Amazon delivery estimate update: Modeling Compounds delayed (UID 1628)
+
+- **Date:** 2026-11-28T22:16:43Z
+- **Sender:** "Amazon.com" <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivery estimate update: Modeling Compounds
+- **Summary:** Promo/marketing Amazon delivery estimate update (`no-reply@amazon.com`): "Your package is delayed" — delivery estimate revised from November 29 to "Now expected by December 4". Recipient Emilee - PICKERINGTON, OH. Body exposes order #112-8806787-5341019 — this is the same order confirmed 2026-11-23 in UID 1345 ("Ordered 1 item: Toys & Games", Grand Total $16.54); the subject's "Modeling Compounds" is the concrete item name (the original labeled it only by category). No Total/amount is exposed in this notice (do not inherit the $16.54 from the confirmation as this notice's own figure). The estimate is a soft revised ETA ("expected by December 4", already slipped once from November 29) — not a hard deadline ⇒ no `calendar/`/`purchases/` note, consistent with the sibling delivery-estimate update UID 1458. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.173 designated permitted sender; SES client-ip 54.240.13.49), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — delivery estimate revision only, paper trail. Monitor for out-for-delivery / delivered follow-ups on order #112-8806787-5341019. No action for Rook.
+- **Message-ID:** <010001a2243b6c51-05710bc2-445d-4926-8de7-6e7942ed718a-000000@email.amazonses.com>
+- **UID:** 1628 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivery estimate delay for order #112-8806787-5341019, "Modeling Compounds" — see UID 1345 for the 2026-11-23 original order confirmation "Toys & Games", $16.54; new estimated delivery December 4, previously November 29; same class as sibling UID 1458 "Tumbler Lids" estimate update)
