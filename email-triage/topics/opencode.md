@@ -19,3 +19,17 @@ Paid OpenCode account billing / tax-policy notices.
 - **Action required:** yes — verify the billing address under OpenCode Billing → Invoice details before the next renewal/payment; add a VAT ID if buying as an EU business; send a tax-exemption certificate to help@anoma.ly if applicable. No charge has been issued by this notice.
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional billing/policy notice, not marketing). Auto-unsubscribe gate does not apply even though To contains "reed".
+
+## 2026-11-28 — Go in Default renews on Dec 1 (UID 1621)
+
+- **Date:** 2026-11-28T18:17:38Z
+- **UID:** 1621 (INBOX) · message-id: <010f01a2236085ed-57b4ce0b-2676-4793-9ef2-fb516dcb23a6-000000@us-east-2.amazonses.com>
+- **Sender:** OpenCode Console <no-reply@console.opencode.ai> (Reply-To help@opencode.ai)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Go in Default renews on Dec 1
+- **Classification:** relevant (subscription renewal notice with hard charge date/amount)
+- **Summary:** OpenCode/Anomaly will take a **$10.00 renewal payment for "Go in Default" on Dec 1, 6:14 PM UTC (1:14 PM EST)**. Recipient can cancel on the Go page before then; if cancelled, Go is kept until Dec 1 18:14 UTC. Body includes a "Manage subscription" link to the OpenCode console (`opencode.ai/console/wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ/go?manage=1`) and the line "You're receiving this because you manage the Go subscription for Default in OpenCode Console." HTML+plain-text, no attachments, no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers — transactional account notice, not marketing. Auth clean: DKIM/SPF/DMARC/ARC pass for opencode.ai and amazonses.com. Cadence not stated in the body.
+- **Account:** OpenCode Console workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ` ("Default"), plan "Go"
+- **Action required:** no — the $10.00 charge is automatic; no manual payment. If the Go plan is unwanted, cancel on the Go page before 2026-12-01 18:14 UTC. Charge tracked in [[calendar/2026-12-01 - Go in Default renewal charge]].
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional renewal notice, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
