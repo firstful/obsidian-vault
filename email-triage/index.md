@@ -319,6 +319,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Chainguard Greenhouse security code (02172576, action YES; UID 1608) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]]
   - 2026-11-28 — Chainguard Greenhouse security code (37858815, action YES; UID 1609) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1609)]]
   - 2026-11-28 — Chainguard Greenhouse CandidateAutoReply submission ack (no role named; UID 1610) → [[job-applications#2026-11-28 — Thank you for applying to Chainguard! (UID 1610)]]
+  - 2026-11-28 — Life360 Greenhouse CandidateAutoReply submission ack (Staff AI Platform Engineer; UID 1625) → [[job-applications#2026-11-28 — Thank you for applying to Life360 (UID 1625)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]

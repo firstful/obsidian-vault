@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-28 — Thank you for applying to Life360 (UID 1625)
+
+- **Date:** 2026-11-28T21:07:06Z
+- **Sender:** Life360 <no-reply@life360.com> (Greenhouse per-employer domain family — From `no-reply@life360.com` + `gh-mail.life360.com` Message-Id; `X-Feedback-Id: postmaster@gh-mail.life360.com:CandidateAutoReply:670ff5a794053d5980a59fda:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1625; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Life360
+- **Message-Id:** <20261128210706.c8041bf6cde691dc@gh-mail.life360.com>
+- **UID:** 1625 (INBOX)
+- **Summary:** Greenhouse (Mailgun, per-employer `gh-mail.life360.com`) job-application submission ACK for Reed's **Life360** application to the **Staff AI Platform Engineer** position (role named in the body). Body: "Hi Reed, Thank you for your interest in Life360! Your application has been received... If your application seems like a good fit for the Staff AI Platform Engineer position, we will get back in touch as soon as possible. Should you be chosen to move forward, please find attached a helpful interview guide..." plus recruiting-scam safety tips. 1 attachment: `Life360_Candidate_Interview_Guide_Sept2026.pdf_(1).pdf` (application/pdf, 4,070,770 B). Plain submission-ack sub-type: `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:670ff5a794053d5980a59fda:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language. Trust signals: `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`; DKIM pass (gh-mail.life360.com + mailgun.org), SPF pass, DMARC pass, ARC pass. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("we will get back in touch" is not a date). Dedupe: Message-Id `20261128210706.c8041bf6cde691dc@gh-mail.life360.com` (Mailgun 14-digit-timestamp ACK form, prefix `20261128210706`, hex tail `c8041bf6cde691dc`), campaign hash `670ff5a794053d5980a59fda`, and `UID 1625` — none previously in the topic → distinct event. First Life360 entry in this topic (verified against live head — no prior Life360 section). Sibling-in-time to [[job-applications#2026-11-28 — Thank you for applying to Chainguard! (UID 1610)]] (12:53:03Z, same day) — preceding sibling at the topic head, different employer + fresh Message-Id, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — plain submission ACK, recruiter review pending; no code, deadline, or next step ("we will get back in touch" is not a concrete date). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Thank you for applying to Chainguard! (UID 1610)
 
 - **Date:** 2026-11-28T12:53:03Z
