@@ -78,11 +78,13 @@ tags: [email-triage, index]
   - 2026-11-27 — Amazon out for delivery: 2 items (Educational Audio Figure Sets, Car Cleaning Gels), order #112-0843072-6493854, action no (UID 1582) → [[amazon-orders#2026-11-27 - Amazon shipping notification: 2 items (Educational Audio Figure Sets, Car Cleaning Gels) - Out for delivery (UID 1582)]]
   - 2026-11-28 — Amazon order confirmation: 1 item (Toys & Games), $10.66, order #112-2828347-0984230, action no (UID 1593) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Toys & Games) (UID 1593)]]
   - 2026-11-28 — Amazon order confirmation: 1 item (Toys & Games), $25.61, order #112-4372705-3186662, action no (UID 1596) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Toys & Games) (UID 1596)]]
+  - 2026-11-28 — Amazon Subscribe & Save delivery review: 1 item (Vitamin B Complex), 1.20, arriving Fri Dec 04, action no (UID 1602) → [[amazon-orders#2026-11-28 - Amazon Subscribe & Save delivery review: 1 item (Vitamin B Complex) (UID 1602)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
   - 2026-11-25 — Walmart unavailable items / act by 6:59pm: 5 unavailable on order #2000155-34096682, 2 deliverable later free (Melatonin), action YES for Emilee (UID 1503) → [[walmart-orders#2026-11-25 — Walmart unavailable items / take action by 6:59pm (UID 1503, Order 2000155-34096682)]]
   - 2026-11-25 — Walmart order delivered: 3 items arrived (Zicam RapidMelts, Rold Gold pretzels, porcelain ramekins), 6 unavailable, order #2000155-34096682, action no (UID 1506) → [[walmart-orders#2026-11-25 — Walmart order delivered (UID 1506, Order 2000155-34096682)]]
+  - 2026-11-28 — Walmart order delivered (2nd drop-off): 2 items arrived (Melatonin Qty 2 — previously unavailable), 6 still unavailable, order #2000155-34096682, action no (UID 1618) → [[walmart-orders#2026-11-28 — Walmart order delivered (second drop-off, UID 1618, Order 2000155-34096682)]]
 - [wonderbly](topics/wonderbly.md) — Wonderbly Books personalized children's books: $15 credit/promo mail (marketing)
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
@@ -200,6 +202,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1524) → [[gitea-mirror#2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1524)]]
   - 2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1542) → [[gitea-mirror#2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1542)]]
   - 2026-11-27 — Run failed: Gitea mirror - main (9d37763), 39th stuck-sha failure (UID 1550) → [[gitea-mirror#2026-11-27 — Run failed: Gitea mirror - main (9d37763) (UID 1550)]]
+  - 2026-11-28 — Run failed: Gitea mirror - main (9d37763), 40th stuck-sha failure (UID 1604) → [[gitea-mirror#2026-11-28 — Run failed: Gitea mirror - main (9d37763) (UID 1604)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
@@ -231,6 +234,7 @@ tags: [email-triage, index]
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices, order receipts
   - 2026-11-24 — Spotify Premium Individual renewed via backup Mastercard-4809 ($14.03, primary -4309 failed), action no (UID 1434) → [[google-play#2026-11-24 — Google Play order receipt: Spotify Premium Individual renewed via backup card (UID 1434)]]
+  - 2026-11-28 — Google One 200 GB renewed via backup Visa-5030 ($3.23, primary Mastercard-4780 failed), action no (UID 1619) → [[google-play#2026-11-28 — Google Play order receipt: Google One 200 GB renewed via backup card (UID 1619)]]
 - [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available, biometric Touch ID/Face ID security alerts, verification-code requests, agreement updates) (transactional)
   - 2026-11-21 — Statement Available (account ...3792, emileesutliff) (UID 1267) → [[huntington-bank#2026-11-21 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com)]]
   - 2026-11-21 — Statement Available (account ...3792, reedsut) (UID 1268) → [[huntington-bank#2026-11-21 — Statement Available (account ...3792, REEDSUT@gmail.com)]]
@@ -248,6 +252,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Run failed: Playwright Tests - main (4018ba5) (UID 1464) → [[intel-web#2026-11-25 — Run failed: Playwright Tests - main (4018ba5) (UID 1464)]]
   - 2026-11-26 — Run failed: Playwright Tests - main (4018ba5) (UID 1519) → [[intel-web#2026-11-26 — Run failed: Playwright Tests - main (4018ba5) (UID 1519)]]
   - 2026-11-27 — Run failed: Playwright Tests - main (4018ba5) (UID 1548) → [[intel-web#2026-11-27 — Run failed: Playwright Tests - main (4018ba5) (UID 1548)]]
+  - 2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601) → [[intel-web#2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
@@ -305,6 +310,10 @@ tags: [email-triage, index]
   - 2026-11-28 — Ping Identity Greenhouse security code (73615411, action YES; UID 1598) → [[job-applications#2026-11-28 — Security code for your application to Ping Identity (UID 1598)]]
   - 2026-11-28 — Ping Identity Greenhouse security code (71815945, action YES; UID 1599) → [[job-applications#2026-11-28 — Security code for your application to Ping Identity (UID 1599)]]
   - 2026-11-28 — Ping Identity Greenhouse CandidateAutoReply submission ack (no role named; UID 1600) → [[job-applications#2026-11-28 — Thank you for applying to Ping Identity (UID 1600)]]
+  - 2026-11-28 — Chainguard Greenhouse security code (04469591, action YES; UID 1607) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1607)]]
+  - 2026-11-28 — Chainguard Greenhouse security code (02172576, action YES; UID 1608) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]]
+  - 2026-11-28 — Chainguard Greenhouse security code (37858815, action YES; UID 1609) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1609)]]
+  - 2026-11-28 — Chainguard Greenhouse CandidateAutoReply submission ack (no role named; UID 1610) → [[job-applications#2026-11-28 — Thank you for applying to Chainguard! (UID 1610)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -329,10 +338,12 @@ tags: [email-triage, index]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
+  - 2026-11-28 — Order #950481204 delivered, no action (UID 1615) → [[optum-specialty-pharmacy#2026-11-28 — Optum Specialty Pharmacy order delivered (UID 1615)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
   - 2026-11-22 — Negative balance $522.00 (116 days), 11/26 collections deadline, action YES (UID 1318) → [[paypal#2026-11-22 - PayPal negative balance $522.00 (116 days) - UID 1318]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
+  - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]
   - 2026-11-27 — Run failed: Deploy to Azure Static Web Apps - main (a2f729b) (UID 1549) → [[personal-blog#2026-11-27 — Run failed: Deploy to Azure Static Web Apps - main (a2f729b)]]
   - 2026-11-26 — Run failed: Deploy to Azure Static Web Apps - main (dadb4f8) (UID 1523) → [[personal-blog#2026-11-26 — Run failed: Deploy to Azure Static Web Apps - main (dadb4f8)]]
   - 2026-11-25 — Run failed: Deploy to Azure Static Web Apps - main (694e769) (UID 1470) → [[personal-blog#2026-11-25 — Run failed: Deploy to Azure Static Web Apps - main (694e769)]]
@@ -342,6 +353,7 @@ tags: [email-triage, index]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
   - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
+  - 2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614) → [[shop-app#2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614)]]
 
 - [period-cramp-simulator](topics/period-cramp-simulator.md) — Period Cramp Simulator product-marketing promos (Shopify; marketing)
   - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]
@@ -366,6 +378,8 @@ tags: [email-triage, index]
   - 2026-11-25 — Wed 11/25 digest, Reed mailbox: 1 mailpiece, 1 inbound package (US Bank mailpiece; SHIPBOB package awaiting from sender), action no (UID 1475) → [[usps-informed-delivery#2026-11-25 12:52 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view"]]
   - 2026-11-27 — Fri 11/27 digest, Emilee mailbox: 2 mailpieces (US Bank), 1 inbound package (EBAY 9300111047400008270926, expected today), action no (UID 1554) → [[usps-informed-delivery#2026-11-27 12:56 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/27 is ready to view"]]
   - 2026-11-27 — Fri 11/27 digest, Reed mailbox: 2 mailpieces (US Bank), 1 inbound package (EBAY 9300111047400008270926, expected today), action no (UID 1556) → [[usps-informed-delivery#2026-11-27 13:08 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/27 is ready to view"]]
+  - 2026-11-28 — Sat 11/28 digest, Emilee mailbox: 3 mailpieces, 2 inbound packages (SHIPBOB expected 1-2 days, AMAZON awaiting from sender), action no (UID 1606) → [[usps-informed-delivery#2026-11-28 12:36 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/28 is ready to view" (Emilee copy)]]
+  - 2026-11-28 — Sat 11/28 digest, Reed mailbox: 3 mailpieces, 2 inbound packages (SHIPBOB expected 1-2 days, AMAZON awaiting from sender), action no (UID 1611) → [[usps-informed-delivery#2026-11-28 12:55 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/28 is ready to view"]]
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]

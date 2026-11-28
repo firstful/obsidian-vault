@@ -33,3 +33,17 @@ Transactional order-status and prescription-fulfillment messages from Optum Spec
 - **Summary:** Shipping confirmation for the same order #950481204 first reported in the 2026-11-25 order-received notice (UID 1504). "Your Optum Specialty Pharmacy order is on its way." FedEx tracking number 496532090760 (tracking may not be available for up to 2 days); scheduled delivery 2026-11-28 to Pickerington, OH. Prescription number 509895737 for online-account registration; medication name masked in the source ("DUP****"). Footer "Show medication names" opt-in and "Unsubscribe" link are transactional pharmacy-notice preference management, not marketing — no unsubscribe action, even with a Reed To-address. No charge stated.
 - **Action required:** no (informational; watch for delivery 2026-11-28 — see calendar note)
 - **Related notes:** [[calendar/2026-11-28 - Optum Specialty Pharmacy scheduled delivery]], [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]], [[unitedhealthcare]]
+
+
+## 2026-11-28 — Optum Specialty Pharmacy order delivered (UID 1615)
+
+- **Date:** 2026-11-28 15:30:52Z
+- **Sender:** Optum Specialty Pharmacy <OptumSpecialty@information.optum.com>
+- **To:** REEDSUT@gmail.com (forwarded to reed@ffilt.us via ingest@ffilt.us)
+- **Subject:** Delivered: Your Optum Specialty Pharmacy order
+- **UID:** 1615 (INBOX)
+- **message-id:** <f76b353e-02e7-46a1-92f0-7bdfb21119ca.1c06c76d-1746-4b02-9bd6-f369cfc56b88@information.optum.com>
+- **Auth:** DKIM pass (d=information.optum.com), SPF pass, DMARC pass (reject), ARC pass. No marketing signals — no `List-Unsubscribe`, `List-Unsubscribe-Post`, `List-Id`, `Precedence: bulk`, or `Feedback-ID` header.
+- **Summary:** Delivery confirmation — terminal status update in the same order #950481204 thread (UID 1504 order-received, UID 1563 shipped). "Your Optum® Specialty Pharmacy medication was delivered." / "Your order has arrived" / "No action needed at this time"; status still displayed as "Ordered." FedEx tracking 496532090760, shipping address Pickerington, OH; medication name masked in the source ("DUP****"). Footer "Show medication names" opt-in and tokenized "Unsubscribe" link (medorderinfo-subscription.optum.com, `RXPROCOMM_ALERT`) are transactional pharmacy-notice preference management, not marketing — no unsubscribe action, even with a Reed To-address. No charge stated.
+- **Action required:** no (order delivered; calendar reminder [[calendar/2026-11-28 - Optum Specialty Pharmacy scheduled delivery]] marked done)
+- **Related notes:** [[calendar/2026-11-28 - Optum Specialty Pharmacy scheduled delivery]], [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]], [[unitedhealthcare]]
