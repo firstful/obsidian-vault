@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-28 — Security code for your application to Chainguard (UID 1607)
+
+- **Date:** 2026-11-28T12:46:31Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1607; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Chainguard
+- **Message-Id:** <6b0acd275da3a_6d3004c88699e3@prod-jben-web-58d7f587bc-xgcrq.mail>
+- **UID:** 1607 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **Chainguard** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 04469591. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,327 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b0acd275da3a_6d3004c88699e3@prod-jben-web-58d7f587bc-xgcrq.mail` (prod-jben-web security-code form, hex tail `6d3004c88699e3`), code `04469591`, and `UID 1607` not previously in the topic → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). First Chainguard entry in this topic; same campaign hash (`5ff5c19deab70c1acacf09a2`) as the CoreWeave/PlanetScale/Ping Identity security-code cluster, but a different employer and a fresh Message-Id — not a duplicate. Sibling-in-time to the 2026-11-28 Ping Identity cluster ([[job-applications#2026-11-28 — Thank you for applying to Ping Identity (UID 1600)]] and its security codes 1597/1598/1599) — different employer, not a resubmission. Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 04469591 in the Chainguard application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Thank you for applying to Ping Identity (UID 1600)
 
 - **Date:** 2026-11-28T04:22:02Z
