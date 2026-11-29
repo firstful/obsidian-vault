@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-29 — Thank you for applying to Nextiva! (UID 1642)
+
+- **Date:** 2026-11-29T14:02:03Z
+- **Sender:** no-reply@nextiva.com (Greenhouse per-employer instance `gh-mail.nextiva.com`; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.nextiva.com:CandidateAutoReply:5c12d5914f41fe000193b743:mailgun`, `X-Gh-Email-Transport`/`X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables` org_id 4001990002 / person_id 295034632002 / silo_id 2)
+- **To:** sutliff.reed@gmail.com (INBOX/1642; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Nextiva!
+- **Message-Id:** <20261129140203.e7e7f87000cecd3b@gh-mail.nextiva.com>
+- **UID:** 1642 (INBOX)
+- **Summary:** Greenhouse (Mailgun, per-employer `gh-mail.nextiva.com`) job-application submission ACK for Reed's application to **Staff AI Engineer** at **Nextiva** (role named in the body). Body: "We are pleased to inform you that we have received your application for the Staff AI Engineer position at Nextiva!", "our dedicated hiring team will review your application ... will reach out", "Please do not respond to this message." + marketing-lite footer (culture/products/LinkedIn/X/Instagram/blog links) — a company footer inside a `CandidateAutoReply` does NOT make it promo (settled: Honeycomb 1110 / CoreWeave 1381 / GitLab 1455 / BeyondTrust 1552 / Elation 1626). Plain submission-ack sub-type: decisive `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:5c12d5914f41fe000193b743:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language. Authentic: DKIM pass gh-mail.nextiva.com s=pic + mailgun.org s=mg, SPF/DMARC(p=quarantine)/ARC pass, `X-Jellyfish-No-Auto-Response: 1`. 13,689 B, multipart/alternative, 0 attachments. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("will reach out" is not a date). Dedupe: Message-Id `20261129140203.e7e7f87000cecd3b@gh-mail.nextiva.com` (Mailgun 14-digit-timestamp ACK form, prefix `20261129140203`, hex tail `e7e7f87000cecd3b`) and UID 1642 not previously in the topic → distinct event. Sibling-in-time to [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]] (~16 min earlier, different employer) — not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — plain submission ACK, recruiter review pending; no code, deadline, or next step ("will reach out" is not a concrete date). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]]
+
 ## 2026-11-29 — Thank you for applying to AppOmni (UID 1640)
 
 - **Date:** 2026-11-29T13:46:03Z
