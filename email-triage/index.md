@@ -147,6 +147,7 @@ tags: [email-triage, index]
 - [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (transactional)
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
+  - 2026-11-29 — McDonald's mobile order receipt: $23.78, Order# YJ85 (Reynoldsburg), action no (UID 1648) → [[mcdonalds#2026-11-29 — McDonald's mobile order receipt: $23.78 (UID 1648)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
