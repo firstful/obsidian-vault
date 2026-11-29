@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)
+
+- **Date:** 2026-11-29T22:15:07Z
+- **Sender:** no-reply@ashbyhq.com (ElevenLabs Hiring Team; **Ashby ATS** via Amazon SES — `X-Ashby-Stage: 098d19e5-ab38-4a48-9b32-a64a7fea0eda`; same family as [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]], [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]], [[job-applications#2026-11-26 — Thank you for applying to Supabase (UID 1536)]] and [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]], NOT Greenhouse/Gem)
+- **To:** sutliff.reed@gmail.com (INBOX/1652; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** ElevenLabs | Application Received
+- **Message-Id:** <010001a229604f32-cdb416eb-8988-41fc-95ec-e32b69c815a5-000000@email.amazonses.com>
+- **UID:** 1652 (INBOX)
+- **Summary:** Ashby (Amazon SES) application-submission acknowledgement for Reed's application to the **Forward Deployed Engineer - Software Engineer - USA** role at **ElevenLabs** (role named in the body). Body: "Hi Reed, Thank you for your interest in joining ElevenLabs as a Forward Deployed Engineer - Software Engineer - USA. We have received your application and will review the information you provided as soon as possible. If there are next steps, we will be in touch over the next week... we are currently experiencing a high volume of applications..." + "Best wishes, Talent Team | ElevenLabs". **New subject template variant** (`ElevenLabs | Application Received`) distinct from the earlier Ashby templates ("Your application to Hex has been received", "Thank you for applying to Supabase!"/Ramp/Cohere) — never dedupe on subject. Pure submission ACK — no security code, no hiring decision, no deadline or concrete date ("in touch over the next week" is not a date → no calendar note). No attachments; size 12,427 B. Authentic: `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`, `X-SES-Outgoing: 2026.11.29-54.240.78.44`, `X-Jellyfish-No-Auto-Response: 1`, DKIM pass d=ashbyhq.com + d=amazonses.com, SPF pass, DMARC pass (policy=quarantine), ARC pass i=1/i=2 (no `X-Gh-*`/Mailgun tags). No `List-Unsubscribe`/`List-Unsubscribe-Post` header at all → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: stage UUID `098d19e5-ab38-4a48-9b32-a64a7fea0eda`, Message-Id UUID `cdb416eb-8988-41fc-95ec-e32b69c815a5` and UID 1652 not previously in the topic (repo-wide grep of all three = 0 pre-write) → distinct event, own section; a "Forward Deployed Engineer" grep hits unrelated Databricks/Reddit applications, read context rather than calling a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — application received; recruiter review pending, no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]]
+
 ## 2026-11-29 — Thank you for applying to Nextiva! (UID 1642)
 
 - **Date:** 2026-11-29T14:02:03Z
