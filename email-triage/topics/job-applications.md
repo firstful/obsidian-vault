@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-29 — Thank you for applying to Cohere! (UID 1633)
+
+- **Date:** 2026-11-29T05:32:33Z
+- **Sender:** no-reply@ashbyhq.com (Cohere Talent Team; **Ashby ATS** via Amazon SES — `X-Ashby-Stage: 0a472ca5-bc00-4e24-a555-fdddad8af040`; same family as the earlier Ashby siblings [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]], [[job-applications#2026-11-26 — Thank you for applying to Supabase (UID 1536)]] and [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]], NOT Greenhouse/Gem)
+- **To:** sutliff.reed@gmail.com (INBOX/1633; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for applying to Cohere!
+- **Message-Id:** <010001a225ca70df-9a7b04aa-3349-4bb3-9d5d-967e23d1cf93-000000@email.amazonses.com>
+- **UID:** 1633 (INBOX)
+- **Summary:** Ashby (Amazon SES) application-submission acknowledgement for Reed's application to **Staff Software Engineer, Agentic Analytics** at **Cohere** (role named in the body). Body: "Hi Reed, Thank you for applying to the Staff Software Engineer, Agentic Analytics role at Cohere! ... A member of our Talent team will review your application and be in touch if your qualifications match..." + beware-of-scams footer. Pure submission ACK — no security code, no hiring decision, no deadline or concrete date ("be in touch" is not a date). No attachments. Authentic: `X-Ashby-Stage` UUID `0a472ca5-bc00-4e24-a555-fdddad8af040`, `Feedback-ID: ...:AmazonSES`, DKIM pass d=ashbyhq.com + d=amazonses.com, `X-Jellyfish-No-Auto-Response: 1` (no `X-Gh-*`/Mailgun tags). No `List-Unsubscribe` header at all → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: Message-Id hex tail `9a7b04aa-3349-4bb3-9d5d-967e23d1cf93`, `X-Ashby-Stage` UUID `0a472ca5-bc00-4e24-a555-fdddad8af040`, and `**UID:** 1633 (INBOX)` not previously in the topic → distinct event, own section (dedupe by Message-Id/stage UUID, never the generic "Thank you for applying to X!" subject). Do not reply (unattended mailbox).
+- **Action required:** no — application received; recruiter review pending, no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Thank you for applying to Elation Health (UID 1626)
 
 - **Date:** 2026-11-28T21:15:02Z
