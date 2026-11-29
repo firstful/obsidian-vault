@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-29 — Thank you for applying to AppOmni (UID 1640)
+
+- **Date:** 2026-11-29T13:46:03Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport`/`X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables` org_id 4000892004 / person_id 173588422004 / silo_id 4)
+- **To:** sutliff.reed@gmail.com (INBOX/1640; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to AppOmni
+- **Message-Id:** <20261129134603.b4c194c1602f540c@us.greenhouse-mail.io>
+- **UID:** 1640 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-application submission ACK for Reed's **AppOmni** application. Body: "Reed, Thanks for applying to AppOmni. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." + "Please note: Do not reply ... unattended mailbox." No role named in the body (do not fabricate one); 0 attachments. Plain submission-ack sub-type: `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language — the "Thank you for applying to X" subject is shared across ack and decision sub-types, so the body + Mailgun tag decide. Authentic: DKIM pass us.greenhouse-mail.io s=mailgun + mailgun.org s=mg, SPF/DMARC(p=none)/ARC pass, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("contact you soon" is not a date). Dedupe: Message-Id `20261129134603.b4c194c1602f540c@us.greenhouse-mail.io` (Mailgun 14-digit-timestamp ACK form, prefix `20261129134603`, hex tail `b4c194c1602f540c`) and UID 1640 not previously in the topic → distinct event. Sibling-in-time to [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]] (~8 h earlier, Ashby/SES) — different employer and ATS, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — plain submission ACK, recruiter review pending; no code, deadline, or next step ("contact you soon" is not a concrete date). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]]
+
 ## 2026-11-29 — Thank you for applying to Cohere! (UID 1634)
 
 - **Date:** 2026-11-29T05:34:26Z

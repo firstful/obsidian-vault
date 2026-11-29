@@ -330,6 +330,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Elation Health Greenhouse CandidateAutoReply submission ack (no role named; UID 1626) → [[job-applications#2026-11-28 — Thank you for applying to Elation Health (UID 1626)]]
   - 2026-11-29 — Cohere Ashby ATS application ACK (Staff SWE, Agentic Analytics; UID 1633) → [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]]
   - 2026-11-29 — Cohere Ashby ATS application ACK re-submission (Staff SWE, Agentic Analytics; UID 1634) → [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]]
+  - 2026-11-29 — AppOmni Greenhouse CandidateAutoReply submission ack (no role named; UID 1640) → [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
