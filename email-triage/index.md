@@ -401,6 +401,9 @@ tags: [email-triage, index]
   - 2026-11-28 — Sat 11/28 digest, Reed mailbox: 3 mailpieces, 2 inbound packages (SHIPBOB expected 1-2 days, AMAZON awaiting from sender), action no (UID 1611) → [[usps-informed-delivery#2026-11-28 12:55 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/28 is ready to view"]]
   - 2026-11-29 — Sun 11/29 digest, Emilee mailbox: 0 mailpieces, 2 inbound packages (SHIPBOB + AMAZON, expected 1-2 days, est. Nov 30), action no (UID 1638) → [[usps-informed-delivery#2026-11-29 12:10 — USPS Informed Delivery: "Your Daily Digest for Sun, 11/29 is ready to view" (Emilee copy)]]
   - 2026-11-29 — Sun 11/29 digest, Reed mailbox: 0 mailpieces, 2 inbound packages (SHIPBOB + AMAZON, expected 1-2 days, est. Nov 30), action no (UID 1639) → [[usps-informed-delivery#2026-11-29 12:12 — USPS Informed Delivery: "Your Daily Digest for Sun, 11/29 is ready to view"]]
+- [vet-appointments](topics/vet-appointments.md) — Veterinary appointments (Cross Creeks Animal Hospital / IDEXX Vello): transactional appointment lifecycle notices for household pets (Suki, Maxine), action required
+  - 2026-11-29 — Suki wellness appointment Dec 2 reminder, action YES (UID 1641) → [[vet-appointments#2026-11-29 — Suki wellness appointment Dec 2 reminder (Cross Creeks Animal Hospital)]]
+
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
