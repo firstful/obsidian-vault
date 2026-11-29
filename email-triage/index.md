@@ -85,6 +85,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Amazon order confirmation: 1 item (Garden & Outdoor), $5.33, order #112-2759554-1522604, action no (UID 1629) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Garden & Outdoor) (UID 1629)]]
   - 2026-11-29 — Amazon shipping notification: 4 items (Toys & Games), order #112-0054402-6851472, Total $56.48, action no (UID 1630) → [[amazon-orders#2026-11-29 - Amazon shipping notification: 4 items (Toys & Games) (UID 1630)]]
   - 2026-11-29 — Amazon shipping notification: 1 item (Toys & Games), order #112-3906370-8584215, Total $13.87, action no (UID 1632) → [[amazon-orders#2026-11-29 - Amazon shipping notification: 1 item (Toys & Games) (UID 1632)]]
+  - 2026-11-29 — Amazon shipping notification: 1 item (Garden & Outdoor), order #112-2759554-1522604, Total $5.33, action no (UID 1649) → [[amazon-orders#2026-11-29 - Amazon shipping notification: 1 item (Garden & Outdoor) (UID 1649)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -147,6 +148,7 @@ tags: [email-triage, index]
 - [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (transactional)
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
+  - 2026-11-29 — McDonald's mobile order receipt: $23.78, Order# YJ85 (Reynoldsburg), action no (UID 1648) → [[mcdonalds#2026-11-29 — McDonald's mobile order receipt: $23.78 (UID 1648)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
@@ -334,6 +336,7 @@ tags: [email-triage, index]
   - 2026-11-29 — Cohere Ashby ATS application ACK re-submission (Staff SWE, Agentic Analytics; UID 1634) → [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]]
   - 2026-11-29 — AppOmni Greenhouse CandidateAutoReply submission ack (no role named; UID 1640) → [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]]
   - 2026-11-29 — Nextiva Greenhouse CandidateAutoReply submission ack (Staff AI Engineer; UID 1642) → [[job-applications#2026-11-29 — Thank you for applying to Nextiva! (UID 1642)]]
+  - 2026-11-29 — ElevenLabs Ashby ATS application ACK (Forward Deployed Engineer - Software Engineer - USA; UID 1652) → [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
