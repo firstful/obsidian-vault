@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-11-28
+created: 2026-11-29
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 9 | High: 13 | Medium: 25 | Low: 29
-- Retired as complete: 0
-- Generated: 2026-11-28T06:35:09Z
+- Critical: 9 | High: 15 | Medium: 25 | Low: 29
+- Retired as complete: 1
+- Generated: 2026-11-29T06:34:00Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -25,7 +25,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — pay or fold into plan; Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
 
 ## High
-- [ ] Venmo Standard transfer to Huntington expected $195.00 (2026-11-25) — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
+- [ ] Venmo Standard transfer to Huntington expected $195.00 (2026-11-25) — expected transfer not yet confirmed — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]]
 - [ ] South Central Power electric bill due $331.00 (2026-12-04) — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — [[2026-12-16 - Quicksilver payment 79.38 due]]
@@ -38,6 +38,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Enter Ping Identity security code 71815945 in application and resubmit (UID 1599; earlier codes 73615411 UID 1598 and 60718812 UID 1597 superseded if pending) — [[job-applications]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — [[medical-appointments]]
+- [ ] Go in Default (OpenCode/Anomaly) $10.00 auto-renews 2026-12-01 18:14 UTC (1:14 PM EST); cancel on Go page before then if not wanted — [[2026-12-01 - Go in Default renewal charge]]
+- [ ] Chuck E. Cheese membership $7.99 auto-charges 2026-12-03; update card via Recurly account link before then if needed, or cancel — [[2026-12-03 - Chuck E. Cheese membership renewal charge]]
 
 ## Medium
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — [[2026-11-20 - Huntington Online Services Agreement update effective]]
@@ -48,6 +50,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) (2027-01-19) — [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
 - [ ] Notion account deletion deadline (Emilee) (2027-02-13) — [[2027-02-13 - Notion account deletion deadline (Emilee)]]
 - [ ] T-Mobile bill $22.60 AutoPay 12/10 — verify replacement card 4772 stays on file before payment (UID 1367) — [[t-mobile]]
+- [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — watch for delivery — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] Return Spectrum modem — [[Todos]]
 - [ ] Cancel T-Mobile Home Internet — [[Todos]]
 - [ ] Return equipment — [[Todos]]
@@ -64,7 +67,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Add to AAC — [[Todos]]
 - [ ] Follow up on LinkedIn call with Wes King (Stafford Technology) — 3:30pm 2026-11-24 occurred; review outcomes/next steps — [[recruiter-outreach]]
 - [ ] Update Google Play payment method — Spotify charged to backup card (UID 1434) — [[google-play]]
-- [ ] Monitor Optum Specialty Pharmacy delivery #950481204 scheduled 2026-11-28 — shipped 2026-11-27 via FedEx tracking 496532090760; watch for delivery — [[2026-11-28 - Optum Specialty Pharmacy scheduled delivery]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -98,4 +100,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — [[unsubscribes]]
 
 ## Retired this run
-- None (no items showed completion evidence in the last 24h)
+- Monitor Optum Specialty Pharmacy delivery #950481204 (scheduled 2026-11-28) — retired: Optum "Delivered" notice UID 1615 confirmed delivery; calendar note status set to done. [[2026-11-28 - Optum Specialty Pharmacy scheduled delivery]]

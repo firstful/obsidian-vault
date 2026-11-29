@@ -338,3 +338,15 @@ tags: [email-triage, security-alerts]
 - **Summary:** Meta/Instagram sent a one-time login verification code **1880049173** to reedsut@gmail.com for an Instagram sign-in attempt. Code is time-sensitive (short expiry, typically ~10 minutes). Body is the standard Meta account-security verification notice. If Reed did not initiate the Instagram sign-in, treat as a potential account-takeover attempt and secure the Instagram/Meta account (change password, review active sessions, enable 2FA).
 - **Action required:** yes (time-sensitive) — enter the code at Instagram if Reed initiated the sign-in; if not requested, change the Instagram/Meta account password immediately and review account security / active sessions.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647)
+
+- **Date:** 2026-11-29T17:41:03Z (email Date 2026-11-29 17:41:03 UTC)
+- **UID:** 1647 (INBOX, message-id <010001a22865644f-74fd1248-ac20-46f2-9c3a-679a229c8243-000000@email.amazonses.com>, 32,942 B, no attachments)
+- **Sender:** MyDisney via ESPN <verify@mydisney.espn.com> (Amazon SES relay `email.amazonses.com`)
+- **To:** reedsut@gmail.com
+- **Subject:** Your one-time passcode for ESPN
+- **Classification:** relevant — transactional account-security one-time passcode (not marketing). Amazon SES is an ESP relay, not a marketing signal; no marketing payload. To contains "reed" but this is transactional security mail → no auto-unsubscribe (suppressing would hide future login/security codes).
+- **Summary:** MyDisney/ESPN sent a one-time passcode for an ESPN sign-in to reedsut@gmail.com. Unlike the Meta/Instagram login-code family (UIDs 1218/1219/1224/1428), the code is NOT in the subject — it is body-only, so no audited body fetch was made and the short-lived bearer secret is deliberately not recorded in the vault. If Reed did not initiate the ESPN sign-in, treat as a potential account-takeover attempt and secure the ESPN/MyDisney account (change password, review active sessions, enable 2FA).
+- **Action required:** yes (time-sensitive) — enter the code at ESPN if Reed initiated the sign-in; if not requested, change the ESPN/MyDisney account password immediately and review account security / active sessions.
+- **Related notes:** [[security-alerts|Security alerts]], [[espn-fantasy-football|ESPN fantasy football]]

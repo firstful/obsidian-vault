@@ -79,6 +79,12 @@ tags: [email-triage, index]
   - 2026-11-28 — Amazon order confirmation: 1 item (Toys & Games), $10.66, order #112-2828347-0984230, action no (UID 1593) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Toys & Games) (UID 1593)]]
   - 2026-11-28 — Amazon order confirmation: 1 item (Toys & Games), $25.61, order #112-4372705-3186662, action no (UID 1596) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Toys & Games) (UID 1596)]]
   - 2026-11-28 — Amazon Subscribe & Save delivery review: 1 item (Vitamin B Complex), 1.20, arriving Fri Dec 04, action no (UID 1602) → [[amazon-orders#2026-11-28 - Amazon Subscribe & Save delivery review: 1 item (Vitamin B Complex) (UID 1602)]]
+  - 2026-11-28 — Amazon shipping notification: 1 item (Toys & Games), order #112-9837654-0927460, Total $7.68, action no (UID 1620) → [[amazon-orders#2026-11-28 - Amazon shipping notification: 1 item (Toys & Games) (UID 1620)]]
+  - 2026-11-28 — Amazon shipping notification: 1 item (Toys & Games), order #112-2065686-4002636, Total $7.46, action no (UID 1622) → [[amazon-orders#2026-11-28 - Amazon shipping notification: 1 item (Toys & Games) (UID 1622)]]
+  - 2026-11-28 — Amazon delivery estimate update: Modeling Compounds delayed, order #112-8806787-5341019, action no (UID 1628) → [[amazon-orders#2026-11-28 — Amazon delivery estimate update: Modeling Compounds delayed (UID 1628)]]
+  - 2026-11-28 — Amazon order confirmation: 1 item (Garden & Outdoor), $5.33, order #112-2759554-1522604, action no (UID 1629) → [[amazon-orders#2026-11-28 - Amazon order confirmation: 1 item (Garden & Outdoor) (UID 1629)]]
+  - 2026-11-29 — Amazon shipping notification: 4 items (Toys & Games), order #112-0054402-6851472, Total $56.48, action no (UID 1630) → [[amazon-orders#2026-11-29 - Amazon shipping notification: 4 items (Toys & Games) (UID 1630)]]
+  - 2026-11-29 — Amazon shipping notification: 1 item (Toys & Games), order #112-3906370-8584215, Total $13.87, action no (UID 1632) → [[amazon-orders#2026-11-29 - Amazon shipping notification: 1 item (Toys & Games) (UID 1632)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -115,6 +121,8 @@ tags: [email-triage, index]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
   - 2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage, 0 new accounts, 0 credit checks, window Sep 26–Nov 14; action no (UID 1316) → [[chase-credit-journey#2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage (UID 1316)]]
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
+- [chuck-e-cheese](topics/chuck-e-cheese.md) — Chuck E. Cheese membership account notices — automatic monthly charge reminders (transactional, not marketing)
+  - 2026-11-28 — Upcoming Membership Charge Reminder: $7.99 monthly fee charged Dec 3, action no (UID 1623) → [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications; RELEVANT local safety facts — do NOT unsubscribe)
   - 2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting" (1999 E Hudson St, NE Columbus), action no (UID 1249) → [[citizen#2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting"]]
 - [discord](topics/discord.md) — Discord Nitro marketing (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1383) + legal/policy notices (notifications@discord.com; transactional)
@@ -203,6 +211,8 @@ tags: [email-triage, index]
   - 2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1542) → [[gitea-mirror#2026-11-26 — Run failed: Gitea mirror - main (9d37763) (UID 1542)]]
   - 2026-11-27 — Run failed: Gitea mirror - main (9d37763), 39th stuck-sha failure (UID 1550) → [[gitea-mirror#2026-11-27 — Run failed: Gitea mirror - main (9d37763) (UID 1550)]]
   - 2026-11-28 — Run failed: Gitea mirror - main (9d37763), 40th stuck-sha failure (UID 1604) → [[gitea-mirror#2026-11-28 — Run failed: Gitea mirror - main (9d37763) (UID 1604)]]
+  - 2026-11-28 — Run failed: Gitea mirror - main (9d37763), 41st stuck-sha failure (UID 1624) → [[gitea-mirror#2026-11-28 — Run failed: Gitea mirror - main (9d37763) (UID 1624)]]
+  - 2026-11-29 — Run failed: Gitea mirror - main (9d37763), 42nd stuck-sha failure (UID 1636, run 46239186265) → [[gitea-mirror#2026-11-29 — Run failed: Gitea mirror - main (9d37763) (UID 1636)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
@@ -215,6 +225,7 @@ tags: [email-triage, index]
   - 2026-11-23 — Meta passkey created (Pixel 8a / Android, Pickerington OH — household device; action conditional) (UID 1361) → [[security-alerts#2026-11-23 — Meta passkey created (UID 1361)]]
   - 2026-11-24 — 1Password new sign-in alert (moto g play - 2026, Ohio US; action conditional) (UID 1384) → [[security-alerts#2026-11-24 — 1Password new sign-in alert (moto g play - 2026, Ohio US) (UID 1384)]]
   - 2026-11-24 — Instagram login verification code 1880049173 (UID 1428, action YES) → [[security-alerts#2026-11-24 — Instagram login verification code (UID 1428)]]
+  - 2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647, action YES, time-sensitive) → [[security-alerts#2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
@@ -253,11 +264,14 @@ tags: [email-triage, index]
   - 2026-11-26 — Run failed: Playwright Tests - main (4018ba5) (UID 1519) → [[intel-web#2026-11-26 — Run failed: Playwright Tests - main (4018ba5) (UID 1519)]]
   - 2026-11-27 — Run failed: Playwright Tests - main (4018ba5) (UID 1548) → [[intel-web#2026-11-27 — Run failed: Playwright Tests - main (4018ba5) (UID 1548)]]
   - 2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601) → [[intel-web#2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601)]]
+  - 2026-11-29 — Run failed: Playwright Tests - main (4018ba5) (UID 1631) → [[intel-web#2026-11-29 — Run failed: Playwright Tests - main (4018ba5) (UID 1631)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
   - 2026-11-26 — Full Stack Software Engineer (part-time work from home) - AI Trainer opening at DataAnnotation (UID 1535) → [[job-alerts#2026-11-26 — Full Stack Software Engineer (part-time work from home) - AI Trainer opening at DataAnnotation (UID 1535)]]
   - 2026-11-27 — Remote Full Stack Engineer opening at Turing (UID 1565), action no → [[job-alerts#2026-11-27 — Remote Full Stack Engineer opening at Turing (UID 1565)]]
+  - 2026-11-28 — $125/hr Software Engineer (part-time work from home) - AI Trainer job in Santa Monica, CA (UID 1627), action no → [[job-alerts#2026-11-28 — $125/hr Software Engineer (part-time work from home) - AI Trainer job in Santa Monica, CA (UID 1627)]]
+  - 2026-11-29 — Reed, DataAnnotation has an open position (UID 1644), action no → [[job-alerts#2026-11-29 — Reed, DataAnnotation has an open position (UID 1644)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
@@ -314,6 +328,12 @@ tags: [email-triage, index]
   - 2026-11-28 — Chainguard Greenhouse security code (02172576, action YES; UID 1608) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1608)]]
   - 2026-11-28 — Chainguard Greenhouse security code (37858815, action YES; UID 1609) → [[job-applications#2026-11-28 — Security code for your application to Chainguard (UID 1609)]]
   - 2026-11-28 — Chainguard Greenhouse CandidateAutoReply submission ack (no role named; UID 1610) → [[job-applications#2026-11-28 — Thank you for applying to Chainguard! (UID 1610)]]
+  - 2026-11-28 — Life360 Greenhouse CandidateAutoReply submission ack (Staff AI Platform Engineer; UID 1625) → [[job-applications#2026-11-28 — Thank you for applying to Life360 (UID 1625)]]
+  - 2026-11-28 — Elation Health Greenhouse CandidateAutoReply submission ack (no role named; UID 1626) → [[job-applications#2026-11-28 — Thank you for applying to Elation Health (UID 1626)]]
+  - 2026-11-29 — Cohere Ashby ATS application ACK (Staff SWE, Agentic Analytics; UID 1633) → [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]]
+  - 2026-11-29 — Cohere Ashby ATS application ACK re-submission (Staff SWE, Agentic Analytics; UID 1634) → [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]]
+  - 2026-11-29 — AppOmni Greenhouse CandidateAutoReply submission ack (no role named; UID 1640) → [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]]
+  - 2026-11-29 — Nextiva Greenhouse CandidateAutoReply submission ack (Staff AI Engineer; UID 1642) → [[job-applications#2026-11-29 — Thank you for applying to Nextiva! (UID 1642)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -333,7 +353,8 @@ tags: [email-triage, index]
   - 2026-11-20 — Order summary: domain registration arewebfucked.xyz, $1.70, order #220122484, action no (UID 1264) → [[namecheap#2026-11-20 — Namecheap order summary: domain registration, order #220122484]]
 - [nationwide-pet](topics/nationwide-pet.md) — Nationwide Pet pet insurance marketing (Salesforce Marketing Cloud; auto-unsubscribe attempted)
   - 2026-11-25 — Nationwide Pet pet insurance promo "Your pet's healthcare plan", action no (UID 1457) → [[nationwide-pet#2026-11-25 — Your pet's healthcare plan (UID 1457)]]
-- [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices (sales tax/VAT/GST on invoices)
+- [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices and subscription renewals (sales tax/VAT/GST on invoices, Go plan renewals)
+  - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
@@ -343,6 +364,7 @@ tags: [email-triage, index]
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
   - 2026-11-22 — Negative balance $522.00 (116 days), 11/26 collections deadline, action YES (UID 1318) → [[paypal#2026-11-22 - PayPal negative balance $522.00 (116 days) - UID 1318]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
+  - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]
   - 2026-11-27 — Run failed: Deploy to Azure Static Web Apps - main (a2f729b) (UID 1549) → [[personal-blog#2026-11-27 — Run failed: Deploy to Azure Static Web Apps - main (a2f729b)]]
   - 2026-11-26 — Run failed: Deploy to Azure Static Web Apps - main (dadb4f8) (UID 1523) → [[personal-blog#2026-11-26 — Run failed: Deploy to Azure Static Web Apps - main (dadb4f8)]]
@@ -380,6 +402,11 @@ tags: [email-triage, index]
   - 2026-11-27 — Fri 11/27 digest, Reed mailbox: 2 mailpieces (US Bank), 1 inbound package (EBAY 9300111047400008270926, expected today), action no (UID 1556) → [[usps-informed-delivery#2026-11-27 13:08 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/27 is ready to view"]]
   - 2026-11-28 — Sat 11/28 digest, Emilee mailbox: 3 mailpieces, 2 inbound packages (SHIPBOB expected 1-2 days, AMAZON awaiting from sender), action no (UID 1606) → [[usps-informed-delivery#2026-11-28 12:36 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/28 is ready to view" (Emilee copy)]]
   - 2026-11-28 — Sat 11/28 digest, Reed mailbox: 3 mailpieces, 2 inbound packages (SHIPBOB expected 1-2 days, AMAZON awaiting from sender), action no (UID 1611) → [[usps-informed-delivery#2026-11-28 12:55 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/28 is ready to view"]]
+  - 2026-11-29 — Sun 11/29 digest, Emilee mailbox: 0 mailpieces, 2 inbound packages (SHIPBOB + AMAZON, expected 1-2 days, est. Nov 30), action no (UID 1638) → [[usps-informed-delivery#2026-11-29 12:10 — USPS Informed Delivery: "Your Daily Digest for Sun, 11/29 is ready to view" (Emilee copy)]]
+  - 2026-11-29 — Sun 11/29 digest, Reed mailbox: 0 mailpieces, 2 inbound packages (SHIPBOB + AMAZON, expected 1-2 days, est. Nov 30), action no (UID 1639) → [[usps-informed-delivery#2026-11-29 12:12 — USPS Informed Delivery: "Your Daily Digest for Sun, 11/29 is ready to view"]]
+- [vet-appointments](topics/vet-appointments.md) — Veterinary appointments (Cross Creeks Animal Hospital / IDEXX Vello): transactional appointment lifecycle notices for household pets (Suki, Maxine), action required
+  - 2026-11-29 — Suki wellness appointment Dec 2 reminder, action YES (UID 1641) → [[vet-appointments#2026-11-29 — Suki wellness appointment Dec 2 reminder (Cross Creeks Animal Hospital)]]
+
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
