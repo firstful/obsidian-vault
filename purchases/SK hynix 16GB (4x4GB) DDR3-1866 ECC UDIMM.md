@@ -3,7 +3,7 @@ title: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM (HMT451U7AFR8C-RD)
 created: 2026-11-22
 tags: [purchases, homelab, hardware, ram, ebay]
 category: Purchase
-status: ordered
+status: received
 ---
 
 # SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM
