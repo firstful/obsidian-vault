@@ -96,6 +96,7 @@ tags: [email-triage, index]
   - 2026-11-30 - Amazon refund processed: order #112-4223219-9990632, $7.46, action no — fulfills seller refund offer UID 684 (UID 1667) → [[amazon-orders#2026-11-30 - Amazon refund processed: order #112-4223219-9990632, $7.46 (UID 1667)]]
   - 2026-11-30 — Amazon order confirmation: 1 item (Pet Supplies), $18.77, order #112-9047986-7121014, action no (UID 1690) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Pet Supplies) (UID 1690)]]
   - 2026-11-30 - Amazon order confirmation: 11 items (Health Care, Personal Care, and more), $132.77, order #112-8734450-7333837, action no (UID 1691) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 11 items (Health Care, Personal Care, and more) (UID 1691)]]
+  - 2026-11-30 - Amazon order confirmation: 1 item (Phone Accessories), $80.06, order #112-8615293-5557807, action no (UID 1692) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Phone Accessories) (UID 1692)]]
   - 2026-11-30 - Amazon order confirmation: 1 item (Printer Supplies), $34.15, order #112-7552321-0840251, action no (UID 1693) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Printer Supplies) (UID 1693)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
