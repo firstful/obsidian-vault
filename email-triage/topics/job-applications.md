@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-30 — We appreciate your interest in the Principal Software Engineer, AI role at Salesloft! (UID 1673)
+
+- **Date:** 2026-11-30T14:15:47Z
+- **UID:** 1673 (INBOX)
+- **Sender:** Markell Wheeler <markell.wheeler@salesloft.com> (Greenhouse, per-employer `gh-mail.salesloft.com`; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.salesloft.com:ScheduledCandidateEmail:586da19f4f41fe801e6c5111:mailgun`, `X-Gh-Mailer-Variables-Transport`/`X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables` org_id 4028 / person_id 507552395 / silo_id 1, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/1673; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We appreciate your interest in the Principal Software Engineer, AI role at Salesloft!
+- **Message-Id:** <20261130141547.e8ababe5080ea3f1@gh-mail.salesloft.com>
+- **Classification:** Relevant — hiring decision / role closed (Greenhouse decision sub-type)
+- **Summary:** Greenhouse (Mailgun) hiring decision / rejection notice for Reed's application to the role named in the subject as **Principal Software Engineer, AI** at **Salesloft** (the body spells it "Principle Software Engineer" and drops the ", AI" — do not reconcile the typo into a different role). Body: "due to a recent shift in our hiring priorities, we have made the decision to close this role and will not be moving forward with the selection process. Because of this change, we did not have the opportunity to review your application in full." + note about keeping information on file for future openings / keeping an eye on the careers page. This is the hiring-DECISION sub-type, NOT a `CandidateAutoReply` submission ACK: decisive `X-Mailgun-Tag: ScheduledCandidateEmail` (not `CandidateAutoReply`) + `X-Feedback-Id: ...:ScheduledCandidateEmail:...:mailgun`, `X-Jellyfish-No-Auto-Response: 1`, no attachments. First decision notice seen from a NAMED recruiter From (`markell.wheeler@salesloft.com`) rather than `no-reply@`. Authentic: DKIM pass gh-mail.salesloft.com s=k1 + mailgun.org s=mg, SPF pass, DMARC pass (p=reject), ARC pass. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application/decision mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("keep an eye on our careers page" is not a date). Dedupe: Message-Id `20261130141547.e8ababe5080ea3f1@gh-mail.salesloft.com` (Mailgun 14-digit-timestamp decision form, prefix `20261130141547`, hex tail `e8ababe5080ea3f1`), exact subject and UID 1673 not previously in the topic (repo-wide grep of hex tail / prefix / bounded UID field / exact subject / employer = 0 pre-write) → distinct event, own section. First Salesloft entry in this topic (live-topic grep for `Salesloft` = 0 pre-write). Do not reply (unattended mailbox).
+- **Action required:** no — hiring decision / role closed, informational only; no code, deadline, reply, or next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-30 — Thank you for applying to NetDocuments (UID 1664)
 
 - **Date:** 2026-11-30T07:02:04Z
