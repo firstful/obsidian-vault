@@ -1174,3 +1174,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a22a130cea-9b9a946a-297e-41ae-b091-15770bd08aae-000000@email.amazonses.com>
 - **UID:** 1655 (INBOX)
 - **Related notes:** [[amazon-orders]] (terminal Delivered step for order #112-3906370-8584215, $13.87, Toys & Games; original confirmation UID 1574 2026-11-27 "Ordered 1 item: Toys & Games", same order #; Shipped UID 1632 2026-11-29, same order #)
+
+## 2026-11-30 - Amazon delivery confirmation: 1 item (Toys & Games) (UID 1656)
+
+- **Date:** 2026-11-30T01:30:21Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Toys & Games
+- **Summary:** Promo/marketing delivery notification (order-update@amazon.com): "Emilee, your package was delivered!" / "Delivered today" / "left near the front door or porch" to Emilee in PICKERINGTON, OH. Exposes order #112-2065686-4002636. No Total in the body; $7.46 is recovered from prior Shipped UID 1622, not a new amount in this email. Chain: confirmation UID 1572 → Shipped UID 1622 → Delivered UID 1656; no separate out-for-delivery notice found. Soft "Delivered today" means no calendar/purchase note. To emilee means no auto-unsubscribe, and List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id are all absent.
+- **Action required:** no
+- **Message-ID:** <010001a22a130e6c-71681ee5-f18f-4a02-af46-1f0ad6d5865f-000000@email.amazonses.com>
+- **UID:** 1656 (INBOX)
+- **Related notes:** [[amazon-orders]] (terminal Delivered step for order #112-2065686-4002636; original confirmation UID 1572 2026-11-27 "Ordered 1 item: Toys & Games", Grand Total $7.46; Shipped UID 1622 2026-11-28 "Shipped 1 item: Toys & Games", Total $7.46; same order #)
