@@ -5,6 +5,17 @@ tags: [email-triage, intel-web]
 
 # Intel Web
 
+## 2026-11-30 — Run failed: Playwright Tests - main (4018ba5) (UID 1662)
+
+- **UID / Message-ID:** 1662 / `<reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAdMbDIBQ/1796014450@github.com>`
+- **Date:** 2026-11-30T04:54:30Z (run finished 2026-11-30T04:54:10Z UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** \"reedsutliff/intel-web\" <intel-web@noreply.github.com>
+- **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
+- **Summary:** GitHub Actions workflow \"Playwright Tests\" in reedsutliff/intel-web failed on main (commit 4018ba5). playwright_tests (18.x) failed with 2 annotations; (14.x) and (16.x) cancelled with 3 annotations each. Duration 1 minute and 10.0 seconds. Run: https://github.com/reedsutliff/intel-web/actions/runs/46356022006. Recurring failure — same commit 4018ba5 failing across multiple runs since 2026-11-03.
+- **Action required:** yes — fix the Playwright test suite / pin the commit
+- **Classification:** relevant — CI failure, recurring Playwright breakage
+
 ## 2026-11-29 — Run failed: Playwright Tests - main (4018ba5) (UID 1631)
 
 - **UID / Message-ID:** 1631 / `<reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAdHReH0w/1795926117@github.com>`
