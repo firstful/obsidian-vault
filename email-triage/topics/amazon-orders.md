@@ -1264,3 +1264,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a22c1f009b-346dc89e-14ee-4aa0-9dd7-7c9ac30312fb-000000@email.amazonses.com>
 - **UID:** 1667 (INBOX)
 - **Related notes:** [[amazon-orders]] (see UID 684 - seller DATUXUN delivery-issue message + refund offer for the same order #112-4223219-9990632 / ASIN B0HHMXKVX3; this refund fulfills that offer)
+
+## 2026-11-30 - Amazon order confirmation: 1 item (Pet Supplies) (UID 1690)
+
+- **Date:** 2026-11-30T19:13:07Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Pet Supplies
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" — standard order-received step (Ordered → Shipped → Out for delivery → Delivered), recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-9047986-7121014, Grand Total 18.77 USD. Category "Pet Supplies" and item count (1) come from the Subject; item-level detail is not extractable from the ~109 KB HTML nav noise — do not manufacture it. ETA prose is "Arriving Wednesday" (bare weekday, soft) — no time window, no hard date ⇒ no calendar/purchase note (per the soft-ETA rule; do not manufacture a companion note from a weekday). Promotional "Cyber Monday Deals" nav copy and the canned `transactional-t12-add-to-calendar` link to amazon.com/cybermonday do not change the class: sender is `auto-confirm@` and body carries Order # + Grand Total ⇒ RELEVANT/transactional. Order-number grep found no sibling confirmation/status/decline entry for #112-9047986-7121014: standalone new order with no chain in the topic. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.54 designated permitted sender; SES client-ip 54.240.13.41), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — order confirmation, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a22de00b24-3469d1fa-b850-471b-ada0-bb6e4b57303a-000000@email.amazonses.com>
+- **UID:** 1690 (INBOX)
+- **Related notes:** [[amazon-orders]] (new standalone order #112-9047986-7121014, $18.77, Pet Supplies; soft ETA "Arriving Wednesday", no calendar/purchase note)
