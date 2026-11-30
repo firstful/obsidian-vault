@@ -1253,3 +1253,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a22aba7692-4f91e185-a4bd-493d-8cc8-e5d966942c75-000000@email.amazonses.com>
 - **UID:** 1661 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-1079224-5230618, $12.80, Toys & Games; soft ETA "Arriving Tuesday", no calendar/purchase note)
+
+## 2026-11-30 - Amazon refund processed: order #112-4223219-9990632, $7.46 (UID 1667)
+
+- **Date:** 2026-11-30T11:02:39Z
+- **Sender:** "Amazon.com" <payments-messages@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Refund on order 112-4223219-9990632
+- **Summary:** Amazon (`payments-messages@amazon.com`) confirms a PROCESSED refund of $7.46 for order #112-4223219-9990632 from seller DATUXUN — item Shamonaty 3D Anti Cellulite Compression Leggings with Pockets for Women (ASIN B0HHMXKVX3, Quantity 1), reason "Order cancelled". Breakdown: Item Refund $13.99 + Item Tax Refund $0.47 - Item Promotion Deduction -$7.00 = $7.46 net. Applied to MasterCard credit card expiring 10/2031; credit should appear in 2-3 days (7-10 days if a bank account). This is the terminal step of the delivery-issue saga first reported by seller DATUXUN in UID 684 (2026-11-11, "Update from Seller on Order ID 112-4223219-9990632": abnormal transfer at final delivery, signed-receipt mis-scan, package undeliverable, seller offered a full refund) — the offered refund has now actually been issued. RELEVANT/transactional (a real money credit, not a shipping notice or solicitation), action-required no: refund is already processed, no reply/claim needed; household just watches the MasterCard statement for the $7.46 credit. Timing "2-3 days" is soft, not a hard dated obligation => no calendar/purchases/money note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.176 designated permitted sender; SES client-ip 54.240.13.115), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT => no auto-unsubscribe (recipient gate off).
+- **Action required:** no - refund already processed; no Rook action, no dated obligation (watch for the credit).
+- **Message-ID:** <010001a22c1f009b-346dc89e-14ee-4aa0-9dd7-7c9ac30312fb-000000@email.amazonses.com>
+- **UID:** 1667 (INBOX)
+- **Related notes:** [[amazon-orders]] (see UID 684 - seller DATUXUN delivery-issue message + refund offer for the same order #112-4223219-9990632 / ASIN B0HHMXKVX3; this refund fulfills that offer)
