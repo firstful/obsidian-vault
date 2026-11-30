@@ -346,6 +346,7 @@ tags: [email-triage, index]
   - 2026-11-29 — Nextiva Greenhouse CandidateAutoReply submission ack (Staff AI Engineer; UID 1642) → [[job-applications#2026-11-29 — Thank you for applying to Nextiva! (UID 1642)]]
   - 2026-11-29 — ElevenLabs Ashby ATS application ACK (Forward Deployed Engineer - Software Engineer - USA; UID 1652) → [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]]
   - 2026-11-30 — NetDocuments Greenhouse security code (07719106, action YES; UID 1663) → [[job-applications#2026-11-30 — Security code for your application to NetDocuments (UID 1663)]]
+  - 2026-11-30 — NetDocuments Greenhouse CandidateAutoReply submission ack (Principal Software Engineer; UID 1664) → [[job-applications#2026-11-30 — Thank you for applying to NetDocuments (UID 1664)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
