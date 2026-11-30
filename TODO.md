@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-11-29
+created: 2026-11-30
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,24 +9,24 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 9 | High: 15 | Medium: 25 | Low: 29
-- Retired as complete: 1
-- Generated: 2026-11-29T06:34:00Z
+- Critical: 9 | High: 15 | Medium: 25 | Low: 31
+- Retired as complete: 0
+- Generated: 2026-11-30T06:33:54Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — [[2026-11-05 - Maxine vet recheck and drain removal]]
 - [ ] Homeowners premium due $2067.24 (overdue since 2026-11-13, Branch Insurance policy 002) — [[2026-11-13 - Homeowners premium due]]
 - [ ] Maxine suture removal (overdue since 2026-11-16) — [[2026-11-16 - Maxine suture removal]]
-- [ ] Follow up on Figo claim 26FP0524357 (Maxine) $1203.04 (overdue since 2026-11-17) — [[2026-11-17 - Follow up on Figo claim 26FP0524357]]
+- [ ] Follow up on Figo claim 26FP0524357 (Maxine) $1203.04 (overdue since 2026-11-17) — claim still status Open — [[2026-11-17 - Follow up on Figo claim 26FP0524357]], [[bills/Pet Claim 26FP0524357 (Maxine)]]
 - [ ] Dbp Follow Up (45min) with Kristen Crabtree for Elijah (overdue since 2026-11-18) — [[2026-11-18 - Dbp Follow Up (Kristen Crabtree, Elijah)]]
-- [ ] Auto insurance installment $119.98 (overdue since 2026-11-19, Branch Insurance) — [[2026-11-19 - Auto insurance installment]]
-- [ ] PayPal negative balance payment deadline $522.00 (overdue; due 2026-11-26 passed) — [[2026-11-26 - PayPal negative balance payment deadline]]
+- [ ] Auto insurance installment $119.98 (overdue since 2026-11-19, Branch Insurance; manual pay) — [[2026-11-19 - Auto insurance installment]]
+- [ ] PayPal negative balance payment deadline $522.00 (overdue; due 2026-11-26 passed, collections referral risk) — [[2026-11-26 - PayPal negative balance payment deadline]]
 - [ ] OSU Wexner payment plan overdue $158.00 (overdue since 2026-11-16, auto-pay suspended; $90.00 off-plan) — [[2026-11-16 - OSU Wexner payment plan overdue]]
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — pay or fold into plan; Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
 
 ## High
-- [ ] Venmo Standard transfer to Huntington expected $195.00 (2026-11-25) — expected transfer not yet confirmed — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
-- [ ] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]]
+- [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
+- [ ] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — confirm + pre-visit forms via Vello — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]]
 - [ ] South Central Power electric bill due $331.00 (2026-12-04) — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — [[2026-12-19 - Auto insurance installment]]
@@ -94,10 +94,9 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Clean microwave — [[Todos]]
 - [ ] Dumpster for basement? — [[Todos]]
 - [ ] Verify Meta passkey creation was Reed's; secure account if unrecognized (UID 1361) — [[security-alerts]]
+- [ ] Confirm ESPN/MyDisney sign-in OTP (UID 1647, 2026-11-29) was Reed's; secure account if unrecognized (code body-only/expired) — [[security-alerts]]
+- [ ] Manual unsubscribe from Credit Karma cash-flow promo emails (UID 1653 one-click returned maintenance page, not confirmed; use Credit Karma notification prefs) — [[unsubscribes]]
 - [ ] Manual unsubscribe from ZipRecruiter job alerts (one-click POST returned 403 Cloudflare challenge) — [[unsubscribes]]
 - [ ] Review updated Discord Terms of Service/Privacy Policy/Paid Services Terms (effective 2026-12-15) — [[discord]]
 - [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — [[2026-12-05 - Kip's First Birthday & Doljanchi]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — [[unsubscribes]]
-
-## Retired this run
-- Monitor Optum Specialty Pharmacy delivery #950481204 (scheduled 2026-11-28) — retired: Optum "Delivered" notice UID 1615 confirmed delivery; calendar note status set to done. [[2026-11-28 - Optum Specialty Pharmacy scheduled delivery]]
