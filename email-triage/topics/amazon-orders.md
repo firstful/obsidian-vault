@@ -1163,3 +1163,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a228a0728e-a2b5018e-36ad-4094-a3f9-42f113b08721-000000@email.amazonses.com>
 - **UID:** 1649 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step for order #112-2759554-1522604, $5.33, Garden & Outdoor; original confirmation UID 1629 2026-11-28 "Ordered 1 item: Garden & Outdoor", same order #, Grand Total $5.33; soft ETA "Arriving tomorrow", no calendar note; no unsubscribe headers, To emilee)
+
+## 2026-11-30 - Amazon delivery confirmation: 1 item (Toys & Games) (UID 1655)
+
+- **Date:** 2026-11-30T01:30:21Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Toys & Games
+- **Summary:** Promo/marketing Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" — terminal status Delivered, recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-3906370-8584215; category "Toys & Games" and item count (1) come from the Subject, and item-level detail is not extractable from the ~108 KB HTML nav noise. Order-number grep traces the chain to original confirmation UID 1574 (2026-11-27, Grand Total $13.87, same order #) → Shipped UID 1632 (2026-11-29, Total $13.87) → Delivered UID 1655; no separate out-for-delivery notice was found. Delivery prose is "Delivered today" and "left near the front door or porch" (soft, relative to the email date), so no `calendar/` or `purchases/` note. Per household convention this promo/status message still gets a compact paper-trail entry in topics/amazon-orders.md. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.178 designated permitted sender; SES client-ip 54.240.13.55), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off and no mechanism).
+- **Action required:** no — informational delivered-status notification; no Rook action and no dated obligation.
+- **Message-ID:** <010001a22a130cea-9b9a946a-297e-41ae-b091-15770bd08aae-000000@email.amazonses.com>
+- **UID:** 1655 (INBOX)
+- **Related notes:** [[amazon-orders]] (terminal Delivered step for order #112-3906370-8584215, $13.87, Toys & Games; original confirmation UID 1574 2026-11-27 "Ordered 1 item: Toys & Games", same order #; Shipped UID 1632 2026-11-29, same order #)
