@@ -5,6 +5,18 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-11-30 — Synchrony Google Store Financing payment due soon (acct ending 2023) (UID 1694)
+
+- **Date:** 2026-11-30T20:02:09Z
+- **UID:** 1694 (INBOX) · message-id: <mid-17960688292941128c22ea539@servicing.synchrony.com>
+- **Sender:** Synchrony for your Google Store Financing credit card <customer.service@servicing.synchrony.com>
+- **To:** emileesutliff@gmail.com (forwarded path noted in headers; no "reed" in envelope To) — auto-unsubscribe gating does not apply (not addressed to a Reed mailbox)
+- **Subject:** Don’t forget, your Google Store Financing credit card payment is due soon
+- **Classification:** relevant (transactional account-servicing / payment-due reminder)
+- **Summary:** Reminder for Google Store Financing credit card (Synchrony), account ending **2023**. **Minimum Payment Due $22.21**, **Statement Balance $655.24**, **Current Balance $655.24**, **Payment Due Date 2026-12-05**. Message encourages paying online and enrolling in autopay; footer states it is unmonitored servicing mail and may be sent even if marketing is opted out. No amount other than the stated minimum/statement/current shown beyond those figures.
+- **Action required:** yes — pay at least the minimum ($22.21) by **2026-12-05** (or pay in full $655.24) via the Synchrony/Google Store Financing portal; consider autopay if desired.
+- **ledger-note:** no unsubscribe performed (transactional servicing notice; To is emileesutliff@gmail.com, no "reed", so no auto-unsubscribe gate). List-Unsubscribe headers present (RFC 8058 + mailto) but not acted on.
+
 ## 2026-11-26 — Nationwide Children's past-due balance: $75.00 not on payment plan (UID 1544)
 
 - **Date:** 2026-11-26T23:16:07Z
