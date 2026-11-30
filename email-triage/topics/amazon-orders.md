@@ -1196,3 +1196,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a22a130e6c-71681ee5-f18f-4a02-af46-1f0ad6d5865f-000000@email.amazonses.com>
 - **UID:** 1656 (INBOX)
 - **Related notes:** [[amazon-orders]] (terminal Delivered step for order #112-2065686-4002636; original confirmation UID 1572 2026-11-27 "Ordered 1 item: Toys & Games", Grand Total $7.46; Shipped UID 1622 2026-11-28 "Shipped 1 item: Toys & Games", Total $7.46; same order #)
+
+## 2026-11-30 - Amazon delivery confirmation: 4 items (Toys & Games) (UID 1657)
+
+- **Date:** 2026-11-30T01:30:22Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 4 items: Toys & Games
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your Black Friday Deals package is here!" / "Delivered today" / "Your package was left near the front door or porch." Recipient Emilee - PICKERINGTON, OH. Shipping notification → promo/marketing, action-required no; logged as a compact paper-trail entry per household convention (same treatment as other Delivered notices). Body exposes TWO disagreeing order references: the body's `Order #` field shows #112-4372705-3186662 (Toys & Games, $25.61, confirmed UID 1596, 2026-11-28) while the "Track package" link carries a DIFFERENT orderId #112-5321231-5610657 (Toys & Games, $9.55, confirmed UID 1570, 2026-11-27) — canned boilerplate, not evidence of this delivery's composition; preserve both and do not resolve (UID 1502/1582 lesson). Subject says "4 items" in category Toys & Games; item-level detail not extractable from the ~108 KB HTML nav noise — do not manufacture it. Soft "Delivered today" is not a hard date ⇒ no `calendar/`/`purchases/` note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT ⇒ no auto-unsubscribe.
+- **Action required:** no — final delivery-status notification, paper trail only. No action for Rook.
+- **Message-ID:** <010001a22a13104d-00a0567c-bb56-4a3d-96ff-b30c5bbdb6e7-000000@email.amazonses.com>
+- **UID:** 1657 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered step; body Order # #112-4372705-3186662 = UID 1596 confirmation $25.61; Track-package orderId #112-5321231-5610657 = UID 1570 confirmation $9.55; discrepancy preserved, not resolved; no purchase/calendar note). Sibling Delivered notices UID 1654/1655/1656 (1 item each; orders #112-9837654-0927460/#112-3906370-8584215/#112-2065686-4002636) arrived in the same minute but are distinct deliveries, not re-sends.
+
