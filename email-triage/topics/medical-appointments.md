@@ -462,3 +462,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain-text part (200 B): "Hello Emilee Sutliff, There is a new message for Elijah in MyChart. View the message: https://mychart.nationwidechildrens.org/MyChart/Home/LogOut?postloginurl=/s/PLM6WKPWCBBAJNMAYFWTLYLHBY/Messaging". Patient is Elijah (proxy access under Emilee); the email recipient need not be the patient. No verification code, appointment, billing detail, or dated event in the body. Same family as prior NCH "New Message" portal notices (UIDs 768/847/1142/1239); distinct UID + Message-Id = distinct delivery owing its own entry.
 - **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to Elijah's new message)
 - **Related:** [[medical-appointments]]
+
+## 2026-11-30 — MyChart balance past due (OSU Wexner, Emilee; UID 1682)
+
+- **Date:** 2026-11-30T16:20:21Z (Mon)
+- **UID:** 1682 (INBOX) · message-id: <800db62b-f830-4777-ab43-263ecafda30b@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Action Needed: Your balance is now past due
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional billing notice; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Statement notice addressed to Emilee: outstanding balance from a previous statement is now past due. “Balance Not On Plan” shown as $770.47. Payment Plan Details shown (informational): remaining balance $2,794.88, remaining payments 35, monthly payment $81.00, auto pay scheduled for Dec 15 (Checking x9145). Links in email point to MyChart no-acct login flows (make payment / view balance details / update plan / manage assistance). No hard due date stated in the body beyond “past due”; this is an action-required billing notice.
+- **Action required:** yes (review balance details in MyChart and pay/update plan as appropriate; contact 614-293-2100 if needed)
+- **Related:** [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
