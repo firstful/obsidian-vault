@@ -94,3 +94,14 @@ tags: [email-triage, google-account]
 - **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to Whatnot on 2026-11-24 15:56:50Z (body clock 10:56 AM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Legitimate Google mail: dkim=pass header.d=google.com header.s=20260707, spf=pass, dmarc=pass (policy=reject), arc=pass; Gmail relay 209.85.167.50; 0 attachments. Google states "There's nothing you need to do right now." Sign-in with Google with Whatnot can be stopped at myaccount.google.com/linkedapps (linked apps > Whatnot). Carries RFC 8058 one-click List-Unsubscribe + Feedback-ID, but this is a transactional security/privacy account-activity notice, NOT marketing — no unsubscribe performed (would suppress legitimate account-activity mail) even though To contains "reed". Same family as Umami/Blizzard/Seamless/Spotify/Pirate Ship (UIDs 561/728/921/1018/1258) and TuneMyMusic (UID 1016).
 - **Action required:** no (informational third-party access grant; review linked apps and revoke Whatnot access at myaccount.google.com/linkedapps if this sign-in was not expected)
 
+## 2026-11-30 — Google Account data shared with drawnames.com (UID 1695)
+
+- **Date:** 2026-11-30 20:06:14Z (Mon 12:06:14 PST / 15:06 ET)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** You shared some Google Account data with drawnames.com
+- **UID / Message-ID:** 1695 (INBOX) / <f248fc61cf2d24babb62b1f1c0b60f7ae96a8c79-20376977-337030291@google.com>
+- **Summary:** Google notified emileesutliff@gmail.com that Sign in with Google was used to sign in to drawnames.com on 2026-11-30 at 3:06 PM PST (15:06 ET). drawnames.com received profile info: name and profile picture (Emilee Sutliff) and email address (emileesutliff@gmail.com). Google states there is nothing required right now; review/revoke access in Google Account linked apps if unrecognized.
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
