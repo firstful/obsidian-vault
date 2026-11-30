@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-30 — Thank you for Applying to Homebound (UID 1676)
+
+- **Date:** 2026-11-30T15:15:23Z
+- **Sender:** Homebound Recruiting Team <no-reply@ashbyhq.com> (Ashby ATS via Amazon SES — `X-Ashby-Stage: acd29c41-9465-4ae3-8c51-0d4851c744e6`; same family as [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]], [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]], [[job-applications#2026-11-26 — Thank you for applying to Supabase (UID 1536)]] and [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]], NOT Greenhouse/Gem)
+- **To:** sutliff.reed@gmail.com (INBOX/1676; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for Applying to Homebound
+- **Message-Id:** <010001a22d0665b6-90dd5271-e4ff-4e7b-a430-fc7b7f8a5c69-000000@email.amazonses.com>
+- **UID:** 1676 (INBOX)
+- **Summary:** Ashby (Amazon SES) application-submission acknowledgement for Reed's application to **Homebound** (no specific role named in the body — generic "thank you for taking the time to apply to Homebound"; don't invent one). Body: "Hi Reed, Thank you for taking the time to apply to Homebound. We have received your application and a live member of our team will review it. If your background aligns with what we're looking for, we'll reach out to discuss next steps. Thank you again for your interest in joining Homebound! ... Please note: This email is sent from an unattended mailbox. Replies will not be read." Pure submission ACK — no security code, no hiring decision, no deadline or concrete date ("we'll reach out to discuss next steps" is not a date → no calendar note). Subject is a capitalization variant ("Thank you for Applying to Homebound") of the "Thank you for applying to X!" template — never dedupe on subject. No attachments; size 12,215 B. Authentic: `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`, `X-SES-Outgoing: 2026.11.30-54.240.78.44`, `X-Jellyfish-No-Auto-Response: 1`, DKIM pass d=ashbyhq.com + d=amazonses.com, SPF pass, DMARC pass (policy=quarantine), ARC pass i=1/i=2 (no `X-Gh-*`/Mailgun tags). No `List-Unsubscribe`/`List-Unsubscribe-Post` header at all → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: stage UUID `acd29c41-9465-4ae3-8c51-0d4851c744e6`, Message-Id UUID `90dd5271-e4ff-4e7b-a430-fc7b7f8a5c69` and bounded `UID 1676` field not previously in the topic (all three = 0 pre-write; "Homebound" = 0 pre-write) → distinct event, own section (dedupe by Message-Id/stage UUID/UID, never by subject). Do not reply (unattended mailbox).
+- **Action required:** no — application received; recruiter review pending, no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-30 — We appreciate your interest in the Principal Software Engineer, AI role at Salesloft! (UID 1673)
 
 - **Date:** 2026-11-30T14:15:47Z
