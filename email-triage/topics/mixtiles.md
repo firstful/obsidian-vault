@@ -18,3 +18,15 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 1576 (INBOX)
 - **Related notes:** none
 - **Auth:** SPF pass (bounces-266693-1681@team.mixtiles.com / 137.22.228.200), DKIM signed d=team.mixtiles.com, bulk SparkPost MTA. `List-Unsubscribe` present (816 chars) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed (per recipient-based gating policy).
+
+## 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)
+
+- **Date:** 2026-11-30T22:24:34Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** TODAY: Up to 67% Off Your Dream Wall
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, Message-ID mta1vrest.sd.prd.sparkpost, clicks.mixtiles.com tracking). Subject advertises up to 67% off a wall/photo-tile offer. Promotional sale only — optional shopping, no bill/event/important fact.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <15.61.15381.2A7FD0B6@i-0f902e6e774852a7e.mta1vrest.sd.prd.sparkpost>
+- **UID:** 1702 (INBOX)
+- **Related notes:** none
+- **Auth:** SPF pass (google forwarding chain accepted via gmail), DKIM pass d=team.mixtiles.com s=scph0625, ARC pass. `List-Unsubscribe` present + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed.
