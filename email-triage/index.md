@@ -94,9 +94,6 @@ tags: [email-triage, index]
   - 2026-11-30 - Amazon order confirmation: 1 item (Health Care), $26.68, order #112-0685738-8204208, action no (UID 1660) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Health Care) (UID 1660)]]
   - 2026-11-30 - Amazon order confirmation: 1 item (Toys & Games), $12.80, order #112-1079224-5230618, action no (UID 1661) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Toys & Games) (UID 1661)]]
   - 2026-11-30 - Amazon refund processed: order #112-4223219-9990632, $7.46, action no — fulfills seller refund offer UID 684 (UID 1667) → [[amazon-orders#2026-11-30 - Amazon refund processed: order #112-4223219-9990632, $7.46 (UID 1667)]]
-  - 2026-11-30 — Amazon order confirmation: 1 item (Pet Supplies), $18.77, order #112-9047986-7121014, action no (UID 1690) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Pet Supplies) (UID 1690)]]
-  - 2026-11-30 - Amazon order confirmation: 11 items (Health Care, Personal Care, and more), $132.77, order #112-8734450-7333837, action no (UID 1691) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 11 items (Health Care, Personal Care, and more) (UID 1691)]]
-  - 2026-11-30 - Amazon order confirmation: 1 item (Printer Supplies), $34.15, order #112-7552321-0840251, action no (UID 1693) → [[amazon-orders#2026-11-30 - Amazon order confirmation: 1 item (Printer Supplies) (UID 1693)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -110,7 +107,6 @@ tags: [email-triage, index]
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
-  - 2026-11-30 — Synchrony Google Store Financing payment due 2026-12-05 $22.21 min / $655.24 stmt (acct 2023, Emilee; UID 1694, action YES) → [[billing#2026-11-30 — Synchrony Google Store Financing payment due soon (acct ending 2023) (UID 1694)]]
   - 2026-11-26 — Nationwide Children's past-due balance: $75.00 not on plan, autopay Dec 15 (Emilee; UID 1544, action YES) → [[billing#2026-11-26 — Nationwide Children's past-due balance: $75.00 not on payment plan (UID 1544)]]
   - 2026-11-22 — Columbia Gas $265.00 payment confirmed 11/22, shut-off avoided, action NO (UID 1313) → [[billing#2026-11-22 — Columbia Gas of Ohio payment confirmed: $265.00 paid 11/22 (UID 1313)]]
   - 2026-11-21 — Slowdive Premium $29.99 payment issue, 6th repeat, action YES (Emilee) (UID 1271) → [[billing#2026-11-21 - Payment issue notice: Slowdive Premium $29.99 (UID 1271)]]
@@ -250,7 +246,6 @@ tags: [email-triage, index]
   - 2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (closed), firstful/quartz, action no (UID 1472) → [[github-dependabot-pr#2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (UID 1472)]]
 
 - [google-account](topics/google-account.md) — Google Account security alerts and verification notices
-  - 2026-11-30 — Google Account data shared with drawnames.com (Sign in with Google), action no (UID 1695) → [[google-account#2026-11-30 — Google Account data shared with drawnames.com (UID 1695)]]
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
   - 2026-11-20 — Important updates in Gemini Apps / Keep Activity → two settings (UID 1257, action no, Emilee) → [[google-gemini#2026-11-20 — Important updates in Gemini Apps (UID 1257)]]
@@ -367,7 +362,6 @@ tags: [email-triage, index]
   - 2026-11-25 — MyChart "Sorry for the wait!" provider running late for Reed's 11-25 11:35 EST telehealth visit (Reed; UID 1489, action YES) → [[medical-appointments#2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1489)]]
   - 2026-11-26 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1529, action YES) → [[medical-appointments#2026-11-26 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1529)]]
   - 2026-11-27 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1560, action YES) → [[medical-appointments#2026-11-27 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1560)]]
-  - 2026-11-30 — MyChart balance past due, $770.47 not on plan (OSU Wexner, Emilee; UID 1682, action YES) → [[medical-appointments#2026-11-30 — MyChart balance past due (OSU Wexner, Emilee; UID 1682)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
