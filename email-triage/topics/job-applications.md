@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-11-30 — Thank you for applying to NetDocuments (UID 1664)
+
+- **Date:** 2026-11-30T07:02:04Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport`/`X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables` org_id 4002184008 / person_id 82563983008 / silo_id 8)
+- **To:** sutliff.reed@gmail.com (INBOX/1664; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to NetDocuments
+- **Message-Id:** <20261130070204.933431d67f2ad218@us.greenhouse-mail.io>
+- **UID:** 1664 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-application submission ACK for Reed's application to the **Principal Software Engineer** role at **NetDocuments** (role named in the body). Body: "Thank you for your interest in the Principal Software Engineer position at NetDocuments... Due to the high volume of applications we receive, we may not be able to respond to every applicant individually. If your qualifications align with the requirements of the role, we may be contacting you to discuss next steps." + company website link + unattended-mailbox note. Plain submission-ack sub-type: decisive `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun` (NOT `ScheduledCandidateEmail`, which marks decisions), no security code, no rejection language — the "Thank you for applying to X" subject is shared across ack and decision sub-types, so the body + Mailgun tag decide. Authentic: DKIM pass us.greenhouse-mail.io s=mailgun + mailgun.org s=mg, SPF pass, DMARC pass (p=none), ARC pass, `X-Jellyfish-No-Auto-Response: 1`. 11,658 B, multipart/alternative, 0 attachments. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("may be contacting you" is not a date). Dedupe: Message-Id `20261130070204.933431d67f2ad218@us.greenhouse-mail.io` (Mailgun 14-digit-timestamp ACK form, prefix `20261130070204`, hex tail `933431d67f2ad218`) and UID 1664 not previously in the topic (repo-wide grep of hex tail / prefix / bounded `UID 1664` field / exact subject = 0 pre-write) → distinct event, own section. Sibling-in-time to [[job-applications#2026-11-30 — Security code for your application to NetDocuments (UID 1663)]] (~3 min earlier, 06:59:12Z): same employer, but a different sub-type (security-code interstitial vs plain `CandidateAutoReply` ACK) and a fresh Message-Id — this ACK closes that application's code track, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — plain submission ACK, recruiter review pending; no code, deadline, or next step ("may be contacting you" is not a concrete date). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-30 — Security code for your application to NetDocuments (UID 1663)]]
+
 ## 2026-11-30 — Security code for your application to NetDocuments (UID 1663)
 
 - **Date:** 2026-11-30T06:59:12Z
