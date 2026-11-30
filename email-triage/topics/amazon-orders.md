@@ -1164,6 +1164,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 1649 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step for order #112-2759554-1522604, $5.33, Garden & Outdoor; original confirmation UID 1629 2026-11-28 "Ordered 1 item: Garden & Outdoor", same order #, Grand Total $5.33; soft ETA "Arriving tomorrow", no calendar note; no unsubscribe headers, To emilee)
 
+## 2026-11-30 - Amazon delivery confirmation: 1 item (Toys & Games) (UID 1654)
+
+- **Date:** 2026-11-30T01:30:20Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Toys & Games
+- **Summary:** Promo/marketing Amazon delivery notification (`order-update@amazon.com`): "Emilee, your package was delivered!" — terminal Delivered step, recipient Emilee - PICKERINGTON, OH. Delivery prose is "Delivered today" and "Your package was left near the front door or porch" (soft status wording relative to the email date, not a hard dated obligation). Body exposes one order number, #112-9837654-0927460; the Delivered email has no Total line, so the $7.68 shipment amount comes from earlier Shipped UID 1620 (its long-float Total normalized to $7.68). Category "Toys & Games" and item count (1) come from the Subject; item-level detail is not extractable from the ~108 KB HTML nav noise. Order-number grep finds the earlier Shipped step UID 1620, which itself found no confirmation/status sibling by order number: chain in the ledger is Shipped UID 1620 → Delivered UID 1654. Promotional "Cyber Monday Deals" navigation and the canned `transactional-t12-add-to-calendar` link do not change the class. Per household convention this shipping/delivery notification still gets a compact paper-trail entry, action required no; no `calendar/`/`purchases/` note is warranted for the soft delivery wording. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.51 designated permitted sender; SES client-ip 54.240.13.168), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off and no mechanism).
+- **Action required:** no — delivered-status notification, paper trail only; no Rook action.
+- **Message-ID:** <010001a22a130b7a-9d535ce9-e57e-483f-926b-f5bad473499d-000000@email.amazonses.com>
+- **UID:** 1654 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered step for order #112-9837654-0927460, Toys & Games, $7.68 from Shipped UID 1620; no Total in this Delivered body; chain Shipped UID 1620 → Delivered UID 1654)
+
 ## 2026-11-30 - Amazon delivery confirmation: 1 item (Toys & Games) (UID 1655)
 
 - **Date:** 2026-11-30T01:30:21Z
