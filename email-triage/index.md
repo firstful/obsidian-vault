@@ -389,6 +389,7 @@ tags: [email-triage, index]
   - 2026-12-01 — ngrok Greenhouse CandidateAutoReply submission ack (no role named; UID 1737) → [[job-applications#2026-12-01 — Thank you for applying to ngrok (UID 1737)]]
   - 2026-12-01 — ngrok Inc. Greenhouse security code (39733897, action YES; UID 1735) → [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1735)]]
   - 2026-12-01 — ngrok Inc. Greenhouse security code (14171582, action YES; UID 1736) → [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1736)]]
+  - 2026-12-01 — Samsara hiring decision, not moving forward (Staff SWE; uid 1757) → [[job-applications#2026-12-01 — Samsara hiring decision (not moving forward): Staff Software Engineer (UID 1757)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
