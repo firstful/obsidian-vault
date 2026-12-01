@@ -33,3 +33,16 @@ Paid OpenCode account billing / tax-policy notices.
 - **Action required:** no — the $10.00 charge is automatic; no manual payment. If the Go plan is unwanted, cancel on the Go page before 2026-12-01 18:14 UTC. Charge tracked in [[calendar/2026-12-01 - Go in Default renewal charge]].
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional renewal notice, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
+
+## 2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)
+
+- **Date:** 2026-12-01T18:16:10Z
+- **UID:** 1733 (INBOX) · message-id: <010001a232d24586-dbb4efca-3974-4623-a6d4-7002fa86b909-000000@email.amazonses.com>
+- **Sender:** OpenCode <receipts@anoma.ly> (Reply-To help@anoma.ly)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Your OpenCode receipt #1266-7307
+- **Classification:** relevant (subscription payment receipt / transactional)
+- **Summary:** Stripe-issued receipt from OpenCode for **$10.00 paid 2026-12-01 13:14:51 EST** (receipt #1266-7307). Payment method: card ending 4772. Summary line: "Payment to OpenCode: $10.00; Amount paid: $10.00". This is the processed charge for the "Go in Default" renewal previously noticed by UID 1621 (same $10.00, same 1:14 PM EST / 18:14 UTC charge time). No attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers. Auth clean: DKIM pass (anoma.ly, amazonses.com), SPF pass, DMARC pass (policy=quarantine), ARC pass.
+- **Action required:** no — receipt for an already-processed $10.00 charge; no manual action. If the charge is unexpected, review/cancel in OpenCode Console (workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ`, Go plan) and contact help@anoma.ly.
+- **Related notes:** [[billing]], [[calendar/2026-12-01 - Go in Default renewal charge]], [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
+- **ledger-note:** no unsubscribe (transactional receipt, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
