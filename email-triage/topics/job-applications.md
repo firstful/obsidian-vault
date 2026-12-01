@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-01 — AlphaSense - Thank You for Applying (UID 1734)
+
+- **Date:** 2026-12-01T18:19:10Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport`/`X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables` org_id 4000295002 / person_id 295320353002 / silo_id 2)
+- **To:** sutliff.reed@gmail.com (INBOX/1734; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** AlphaSense - Thank You for Applying
+- **Message-Id:** <20261201181910.487415fda716b7e9@us.greenhouse-mail.io>
+- **UID:** 1734 (INBOX)
+- **Summary:** Greenhouse (Mailgun) application-submission acknowledgement for Reed's application to **Principal Engineer, Developer Experience (DevEx)** at **AlphaSense**. Body: "Thank you for applying for the Principal Engineer, Developer Experience (DevEx) role at AlphaSense! Our recruitment team is currently reviewing all applications, and we will reach out to you if your background aligns well with the position. We appreciate your patience during this process." + AlphaSense culture/company links (Instagram, about, blog, YouTube office videos). Pure submission ACK — no security code, no hiring decision, no attachment, no concrete date or deadline ("will reach out..." / "reviewing all applications" is not a date → no calendar note). Trust signals: `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id` CandidateAutoReply campaign hash `5ff5c19deab70c1acacf09a2`, DKIM pass (us.greenhouse-mail.io s=mailgun + mailgun.org s=mg), SPF/DMARC(p=none)/ARC pass, 13,798 B multipart/alternative, 0 attachments. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note. Dedupe: Message-Id hex tail `487415fda716b7e9` / 14-digit prefix `20261201181910` / bounded UID field and exact subject not previously in the topic or index (repo-wide pre-write checks clean) → distinct event, own section. First AlphaSense entry in this topic.
+- **Action required:** no — application received; recruiter review pending, no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-01 — Security code for your application to AlphaSense (UID 1732)
 
 - **Date:** 2026-12-01T18:15:26Z
