@@ -83,3 +83,12 @@ tags: [email-triage, paypal]
 - action-required: yes (pay $522.00 or contact PayPal before 2026-11-26 to avoid collections referral)
 - ledger-note: follow-up to UID 555 (102 days) and UID 952 (109 days) — same $522.00 balance, same 11/26 collections deadline, now 116 days. No unsubscribe performed (transactional). Calendar note: [[2026-11-26 - PayPal negative balance payment deadline]].
 - message-id: <A6.7D.10151.470530B6@ccg14mail01>
+
+## 2026-12-01 - PayPal autopay to Patreon failed ($5.35) - UID 1726
+- date: 2026-12-01T07:34:06-08:00 (stored 2026-12-01T15:34:17Z)
+- sender: service@paypal.com (to reedsut@gmail.com)
+- subject: Your payment didn't go through to Patreon
+- summary: Genuine PayPal payment-failure notice (SPF, DKIM, DMARC pass per headers; From paypal.com, template RT002977). Automatic payment of $5.35 USD to Patreon did not go through; headline "Keep your plan going"; next step is add/repair a funding source in PayPal wallet (autopay billing agreement B-9JE2842230868490X). Repeat of prior notices UID 623 (2026-11-09), 798 (2026-11-13), 1021 (2026-11-17). No attachments; no List-Unsubscribe (transactional). To contains "reed" but transactional, no unsubscribe performed.
+- action-required: yes (add/repair funding source in PayPal or Patreon auto-renew lapses)
+- ledger-note: no unsubscribe performed (transactional billing notice). Fourth notice for the same $5.35 Patreon autopay (UID 623, 798, 1021, 1726).
+- message-id: <F2.F0.12289.EE8EE0B6@ccg01mail05>
