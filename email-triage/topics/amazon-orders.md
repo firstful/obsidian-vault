@@ -1340,3 +1340,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a22ff04861-ca53ebbb-f93b-4149-8c48-3d097a5cd8b9-000000@email.amazonses.com>
 - **UID:** 1709 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-0525503-7253823, $36.44, 1 item Office Electronics; soft ETA "Arriving Thursday", no calendar/purchase note)
+## 2026-12-01 - Amazon payment declined / payment revision needed (UID 1750)
+
+- **Date:** 2026-12-01T21:35:30Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Amazon payment-declined notice (`payments-update@amazon.com`): "Your order is on hold because your payment was declined" / "Payment revision needed - Please update your payment method", recipient Emilee - PICKERINGTON, OH. Body exposed order #114-3102547-5883406 (1 item: Vitamins), Total 21.2 USD. Normal decline boilerplate present (TeleCheck FCRA notice, Synchrony/Amazon Store Card contact numbers, "call your bank using the number on the back of your card") — not a phishing red flag. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.44 designated permitted sender; SES client-ip 54.240.13.54), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Order-number grep of amazon-orders.md found no sibling confirmation/status/decline/refund for #114-3102547-5883406: standalone decline with no prior chain in the topic (not a re-send; new order number, new Message-ID). No hard date stated (only "on hold until payment updated") => no calendar/purchase note. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT => no auto-unsubscribe (recipient gate off, transactional).
+- **Action required:** yes — Emilee needs to update the payment method / resolve with bank for order #114-3102547-5883406 ($21.20) so Amazon can ship it. No Rook action.
+- **Message-ID:** <010001a23388c1d9-8939e0f3-6565-4227-b886-547ac405db66-000000@email.amazonses.com>
+- **UID:** 1750 (INBOX)
+- **Related notes:** [[amazon-orders]] (standalone payment-declined notice, order #114-3102547-5883406, $21.20, Vitamins; no sibling confirmation/decline/refund found in topic)
