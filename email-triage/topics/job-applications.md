@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-01 — Security code for your application to ngrok Inc. (UID 1735)
+
+- **Date:** 2026-12-01T18:23:26Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1735; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to ngrok Inc.
+- **Message-Id:** <6b0f109eb5835_18c6fe4c7074348@prod-jben-web-6b8cfb797-bzsfj.mail>
+- **UID:** 1735 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **ngrok Inc.** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 39733897. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B filename `6b0f109eb5263_18c6fe4c7074129@prod-jben-web-6b8cfb797-bzsfj.mail`); 18,319 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b0f109eb5835_18c6fe4c7074348@prod-jben-web-6b8cfb797-bzsfj.mail` (prod-jben-web security-code form, hex tail `18c6fe4c7074348`), code `39733897`, and UID 1735 not previously in the topic (repo-wide grep of hex tail / code / bounded UID field / subject / employer = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Same campaign hash (`5ff5c19deab70c1acacf09a2`) as other Greenhouse security-code interstitials, but a different employer (ngrok Inc.) and a fresh Message-Id — not a duplicate. First ngrok Inc. entry in this topic. Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 39733897 in the ngrok Inc. application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-01 — Security code for your application to AlphaSense (UID 1730)
 
 - **Date:** 2026-12-01T18:05:38Z
