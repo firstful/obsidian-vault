@@ -10,6 +10,7 @@ tags: [email-triage, index]
 - [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
 - [cloudflare](topics/cloudflare.md) — Cloudflare account notifications — zone activation confirmations, invoices, and service notices (transactional)
   - 2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan), action no (UID 1344) → [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]
+  - 2026-12-01 — Please update your payment information, action YES (UID 1713) → [[cloudflare#2026-12-01 — Please update your payment information (UID 1713)]]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
   - 2026-11-26 — AliExpress: "To pair with what you purchased" (UID 1527) → [[aliexpress#2026-11-26 — To pair with what you purchased (UID 1527)]]
