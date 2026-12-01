@@ -480,3 +480,14 @@ tags: [email-triage, gitea-mirror]
 - **Action required:** no — transactional CI notification; no calendar, bills, purchases or money note. Still noteworthy: 43 consecutive failures on unchanged sha 9d37763 mean the mirror workflow is broken; investigating the failing step/annotations in GitHub Actions (admin rights required to read logs) and restoring mirroring is a standing maintainer concern, not an action item for Reed from this email.
 - **Classification:** relevant — CI failure, recurring mirror breakage
 
+
+## 2026-12-01 — Run failed: Gitea mirror - main (9d37763) (UID 1708)
+
+- **UID / Message-ID:** 1708 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAdUl7nFw/1796093984@github.com>`
+- **Date:** 2026-12-01T03:00:04Z (email; run finished 2026-12-01T02:59:44Z UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** gitea-mirror@noreply.github.com
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror failed (2 annotations)" (HTML: "Gitea mirror: All jobs have failed", job "Gitea mirror / mirror" failed in 23 minutes and 11 seconds); workflow duration 23m15s ("23 minutes and 15.0 seconds") in the plain-text notification, finished 2026-12-01 02:59:44 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/46562347740 (run id 46562347740; check-suite token CS_kwDOTzxDUc8AAAAdUl7nFw). Recurring failure — 44th recorded failure on the unchanged commit 9d37763 (failing since 2026-11-08; anchor: UID 1665 = 43rd, run 46384027271, 2026-11-30 09:07). This is a RECURRING stuck-on-9d37763 case: nothing changed in the commit, so the mirror workflow itself is broken rather than a transient flake, and the mirror is not updating. Failed-step/annotation detail was not enriched: the repo is private, so unauthenticated GET /actions/runs/46562347740 and .../jobs both return 404 and raw job logs require repo admin rights; the per-job annotation count (2) is the best-available detail. No auto-unsubscribe: To is a noreply GitHub address with no "reed", and this is a transactional GitHub notification.
+- **Action required:** no — transactional CI notification; no calendar, bills, purchases or money note. Still noteworthy: 44 consecutive failures on unchanged sha 9d37763 mean the mirror workflow is broken; investigating the failing step/annotations in GitHub Actions (admin rights required to read logs) and restoring mirroring is a standing maintainer concern, not an action item for Reed from this email.
+- **Classification:** relevant — CI failure, recurring mirror breakage

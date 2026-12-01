@@ -234,6 +234,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Run failed: Gitea mirror - main (9d37763), 41st stuck-sha failure (UID 1624) → [[gitea-mirror#2026-11-28 — Run failed: Gitea mirror - main (9d37763) (UID 1624)]]
   - 2026-11-29 — Run failed: Gitea mirror - main (9d37763), 42nd stuck-sha failure (UID 1636, run 46239186265) → [[gitea-mirror#2026-11-29 — Run failed: Gitea mirror - main (9d37763) (UID 1636)]]
   - 2026-11-30 — Run failed: Gitea mirror - main (9d37763), 43rd stuck-sha failure (UID 1665, run 46384027271) → [[gitea-mirror#2026-11-30 — Run failed: Gitea mirror - main (9d37763) (UID 1665)]]
+  - 2026-12-01 — Run failed: Gitea mirror - main (9d37763), 44th stuck-sha failure (UID 1708, run 46562347740) → [[gitea-mirror#2026-12-01 — Run failed: Gitea mirror - main (9d37763) (UID 1708)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
