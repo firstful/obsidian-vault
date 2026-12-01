@@ -382,6 +382,7 @@ tags: [email-triage, index]
   - 2026-12-01 — AlphaSense Greenhouse security code (48979141, action YES; UID 1731) → [[job-applications#2026-12-01 — Security code for your application to AlphaSense (UID 1731)]]
   - 2026-12-01 — AlphaSense Greenhouse security code (66518140, action YES; UID 1732) → [[job-applications#2026-12-01 — Security code for your application to AlphaSense (UID 1732)]]
   - 2026-12-01 — AlphaSense Greenhouse CandidateAutoReply submission ack (Principal Engineer, Developer Experience (DevEx); UID 1734) → [[job-applications#2026-12-01 — AlphaSense - Thank You for Applying (UID 1734)]]
+  - 2026-12-01 — ngrok Greenhouse CandidateAutoReply submission ack (no role named; UID 1737) → [[job-applications#2026-12-01 — Thank you for applying to ngrok (UID 1737)]]
   - 2026-12-01 — ngrok Inc. Greenhouse security code (39733897, action YES; UID 1735) → [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1735)]]
   - 2026-12-01 — ngrok Inc. Greenhouse security code (14171582, action YES; UID 1736) → [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1736)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
