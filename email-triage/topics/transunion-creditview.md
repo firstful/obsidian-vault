@@ -30,3 +30,15 @@ TransUnion CreditView Dashboard alerts (via financial institution / CreditView c
 - **Summary:** TransUnion CreditView Dashboard (enrolled through a financial institution) daily monitoring detected a critical change to Emilee's TransUnion credit file: **"Your Credit Score Has Decreased"**. The email gives no creditor, score value, or point-change detail — sign in to the CreditView Dashboard through the financial institution to see what changed. The change may not be visible on the credit report/score until after the next weekly report and score refresh. Distinct from the 2026-11-15 delinquency alert (UID 963) in this topic — same sender/pattern, different alert type.
 - **Action required:** yes — Emilee should log in to the CreditView Dashboard through her financial institution promptly to review what drove the score decrease and take appropriate steps (verify accuracy, dispute if unrecognized/inaccurate, address any negative items).
 - **Notes:** Relevant transactional credit-monitoring alert (not marketing); no "List-Unsubscribe" header and unsubscribe is via dashboard email preferences. Recipient is Emilee (no "reed" in To) — no auto-unsubscribe action. DKIM/SPF/DMARC pass in transit (em-tuci.transunion.com via SparkPost/Iterable plumbing). No attachments. Related: [[transunion-creditview]] prior delinquency alert (UID 963).
+
+## 2026-12-01 — CreditView Report Alert for Emilee (score increased)
+
+- **Date:** 2026-12-01T22:24:15Z
+- **Sender:** TransUnion <transunion@em-tuci.transunion.com>
+- **To:** emileesutliff@gmail.com (routed via ingest@ffilt.us / reed@ffilt.us)
+- **Subject:** CreditView Report Alert for Emilee
+- **UID:** 1753 (INBOX, message-id `<E3.22.05035.F094F0B6@i-0b6fc49f7754fbb92.mta1vrest.sd.prd.sparkpost>`)
+- **Summary:** TransUnion CreditView Dashboard (enrolled through a financial institution) daily monitoring detected a critical change to Emilee's TransUnion credit file: **"Great Work! Your Credit Score Has Increased"**. The email provides no score value, point change, or account-level detail — sign in to the CreditView Dashboard through the financial institution to see what changed. The change may not be visible on the credit report/score until after the next weekly report and score refresh. Distinct from prior alerts in this topic (UID 963 delinquency, UID 1009 score decreased).
+- **Classification:** relevant (transactional credit-monitoring alert; not marketing)
+- **Action required:** no — informational positive alert; Emilee can log in to the CreditView Dashboard through her financial institution to review details if desired.
+- **Notes:** Recipient is Emilee (no "reed" in To) — no auto-unsubscribe action. No List-Unsubscribe header; unsubscribe/preferences managed via CreditView Dashboard. DKIM/SPF/DMARC/ARC pass in transit (em-tuci.transunion.com via SparkPost/Iterable). No attachments. Related: [[transunion-creditview]] prior delinquency alert (UID 963), score-decrease alert (UID 1009).
