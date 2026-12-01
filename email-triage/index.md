@@ -200,8 +200,9 @@ tags: [email-triage, index]
   - 2026-11-27 — eBay package delivered: SK hynix 16GB (4x4GB) ECC UDIMM, order #24-15446-45567, dropped off Nov 27, action no (UID 1580) → [[ebay-orders#2026-11-27 — eBay package delivered: SK hynix 16GB (4x4GB) ECC UDIMM (UID 1580)]]
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
   - 2026-11-23 — DSN: ingest@ffilt.us blocked, 554 5.7.1 DMARC policy rejected (Atlas Obscura newsletter forwarded via Gmail), action YES (UID 1343) → [[email-delivery#2026-11-23 | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)]]
-- [ellaola](topics/ellaola.md) — EllaOla subscription renewal / upcoming shipment notices (marketing)
+- [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
   - 2026-11-24 — EllaOla: "Your EllaOla upcoming shipment", subscription renewal (next charge 2026-11-27), action no (UID 1391) → [[ellaola#2026-11-24 — EllaOla: "Your EllaOla upcoming shipment" (UID 1391)]]
+  - 2026-12-01 — EllaOla: "Order #2969814 confirmed!", Kids' Essential Multivitamin (Tasteless + Iron), $89.67, order #2969814, action no (UID 1711) → [[ellaola#2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
   - 2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516), action no → [[experian#2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516)]]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
