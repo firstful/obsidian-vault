@@ -1571,3 +1571,17 @@ tags: [email-triage, job-applications]
 
 ### Related notes
 - [[job-applications]]
+
+## 2026-12-01 — Samsara hiring decision (not moving forward): Staff Software Engineer (UID 1757)
+
+- **Date:** 2026-12-01T23:36:24Z
+- **Sender:** Samsara Recruiting <no-reply@talent.samsara.com> (Gem/Mailgun relay; `X-Mailgun-Sending-Ip: 198.244.53.89`, `X-Feedback-Id: no-reply@talent.samsara.com::69f4de865d09050e87f623fa:mailgun`)
+- **To:** Reed Sutliff <sutliff.reed@gmail.com> (INBOX/1757; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Thank you for your interest in Samsara
+- **Message-Id:** <20261201233624.f49270fa224d6ae8@talent.samsara.com>
+- **UID:** 1757 (INBOX)
+- **Summary:** Samsara recruiting hiring decision / rejection notice for Reed's **Staff Software Engineer** application at **Samsara**. Body: "thank you for your interest in Samsara and for applying to the Staff Software Engineer position... Unfortunately the hiring team has decided to move forward with other candidates and additional feedback won't be able to be provided at this time." Encourages watching Samsara careers and LinkedIn/Instagram/X for future opportunities. Closes the Samsara track opened by the Greenhouse CandidateAutoReply submission ack UID 1282 (2026-11-21, "Thank you for applying to Samsara"). No attachments (15,640 B, text/html, quoted-printable). Authentic: DKIM pass (talent.samsara.com s=pic, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` and `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present, but no auto-unsubscribe — this is a relevant/transactional application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail. Dedupe: Message-Id hex tail `f49270fa224d6ae8`, 14-digit Mailgun timestamp prefix `20261201233624`, and UID 1757 not previously in topic -> distinct event, own section (dedupe by Message-Id, never subject; subject collides with ack UID 1282 family but Message-Id and decision subtype differ). No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
