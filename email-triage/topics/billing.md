@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)
+
+- **Date:** 2026-12-01T17:51:12Z
+- **UID:** 1729 (INBOX) · message-id: <81dbcfe7-cad6-4d15-8731-ebfb72d40516@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** You have a new statement
+- **Classification:** relevant (transactional medical billing statement / payment-plan notice; not marketing). No List-Unsubscribe/Precedence: bulk; DKIM/SPF/DMARC/ARC pass (osumc.edu/Proofpoint). No unsubscribe.
+- **Summary:** OSU Wexner Medical Center MyChart (Emilee) new statement for account ending **1707**. **Payment Plan Due: $30.00**, auto pay scheduled for **2026-12-04** from **Checking x9145**. Payment plan details: remaining balance **$535.89**, remaining payments **18**, monthly payment **$30.00**. "View balance details" link points to MyChart NoAcctLogin. Support: 614-293-2100.
+- **Action required:** no (autopay scheduled for 2026-12-04; verify funds in Checking x9145 and review in MyChart if needed)
+- **Related notes:** [[calendar/2026-12-04 - OSU Wexner MyChart payment plan autopay (acct 1707)]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional medical billing; To has no "reed").
+
 ## 2026-11-30 — Synchrony Google Store Financing payment due soon (acct ending 2023) (UID 1694)
 
 - **Date:** 2026-11-30T20:02:09Z
