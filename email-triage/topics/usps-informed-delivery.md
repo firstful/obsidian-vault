@@ -324,3 +324,12 @@ Informational only; never action-required.
 - Summary: Daily Informed Delivery digest for Tuesday 1 December 2026 — 3 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 3 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 3 item(s)" (mailpieces; senders visible in extracted text: USPS, OneMain Financial), "Package(s): No packages are available to display", "Expected 1-2 Days 0 item(s)", "Awaiting From Sender 0 item(s)", Outbound 0. Five mailpiece-scan JPEG attachments (mailer-14513.jpg 246040 bytes, content-14513.jpg 50144 bytes, 2880400566-010.jpg 34220 bytes, content-1202159236.jpg 53474 bytes, 2880400435-010.jpg 30580 bytes; 537026-byte message, body fetch truncated at 200 KB). No package exceptions, bills, deadlines, or account actions referenced.
 - Action required: no
 - Notes: Live triage (event id 1715). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header present; in-body unsubscribe URL left untouched). No sibling Emilee copy observed at triage time (INBOX search for this subject returned only UID 1715); if it arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage classification; counts and senders from QP-decode of the raw message). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-01 13:16 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Emilee copy)
+
+- UID: 1719 (INBOX) · message-id: <20261201131634.368a673d282a1258@email.informeddelivery.usps.com>
+- To: emileesutliff@gmail.com (Cloudflare caf_=ingest routing; Delivered-To: reed@ffilt.us) — mailbox Emilee
+- Date: 2026-12-01T13:16:34Z
+- Summary: 3 mailpiece(s) and 0 inbound package(s) arriving soon. Dashboard senders: USPS, OneMain Financial. 5 mailpiece scan JPEGs (mailer-14513.jpg 246040, content-14513.jpg 50144, 2880400566-010.jpg 34220, content-1202159236.jpg 53474, 2880400435-010.jpg 30580). Message size 537117.
+- Action required: no
+- Notes: Live triage (event id 1719). Emilee's mailbox copy; sibling of UID 1715 (Reed's copy, 12:37:09Z, msg-id tail 9bb062d473cbb56d) — byte-identical subject, distinct mailbox/message-id. Informational, not marketing — no unsubscribe performed. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts). Triage summary posted to #email-triage per inbound trigger.
