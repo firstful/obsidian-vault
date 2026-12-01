@@ -48,3 +48,15 @@ tags: [email-triage, shop-app]
 - Action required: no
 - Classification: promo/marketing.
 - Auto-unsubscribe: NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
+## 2026-12-01 — Shop: "Your $20 is waiting 🎁" (UID 1728)
+
+- UID / Message-ID: 1728 (INBOX) / <E1020100-18ED2B95AAF70E76-0D736F3C@shopify.com>
+- Date: 2026-12-01T15:42:28Z
+- From: Shop <noreply@email.shop.app>
+- To: emileesutliff@gmail.com
+- Subject: Your $20 is waiting 🎁
+- Summary: Promotional welcome-gift offer from the Shop app (Shopify) — "Your welcome gift won't wait around / Spend it in any store you like on Shop / Claim $20", with a December 5, 2026 claim-by deadline for a $20 discount valid with this email, plus a product carousel (Loops Lab Starter Set $139.00, Advwin LED Sensory Activity $154.99, Invizi USA Nundies Youth Pants - Medium $11.50) and "Claim $20" CTA. Footer states "This email contains promotional or sponsored content" and points at Shopify, 151 O'Connor Street, Ground floor, Ottawa ON, K2P 2L8. 72,725 bytes, HTML-only (no text/plain part), no attachments. DKIM pass on email.shop.app (s1) and sendgrid.info (smtpapi), ARC pass, SPF pass. RFC 8058 one-click List-Unsubscribe present (shop.app/unsubscribe) with List-Unsubscribe-Post: List-Unsubscribe=One-Click. No order, cart, billing, account, or household action. The December 5 claim window is a promo deadline, not a household obligation — no calendar note.
+- Action required: no
+- Classification: promo/marketing.
+- Auto-unsubscribe: NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
