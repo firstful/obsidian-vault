@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-01 — Security code for your application to ngrok Inc. (UID 1736)
+
+- **Date:** 2026-12-01T18:25:58Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1736; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to ngrok Inc.
+- **Message-Id:** <6b0f11362790d_184f664d488335c@prod-jben-web-6b8cfb797-thc2k.mail>
+- **UID:** 1736 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **ngrok Inc.** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 14171582. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,325 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1, i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b0f11362790d_184f664d488335c@prod-jben-web-6b8cfb797-thc2k.mail` (prod-jben-web security-code form, hex tail `488335c`), code `14171582`, and UID 1736 not previously in the topic (repo-wide grep of hex tail / code / bounded UID field / subject / employer = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Sibling-in-time to ngrok Inc. Greenhouse security code [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1735)]] (18:23:26Z, ~2.5 min earlier, code 39733897) — same employer/campaign hash (`5ff5c19deab70c1acacf09a2`), but a DIFFERENT code and a fresh Message-Id → new resubmission, not a duplicate (dedupe by Message-Id, never subject/hash). Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 14171582 in the ngrok Inc. application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-01 — Security code for your application to ngrok Inc. (UID 1735)
 
 - **Date:** 2026-12-01T18:23:26Z
