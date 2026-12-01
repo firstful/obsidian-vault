@@ -217,6 +217,7 @@ tags: [email-triage, index]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
   - 2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516), action no → [[experian#2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516)]]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
+  - 2026-12-01 — CreditView Report Alert for Emilee (account paid off), action no (UID 1752) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (account paid off)]]
   - 2026-12-01 — CreditView Report Alert for Emilee (score increased), action no (UID 1753) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (score increased)]]
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
