@@ -296,6 +296,7 @@ tags: [email-triage, index]
   - 2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601) → [[intel-web#2026-11-28 — Run failed: Playwright Tests - main (4018ba5) (UID 1601)]]
   - 2026-11-29 — Run failed: Playwright Tests - main (4018ba5) (UID 1631) → [[intel-web#2026-11-29 — Run failed: Playwright Tests - main (4018ba5) (UID 1631)]]
   - 2026-11-30 — Run failed: Playwright Tests - main (4018ba5) (UID 1662) → [[intel-web#2026-11-30 — Run failed: Playwright Tests - main (4018ba5) (UID 1662)]]
+  - 2026-12-01 — Run failed: Playwright Tests - main (4018ba5) (UID 1716) → [[intel-web#2026-12-01 — Run failed: Playwright Tests - main (4018ba5) (UID 1716)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
