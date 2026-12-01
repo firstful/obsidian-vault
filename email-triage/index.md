@@ -408,6 +408,7 @@ tags: [email-triage, index]
 - [paypal](topics/paypal.md) — PayPal account notices: negative balance/collections, autopay failures, statements, legal/terms updates, payment receipts (transactional)
   - 2026-11-22 — Negative balance $522.00 (116 days), 11/26 collections deadline, action YES (UID 1318) → [[paypal#2026-11-22 - PayPal negative balance $522.00 (116 days) - UID 1318]]
   - 2026-12-01 — PayPal autopay to Patreon failed ($5.35), action YES (UID 1726) → [[paypal#2026-12-01 - PayPal autopay to Patreon failed ($5.35) - UID 1726]]
+  - 2026-12-01 — Patreon (NADDPod) payment failed, update payment method, action YES (UID 1727) → [[paypal#2026-12-01 - Patreon payment to Not Another D&D Podcast failed, update payment method - UID 1727]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]

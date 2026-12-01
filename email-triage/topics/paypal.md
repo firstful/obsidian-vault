@@ -92,3 +92,12 @@ tags: [email-triage, paypal]
 - action-required: yes (add/repair funding source in PayPal or Patreon auto-renew lapses)
 - ledger-note: no unsubscribe performed (transactional billing notice). Fourth notice for the same $5.35 Patreon autopay (UID 623, 798, 1021, 1726).
 - message-id: <F2.F0.12289.EE8EE0B6@ccg01mail05>
+
+## 2026-12-01 - Patreon payment to Not Another D&D Podcast failed, update payment method - UID 1727
+- date: 2026-12-01T15:37:22Z
+- sender: Patreon Payments <payments@core.patreon.com> (to sutliff.reed@gmail.com)
+- subject: Your payment to Not Another D&D Podcast failed, please update your payment method
+- summary: Genuine Patreon payment-failure notice (DKIM pass d=core.patreon.com s=pdk1 + d=mailgun.org, SPF pass, DMARC pass policy=quarantine header.from=patreon.com, ARC pass; template_harddeclined, Mailgun). States the PayPal payment method (reedsut@gmail.com) could not be processed for the Not Another D&D Podcast membership and asks to add/update a payment method to continue the membership. No amount shown in visible body; prior Patreon/PayPal autopay in saga was $5.35 USD (UID 623/798/1021/1220/1726). No attachments; transactional billing notice, no List-Unsubscribe.
+- action-required: yes (update/repair payment method on Patreon to keep Not Another D&D Podcast membership active; verify PayPal funding source / PayPal negative-balance status)
+- ledger-note: no unsubscribe performed (transactional billing notice). Related PayPal/Patreon autopay saga (UID 623/798/1021 failures, UID 1220 succeeded $5.35, UID 1726 PayPal-side failure same day). Patreon-side hard-decline notice; distinct event.
+- message-id: <20261201153722.9d3112504d79362c@core.patreon.com>
