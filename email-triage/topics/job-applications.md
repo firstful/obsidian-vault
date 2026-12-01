@@ -33,6 +33,20 @@ tags: [email-triage, job-applications]
 ### Related notes
 - [[job-applications]]
 
+## 2026-12-01 — Thank you for applying to ngrok (UID 1737)
+
+- **Date:** 2026-12-01T18:28:09Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1737; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to ngrok!
+- **Message-Id:** <20261201182809.0ded23f1666f958a@us.greenhouse-mail.io>
+- **UID:** 1737 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-application submission ACK for Reed's application to **ngrok Inc.** (ngrok). Body: "Thanks for applying to ngrok Inc. We received your application and will review it right away. If your application seems like a good fit for the position we will contact you soon." No specific role named in the body — do not fabricate one. No attachments (10865 B, multipart/alternative). Plain submission-ack sub-type: `X-Mailgun-Tag: CandidateAutoReply` + `X-Feedback-Id: ...:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun` (NOT `ScheduledCandidateEmail`), no security code, no hiring decision, no rejection language. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass; `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline ("will contact you soon" is not a date). Dedupe: Message-Id hex tail `0ded23f1666f958a`, 14-digit Mailgun timestamp prefix `20261201182809`, and `**UID:** 1737` not previously in the topic → distinct event, own section (dedupe by Message-Id, never subject). First ngrok entry in this topic. Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; recruiter review pending, no next step or deadline. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-01 — Security code for your application to AlphaSense (UID 1730)
 
 - **Date:** 2026-12-01T18:05:38Z
