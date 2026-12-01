@@ -113,6 +113,8 @@ tags: [email-triage, index]
   - 2026-11-28 — Walmart order delivered (2nd drop-off): 2 items arrived (Melatonin Qty 2 — previously unavailable), 6 still unavailable, order #2000155-34096682, action no (UID 1618) → [[walmart-orders#2026-11-28 — Walmart order delivered (second drop-off, UID 1618, Order 2000155-34096682)]]
 - [wonderbly](topics/wonderbly.md) — Wonderbly Books personalized children's books: $15 credit/promo mail (marketing)
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
+- [welo](topics/welo.md) — Welo (joinwelo.com) account/payment-method notices (card on file expiring, etc.) (transactional)
+  - 2026-12-01 — Welo: card on file expiring (card ending 4772), action YES (UID 1717) → [[welo#2026-12-01 — Welo: card on file expiring (card ending 4772) (UID 1717)]]
 - [apple-developer](topics/apple-developer.md) — Apple Developer "Hello Developer" newsletter issues (Developer Center events, platform/tooling news; marketing)
 - [appliance-factory](topics/appliance-factory.md) — Appliance Factory & Mattress Kingdom purchase receipts and card refunds
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
