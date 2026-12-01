@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-01 — Security code for your application to AlphaSense (UID 1732)
+
+- **Date:** 2026-12-01T18:15:26Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1732; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to AlphaSense
+- **Message-Id:** <6b0f0ebe76c53_8534c681016e@prod-jben-web-6b8cfb797-q4775.mail>
+- **UID:** 1732 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **AlphaSense** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 66518140. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply` (that tag marks acks, not codes). 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,301 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1, i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `6b0f0ebe76c53_8534c681016e@prod-jben-web-6b8cfb797-q4775.mail` (prod-jben-web security-code form, hex tail `8534c681016e`), code `66518140`, and UID 1732 not previously in the topic (repo-wide grep of hex tail / code / bounded UID field / subject / employer = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). First AlphaSense entry in this topic; same campaign hash (`5ff5c19deab70c1acacf09a2`) as other Greenhouse security-code interstitials, but a different employer and a fresh Message-Id — not a duplicate. Sibling-in-time to AlphaSense application ACK UID 1734 (18:19:10Z, ~4 min later) — different sub-type, fresh Message-Id, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 66518140 in the AlphaSense application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-30 — Thank you for Applying to Homebound (UID 1676)
 
 - **Date:** 2026-11-30T15:15:23Z
