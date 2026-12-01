@@ -420,6 +420,7 @@ tags: [email-triage, index]
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
+  - 2026-12-01 — Shop: "Your $20 is waiting 🎁" welcome-gift promo, action no (UID 1728) → [[shop-app#2026-12-01 — Shop: "Your $20 is waiting 🎁" (UID 1728)]]
   - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
   - 2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614) → [[shop-app#2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614)]]
 
