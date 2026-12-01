@@ -1,5 +1,5 @@
 ---
-title: EllaOla — subscription renewal / upcoming shipment notices
+title: EllaOla — order confirmations, subscription renewal / upcoming shipment notices
 tags: [email-triage, ellaola, marketing]
 ---
 
@@ -17,3 +17,11 @@ Marketing / subscription-lifecycle mail from `info@ellaola.com` (EllaOla, baby s
 - Summary: Klaviyo subscription-renewal reminder: "Your subscription from EllaOla is set to renew shortly." Recurring subscription (every 4 weeks); next charge/renewal pin date 2026-11-27T23:30:36Z. Includes subscription portal links (send now, delay 1/2 weeks, manage). Marketing only — no booking, payment failure, or account action implied.
 - Action required: no
 - Notes: Classified promo/marketing (shipping/subscription notification). To lacks "reed" → no auto-unsubscribe. No List-Unsubscribe header (footer-only Klaviyo link).
+
+## 2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)
+
+- UID: 1711 (INBOX) · message-id: <E1020004-18ED0EF6C6AA9C86-88674E6A@shopify.com>
+- To: emileesutliff@gmail.com
+- Summary: Shopify order confirmation from EllaOla (store+57687900323@t.shopifyemail.com): Order #2969814, Kids' Essential Multivitamin — Tasteless + Iron, qty 1, every 4 weeks (subscription), subtotal $79.00 + shipping $5.00 + tax $5.67 = $89.67 USD. Paid via Mastercard ending 4780. Shipping to Emilee Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147. Standard shipping; HSA/FSA reimbursement eligible. Order date 2026-12-01.
+- Action required: no
+- Notes: Classified relevant (transactional order confirmation / purchase), not marketing. To lacks "reed" → no auto-unsubscribe gating (and not promo). Related purchase note: [[purchases/EllaOla Order 2969814]].
