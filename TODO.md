@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-11-30
+created: 2026-12-01
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 9 | High: 15 | Medium: 25 | Low: 31
+- Critical: 10 | High: 16 | Medium: 25 | Low: 31
 - Retired as complete: 0
-- Generated: 2026-11-30T06:33:54Z
+- Generated: 2026-12-01T06:30:47Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -22,6 +22,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Auto insurance installment $119.98 (overdue since 2026-11-19, Branch Insurance; manual pay) — [[2026-11-19 - Auto insurance installment]]
 - [ ] PayPal negative balance payment deadline $522.00 (overdue; due 2026-11-26 passed, collections referral risk) — [[2026-11-26 - PayPal negative balance payment deadline]]
 - [ ] OSU Wexner payment plan overdue $158.00 (overdue since 2026-11-16, auto-pay suspended; $90.00 off-plan) — [[2026-11-16 - OSU Wexner payment plan overdue]]
+- [ ] OSU Wexner MyChart balance past due $770.47 (not on plan; UID 1682, 2026-11-30) — review/pay or update plan in MyChart; contact 614-293-2100 — [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — pay or fold into plan; Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
 
 ## High
@@ -36,6 +37,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Accept or decline ESPN Fantasy Football trade proposal (CeeDee Lamb for Bijan Robinson) before Fri Nov 27 7:39 PM EST (deadline passed; trade likely expired — confirm) — [[espn-fantasy-football]]
 - [ ] Enter security code 66675783 in Twilio Greenhouse application and resubmit (UID 1547) — [[job-applications]]
 - [ ] Enter Ping Identity security code 71815945 in application and resubmit (UID 1599; earlier codes 73615411 UID 1598 and 60718812 UID 1597 superseded if pending) — [[job-applications]]
+- [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — [[job-applications]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — [[medical-appointments]]
 - [ ] Go in Default (OpenCode/Anomaly) $10.00 auto-renews 2026-12-01 18:14 UTC (1:14 PM EST); cancel on Go page before then if not wanted — [[2026-12-01 - Go in Default renewal charge]]
@@ -100,3 +102,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Review updated Discord Terms of Service/Privacy Policy/Paid Services Terms (effective 2026-12-15) — [[discord]]
 - [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — [[2026-12-05 - Kip's First Birthday & Doljanchi]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — [[unsubscribes]]
+
+## Retired this run
+- (none)
