@@ -378,6 +378,7 @@ tags: [email-triage, index]
   - 2026-11-30 — NetDocuments Greenhouse CandidateAutoReply submission ack (Principal Software Engineer; UID 1664) → [[job-applications#2026-11-30 — Thank you for applying to NetDocuments (UID 1664)]]
   - 2026-11-30 — Salesloft hiring decision, role closed (Principal Software Engineer, AI; UID 1673) → [[job-applications#2026-11-30 — We appreciate your interest in the Principal Software Engineer, AI role at Salesloft! (UID 1673)]]
   - 2026-11-30 — Homebound Ashby ATS application ACK (no role named; UID 1676) → [[job-applications#2026-11-30 — Thank you for Applying to Homebound (UID 1676)]]
+  - 2026-12-01 — AlphaSense Greenhouse CandidateAutoReply submission ack (Principal Engineer, Developer Experience (DevEx); UID 1734) → [[job-applications#2026-12-01 — AlphaSense - Thank You for Applying (UID 1734)]]
   - 2026-12-01 — AlphaSense Greenhouse security code (66518140, action YES; UID 1732) → [[job-applications#2026-12-01 — Security code for your application to AlphaSense (UID 1732)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
