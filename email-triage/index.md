@@ -400,6 +400,7 @@ tags: [email-triage, index]
 - [nationwide-pet](topics/nationwide-pet.md) — Nationwide Pet pet insurance marketing (Salesforce Marketing Cloud; auto-unsubscribe attempted)
   - 2026-11-25 — Nationwide Pet pet insurance promo "Your pet's healthcare plan", action no (UID 1457) → [[nationwide-pet#2026-11-25 — Your pet's healthcare plan (UID 1457)]]
 - [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices and subscription renewals (sales tax/VAT/GST on invoices, Go plan renewals)
+  - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
