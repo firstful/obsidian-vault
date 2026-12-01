@@ -450,6 +450,7 @@ tags: [email-triage, index]
   - 2026-11-29 — Sun 11/29 digest, Reed mailbox: 0 mailpieces, 2 inbound packages (SHIPBOB + AMAZON, expected 1-2 days, est. Nov 30), action no (UID 1639) → [[usps-informed-delivery#2026-11-29 12:12 — USPS Informed Delivery: "Your Daily Digest for Sun, 11/29 is ready to view"]]
   - 2026-11-30 — Mon 11/30 digest, Reed mailbox: 5 mailpieces (OneMain Financial), 1 inbound package (tracking 9200190244541326906252, expected today), action no (UID 1668) → [[usps-informed-delivery#2026-11-30 12:44 — USPS Informed Delivery: "Your Daily Digest for Mon, 11/30 is ready to view" (Reed copy)]]
   - 2026-12-01 — Tue 12/1 digest, Reed mailbox: 3 mailpieces (USPS, OneMain Financial), 0 inbound packages, action no (UID 1715) → [[usps-informed-delivery#2026-12-01 12:37 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Reed copy)]]
+  - 2026-12-01 — Tue 12/1 digest, Emilee mailbox: 3 mailpieces (USPS, OneMain Financial), 0 inbound packages, action no (UID 1719) → [[usps-informed-delivery#2026-12-01 13:16 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Emilee copy)]]
 - [vet-appointments](topics/vet-appointments.md) — Veterinary appointments (Cross Creeks Animal Hospital / IDEXX Vello): transactional appointment lifecycle notices for household pets (Suki, Maxine), action required
   - 2026-11-29 — Suki wellness appointment Dec 2 reminder, action YES (UID 1641) → [[vet-appointments#2026-11-29 — Suki wellness appointment Dec 2 reminder (Cross Creeks Animal Hospital)]]
 
