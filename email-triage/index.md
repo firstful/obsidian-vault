@@ -496,6 +496,7 @@ tags: [email-triage, index]
   - 2026-12-02 — Wed 12/2 digest, Emilee mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1775) → [[usps-informed-delivery#2026-12-02 12:58 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Emilee copy)]]
 - [vet-appointments](topics/vet-appointments.md) — Veterinary appointments (Cross Creeks Animal Hospital / IDEXX Vello): transactional appointment lifecycle notices for household pets (Suki, Maxine), action required
   - 2026-12-02 — Suki wellness appointment Dec 2 day-of reminder, action YES (UID 1773) → [[vet-appointments#2026-12-02 — Suki wellness appointment Dec 2 day-of reminder (Cross Creeks Animal Hospital)]]
+  - 2026-12-02 — Suki wellness visit invoice paid $410.80, action no (UID 1789) → [[vet-appointments#2026-12-02 — Suki wellness appointment invoice paid ($410.80, Cross Creeks Animal Hospital)]]
   - 2026-11-29 — Suki wellness appointment Dec 2 reminder, action YES (UID 1641) → [[vet-appointments#2026-11-29 — Suki wellness appointment Dec 2 reminder (Cross Creeks Animal Hospital)]]
 
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
