@@ -474,3 +474,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Statement notice addressed to Emilee: outstanding balance from a previous statement is now past due. “Balance Not On Plan” shown as $770.47. Payment Plan Details shown (informational): remaining balance $2,794.88, remaining payments 35, monthly payment $81.00, auto pay scheduled for Dec 15 (Checking x9145). Links in email point to MyChart no-acct login flows (make payment / view balance details / update plan / manage assistance). No hard due date stated in the body beyond “past due”; this is an action-required billing notice.
 - **Action required:** yes (review balance details in MyChart and pay/update plan as appropriate; contact 614-293-2100 if needed)
 - **Related:** [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
+
+## 2026-12-02 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1788)
+
+- **Date:** 2026-12-02T18:57:41Z (Wed 13:57:41 -0500)
+- **UID:** 1788 (INBOX) · message-id: <d64a17f9-dd64-46ff-9bfd-339fafb4854a@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Check In for Upcoming Visits
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (transactional MyChart e-check-in reminder for upcoming pediatric visit; no List-Unsubscribe)
+- **Summary:** MyChart notification addressed to Emilee Sutliff: check in online before Elijah's upcoming visit on **2026-12-03 at 1:00 PM EST with Dr. Kent Williams** at Nationwide Children's. eCheck-in link provided: https://mychart.nationwidechildrens.org/MyChart/s/N44XOB3XSBC7OZMS4DDTULSFKQ/echeckin (distinct from UID 1529 link). Phone 614-722-3450 (plain text; HTML footer lists 614-938-3000). Re-send/reminder for the same appointment already ledgered as UID 1529; no duplicate calendar note created, existing calendar note updated with this UID.
+- **Action required:** yes (complete online e-check-in before the 2026-12-03 13:00 EST visit)
+- **Related:** [[calendar/2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]], [[medical-appointments]]
