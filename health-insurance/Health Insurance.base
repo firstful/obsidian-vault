@@ -1,0 +1,46 @@
+filters:
+  and:
+    - file.inFolder("health-insurance")
+    - file.ext == "md"
+    - type == "insurance-document"
+properties:
+  file.name:
+    displayName: Document
+  document_type:
+    displayName: Type
+  document_date:
+    displayName: Date
+  year:
+    displayName: Year
+  patients:
+    displayName: Patient
+  claim_numbers:
+    displayName: Claims
+  duplicates:
+    displayName: Duplicate downloads
+views:
+  - type: table
+    name: All documents
+    order:
+      - file.name
+      - document_type
+      - document_date
+      - patients
+      - claim_numbers
+      - duplicates
+    sort:
+      - property: document_date
+        direction: DESC
+  - type: table
+    name: Specialized therapy
+    filters:
+      and:
+        - specialized_therapy == true
+    order:
+      - file.name
+      - document_date
+      - patients
+      - claim_numbers
+    sort:
+      - property: document_date
+        direction: ASC
