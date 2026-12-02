@@ -1350,3 +1350,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23388c1d9-8939e0f3-6565-4227-b886-547ac405db66-000000@email.amazonses.com>
 - **UID:** 1750 (INBOX)
 - **Related notes:** [[amazon-orders]] (standalone payment-declined notice, order #114-3102547-5883406, $21.20, Vitamins; no sibling confirmation/decline/refund found in topic)
+
+## 2026-12-02 - Amazon delivery confirmation: 3 items (Outdoor Lighting, Toys & Games, and more) (UID 1760)
+
+- **Date:** 2026-12-02T00:43:32Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 3 items: Outdoor Lighting, Toys & Games, and more
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" / "Delivered today" / "Package was left in a secure location", recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-1079224-5230618 (text/plain carried the key fields; ~106 KB HTML nav noise). Track package link names the same order (shipmentId=Nfm3nrgvm). No Total/Grand Total line in the Delivered body; the order amount $12.80 is recoverable from the sibling confirmation UID 1661 (same order #112-1079224-5230618, "Ordered 1 item: Toys & Games", Grand Total $12.80). Subject says "3 items: Outdoor Lighting, Toys & Games, and more" but only this one order number is exposed in the body - record only the exposed order; do not manufacture the other item/order details to match the subject count. Order-number grep traces to confirmation UID 1661; chain is confirmation UID 1661 -> Delivered UID 1760 (no Shipped/Out-for-delivery sibling found by order number). Soft "Delivered today" is not a hard date => no calendar/purchase note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.52 designated permitted sender; SES client-ip 54.240.13.123), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT => no auto-unsubscribe (recipient gate off).
+- **Action required:** no — delivery confirmation, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a23434e8a7-30fd29f0-0c11-40e1-8235-5abd77819759-000000@email.amazonses.com>
+- **UID:** 1760 (INBOX)
+- **Related notes:** [[amazon-orders]] (see UID 1661 — order confirmation for #112-1079224-5230618, $12.80, Toys & Games; this is the Delivered step of that order; body exposed only that order # despite "3 items" subject)
