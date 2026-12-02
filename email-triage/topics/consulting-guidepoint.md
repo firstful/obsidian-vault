@@ -15,3 +15,46 @@ tags: [email-triage, consulting-guidepoint]
 - Class: relevant — paid expert-network consultation request (auth: DKIM/SPF/DMARC pass for guidepointglobal.com)
 - Summary: Guidepoint has flagged Reed as a candidate expert for project #1831985 on the Property Technology Market. Client wants to discuss the market landscape for **tenant screening and different types of rental / landlord insurance** (guarantor insurance or rental protection insurance). Body has "Review Project" and "Decline Now" buttons; consultations are typically scheduled within 24-48 hours and faster responses improve selection odds. Warning in the footer: no third-party sources, including AI tools, may be used in the screening questions or during the consultation; Guidepoint may deny payment and remove the advisor from the network if that is violated.
 - Action required: yes — accept or decline project #1831985 via the Review Project link (or decline to improve future matching)
+
+## 2026-11-23T21:47:50Z — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973)
+- UID: 1374 (INBOX)
+- Date: 2026-11-23T21:47:50Z (Mon 23 Nov 2026, 16:47 EST)
+- Sender: EmmyRae Watson <emmyrae.watson@guidepointglobal.com> (p: +1 623 624 6118; New York/Boston/Phoenix)
+- To: Reed Sutliff <sutliff.reed@gmail.com> (routed into ingest via sutliff.reed+caf_=ingest=ffilt.us → reed@ffilt.us)
+- Subject: NEW - Guidepoint Consultation Request - Renters Insurance Technology & Property Management Software
+- Message-ID: <mrUUy_eSRNekDjFof_tILw@geopod-ismtpd-16>
+- Class: relevant — paid expert-network consultation request (auth: DKIM/SPF/DMARC pass for guidepointglobal.com; SendGrid relay). No List-Unsubscribe / Precedence: bulk / MailerLite-Mailchimp tells → NOT bulk marketing; unsubscribe gate does not apply despite To containing "reed".
+- Summary: Second Guidepoint project for Reed, project #1853973 on "Renters Insurance Technology & Property Management Software". Client seeks someone with experience in renters insurance, compliance, liability waiver, or property management software solutions. Body has "REVIEW PROJECT" and "DECLINE" buttons; consultations typically scheduled within 24-48 hours, faster responses improve selection odds. Advisor profile lists current employer as Chipotle Mexican Grill, Inc., conflicts NONE. Guidepoint is rolling out mandatory identity verification (gov ID + selfie) — currently skippable but becomes mandatory soon. Footer warning: no third-party sources or AI may be used in screening questions or during the consultation or payment may be denied / advisor removed.
+- Action required: yes — accept or decline project #1853973 via the Review Project link (or Decline to improve future matching). Reed decides; no automated action.
+
+## 2026-11-24T18:08:17Z — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973) [re-send]
+- UID: 1437 (INBOX)
+- Date: 2026-11-24T18:08:17Z (Tue 24 Nov 2026, 13:08 EST)
+- Sender: EmmyRae Watson <emmyrae.watson@guidepointglobal.com> (p: +1 623 624 6118; New York/Boston/Phoenix)
+- To: Reed Sutliff <sutliff.reed@gmail.com> (routed into ingest via sutliff.reed+caf_=ingest=ffilt.us → reed@ffilt.us)
+- Subject: Guidepoint – Renters Insurance Technology & Property Management Software – Please Accept or Decline
+- Message-ID: <XKh-Af5gQFWcc6gutkIHQQ@geopod-ismtpd-1>
+- Class: relevant — paid expert-network consultation request (auth: DKIM/SPF/DMARC pass for guidepointglobal.com; SendGrid relay). No List-Unsubscribe / Precedence: bulk / MailerLite-Mailchimp tells → NOT bulk marketing; unsubscribe gate does not apply despite To containing "reed".
+- Summary: Re-send / follow-up of the [[consulting-guidepoint#2026-11-23 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973)|UID 1374]] request — same project #1853973, same sender, but a distinct new message (new Message-ID, "Please Accept or Decline" subject framing) sent ~20h later; not a duplicate, logged separately. Described as a "time-sensitive project"; Angle: Advisors; project details: client seeks individuals with experience in renters insurance, compliance, liability waiver, or property management software solutions. "REVIEW PROJECT" and "DECLINE" buttons; consultations typically scheduled within 24-48 hours, faster responses improve selection odds. Advisor profile lists employer Chipotle Mexican Grill, Inc., conflicts NONE. Guidepoint rolling out mandatory identity verification (gov ID + selfie) — currently skippable, becomes mandatory soon. Footer warning: no third-party sources or AI in screening questions or consultations or payment may be denied / advisor removed.
+- Action required: yes — accept or decline project #1853973 via the Review Project link (or Decline to improve future matching). Reed decides; no automated action.
+
+## 2026-12-01T08:38:55Z — Guidepoint consultation request: Mayonnaise for Chain Restaurants
+- UID: 1712 (INBOX)
+- Date: 2026-12-01T08:38:55Z (Tue 01 Dec 2026, 03:38 EST)
+- Sender: Kamilya Nazarbekova <knazarbekova@guidepointglobal.com> (Project Manager, Athens; +30 21 0221 5860)
+- To: Reed Sutliff <sutliff.reed@gmail.com> (routed into ingest via sutliff.reed+caf_=ingest=ffilt.us → reed@ffilt.us)
+- Subject: PAID URGENT Consultation Request - Mayonnaise for Chain Restaurants
+- Message-ID: <DZu7v8gjR6O2nug30r0KMw@geopod-ismtpd-95>
+- Class: relevant — paid expert-network consultation request (auth: DKIM/SPF/DMARC pass for guidepointglobal.com; SendGrid relay). No List-Unsubscribe / Precedence: bulk → NOT bulk marketing; unsubscribe gate does not apply despite To containing "reed".
+- Summary: Guidepoint (Kamilya Nazarbekova, Project Manager) is seeking Reed as an expert for a project on "Mayonnaise for Chain Restaurants" (no project number in the email). Client wants to discuss purchasing and evaluation of mayonnaise products used by U.S. chain restaurants — how buyers assess suppliers, product specifications, pricing, and switching considerations. Body has "REVIEW PROJECT" and "DECLINE NOW" buttons; consultations typically scheduled within 24-48 hours, faster responses improve selection odds. Compensation offered. Footer warning: no third-party sources or AI may be used in screening questions or during the consultation or payment may be denied / advisor removed.
+- Action required: yes — accept or decline via the Review Project link (or Decline to improve future matching). Reed decides; no automated action.
+## 2026-12-02T16:11:25Z — Guidepoint consultation request: Mayonnaise for Chain Restaurants
+- UID: 1781 (INBOX)
+- Date: 2026-12-02T16:11:25Z (Wed 02 Dec 2026, 11:11 EST)
+- Sender: Kamilya Nazarbekova <knazarbekova@guidepointglobal.com> (Project Manager, Athens; p: +30 21 0221 5860)
+- To: Reed Sutliff <sutliff.reed@gmail.com> (routed into ingest via sutliff.reed+caf_=ingest=ffilt.us → reed@ffilt.us)
+- Subject: PAID URGENT Consultation Request - Mayonnaise for Chain Restaurants
+- Message-ID: <AHf7SoVqSKqiRzXc8cYPmg@geopod-ismtpd-109>
+- Class: relevant — paid expert-network consultation request (auth: DKIM pass guidepointglobal.com/sendgrid.info, SPF pass, DMARC pass policy=none, ARC pass; SendGrid relay). No List-Unsubscribe / Precedence: bulk / MailerLite-Mailchimp tells → NOT bulk marketing; unsubscribe gate does not apply despite To containing "reed".
+- Summary: Third Guidepoint PM (Kamilya Nazarbekova, Athens) outreach to Reed for a paid urgent consultation on "Mayonnaise for Chain Restaurants" (no project number stated in body). Client seeks experts to discuss purchasing and evaluation of mayonnaise products used by U.S. chain restaurants, including how buyers assess suppliers, product specifications, pricing, and switching considerations; relevant backgrounds include foodservice procurement, culinary/R&D, supply chain, or category management for multi-unit restaurant operators. "REVIEW PROJECT" and "DECLINE" buttons provided; Guidepoint notes consultations are typically scheduled within 24-48 hours. Standard Guidepoint footer: no third-party sources or AI in screening questions or consultations or payment may be denied / advisor removed.
+- Action required: yes — accept or decline via the Review Project/Decline links (Reed decides; no automated action). No concrete deadline stated beyond the typical 24-48h scheduling window, so no calendar note created.

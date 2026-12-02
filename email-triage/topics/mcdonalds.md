@@ -62,3 +62,27 @@ tags: [email-triage, mcdonalds]
 - **Message-ID:** `<010001a1fb047f28-2963eb4b-9125-40bf-a044-3667c38b5ce4-000000@email.amazonses.com>`
 - **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
 - **Related notes:** [[mcdonalds]]
+
+## 2026-11-29 — McDonald's mobile order receipt: $23.78 (UID 1648)
+
+- **UID:** 1648 (INBOX)
+- **Date:** 2026-11-29T18:40:20Z (order placed 11/29/2026 01:40:07 PM local)
+- **Sender:** McDonald's Account Services <DoNotReply_US@us.mcdonalds.com> (To: reedsut@gmail.com; forwarded via Cloudflare Email Routing → ingest@ffilt.us)
+- **Subject:** Thanks for placing a mobile order!
+- **Summary:** Mobile Order & Pay receipt (transactional), Order# YJ85 / Check-In# YJ85-IE33TI, placed 11/29/2026 01:40:07 PM at REYNOLDSBURG 13885, 13885 Reynoldsburg Baltimore Rd, Reynoldsburg, OH 43068 (614-866-0318) — same Reynoldsburg store as UID 1260. Items: 6 pc. Chicken McNuggets Happy Meal qty 2 $11.98 (ketchup packet, kids fry, extra kids fry, Pokémon toy, chocolate milk), 10 pc. Chicken McNuggets Large Meal qty 1 $9.59 (tangy BBQ dipping sauce x2, large fries, large Sprite), Daily Double qty 2 $7.98; 20%-off-$10+ offer applied as Discount $5.91. Subtotal $23.64, Tax $0.14 (7.75% on $1.75 base), **Total $23.78**, Total Savings $5.91. Paid by MasterCard ending 4772, approved $23.78, authorization/sequence SH59MMSC42WC9Z59, Merchant ID MCD-US-20080, balance $0.00. No attachments/List-Unsubscribe. System-generated email ("please do not reply"); receipt notes it will not reflect drive-thru check-in changes. Sibling of UIDs 640/673/849/979/1260 — same sender/template, distinct order number + message-id, not a duplicate.
+- **Action required:** no (receipt only; no order issue, refund or follow-up requested)
+- **Message-ID:** `<010001a2289bab76-0deea496-784f-4717-a2a6-192e17abf30c-000000@email.amazonses.com>`
+- **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
+- **Related notes:** [[mcdonalds]]
+
+## 2026-12-02 — McDonald's mobile order receipt: $18.12 (UID 1790)
+
+- **UID:** 1790 (INBOX)
+- **Date:** 2026-12-02T19:42:25Z (order placed 12/02/2026 02:42:20 PM local per authorization)
+- **Sender:** McDonald's Account Services <DoNotReply_US@us.mcdonalds.com> (To: reedsut@gmail.com; forwarded via Cloudflare Email Routing → ingest@ffilt.us)
+- **Subject:** Thanks for placing a mobile order!
+- **Summary:** Mobile Order & Pay receipt (transactional), Order# BG06 / Check-In# BG06-OF22DY, placed at PCKRTON/S.R. 256, 1091 Hill Rd, Pickerington, OH 43147-8886 (614-759-1007). Items: 20% off $10+ applied (discount $4.53), 20 pc Chicken McNuggets qty 1 $8.99 (Tangy BBQ Dipping Sauce x3), Large French Fries qty 1 $3.99, Double Hamburger qty 1 $2.99 (NO Mustard / NO Diced Onions / NO Pickle), Reduced Sugar Red Bull Frosted Cranberry Energizer qty 1 $4.79, Hamburger qty 1 $1.89 (NO Mustard / NO Ketchup / NO Diced Onions / NO Pickle / NO Regular Bun / NO Salt). Subtotal $18.12, Tax $0.00, **Total $18.12**, Total Savings $4.53. Paid by MasterCard ending 4772, approved $18.12, authorization 12/02/2026 02:42:20 PM, Merchant ID MCD-US-11127, Sequence T2WNK2X7C5NRGD69, balance $0.00. No attachments/List-Unsubscribe. System-generated email ("please do not reply"); receipt notes it will not reflect drive-thru check-in changes. Sibling of UIDs 640/673/849/979/1260/1648 — same sender/template, distinct order number + message-id, not a duplicate.
+- **Action required:** no (receipt only; no order issue, refund or follow-up requested)
+- **Message-ID:** `<010001a2384798ba-563b7140-b981-4f2f-8a24-5a64d7e95230-000000@email.amazonses.com>`
+- **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
+- **Related notes:** [[mcdonalds]]

@@ -301,3 +301,52 @@ tags: [email-triage, security-alerts]
 - **Summary:** Venmo reports a new remembered device added to the account: "Generic Smartphone via Venmo App" on Friday, November 20 at 06:00 AM PST (14:00Z). If it was Reed, no action needed; if not, reset the Venmo password immediately (Forgot your password? in-app or venmo.com) and contact Venmo Support (help.venmo.com/hc/en-us/requests/new?ticket_form_id=624807) to confirm the account is secure. To contains "reed" but the message is transactional security mail → no auto-unsubscribe.
 - **Action required:** yes (if unrecognized) — verify the new "Generic Smartphone via Venmo App" device was Reed's; if not, reset password + contact Venmo Support. no (if recognized).
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-11-23 — Meta passkey created (UID 1361)
+
+- **Date:** 2026-11-23T16:02:24Z (email Date Mon, 23 Nov 2026 08:02:24 -0800; body clock "Monday, November 23, 2026 at 11:02 AM" Eastern — home metro, consistent with send header)
+- **UID:** 1361 (INBOX, message-id <638f3b47-e0e9-4459-9644-5d0e1f4ff1f7@account.meta.com>, 29,300 B, no attachments)
+- **Sender:** Meta <security@account.meta.com> (Reply-To noreply@account.meta.com; X-Facebook-Notify passkey_mutation)
+- **To:** reedsut@gmail.com (Gmail → Cloudflare Email Routing forward → `Delivered-To: reed@ffilt.us`; `Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`)
+- **Subject:** Did you just create a passkey?
+- **Classification:** relevant — transactional Meta account-security alert (passkey created), not marketing. Clean auth: SPF pass (security@account.meta.com designates 69.171.232.144), DKIM pass d=account.meta.com, DMARC/ARC pass (google.com i=1/i=2), from mail-mail.facebook.com. Carries an RFC 8058 one-click List-Unsubscribe + List-Unsubscribe-Post (Meta security-mail footer, `Feedback-ID: passkey_mutation:Facebook`) — same class as the Instagram login-code notices (UIDs 1218/1219/1224): transactional security mail, do NOT auto-unsubscribe (suppressing would hide future account-security alerts).
+- **Summary:** Meta reports a **passkey was created** on the account: **Pixel 8a, Android**, location **Pickerington, OHIO, US** (home metro), 2026-11-23 11:02 AM Eastern. The body flags it as an **"Unrecognized device"** and offers "This wasn't me" / "If this was you, ignore this email" CTAs. Profiles in account: _ginger_snapz_ (Threads), Reed Sutliff (Facebook), _ginger_snapz_ (Instagram). A Pixel 8a in Pickerington is a familiar household device/location (cf. Sam's Club UID 1321 Pixel 8a), so likely household-initiated; the "Unrecognized device" tag is a template label — passkey enrollment on a new-ish device can trigger it. If Reed did not create the passkey, use "This wasn't me" and secure the Meta account (change password, review active sessions/passkeys, enable 2FA).
+- **Action required:** conditional — no (if Reed created the passkey on the Pixel 8a, just ignore); yes (if unrecognized — tap "This wasn't me", change the Meta/Facebook password, review passkeys and active sessions, enable 2FA).
+- **Related notes:** [[security-alerts|Security alerts]], [[samsclub#2026-11-22 — Sam's Club sign-in from new device (UID 1321)|Sam's Club Pixel 8a sign-in (UID 1321)]] (same household device)
+
+## 2026-11-24 — 1Password new sign-in alert (moto g play - 2026, Ohio US) (UID 1384)
+
+- **Date:** 2026-11-24T01:01:35Z (email Date Tue, 24 Nov 2026 01:01:35 +0000; body clock Monday, November 23, 2026 at 8:01pm EST)
+- **UID:** 1384 (INBOX, message-id `<010101a20b128f7f-df7f2d56-c159-4356-9926-caf3f99f5147-000000@us-west-2.amazonses.com>`, 37,898 B, no attachments)
+- **Sender:** 1Password <hello@1password.com> (DKIM pass d=1password.com s=pv2rcpuajbwuypbqw43fotan7oaldzbw + d=amazonses.com; DMARC pass p=QUARANTINE; SPF pass; ARC pass google.com i=1/i=2)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** New 1Password sign-in alert
+- **Classification:** relevant — transactional account-security new-device sign-in notice (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers → no unsubscribe action (transactional security mail).
+- **Summary:** 1Password reports a new sign-in to the account reedsut@gmail.com on a new device: **moto g play - 2026**, **Ohio, United States (76.73.229.106)**, Monday, November 23, 2026 at 8:01pm EST. If recognized, no action needed. If not recognized, secure the account immediately (https://support.1password.com/unrecognized-device/) and review/manage trusted devices at https://my.1password.com/profile. The IP 76.73.229.106 is in the Ohio metro (consistent with the household in Pickerington); a moto g play - 2026 is a plausible household Android device (cf. Google sign-in alert UID 584 on a Motorola moto g play - 2026). No attachments.
+- **Action required:** conditional — no (if Reed signed in on the moto g play - 2026 in Ohio, just ignore); yes (if unrecognized — follow 1Password's unrecognized-device steps, change the account password, review trusted devices, enable 2FA if not already).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To contains "reed" but no unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-11-24 — Instagram login verification code (UID 1428)
+
+- **Date:** 2026-11-24T17:31:12Z (email Date 2026-11-24 17:31:12 UTC)
+- **UID:** 1428 (INBOX, message-id <4ee286eb-fef3-49da-b3ad-55f07d17d71b@account.meta.com>, 29,397 B, no attachments)
+- **Sender:** Meta <noreply@account.meta.com> (Instagram / Meta account security)
+- **To:** reedsut@gmail.com
+- **Subject:** Use 1880049173 to log into Instagram
+- **Classification:** relevant — transactional account-security login one-time verification code (not marketing). Fourth Instagram login code in the family (after UIDs 1218/1219/1224 on 2026-11-20). To contains "reed" but this is transactional security mail; no auto-unsubscribe (suppressing would hide future security alerts).
+- **Summary:** Meta/Instagram sent a one-time login verification code **1880049173** to reedsut@gmail.com for an Instagram sign-in attempt. Code is time-sensitive (short expiry, typically ~10 minutes). Body is the standard Meta account-security verification notice. If Reed did not initiate the Instagram sign-in, treat as a potential account-takeover attempt and secure the Instagram/Meta account (change password, review active sessions, enable 2FA).
+- **Action required:** yes (time-sensitive) — enter the code at Instagram if Reed initiated the sign-in; if not requested, change the Instagram/Meta account password immediately and review account security / active sessions.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647)
+
+- **Date:** 2026-11-29T17:41:03Z (email Date 2026-11-29 17:41:03 UTC)
+- **UID:** 1647 (INBOX, message-id <010001a22865644f-74fd1248-ac20-46f2-9c3a-679a229c8243-000000@email.amazonses.com>, 32,942 B, no attachments)
+- **Sender:** MyDisney via ESPN <verify@mydisney.espn.com> (Amazon SES relay `email.amazonses.com`)
+- **To:** reedsut@gmail.com
+- **Subject:** Your one-time passcode for ESPN
+- **Classification:** relevant — transactional account-security one-time passcode (not marketing). Amazon SES is an ESP relay, not a marketing signal; no marketing payload. To contains "reed" but this is transactional security mail → no auto-unsubscribe (suppressing would hide future login/security codes).
+- **Summary:** MyDisney/ESPN sent a one-time passcode for an ESPN sign-in to reedsut@gmail.com. Unlike the Meta/Instagram login-code family (UIDs 1218/1219/1224/1428), the code is NOT in the subject — it is body-only, so no audited body fetch was made and the short-lived bearer secret is deliberately not recorded in the vault. If Reed did not initiate the ESPN sign-in, treat as a potential account-takeover attempt and secure the ESPN/MyDisney account (change password, review active sessions, enable 2FA).
+- **Action required:** yes (time-sensitive) — enter the code at ESPN if Reed initiated the sign-in; if not requested, change the ESPN/MyDisney account password immediately and review account security / active sessions.
+- **Related notes:** [[security-alerts|Security alerts]], [[espn-fantasy-football|ESPN fantasy football]]

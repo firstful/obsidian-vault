@@ -17,5 +17,5 @@ tags: [calendar, pet, health, vet]
 - **When:** Wed 2026-12-02, 2:00 PM (America/New_York).
 - **Where:** Cross Creeks Animal Hospital, 1540 Cross Creeks Blvd., Pickerington, OH 43147. Phone: (614) 501-9999.
 - **Action:** Confirm the appointment and complete the pre-visit forms via the Vello client portal (app.vello.idexx.com) before Dec 2. "We will notify you when Suki is ready for pickup."
-- Source: email triage UID 1119 — [[vet-appointments]].
+- Source: email triage UID 1119 (original notice) + UID 1641 (2026-11-29 reminder) + UID 1773 (2026-12-02 day-of reminder) + UID 1789 (2026-12-02 invoice, paid $410.80) — [[vet-appointments]].
 - See also [[Pet Insurance - Suki]].
