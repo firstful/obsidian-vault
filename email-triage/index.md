@@ -225,6 +225,8 @@ tags: [email-triage, index]
 - [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
   - 2026-11-24 — EllaOla: "Your EllaOla upcoming shipment", subscription renewal (next charge 2026-11-27), action no (UID 1391) → [[ellaola#2026-11-24 — EllaOla: "Your EllaOla upcoming shipment" (UID 1391)]]
   - 2026-12-01 — EllaOla: "Order #2969814 confirmed!", Kids' Essential Multivitamin (Tasteless + Iron), $89.67, order #2969814, action no (UID 1711) → [[ellaola#2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)]]
+- [exa](topics/exa.md) — Exa product/marketing announcements (marketing; auto-unsubscribed where applicable)
+  - 2026-12-02 — Exa: "Introducing Exa Decisions" (UID 1795), action no → [[exa#2026-12-02 — Introducing Exa Decisions (UID 1795)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
   - 2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516), action no → [[experian#2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516)]]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
