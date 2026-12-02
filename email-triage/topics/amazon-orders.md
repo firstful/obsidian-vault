@@ -1351,6 +1351,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 1750 (INBOX)
 - **Related notes:** [[amazon-orders]] (standalone payment-declined notice, order #114-3102547-5883406, $21.20, Vitamins; no sibling confirmation/decline/refund found in topic)
 
+## 2026-12-02 - Amazon delivery confirmation: 1 item (Pet Supplies) (UID 1761)
+
+- **Date:** 2026-12-02T00:43:31Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Pet Supplies
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today" / "Package was left in a secure location", recipient Emilee - PICKERINGTON, OH. Body exposed `Order #112-9047986-7121014` (1 item: Pet Supplies, category/count from Subject); no Total/Grand Total line in the Delivered body — amount recovered from earlier chain: $18.77 (confirmation UID 1690 / Shipped UID 1707). Soft "Delivered today" is not a hard date ⇒ no calendar/purchase note. Order-number grep links the full chain: confirmation UID 1690 → Shipped UID 1707 → this Delivered UID 1761 (final delivery step). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.54 designated permitted sender; SES client-ip 54.240.13.12), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off). Classification: shipping/delivery notification → promo/marketing, action no; compact paper-trail entry kept per household convention.
+- **Action required:** no — delivery confirmation, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a23434e427-8160487e-bd64-4b05-81e6-8414ee99af8f-000000@email.amazonses.com>
+- **UID:** 1761 (INBOX)
+- **Related notes:** [[amazon-orders]] (see UID 1690 — order confirmation for #112-9047986-7121014, $18.77, Pet Supplies; UID 1707 — Shipped step for same order; this is the final Delivered step)
+
 ## 2026-12-02 - Amazon delivery confirmation: 3 items (Outdoor Lighting, Toys & Games, and more) (UID 1760)
 
 - **Date:** 2026-12-02T00:43:32Z
