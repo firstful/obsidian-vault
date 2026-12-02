@@ -1425,3 +1425,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23880c5ee-d419383e-9e4a-47e5-a964-6a2aba520df4-000000@email.amazonses.com>
 - **UID:** 1798 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-8734450-7333837, $10.66, 1 item Makeup; see UID 1691 confirmation for same order, $132.77, 11 items; UID 1772 shipped 1 item Personal Care $6.34; UID 1786 shipped 9 items Health Care/Personal Care/more $118.43 for same order — distinct shipment)
+
+## 2026-12-02 — Amazon payment declined (repeat) / payment revision needed (UID 1799)
+
+- **Date:** 2026-12-02T21:35:32Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Repeat transactional Amazon payment-declined notice for the same held order as UID 1750 (order #114-3102547-5883406, 1 item Vitamins, $21.20 USD, Emilee - PICKERINGTON, OH). "Your order is on hold because your payment was declined" / "Payment revision needed" / "Please update your payment method" / "View or edit order" (link to order-details?orderID=114-3102547-5883406). TeleCheck FCRA notice (800-366-2425) included — normal boilerplate for genuine declines. New Message-ID vs UID 1750; underlying held order unchanged (no payment updated since the prior decline). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass bounces.amazon.com, DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe gating; transactional and no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header present. No calendar/purchase note (held order, no hard date or shipping event).
+- **Action required:** yes — Emilee must update/repair the payment method with Amazon (verify card details with bank, or resolve the TeleCheck issue) to release the held order; no action for Rook. Repeat delivery does not change the required action.
+- **Message-ID:** <010001a238af25a9-0f8aa891-e497-4a7a-a49a-4fc57c44c133-000000@email.amazonses.com>
+- **UID:** 1799 (INBOX)
+- **Related notes:** [[amazon-orders]] (repeat of UID 1750 decline; same order #114-3102547-5883406, $21.20, Vitamins; held pending payment revision)
