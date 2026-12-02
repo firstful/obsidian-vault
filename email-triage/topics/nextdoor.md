@@ -36,3 +36,14 @@ tags: [email-triage, nextdoor]
 - **Summary:** Nextdoor agency-authored neighborhood safety alert for Summerfield Subdivision (same alert family as UID 1769, distinct message/UID). Email body content is login-gated behind Nextdoor ("content temporarily unavailable"); alert specifics not visible in message - review on Nextdoor for details. Feedback-ID `agency_authored_alert_email:us:rs:nextdoor`; List-Id `<agency_alert_78248719.lists.nextdoor.com>`; List-Unsubscribe + List-Unsubscribe-Post one-click present. DKIM/SPF/DMARC/ARC pass (email.nextdoor.com/sendgrid.info, DMARC pass policy=reject header.from=nextdoor.com). Classified as relevant informational safety alert, not marketing; no auto-unsubscribe.
 - **Action required:** no (review on Nextdoor if you want alert details; no email action required)
 - **Classification:** relevant (neighborhood safety alert), action no
+
+## 2026-12-02 - Important security update: Fraudulent identity verification alerts (UID 1797) <no-reply@ms.email.nextdoor.com>
+- **UID:** 1797 (INBOX)
+- **Date:** 2026-12-02T20:39:31Z
+- **Sender:** Nextdoor <no-reply@ms.email.nextdoor.com>
+- **To:** reedsut@gmail.com (forwarded to reed@ffilt.us)
+- **Subject:** Important security update: Fraudulent identity verification alerts
+- **Message-ID:** `<rU96HwymSpmHKUvLHyQOYQ@geopod-ismtpd-71>`
+- **Summary:** Nextdoor security notice: on 2026-12-02 a bad actor used compromised credentials to access a public agency account in Ohio on Nextdoor and publish fraudulent "identity verification" posts that triggered email/push notifications to some area users. Nextdoor secured the compromised account, removed the fraudulent messages, and reports no evidence Nextdoor member accounts/data were compromised. Guidance: if a matching fraudulent message was received, do not click links and delete it; Nextdoor will never ask to verify identity via a site requesting payment details, passwords, or SSNs. Report suspicious messages via Nextdoor Help Center. Auth: DKIM pass (ms.email.nextdoor.com, sendgrid.info), SPF pass, DMARC pass (policy=reject header.from=nextdoor.com), ARC pass. No List-Unsubscribe/List-Unsubscribe-Post/List-Id/Precedence bulk markers.
+- **Action required:** no (informational security notice; delete any matching fraudulent message and do not click links)
+- **Classification:** relevant (security notice), action no
