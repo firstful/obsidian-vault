@@ -45,3 +45,15 @@ Transactional delivery-order confirmations and account/legal notices from Seamle
 - **Action required:** no (informational; review updated Terms before 2026-12-15 if desired)
 - **Auth:** DKIM pass (a.grubhub.com s1, sendgrid.info smtpapi), SPF pass, DMARC pass (p=reject, header.from=grubhub.com), ARC pass (google.com). List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT.
 - **Related notes:** none
+
+## 2026-12-02 — Grubhub Terms of Use update (UID 1780)
+
+- **Date:** 2026-12-02T14:53:06Z
+- **Sender:** Grubhub <email@a.grubhub.com> (To: emileesutliff@gmail.com)
+- **Subject:** We're updating our Terms of Use
+- **UID:** 1780 (INBOX, message-id `<O4M3j4I8RsSSnbB1WWQGKA@geopod-ismtpd-192>`)
+- **Classification:** relevant (account/legal notice; transactional Terms of Use update) — action-required: **no**
+- **Summary:** Grubhub notified that its Terms of Use are being updated, including dispute resolution/arbitration agreement changes and minor other changes. Updated Terms take effect 2026-12-15; continued use on/after that date constitutes acknowledgment/agreement. This is a one-time notice (sender states no additional emails). No List-Unsubscribe/bulk marketing headers present. Same campaign/subject as UID 1778 (different recipient/message-id).
+- **Action required:** no (informational; review updated Terms before 2026-12-15 if desired)
+- **Auth:** DKIM pass (a.grubhub.com s1, sendgrid.info smtpapi), SPF pass, DMARC pass (p=reject, header.from=grubhub.com). List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT.
+- **Related notes:** [[email-triage/topics/seamless#2026-12-02 — Grubhub Terms of Use update (UID 1778)|UID 1778 same ToU notice]]
