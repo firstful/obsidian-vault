@@ -1436,3 +1436,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a238af25a9-0f8aa891-e497-4a7a-a49a-4fc57c44c133-000000@email.amazonses.com>
 - **UID:** 1799 (INBOX)
 - **Related notes:** [[amazon-orders]] (repeat of UID 1750 decline; same order #114-3102547-5883406, $21.20, Vitamins; held pending payment revision)
+
+
+## 2026-12-02 — Amazon shipping notification: 1 item (Office Electronics) - Shipped (UID 1802)
+
+- **Date:** 2026-12-02T23:12:08Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Office Electronics
+- **Summary:** Amazon shipment-tracking notification (`shipment-tracking@amazon.com`): "Emilee, your Cyber Monday Deals package is on the way!" — status step Shipped (Ordered → Shipped → Out for delivery → Delivered), recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-0525503-7253823; Total 36.44 USD. Category/count "1 item: Office Electronics" comes from the Subject; item-level detail is not extractable from the ~135 KB HTML nav noise — do not manufacture it. Order-number grep links this to the same-order confirmation UID 1709 (2026-12-01, 1 item, $36.44, Office Electronics, soft ETA "Arriving Thursday") — this is the Shipped status step for that order, not a new order and not a re-send (different UID/message-id, different event type). Per household convention, Amazon shipment-tracking "Shipped N items" notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. ETA prose "Arriving tomorrow" is a soft relative promise (no hard calendar date) — no calendar/purchase note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.46 designated permitted sender; SES client-ip 54.240.13.12), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — informational shipped status; no Rook action, no dated obligation.
+- **Message-ID:** <010001a239079639-e1676850-6af1-4a09-ba40-0cb4df06666d-000000@email.amazonses.com>
+- **UID:** 1802 (INBOX)
+- **Related notes:** [[amazon-orders]] (shipped notice for order #112-0525503-7253823, $36.44, 1 item Office Electronics; see UID 1709 confirmation for same order, $36.44, 1 item — Shipped status step)
