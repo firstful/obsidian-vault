@@ -419,6 +419,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Nationwide Pet pet insurance promo "Your pet's healthcare plan", action no (UID 1457) → [[nationwide-pet#2026-11-25 — Your pet's healthcare plan (UID 1457)]]
 - [nextdoor](topics/nextdoor.md) — Nextdoor notifications on household posts and neighborhood safety alerts
   - 2026-12-02 — Safety Alert reported in your area (Summerfield Subdivision; UID 1769, action no) → [[nextdoor#2026-12-02 - Safety Alert reported in your area <no-reply@rs.email.nextdoor.com>]]
+  - 2026-12-02 — Safety Alert reported in your area (Summerfield Subdivision; UID 1770, action no) → [[nextdoor#2026-12-02 - Safety Alert reported in your area (UID 1770) <no-reply@rs.email.nextdoor.com>]]
 - [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices and subscription renewals (sales tax/VAT/GST on invoices, Go plan renewals)
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
