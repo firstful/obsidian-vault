@@ -333,3 +333,12 @@ Informational only; never action-required.
 - Summary: 3 mailpiece(s) and 0 inbound package(s) arriving soon. Dashboard senders: USPS, OneMain Financial. 5 mailpiece scan JPEGs (mailer-14513.jpg 246040, content-14513.jpg 50144, 2880400566-010.jpg 34220, content-1202159236.jpg 53474, 2880400435-010.jpg 30580). Message size 537117.
 - Action required: no
 - Notes: Live triage (event id 1719). Emilee's mailbox copy; sibling of UID 1715 (Reed's copy, 12:37:09Z, msg-id tail 9bb062d473cbb56d) — byte-identical subject, distinct mailbox/message-id. Informational, not marketing — no unsubscribe performed. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-02 12:44 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Reed copy)
+
+- UID: 1774 (INBOX) · message-id: <20261202124417.298cf968abf619cb@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- Date: 2026-12-02T12:44:17Z
+- Summary: Daily Informed Delivery digest for Wednesday 2 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mailpiece), no packages available to display. One mailpiece-scan JPEG attachment (2880727373-010.jpg, 26146 bytes; 107781-byte message). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Notes: Live triage (event id 1774). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header present). No sibling Emilee copy observed at triage time (email_search for this subject returned no matches in INBOX); if it arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage-unsubscribe-check; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
