@@ -267,3 +267,16 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/46125393320
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 20th consecutive daily failure at the "Build & Deploy" job (2026-11-09 -> 2026-11-28); broken deploy pipeline, not a flake. Same staging step as prior days; changing commit sha is a red herring.
+
+## 2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)
+
+- **Date:** 2026-12-02T03:48:22Z (message date 2026-12-01 19:48:22 -0800; uid 1765)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (Cc ci_activity@noreply.github.com; routed via sutliff.reed@gmail.com -> ingest@ffilt.us)
+- **Subject:** [firstful/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)
+- **Message-ID:** <firstful/personal-blog/check-suites/CS_kwDOUWGd288AAAAdeOZSWg/1796183282@github.com>
+- **UID:** 1765
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in firstful/personal-blog failed on main (commit 7fcdb69c, run 46805136310, run #43, display title "recent-work: 2026-12-01 update"). Job "Build & Deploy" failed (2 annotations) in 39s; step "Deploy to staging" (step 8) failed with "Process completed with exit code 1." at .github:18. Downstream "Wait for staging to be healthy" and "Deploy to production" skipped; "PR Test" skipped. Annotations: Node.js 20 deprecation warning (actions/checkout@v4, actions/setup-node@v4); failure-level "Process completed with exit code 1." at .github:18. Duration 42.0s, finished 2026-12-02 03:48:02 UTC. SPF/DKIM/DMARC pass for github.com. Raw job logs require repo admin rights; annotation is best-available detail.
+- **Run:** https://github.com/firstful/personal-blog/actions/runs/46805136310
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 22nd consecutive daily failure at the "Build & Deploy" / "Deploy to staging" step (2026-11-09 -> 2026-12-02); broken deploy pipeline, not a flake. Same staging step as prior days; changing commit sha is a red herring.
