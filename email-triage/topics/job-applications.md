@@ -306,6 +306,20 @@ tags: [email-triage, job-applications]
 ### Related notes
 - [[job-applications]]
 
+## 2026-12-02 — Nextiva hiring decision (not moving forward): Staff AI Engineer (UID 1782)
+
+- **Date:** 2026-12-02T16:58:11Z
+- **Sender:** no-reply@nextiva.com (Nextiva Talent Acquisition; Greenhouse via Mailgun — `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.nextiva.com:ScheduledCandidateEmail:5c12d5914f41fe000193b743:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4001990002", "person_id": "295034632002", "silo_id": "2", "user_id": ""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/1782; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** A Message from Nextiva
+- **Message-Id:** <20261202165811.b2be13468d6cc8f7@gh-mail.nextiva.com>
+- **UID:** 1782 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `ScheduledCandidateEmail` hiring-decision notice for Reed's application to **Staff AI Engineer** at **Nextiva**. Body: "After careful consideration, we have made the decision not to move forward at this time. We invite you to visit our career site..." Not a submission ACK, not a security code, not promo — transactional/relevant application outcome. No attachments (11,855 B, multipart/alternative). Authentic: DKIM pass (gh-mail.nextiva.com s=pic, mailgun.org s=mg), SPF pass, DMARC pass (policy=quarantine, header.from=nextiva.com), ARC pass (i=1,i=2); `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application decision; no unsubscribe row). No concrete date, deadline, or next step; no calendar/bills/purchases/money note. Dedupe: Message-Id hex tail `b2be13468d6cc8f7`, 14-digit Mailgun timestamp prefix `20261202165811`, and `UID 1782` not previously in job-applications — distinct event, own section.
+- **Action required:** no — hiring decision (not moving forward). No reply expected (unattended mailbox; "Replies are undeliverable and will not reach Talent Acquisition").
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-11-28 — Thank you for applying to Ping Identity (UID 1600)
 
 - **Date:** 2026-11-28T04:22:02Z

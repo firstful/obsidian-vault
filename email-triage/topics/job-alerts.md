@@ -147,3 +147,13 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest (List-Id new-magic5-jobs.ziprecruiter.com, Feedback-ID new-magic5-jobs:email_fresh_jobs:mg.ziprecruiter.com, 43,342 B HTML, 0 attachments) promoting "Software Engineer | C# and Python (Remote)" at GOVSTAR (Arlington, VA • Remote; $90K-$120K/yr; Full-time; Medical/Dental/Vision/Retirement/PTO). Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named role/rate are ad copy. Same ZipRecruiter sender family as prior job-alert entries. No action required.
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-01, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 6,055-byte body) — not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+## 2026-12-02 — 24-MAG has a Remote | Open Source Contributor (GitHub) -- $100-$150/hour opening now (UID 1792)
+
+- **Date:** 2026-12-02T20:03:55Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** 24-MAG has a Remote | Open Source Contributor (GitHub) -- $100-$150/hour opening now
+- **Message-ID:** `<20261202200355.a2c854c77da467f3@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest (List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alert_candidate_ziprecruiter:mg.ziprecruiter.com, ~144KB HTML, 0 attachments) promoting a "Remote | Open Source Contributor (GitHub)" role at 24-MAG (New York, NY • Remote; $100-$150/hr) via the standard "Here are today's jobs recommended for you" card deck. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named role/rate are ad copy. Same ZipRecruiter sender family as prior job-alert entries (UIDs 1452,1494,1535,1565,1627,1644,1724,1749). No action required.
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-02, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 6,172-byte body); GET fallback also 403 — not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
