@@ -1372,3 +1372,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23434e8a7-30fd29f0-0c11-40e1-8235-5abd77819759-000000@email.amazonses.com>
 - **UID:** 1760 (INBOX)
 - **Related notes:** [[amazon-orders]] (see UID 1661 — order confirmation for #112-1079224-5230618, $12.80, Toys & Games; this is the Delivered step of that order; body exposed only that order # despite "3 items" subject)
+
+## 2026-12-02 - Amazon order confirmation: 1 item (Toys & Games) (UID 1766)
+
+- **Date:** 2026-12-02T03:57:48Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Toys & Games
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" - standard order-received step (Ordered -> Shipped -> Out for delivery -> Delivered), recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-1435311-6420236, Grand Total 10.66 USD. Category "Toys & Games" and item count (1) come from the Subject; item-level detail is not extractable from the ~106 KB HTML nav noise - do not manufacture it. ETA prose is "Arriving Thursday" (bare weekday, soft, relative to the 2026-12-02 send date) - no time window, no hard date => no calendar/purchase note (per the soft-ETA rule; do not manufacture a companion note from a weekday). Order-number grep found no sibling confirmation/status/decline/refund entry for #112-1435311-6420236: standalone new order with no chain in the topic. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 74.125.224.51 designated permitted sender; SES client-ip 54.240.13.138), DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT => no auto-unsubscribe (recipient gate off).
+- **Action required:** no - order confirmation, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a234e6c2ae-aa0e0f1f-9d72-4317-b208-0d5f34e61de1-000000@email.amazonses.com>
+- **UID:** 1766 (INBOX)
+- **Related notes:** [[amazon-orders]] (new standalone order #112-1435311-6420236, $10.66, 1 item Toys & Games; soft ETA "Arriving Thursday", no calendar/purchase note)
