@@ -48,3 +48,16 @@ Transactional appointment lifecycle mail from Cross Creeks Animal Hospital via I
 - **Classification:** relevant (transactional appointment notification with a concrete date/time; not marketing)
 - **Notes:** No `List-Unsubscribe` / `Precedence` header; `To` is emileesutliff@gmail.com (no "reed") → no auto-unsubscribe. This sender is treated as transactional in the unsubscribe ledger (cf. UID 261, "Maxine's appointment has been booked"). Suki is a Bichon Frise mix, female, age 1 — see [[Pet Insurance - Suki]].
 - **Related notes:** [[calendar/2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]]
+
+## 2026-12-02 — Suki wellness appointment invoice paid ($410.80, Cross Creeks Animal Hospital)
+
+- **Date:** 2026-12-02T19:35:16Z
+- **UID:** 1789 (INBOX) · message-id: <389731734.141.1796240116507@server.domain.local>
+- **Sender:** crosscreekspets@gmail.com (Cross Creeks Animal Hospital)
+- **Subject:** Invoice from Cross Creeks Animal Hospital for Client: Emilee and Reed Sutliff.
+- **To:** emileesutliff@gmail.com (forwarded to ingest@ffilt.us → reed@ffilt.us)
+- **Summary:** Invoice #210759 (Client ID 12265) for **Suki** (Patient ID 16752, Bichon Frise Mix, spayed female, 12.30 lb, DOB 2026-03-06) from Cross Creeks Animal Hospital, 1540 Cross Creeks Blvd., Pickerington, OH 43147, (614) 501-9999. Visit 2026-12-02: Examination Annual $67.00, 4Dx Heartworm/Tick Test $47.00, Intestinal Parasite Exam $29.00, Rabies 3 Year $35.00, DA2P 3yr and Leptospirosis 1yr $70.00, Lyme Annual $42.00, ProHeart 12 $120.80. Patient subtotal/invoice total $410.80. Paid in full by Clover Credit Card Payment ($410.80); balance due $0.00 (previous balance $0.00). Instructions: mild lethargy/soreness from vaccinations or ProHeart may occur; call office if persists >24 hrs. Reminders on invoice: 2027-06-30 Bravecto Quantum Small <22lbs; 2027-12-02 Lyme Annual, 4Dx Heartworm/Tick Test, Examination Annual, ProHeart 12, Ultra Leptospirosis-Annual; 2029-12-01 Rabies 3 Year, Distemper DA2P-3 yr Adult. PDF attachment: Sutliff-12022026.pdf.
+- **Action required:** no (invoice paid in full; balance $0.00. Keep for records; note vaccine/ProHeart reminders as needed.)
+- **Classification:** relevant (transactional vet invoice/receipt for household pet; paid)
+- **Notes:** No `List-Unsubscribe` / `Precedence` header; `To` is emileesutliff@gmail.com (no "reed") → no auto-unsubscribe. Transactional billing/receipt from Cross Creeks Animal Hospital for the same 2026-12-02 Suki wellness visit recorded in UID 1119/1641/1773; distinct event (invoice), own section. Calendar note updated with invoice/payment reference; no duplicate calendar note.
+- **Related notes:** [[calendar/2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]], [[Pet Insurance - Suki]]
