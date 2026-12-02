@@ -5,19 +5,6 @@ tags: [email-triage, best-egg, bills, loans]
 
 # Best Egg
 
-
-## 2026-12-02 — Monthly statement activity update available (UID 1777)
-
-- **Date:** 2026-12-02 13:03:41 +0000 (Wed)
-- **Sender:** Best Egg <bestegg@notification.bestegg.com>
-- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via ingest forward)
-- **Subject:** It's ready, Reed: Check out your monthly statement activity update
-- **UID:** 1777 (INBOX)
-- **Message-ID:** <8F.85.45378.D27101B6@i-09c653574b746bd20.mta1vrest.sd.prd.sparkpost>
-- **Summary:** Best Egg monthly statement activity update is available for personal loan account **46417580**. The notice prompts review of upcoming payment, loan balance, and statement details in the Best Egg dashboard; no specific dollar amount, due date, or payment-change figure was present in the extracted text body. Auth: DKIM pass (notification.bestegg.com/scph0925), SPF pass, DMARC pass (policy=none), ARC pass; no List-Unsubscribe headers (transactional servicing notice).
-- **Action required:** yes (log in to Best Egg and review the monthly statement for upcoming payment, balance, and any account changes)
-- **Related notes:** [[best-egg]]
-
 ## 2026-11-19 — Congrats, Reed! Your loan is paid in full (UID 1170)
 
 - **Date:** 2026-11-19 10:13:35 +0000 (Thu)
