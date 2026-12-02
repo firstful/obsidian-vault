@@ -342,3 +342,13 @@ Informational only; never action-required.
 - Summary: Daily Informed Delivery digest for Wednesday 2 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mailpiece), no packages available to display. One mailpiece-scan JPEG attachment (2880727373-010.jpg, 26146 bytes; 107781-byte message). No package exceptions, bills, deadlines, or account actions referenced.
 - Action required: no
 - Notes: Live triage (event id 1774). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header present). No sibling Emilee copy observed at triage time (email_search for this subject returned no matches in INBOX); if it arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage-unsubscribe-check; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-02 12:58 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Emilee copy)
+
+- **UID:** 1775 (INBOX) · message-id: <20261202125836.50b2ca8a664e6fda@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com (greeting "Hi , EMILEE !")
+- **Date:** 2026-12-02T12:58:36Z
+- **Summary:** Daily Informed Delivery digest for Wednesday 2 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mailpiece), no packages available to display. One mailpiece-scan JPEG attachment (2880727373-010.jpg, 26146 bytes; 107867-byte message). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (event id 1775). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header). Sibling of UID 1774 (Reed's copy, 12:44:17Z, same subject/day) — byte-identical subject, distinct mailbox/message-id. Reed's "no sibling observed" note is accurate as of its earlier triage; left unchanged. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
