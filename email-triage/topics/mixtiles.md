@@ -30,3 +30,14 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 1702 (INBOX)
 - **Related notes:** none
 - **Auth:** SPF pass (google forwarding chain accepted via gmail), DKIM pass d=team.mixtiles.com s=scph0625, ARC pass. `List-Unsubscribe` present + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed.
+## 2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820)
+
+- **Date:** 2026-12-03T14:18:47Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** Create Holiday Feeling From Floor to Ceiling
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain). Holiday/wall-decor promotional email; optional shopping only, no bill/event/important fact. Classified from envelope/metadata (sender family + subject); no body fetch needed.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <8F.EF.05049.74A711B6@i-0268f8d01e6f6adec.mta1vrest.sd.prd.sparkpost>
+- **UID:** 1820 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` likely present per family, but envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed.
