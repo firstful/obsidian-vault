@@ -262,6 +262,7 @@ tags: [email-triage, index]
 - [exa](topics/exa.md) — Exa product/marketing announcements (marketing; auto-unsubscribed where applicable)
   - 2026-12-02 — Exa: "Introducing Exa Decisions" (UID 1795), action no → [[exa#2026-12-02 — Introducing Exa Decisions (UID 1795)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
+  - 2026-12-03 — Experian Alerts: ", awaiting review: Your FICO® Score's been updated!" (UID 1848), action no → [[experian#2026-12-03 — Experian Alerts: ", awaiting review: Your FICO® Score's been updated!" (UID 1848)]]
   - 2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516), action no → [[experian#2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516)]]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
   - 2026-12-01 — CreditView Report Alert for Emilee (account paid off), action no (UID 1752) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (account paid off)]]
