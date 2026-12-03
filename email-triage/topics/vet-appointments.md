@@ -10,6 +10,19 @@ Transactional appointment lifecycle mail from Cross Creeks Animal Hospital via I
 - [[calendar/2026-11-16 - Maxine suture removal]] · [[calendar/2026-11-05 - Maxine vet recheck and drain removal]]
 - [[Pet Insurance - Suki]] · [[Pet Insurance - Maxine]]
 
+## 2026-12-03 — Suki post-visit thank-you (Cross Creeks Animal Hospital)
+
+- **Date:** 2026-12-03T14:00:46Z
+- **UID:** 1819 (INBOX) · message-id: <KR2oG9Q0TA-d218ie0PeHg@geopod-ismtpd-135>
+- **Sender:** "Cross Creeks Animal Hospital" <notifications@t.mail.vello.idexx.com>
+- **Subject:** Thanks for Trusting Us with Suki!
+- **To:** Emilee and Reed Sutliff <emileesutliff@gmail.com> (forwarded to ingest@ffilt.us → reed@ffilt.us)
+- **Summary:** Post-visit thank-you from Cross Creeks Animal Hospital for **Suki**. Body is brief: "Thanks for Trusting Us with Suki!" with a "Manage my pet's care" Vello portal link (app.vello.idexx.com). No appointment date, invoice, or action items stated in the message; relates to recent Suki care at Cross Creeks (same Dec 2 2026 wellness visit context as UID 1119/1641/1773/1789). Fresh message-id makes this a distinct event; own section. No duplicate calendar note — existing Dec 2 Suki wellness appointment calendar note Source line amended to credit UID 1819.
+- **Action required:** no (thank-you/portal link only; no response or payment requested)
+- **Classification:** relevant (transactional vet follow-up/thank-you from known IDEXX Vello/Cross Creeks sender; not marketing)
+- **Notes:** No `List-Unsubscribe` / `Precedence` header; `To` is emileesutliff@gmail.com (no "reed") → no auto-unsubscribe. Transactional sender per unsubscribe ledger (cf. UID 261). No attachments.
+- **Related notes:** [[calendar/2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]], [[Pet Insurance - Suki]]
+
 ## 2026-12-02 — Suki wellness appointment Dec 2 day-of reminder (Cross Creeks Animal Hospital)
 
 - **Date:** 2026-12-02T12:01:38Z
