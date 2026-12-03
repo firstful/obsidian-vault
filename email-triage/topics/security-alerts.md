@@ -350,3 +350,15 @@ tags: [email-triage, security-alerts]
 - **Summary:** MyDisney/ESPN sent a one-time passcode for an ESPN sign-in to reedsut@gmail.com. Unlike the Meta/Instagram login-code family (UIDs 1218/1219/1224/1428), the code is NOT in the subject — it is body-only, so no audited body fetch was made and the short-lived bearer secret is deliberately not recorded in the vault. If Reed did not initiate the ESPN sign-in, treat as a potential account-takeover attempt and secure the ESPN/MyDisney account (change password, review active sessions, enable 2FA).
 - **Action required:** yes (time-sensitive) — enter the code at ESPN if Reed initiated the sign-in; if not requested, change the ESPN/MyDisney account password immediately and review account security / active sessions.
 - **Related notes:** [[security-alerts|Security alerts]], [[espn-fantasy-football|ESPN fantasy football]]
+
+## 2026-12-03 — Branch Insurance one-time verification code (UID 1825)
+
+- **Date:** 2026-12-03T15:34:37Z (email Date Thu, 03 Dec 2026 15:34:37 +0000)
+- **UID:** 1825 (INBOX, message-id <udK0xFFUTO6Vv5xBzO8bCg@geopod-ismtpd-20>, 17,315 B, no attachments)
+- **Sender:** Branch Insurance <donotreply@ourbranch.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your Branch Verification Code
+- **Classification:** relevant — transactional account-security/verification one-time code (not marketing). No List-Unsubscribe / bulk headers. To contains "reed" but this is transactional security mail → no auto-unsubscribe.
+- **Summary:** Branch Insurance sent a one-time verification code for account sign-in/verification to reedsut@gmail.com. The code is in the message body (not the subject); the short-lived bearer code was not recorded in the vault. If Reed did not initiate the Branch verification, treat as a potential account-takeover attempt and secure the Branch account (change password, review account activity/sessions, enable 2FA if available).
+- **Action required:** yes (time-sensitive) — enter the code at Branch if Reed initiated the verification; if not requested, secure the Branch account immediately.
+- **Related notes:** [[security-alerts|Security alerts]]
