@@ -202,6 +202,7 @@ tags: [email-triage, index]
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
   - 2026-11-29 — McDonald's mobile order receipt: $23.78, Order# YJ85 (Reynoldsburg), action no (UID 1648) → [[mcdonalds#2026-11-29 — McDonald's mobile order receipt: $23.78 (UID 1648)]]
   - 2026-12-02 — McDonald's mobile order receipt: $18.12, Order# BG06 (Pickerington), action no (UID 1790) → [[mcdonalds#2026-12-02 — McDonald's mobile order receipt: $18.12 (UID 1790)]]
+  - 2026-12-03 — McDonald's mobile order receipt: $19.05, Order# EC73 (Columbus/Main), action no (UID 1841) → [[mcdonalds#2026-12-03 — McDonald's mobile order receipt: $19.05 (UID 1841)]]
 - [meta-legal-notices](topics/meta-legal-notices.md) — Meta legal/compliance notices — Model API sub-processor list updates (transactional/legal, not marketing)
   - 2026-12-02 — Meta Model API sub-processor list updated (UID 1800), action no → [[meta-legal-notices#2026-12-02 — Meta Model API sub-processor list updated (UID 1800)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
