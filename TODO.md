@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-02
+created: 2026-12-03
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 10 | High: 20 | Medium: 27 | Low: 31
+- Critical: 10 | High: 19 | Medium: 28 | Low: 32
 - Retired as complete: 1
-- Generated: 2026-12-02T06:33:54Z
+- Generated: 2026-12-03T06:33:57Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -27,7 +27,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 
 ## High
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
-- [ ] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — appointment today; confirm and complete pre-visit forms via Vello — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]]
 - [ ] South Central Power electric bill due $331.00 (2026-12-04) — upcoming utility bill with fixed due date — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] OSU Wexner MyChart payment plan autopay $30.00 (2026-12-04, acct 1707, Checking x9145) — verify funds for scheduled autopay to avoid missed medical payment — [[2026-12-04 - OSU Wexner MyChart payment plan autopay (acct 1707)]], [[billing]]
 - [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — upcoming financing bill due date — [[2026-12-05 - Google Store Financing payment due]]
@@ -75,6 +74,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Add to AAC — Elijah care/support task — [[Todos]]
 - [ ] Follow up on LinkedIn call with Wes King (Stafford Technology) — 3:30pm 2026-11-24 occurred; review outcomes/next steps — [[recruiter-outreach]]
 - [ ] Update Google Play payment method — Spotify charged to backup card (UID 1434) — prevent future payment issues — [[google-play]]
+- [ ] Review Best Egg monthly statement (account 46417580) — log in and check upcoming payment, balance, and any account changes — [[best-egg]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -108,6 +108,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Review updated Discord Terms of Service/Privacy Policy/Paid Services Terms (effective 2026-12-15) — informational policy review — [[discord]]
 - [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — upcoming family event prep — [[2026-12-05 - Kip's First Birthday & Doljanchi]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — inbox hygiene — [[unsubscribes]]
+- [ ] Manual unsubscribe from Shop.app promotional emails (one-click POST returns 404; manual via Shop app settings) — inbox hygiene — [[unsubscribes]]
 
 ## Retired this run
-- [x] Go in Default (OpenCode/Anomaly) $10.00 auto-renews 2026-12-01 18:14 UTC (1:14 PM EST); cancel on Go page before then if not wanted — completed: $10.00 charged 2026-12-01 13:14:51 EST, receipt #1266-7307 (UID 1733); calendar marked done — [[2026-12-01 - Go in Default renewal charge]], [[opencode]]
+- [x] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — completed: invoice paid in full $410.80 (UID 1789), balance $0.00; visit occurred 2026-12-02 — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]], [[vet-appointments]]
