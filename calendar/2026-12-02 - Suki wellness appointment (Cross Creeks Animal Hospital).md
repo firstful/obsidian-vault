@@ -2,7 +2,8 @@
 title: Suki wellness appointment (Cross Creeks Animal Hospital)
 date: 2026-12-02
 type: reminder
-status: upcoming
+status: done
+completed: 2026-12-02
 source: "[[vet-appointments]]"
 recurrence: none
 created: 2026-11-18
