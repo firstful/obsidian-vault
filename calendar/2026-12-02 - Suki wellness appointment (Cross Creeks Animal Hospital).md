@@ -20,3 +20,6 @@ tags: [calendar, pet, health, vet]
 - **Action:** Confirm the appointment and complete the pre-visit forms via the Vello client portal (app.vello.idexx.com) before Dec 2. "We will notify you when Suki is ready for pickup."
 - Source: email triage UID 1119 (original notice) + UID 1641 (2026-11-29 reminder) + UID 1773 (2026-12-02 day-of reminder) + UID 1789 (2026-12-02 invoice, paid $410.80) — [[vet-appointments]].
 - See also [[Pet Insurance - Suki]].
+## Completed
+
+- 2026-12-02: Suki wellness appointment completed (Dr. Julia Rose-Shields, DVM; Cross Creeks Animal Hospital). Invoice #210759, $410.80 paid in full via Clover Credit Card (balance $0.00). Vaccine/ProHeart reminders on invoice: 2027-06-30 Bravecto Quantum Small; 2027-12-02 Lyme Annual, 4Dx, Exam, ProHeart 12, Ultra Leptospirosis; 2029-12-01 Rabies 3yr, DA2P 3yr. Source: [[vet-appointments#2026-12-02 — Suki wellness appointment invoice paid ($410.80, Cross Creeks Animal Hospital)]] (UID 1789).
