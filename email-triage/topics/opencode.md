@@ -19,3 +19,30 @@ Paid OpenCode account billing / tax-policy notices.
 - **Action required:** yes — verify the billing address under OpenCode Billing → Invoice details before the next renewal/payment; add a VAT ID if buying as an EU business; send a tax-exemption certificate to help@anoma.ly if applicable. No charge has been issued by this notice.
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional billing/policy notice, not marketing). Auto-unsubscribe gate does not apply even though To contains "reed".
+
+## 2026-11-28 — Go in Default renews on Dec 1 (UID 1621)
+
+- **Date:** 2026-11-28T18:17:38Z
+- **UID:** 1621 (INBOX) · message-id: <010f01a2236085ed-57b4ce0b-2676-4793-9ef2-fb516dcb23a6-000000@us-east-2.amazonses.com>
+- **Sender:** OpenCode Console <no-reply@console.opencode.ai> (Reply-To help@opencode.ai)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Go in Default renews on Dec 1
+- **Classification:** relevant (subscription renewal notice with hard charge date/amount)
+- **Summary:** OpenCode/Anomaly will take a **$10.00 renewal payment for "Go in Default" on Dec 1, 6:14 PM UTC (1:14 PM EST)**. Recipient can cancel on the Go page before then; if cancelled, Go is kept until Dec 1 18:14 UTC. Body includes a "Manage subscription" link to the OpenCode console (`opencode.ai/console/wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ/go?manage=1`) and the line "You're receiving this because you manage the Go subscription for Default in OpenCode Console." HTML+plain-text, no attachments, no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers — transactional account notice, not marketing. Auth clean: DKIM/SPF/DMARC/ARC pass for opencode.ai and amazonses.com. Cadence not stated in the body.
+- **Account:** OpenCode Console workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ` ("Default"), plan "Go"
+- **Action required:** no — the $10.00 charge is automatic; no manual payment. If the Go plan is unwanted, cancel on the Go page before 2026-12-01 18:14 UTC. Charge tracked in [[calendar/2026-12-01 - Go in Default renewal charge]].
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional renewal notice, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
+
+## 2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)
+
+- **Date:** 2026-12-01T18:16:10Z
+- **UID:** 1733 (INBOX) · message-id: <010001a232d24586-dbb4efca-3974-4623-a6d4-7002fa86b909-000000@email.amazonses.com>
+- **Sender:** OpenCode <receipts@anoma.ly> (Reply-To help@anoma.ly)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Your OpenCode receipt #1266-7307
+- **Classification:** relevant (subscription payment receipt / transactional)
+- **Summary:** Stripe-issued receipt from OpenCode for **$10.00 paid 2026-12-01 13:14:51 EST** (receipt #1266-7307). Payment method: card ending 4772. Summary line: "Payment to OpenCode: $10.00; Amount paid: $10.00". This is the processed charge for the "Go in Default" renewal previously noticed by UID 1621 (same $10.00, same 1:14 PM EST / 18:14 UTC charge time). No attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers. Auth clean: DKIM pass (anoma.ly, amazonses.com), SPF pass, DMARC pass (policy=quarantine), ARC pass.
+- **Action required:** no — receipt for an already-processed $10.00 charge; no manual action. If the charge is unexpected, review/cancel in OpenCode Console (workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ`, Go plan) and contact help@anoma.ly.
+- **Related notes:** [[billing]], [[calendar/2026-12-01 - Go in Default renewal charge]], [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
+- **ledger-note:** no unsubscribe (transactional receipt, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
