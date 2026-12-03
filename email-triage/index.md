@@ -433,6 +433,7 @@ tags: [email-triage, index]
   - 2026-12-01 — Samsara hiring decision, not moving forward (Staff SWE; uid 1757) → [[job-applications#2026-12-01 — Samsara hiring decision (not moving forward): Staff Software Engineer (UID 1757)]]
 - 2026-12-03 — Sumo Logic hiring decision, not moving forward (Principal Software Engineer; uid 1805) → [[job-applications#2026-12-03 — Sumo Logic hiring decision (not moving forward): Principal Software Engineer (UID 1805)]]
   - 2026-12-03 — Ramp hiring decision, not moving forward (Research Engineer, Agentic Systems; UID 1821) → [[job-applications#2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)]]
+  - 2026-12-03 — ZoomInfo hiring decision, not moving forward (Principal Data Engineer; UID 1827) → [[job-applications#2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
