@@ -497,3 +497,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain-text body: "Dear Emilee Sutliff, Please enter the code shown below on the Additional Security Verification screen. This code expires at 12:36 PM EST. Code: 995437. Nationwide Children's Hospital." ~10-minute validity; likely expired by triage time. Auth: DKIM pass (nationwidechildrens.org), DMARC pass (policy=reject), ARC pass, SPF pass.
 - **Action required:** yes (time-sensitive - enter code at Nationwide Children's MyChart if Emilee initiated the login; request a new code if expired; treat as security concern if not initiated)
 - **Related:** [[medical-appointments]]
+
+## 2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839)
+
+- **Date:** 2026-12-03T18:23:59Z (Thu 13:23:59 -0500)
+- **UID:** 1839 (INBOX) · message-id: <f2d0786e-21b7-4b35-b6c1-c3fb5f438ea8@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Message
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC pass)
+- **Summary:** Plain notice addressed to Emilee Sutliff: "You have a new message to view in MyChart." Body contains login link (mychart.osu.edu) and support contact (614-366-6975); no verification code, appointment, billing detail, or concrete dated event. Same plain-notice family as prior OSU "New Message" / "New Link..." notices (UIDs 819/994/1010/1054/1059); distinct UID + Message-Id = distinct delivery owing its own entry.
+- **Action required:** yes (log in to OSU MyChart to read the new message)
+- **Related:** [[medical-appointments]]
