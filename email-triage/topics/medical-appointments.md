@@ -486,3 +486,14 @@ tags: [email-triage, medical-appointments]
 - **Summary:** MyChart notification addressed to Emilee Sutliff: check in online before Elijah's upcoming visit on **2026-12-03 at 1:00 PM EST with Dr. Kent Williams** at Nationwide Children's. eCheck-in link provided: https://mychart.nationwidechildrens.org/MyChart/s/N44XOB3XSBC7OZMS4DDTULSFKQ/echeckin (distinct from UID 1529 link). Phone 614-722-3450 (plain text; HTML footer lists 614-938-3000). Re-send/reminder for the same appointment already ledgered as UID 1529; no duplicate calendar note created, existing calendar note updated with this UID.
 - **Action required:** yes (complete online e-check-in before the 2026-12-03 13:00 EST visit)
 - **Related:** [[calendar/2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]], [[medical-appointments]]
+## 2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835)
+
+- **Date:** 2026-12-03T17:26:36Z (Thu 12:26:36 -0500)
+- **UID:** 1835 (INBOX) · message-id: <6df5707a-ab96-448c-9105-8ec75c014ff9@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** NCH MyChart Verification Code
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart one-time security code; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Plain-text body: "Dear Emilee Sutliff, Please enter the code shown below on the Additional Security Verification screen. This code expires at 12:36 PM EST. Code: 995437. Nationwide Children's Hospital." ~10-minute validity; likely expired by triage time. Auth: DKIM pass (nationwidechildrens.org), DMARC pass (policy=reject), ARC pass, SPF pass.
+- **Action required:** yes (time-sensitive - enter code at Nationwide Children's MyChart if Emilee initiated the login; request a new code if expired; treat as security concern if not initiated)
+- **Related:** [[medical-appointments]]
