@@ -1582,10 +1582,6 @@ tags: [email-triage, amazon-orders]
 
 ## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
 
-## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
-
-## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
-
 - **Date:** 2026-12-03T20:23:38Z
 - **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
 - **Subject:** Delivered 9 items: Health Care, Personal Care, and more
@@ -1605,3 +1601,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23dc0b31d-926745e3-5089-4529-b642-e39c3c769502-000000@email.amazonses.com>
 - **UID:** 1849 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for body Order #112-2076983-6309056, Total $37.68, 5 items Children's Books; see UID 1807 confirmation $6.39 same order; track/invoice links also reference #112-6901344-4816265 matching UID 1809 confirmation $7.48 — canned links non-evidence for composition, remaining items/orders not extractable)
+
+## 2026-12-03 - Amazon item cancelled: Vitamin B Complex with Vitamin D3 B12 B6 Magnesium Bisglycinate and Folate (UID 1853)
+
+- **Date:** 2026-12-03T21:38:40Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Item cancelled: "Vitamin B Complex with..."
+- **Summary:** Amazon successful cancellation notice (`payments-update@amazon.com`): "Your items were cancelled" / "Your order was cancelled. You have not been charged for this order." Recipient Emilee - PICKERINGTON, OH. Order #114-3102547-5883406. Body exposed item "Vitamin B Complex with Vitamin D3 B12 B6 Magnesium Bisglycinate and Folate | Doctor Formulated Methylated B Complex Supplement Without Niacin 60 caps" (Quantity 1, 21.99 USD line item). No Grand Total line in this notice; prior decline notices for the same order (UID 1750, UID 1799) reported Total 21.20 USD. Order-number grep links this to the earlier payment-decline chain for the same order: UID 1750 (2026-12-01, first decline, action YES for Emilee) and UID 1799 (2026-12-02, repeat decline, action YES for Emilee) — this cancellation is the terminal outcome; the order is dead, nothing owed, nothing arriving. Not a re-send (new UID/message-id, different event type). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.181 designated permitted sender; SES client-ip 54.240.13.99), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional).
+- **Action required:** no — cancellation succeeded and Amazon states you have not been charged. Optional: if Emilee still wants the item, update/verify payment method with bank/Amazon and re-place the order. No Rook action.
+- **Message-ID:** <010001a23dd85ff0-2c0f7ddb-f3d8-4645-9c45-6d882bebaa14-000000@email.amazonses.com>
+- **UID:** 1853 (INBOX)
+- **Related notes:** [[amazon-orders]] (successful cancellation, terminal for order #114-3102547-5883406; see UID 1750 first payment decline $21.20 and UID 1799 repeat decline $21.20 for same order)
