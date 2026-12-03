@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-03 — Sumo Logic hiring decision (not moving forward): Principal Software Engineer (UID 1805)
+
+- **Date:** 2026-12-03T03:18:28Z
+- **Sender:** no-reply@sumologic.com (Sumo Logic Recruiting Team; Greenhouse `bulk_actions#reject_candidates` via Amazon SES, `X-GH-Messaging-Service-Client: Greenhouse`, `X-GH-Email-Transport: messaging-service`, `X-GH-Mailer: Email::CustomSmtpClient::SmtpMailer#send_with_body`)
+- **To:** sutliff.reed@gmail.com (INBOX/1805; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Regarding your application to Sumo Logic
+- **Message-Id:** <010001a239e91e5f-6f1da6aa-dce2-49df-8fde-d996875b10fb-000000@email.amazonses.com>
+- **UID:** 1805 (INBOX)
+- **Summary:** Greenhouse (Amazon SES) hiring-decision / rejection notice for Reed's **Principal Software Engineer** application at **Sumo Logic**. Body: "Hi Reed, Thank you for your interest in the Principal Software Engineer at Sumo Logic. After careful consideration and reviewing your background and experience, we have decided to move forward with other candidates whose skill sets are more closely aligned with the team's current needs. We will reach out to you if another opportunity arises that would be a better fit. Thank you for giving us the opportunity to consider your application, and we wish you success in your job search. Regards, Sumo Logic Recruiting Team" (multipart/alternative; plain-text + HTML). Closes the Sumo Logic track opened by the Greenhouse CandidateAutoReply submission ack UID 1469 (2026-11-25, "Thank you for applying to Sumo Logic") and the security-code interstitials UID 1467/1468. `X-GH-Action: bulk_actions#reject_candidates`. No attachments (11,505 B). Authentic: DKIM pass (sumologic.com s=jk2747enduzvl5kiqlvlhntjuhwws5sv, amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=reject), ARC pass (i=1 and i=2); `X-Jellyfish-No-Auto-Response: 1`, `X-GH-Mailer-Variables-Org-Id: 772`, `X-GH-Mailer-Variables-Silo-Id: 1`, `X-GH-Messaging-Service-Version: 1cb3af9bd6e148cb60084bd9d6dfb751186db492`, `X-GH-Messaging-Service-Provider: smtp`, `X-SES-Outgoing: 2026.12.03-54.240.9.115`. No `List-Unsubscribe` header → no unsubscribe (relevant/transactional hiring decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id `<010001a239e91e5f-6f1da6aa-dce2-49df-8fde-d996875b10fb-000000@email.amazonses.com>` and UID 1805 not previously in the topic → distinct event, own section (dedupe by Message-Id, never subject). No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("will reach out if another opportunity arises" is not a date).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unmonitored mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-01 — Security code for your application to ngrok Inc. (UID 1736)
 
 - **Date:** 2026-12-01T18:25:58Z
