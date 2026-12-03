@@ -308,6 +308,7 @@ tags: [email-triage, index]
   - 2026-11-24 — Instagram login verification code 1880049173 (UID 1428, action YES) → [[security-alerts#2026-11-24 — Instagram login verification code (UID 1428)]]
   - 2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647, action YES, time-sensitive) → [[security-alerts#2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647)]]
   - 2026-12-03 — Branch Insurance one-time verification code (UID 1825, action YES, time-sensitive) → [[security-alerts#2026-12-03 — Branch Insurance one-time verification code (UID 1825)]]
+  - 2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836, action conditional) → [[security-alerts#2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]

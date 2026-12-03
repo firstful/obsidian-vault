@@ -362,3 +362,14 @@ tags: [email-triage, security-alerts]
 - **Summary:** Branch Insurance sent a one-time verification code for account sign-in/verification to reedsut@gmail.com. The code is in the message body (not the subject); the short-lived bearer code was not recorded in the vault. If Reed did not initiate the Branch verification, treat as a potential account-takeover attempt and secure the Branch account (change password, review account activity/sessions, enable 2FA if available).
 - **Action required:** yes (time-sensitive) — enter the code at Branch if Reed initiated the verification; if not requested, secure the Branch account immediately.
 - **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836)
+
+- **Date:** 2026-12-03T17:26:52Z (email Date Thu, 3 Dec 2026 12:26:52 -0500)
+- **UID:** 1836 (INBOX, message-id <7d22cea7-6a83-47dc-abe1-120593a1587f@H2PWEXCHSVR02.childrensroot.net>, 13,711 B, no attachments)
+- **Sender:** Nationwide Children's MyChart <donotreply@nationwidechildrens.org>
+- **To:** emileesutliff@gmail.com
+- **Subject:** New Device Linked to your Nationwide Children's MyChart Account
+- **Classification:** relevant — transactional account-security notice (new mobile device linked to MyChart account). Not marketing; no List-Unsubscribe. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Nationwide Children's MyChart notified Emilee that a new mobile device was linked to her MyChart account. If Emilee made this change, no action is needed. If not, contact MyChart Technical Support at 614-938-3000. DKIM/SPF/DMARC pass (nationwidechildrens.org); no List-Unsubscribe/Precedence bulk signals.
+- **Action required:** conditional — no if Emilee linked the device; yes if unrecognized (contact 614-938-3000 for MyChart Technical Support and secure the MyChart account immediately).
+- **Related notes:** [[security-alerts|Security alerts]], [[medical-appointments|Medical appointments]]
