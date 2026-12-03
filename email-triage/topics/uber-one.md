@@ -7,6 +7,19 @@ tags: [email-triage, uber-one]
 
 Uber One membership account notices (`uberone@uber.com`, display "Uber One") — payment-method failures, renewal/billing notices. Transactional; no unsubscribe performed (To is a Reed mailbox but these are account notices, not bulk marketing). Note: some of these notices now carry a `List-Unsubscribe` header + "promotional email from Uber Technologies" footer (e.g. UID 1132) — that does not change classification; the payment-issue payload is what makes them transactional.
 
+## 2026-12-03 — Your Uber One benefits are still paused (UID 1837)
+
+- **Date:** 2026-12-03T17:33:39Z
+- **UID:** 1837 (INBOX) · message-id: <538f5951-6575-3ae7-91e4-89497a0d37a1@mail.uber.com>
+- **Sender:** Uber One <uberone@uber.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your Uber One benefits are still paused ⏰
+- **Classification:** relevant (action required — membership paused due to payment issue)
+- **Summary:** Uber One payment-issue reminder: "Your membership is on hold due to a payment issue. Update your payment method to continue enjoying your Uber One perks and savings." CTA "Update now" (tracked link — open the Uber app/account directly). Preheader "Update your payment method to resume Uber One." No amount, due date, or card last-4 stated; no attachments. Genuine Uber mail: DKIM pass (header.d=ibm.uber.com), SPF pass, DMARC pass (policy=quarantine), ARC pass. Carries `List-Unsubscribe` (postmaster.uber.com, one-click) and `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, plus "This is a promotional email from Uber Technologies" footer — ESP/marketing plumbing that does not override the transactional payment-issue payload. Addressed to reedsut@gmail.com (forwarded to reed@ffilt.us).
+- **Action required:** yes — update the payment method on the Uber One account (Uber app → Account → Payment) to unpause membership and resume benefits.
+- **Unsubscribe:** n/a — transactional account/billing notice despite marketing footer/List-Unsubscribe; no unsubscribe performed.
+- **Related notes:** [[uber-one|UID 1132]], [[uber-one|UID 973]], [[uber-eats]], [[billing]]
+
 ## 2026-11-18 — Reed, your Uber One membership has been paused (UID 1132)
 
 - **Date:** 2026-11-18T17:32:07Z
