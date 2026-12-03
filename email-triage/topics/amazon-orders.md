@@ -1448,3 +1448,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a239079639-e1676850-6af1-4a09-ba40-0cb4df06666d-000000@email.amazonses.com>
 - **UID:** 1802 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-0525503-7253823, $36.44, 1 item Office Electronics; see UID 1709 confirmation for same order, $36.44, 1 item — Shipped status step)
+
+## 2026-12-03 — Amazon shipping notification: 1 item (Phone Accessories) (UID 1804)
+
+- **Date:** 2026-12-03T01:01:09Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Shipped 1 item: Phone Accessories
+- **Summary:** Amazon shipping notification (shipment-tracking) for Order #112-8615293-5557807 (Phone Accessories, $80.06 USD). Package shipped; arriving tomorrow (Emilee, PICKERINGTON, OH). Tracking link available. Transactional shipping notification; To address is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed.
+- **Action required:** no — informational shipping notification; monitor delivery and verify contents on arrival.
+- **Message-ID:** <010001a2396b645c-d6d2dbfa-832d-4c4e-b35b-f75dcb93148c-000000@email.amazonses.com>
+- **UID:** 1804
+- **Related notes:** [[amazon-orders]] (see order #112-8615293-5557807)
