@@ -1560,3 +1560,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23d93ad40-faf1fa14-b506-4e4a-84b1-7640b56b6eab-000000@email.amazonses.com>
 - **UID:** 1846 (INBOX)
 - **Related notes:** [[amazon-orders]] (final delivery step for 1-item Personal Care shipment on #112-8734450-7333837 — see UID 1772 "Shipped" $6.34, UID 1691 order confirmation)
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Health Care) (UID 1847)
+
+- **Date:** 2026-12-03T20:23:36Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Health Care
+- **Summary:** Amazon delivery notification (`order-update@amazon.com`): "Emilee, your package was delivered!" — final Delivered step, recipient Emilee - PICKERINGTON, OH. Body states "Delivered today" / "Your package was left near the front door or porch." Order #112-0685738-8204208. Category/count "1 item: Health Care" comes from the Subject; item-level detail and dollar Total are not extractable from the ~127 KB HTML nav noise — do not manufacture them. Order-number grep links this to the same-order confirmation UID 1660 (2026-11-30, 1 item, $26.68, Health Care, soft ETA "Arriving Thursday") and shipped UID 1793 (2026-12-02, 1 item, $26.68, Health Care) — this is the Delivered status step for that order, not a new order and not a re-send (different UID/message-id, different event type). Per household convention, Amazon delivery notices are promo/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder designated 209.85.128.174; SES client-ip 54.240.13.32), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID 1193965070::1.us-east-1.ZHcGJK6s+x+i9lRHKog4RW3tECwWIf1xzTYCZyUaiec=:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — informational final delivery step; no Rook action, no dated obligation.
+- **Message-ID:** <010001a23d93a909-15ee2c64-f867-4469-8866-12324d5035e6-000000@email.amazonses.com>
+- **UID:** 1847 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-0685738-8204208, 1 item Health Care; see UID 1660 confirmation $26.68 and UID 1793 shipped $26.68 for same order — Delivered status step)
+
