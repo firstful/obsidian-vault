@@ -1549,3 +1549,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23d93ab5e-cc85d737-08d8-4cc5-b290-bf4f53b50883-000000@email.amazonses.com>
 - **UID:** 1843 (INBOX)
 - **Related notes:** [[amazon-orders]] (order #112-8615293-5557807, $80.06, Phone Accessories; confirmation UID 1692 -> Shipped UID 1804 -> Delivered UID 1843)
+
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Personal Care) (UID 1846)
+
+- **Date:** 2026-12-03T20:23:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Personal Care
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today," "Your package was left near the front door or porch," recipient Emilee - PICKERINGTON, OH. Order #112-8734450-7333837 (Personal Care, 1 item). This is the final "Delivered" step for the 1-item Personal Care shipment on this order (see UID 1772 "Shipped 1 item (Personal Care), $6.34" same order; parent confirmation UID 1691). This delivery body carries no amount line — $6.34 comes from sibling UID 1772. Delivery/status notification → promo/marketing, action no; logged as a compact paper-trail entry per household convention (not Discord-only). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass; Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe. Soft "Delivered today" ⇒ no calendar/purchase note.
+- **Action required:** no — informational delivery confirmation; chain complete for this 1-item Personal Care shipment.
+- **Message-ID:** <010001a23d93ad40-faf1fa14-b506-4e4a-84b1-7640b56b6eab-000000@email.amazonses.com>
+- **UID:** 1846 (INBOX)
+- **Related notes:** [[amazon-orders]] (final delivery step for 1-item Personal Care shipment on #112-8734450-7333837 — see UID 1772 "Shipped" $6.34, UID 1691 order confirmation)
