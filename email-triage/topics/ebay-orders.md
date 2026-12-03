@@ -28,3 +28,17 @@ tags: [email-triage, ebay-orders]
 - **Message-ID:** <0A4F1A86-D94F9EAD0F1-01A1B262308C-00000000020807A2@starship>
 - **UID:** 1580
 - **Related notes:** [[ebay-orders]]
+
+
+## 2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)
+
+- **Date:** 2026-12-03T04:02:25Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Order confirmed: Victorinox Fibrox Pr...
+- **Summary:** eBay buyer order confirmation for 1 item: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, Item ID 800994013706, Order #23-15488-54747, seller onestopmidwest. Subtotal $25.99, shipping $7.00, sales tax $2.23, total $35.22 charged. Ships to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, 43147-8917 OH, United States. Estimated delivery Mon, Dec 07 - Sat, Dec 12; shipping confirmation to follow. Genuine eBay mail: DKIM pass header.d=ebay.com (s=dkim1k), SPF pass, DMARC pass (policy=reject) header.from=ebay.com, ARC pass google.com; forwarded to ingest@ffilt.us. Envelope To reedsut@gmail.com (contains "reed") but transactional order confirmation — no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe gate applies. Kitchen knife for household use. No sibling shipping/payment notices yet.
+- **Action required:** no — informational order confirmation; monitor for eBay shipping/delivery follow-ups.
+- **Message-ID:** <94592ff6-d0d7-3b67-9ec0-c00456a70af1@starship>
+- **UID:** 1806
+- **Folder:** INBOX
+- **Related notes:** [[purchases/Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black]] · [[calendar/2026-12-07 - eBay order 23-15488-54747 expected delivery]]
