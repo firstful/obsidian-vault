@@ -1538,3 +1538,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23d93a86c-66726d66-5a41-4dc8-96d1-8ade5d4a5e6e-000000@email.amazonses.com>
 - **UID:** 1842 (INBOX)
 - **Related notes:** [[amazon-orders]] (delivered for order #112-0525503-7253823, $36.44, 1 item Office Electronics; see UID 1709 confirmation and UID 1802 shipped for same order)
+
+## 2026-12-03 - Amazon delivery confirmation: 1 item (Phone Accessories) (UID 1843)
+
+- **Date:** 2026-12-03T20:23:37Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Phone Accessories
+- **Summary:** Amazon delivery confirmation for Order #112-8615293-5557807 (Phone Accessories, $80.06 USD, amount recovered from sibling confirmation UID 1692 / Shipped UID 1804; Delivered body carries no Total line). "Delivered today" / "Your package was left near the front door or porch" (Emilee - PICKERINGTON, OH). Track-package link names the same order (#112-8615293-5557807, shipmentId=NqVSzDSNK). Genuine Amazon: DKIM pass amazon.com + amazonses.com, SPF pass (Gmail forwarder designated; SES/bounces path per ARC/Received-SPF), DMARC pass (quarantine), ARC pass google.com; Feedback-ID present; List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id all ABSENT. To emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe. Soft "Delivered today" => no calendar/purchase note.
+- **Action required:** no - delivery notification; review/return/replace in Your Orders if needed.
+- **Message-ID:** <010001a23d93ab5e-cc85d737-08d8-4cc5-b290-bf4f53b50883-000000@email.amazonses.com>
+- **UID:** 1843 (INBOX)
+- **Related notes:** [[amazon-orders]] (order #112-8615293-5557807, $80.06, Phone Accessories; confirmation UID 1692 -> Shipped UID 1804 -> Delivered UID 1843)
