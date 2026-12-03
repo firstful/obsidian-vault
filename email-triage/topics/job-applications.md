@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)
+
+- **Date:** 2026-12-03T14:21:16Z
+- **Sender:** Ramp Talent Team <no-reply@ashbyhq.com> (Ashby ATS via Amazon SES — `X-Ashby-Stage: fc0ebe44-74a1-4ec2-910c-515f220fde86`; same family as the Ramp submission ack [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]], and the other Ashby siblings [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]], [[job-applications#2026-11-26 — Thank you for applying to Supabase (UID 1536)]], [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]], NOT Greenhouse/Gem)
+- **To:** sutliff.reed@gmail.com (INBOX/1821; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update on your application to Ramp
+- **Message-Id:** <010001a23c47ec0d-d0ca620d-ddc9-485c-ab24-f70bc95c44e6-000000@email.amazonses.com>
+- **UID:** 1821 (INBOX)
+- **Summary:** Ashby (Amazon SES) hiring-decision / rejection update for Reed's **Research Engineer, Agentic Systems** application at **Ramp** (same role as the submission ack UID 1578, 2026-11-27). Body: "Hi Reed, Thank you for your interest in joining Ramp. We greatly appreciate you considering us in your job search. We've reviewed your application and, unfortunately, will not be moving forward with your candidacy for the Research Engineer, Agentic Systems opening. Although your experience is impressive, we have received many qualified applicants for the role. We'll be sure to keep your information on file as we continue to grow. Wishing you all the best, Ramp". Pure decision notice — no security code, no deadline, no concrete next step ("keep your information on file" is not a date → no calendar note). No attachments (12,124 B). Authentic: DKIM pass d=ashbyhq.com + d=amazonses.com, SPF pass, DMARC pass (policy=quarantine), ARC pass i=1/i=2; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`, `X-SES-Outgoing: 2026.12.03-54.240.78.44`, `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe`/`List-Unsubscribe-Post` header at all → no unsubscribe (transactional application decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: stage UUID `fc0ebe44-74a1-4ec2-910c-515f220fde86`, Message-Id UUID `d0ca620d-ddc9-485c-ab24-f70bc95c44e6`, and the bounded UID field above not previously in the topic/index (repo-wide grep = 0 pre-write) → distinct event, own section; dedupe by Message-Id/stage UUID, never subject. Closes the Ramp Research Engineer, Agentic Systems track opened by UID 1578. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step.
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]]
+
 ## 2026-12-03 — Sumo Logic hiring decision (not moving forward): Principal Software Engineer (UID 1805)
 
 - **Date:** 2026-12-03T03:18:28Z

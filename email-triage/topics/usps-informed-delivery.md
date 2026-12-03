@@ -352,3 +352,13 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (event id 1775). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header). Sibling of UID 1774 (Reed's copy, 12:44:17Z, same subject/day) — byte-identical subject, distinct mailbox/message-id. Reed's "no sibling observed" note is accurate as of its earlier triage; left unchanged. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-03 12:40 — USPS Informed Delivery: "Your Daily Digest for Thu, 12/3 is ready to view" (Reed copy)
+
+- **UID:** 1816 (INBOX) · message-id: <20261203124015.b4e4afcea6934548@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-03T12:40:15Z
+- **Summary:** Daily Informed Delivery digest for Thursday 3 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mailpiece), no packages available to display. One mailpiece-scan JPEG attachment (2880904249-010.jpg, 42448 bytes; 124069-byte message). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (event id 1816). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header). Sibling Emilee copy observed at triage time: UID 1815 (12:37:39Z, emileesutliff@gmail.com, msg-id tail f26775de20260ae4) — byte-identical subject, distinct mailbox/message-id; will be a distinct ledger entry when triaged. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
