@@ -1528,3 +1528,13 @@ tags: [email-triage, amazon-orders]
 - **UID:** 1812 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-0999572-4314633, $15.47, 1 item Children's Books; soft ETA "Arriving tomorrow", no calendar/purchase note)
 
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Office Electronics) (UID 1842)
+
+- **Date:** 2026-12-03T20:23:36Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Office Electronics
+- **Summary:** Amazon delivery notification (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" Delivered today; package left near the front door or porch (Emilee - PICKERINGTON, OH). Order #112-0525503-7253823, 1 item Office Electronics, $36.44 USD (amount/category consistent with same-order chain; item-level detail not extractable from ~127 KB HTML nav noise). Order-number grep links this to UID 1709 (2026-12-01 confirmation, $36.44, 1 item Office Electronics, soft ETA "Arriving Thursday") and UID 1802 (2026-12-02 shipped notice) — this is the Delivered status step for that same order, not a new order and not a re-send (different UID/message-id, different event type). Per household convention, Amazon Delivered notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Genuine Amazon mail: DKIM pass (amazon.com, amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off). No calendar/purchase note.
+- **Action required:** no — informational delivery confirmation; verify contents on arrival if needed.
+- **Message-ID:** <010001a23d93a86c-66726d66-5a41-4dc8-96d1-8ade5d4a5e6e-000000@email.amazonses.com>
+- **UID:** 1842 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered for order #112-0525503-7253823, $36.44, 1 item Office Electronics; see UID 1709 confirmation and UID 1802 shipped for same order)
