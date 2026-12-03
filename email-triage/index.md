@@ -202,6 +202,7 @@ tags: [email-triage, index]
 - [meta-legal-notices](topics/meta-legal-notices.md) — Meta legal/compliance notices — Model API sub-processor list updates (transactional/legal, not marketing)
   - 2026-12-02 — Meta Model API sub-processor list updated (UID 1800), action no → [[meta-legal-notices#2026-12-02 — Meta Model API sub-processor list updated (UID 1800)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
+  - 2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820), action no → [[mixtiles#2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
@@ -429,6 +430,7 @@ tags: [email-triage, index]
   - 2026-12-01 — ngrok Inc. Greenhouse security code (14171582, action YES; UID 1736) → [[job-applications#2026-12-01 — Security code for your application to ngrok Inc. (UID 1736)]]
   - 2026-12-01 — Samsara hiring decision, not moving forward (Staff SWE; uid 1757) → [[job-applications#2026-12-01 — Samsara hiring decision (not moving forward): Staff Software Engineer (UID 1757)]]
 - 2026-12-03 — Sumo Logic hiring decision, not moving forward (Principal Software Engineer; uid 1805) → [[job-applications#2026-12-03 — Sumo Logic hiring decision (not moving forward): Principal Software Engineer (UID 1805)]]
+  - 2026-12-03 — Ramp hiring decision, not moving forward (Research Engineer, Agentic Systems; UID 1821) → [[job-applications#2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -483,6 +485,9 @@ tags: [email-triage, index]
   - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
   - 2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614) → [[shop-app#2026-11-28 — Shop: "Get $20 off 🎁" (UID 1614)]]
 
+- [sport-clips](topics/sport-clips.md) — Sport Clips haircut receipts (salonultimate.email/Sparkpost; transactional)
+  - 2026-12-03 — Sport Clips Pickerington receipt: New Client Adult MVP $28.00 + $12.00 tip, total $40.00 Master ****4772, action no (UID 1824) → [[sport-clips#2026-12-03 — Email Receipt from Sport Clips Haircuts Of Pickerington (UID 1824)]]
+
 - [period-cramp-simulator](topics/period-cramp-simulator.md) — Period Cramp Simulator product-marketing promos (Shopify; marketing)
   - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]
   - 2026-11-26 — "Black Friday prices are live" Black Friday promo, action no (UID 1528) → [[period-cramp-simulator#2026-11-26 — "Black Friday prices are live"]]
@@ -519,7 +524,9 @@ tags: [email-triage, index]
   - 2026-12-01 — Tue 12/1 digest, Emilee mailbox: 3 mailpieces (USPS, OneMain Financial), 0 inbound packages, action no (UID 1719) → [[usps-informed-delivery#2026-12-01 13:16 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Emilee copy)]]
   - 2026-12-02 — Wed 12/2 digest, Reed mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1774) → [[usps-informed-delivery#2026-12-02 12:44 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Reed copy)]]
   - 2026-12-02 — Wed 12/2 digest, Emilee mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1775) → [[usps-informed-delivery#2026-12-02 12:58 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Emilee copy)]]
+  - 2026-12-03 — Thu 12/3 digest, Reed mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1816) → [[usps-informed-delivery#2026-12-03 12:40 — USPS Informed Delivery: "Your Daily Digest for Thu, 12/3 is ready to view" (Reed copy)]]
 - [vet-appointments](topics/vet-appointments.md) — Veterinary appointments (Cross Creeks Animal Hospital / IDEXX Vello): transactional appointment lifecycle notices for household pets (Suki, Maxine), action required
+  - 2026-12-03 — Suki post-visit thank-you, action no (UID 1819) → [[vet-appointments#2026-12-03 — Suki post-visit thank-you (Cross Creeks Animal Hospital)]]
   - 2026-12-02 — Suki wellness appointment Dec 2 day-of reminder, action YES (UID 1773) → [[vet-appointments#2026-12-02 — Suki wellness appointment Dec 2 day-of reminder (Cross Creeks Animal Hospital)]]
   - 2026-12-02 — Suki wellness visit invoice paid $410.80, action no (UID 1789) → [[vet-appointments#2026-12-02 — Suki wellness appointment invoice paid ($410.80, Cross Creeks Animal Hospital)]]
   - 2026-11-29 — Suki wellness appointment Dec 2 reminder, action YES (UID 1641) → [[vet-appointments#2026-11-29 — Suki wellness appointment Dec 2 reminder (Cross Creeks Animal Hospital)]]
