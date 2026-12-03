@@ -1505,3 +1505,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23aaa7fd0-2301cb6a-28cc-460d-a408-380392694291-000000@email.amazonses.com>
 - **UID:** 1810 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-9272216-7410661, $18.14, 1 item Children's Books; delivery window Dec 23–Jan 4, no calendar/purchase note)
+
+## 2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1812)
+
+- **Date:** 2026-12-03T06:57:17Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Children's Books
+- **Summary:** Transactional Amazon order confirmation (auto-confirm). Order #112-0999572-4314633, Grand Total $15.47 USD, "Arriving tomorrow" (Emilee, PICKERINGTON, OH). Category Children's Books (1 item); item-level details not fully extracted from HTML body. Genuine Amazon (DKIM amazon.com + amazonses.com pass, SPF pass Gmail forwarder 209.85.128.174, DMARC pass policy=quarantine, ARC pass google.com; SES client-ip 54.240.13.142). Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"), so no auto-unsubscribe performed (transactional regardless). List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id all ABSENT. Soft relative ETA → no calendar/purchase note.
+- **Action required:** no — informational order confirmation; monitor delivery/contents on arrival and review order details in Amazon if needed.
+- **Message-ID:** <010001a23ab17497-7933a3f9-ead0-403f-b667-83ed9c23ab4b-000000@email.amazonses.com>
+- **UID:** 1812 (INBOX)
+- **Related notes:** [[amazon-orders]] (new standalone order #112-0999572-4314633, $15.47, 1 item Children's Books; soft ETA "Arriving tomorrow", no calendar/purchase note)
