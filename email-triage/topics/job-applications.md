@@ -5,21 +5,6 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
-## 2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)
-
-- **Date:** 2026-12-03T14:21:16Z
-- **Sender:** Ramp Talent Team <no-reply@ashbyhq.com> (Ashby ATS via Amazon SES — `X-Ashby-Stage: fc0ebe44-74a1-4ec2-910c-515f220fde86`; same family as the Ramp submission ack [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]], and the other Ashby siblings [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1634)]], [[job-applications#2026-11-29 — Thank you for applying to Cohere! (UID 1633)]], [[job-applications#2026-11-26 — Thank you for applying to Supabase (UID 1536)]], [[job-applications#2026-11-25 — Application received: Staff Software Engineer, Infrastructure at Hex (UID 1495)]], NOT Greenhouse/Gem)
-- **To:** sutliff.reed@gmail.com (INBOX/1821; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** Update on your application to Ramp
-- **Message-Id:** <010001a23c47ec0d-d0ca620d-ddc9-485c-ab24-f70bc95c44e6-000000@email.amazonses.com>
-- **UID:** 1821 (INBOX)
-- **Summary:** Ashby (Amazon SES) hiring-decision / rejection update for Reed's **Research Engineer, Agentic Systems** application at **Ramp** (same role as the submission ack UID 1578, 2026-11-27). Body: "Hi Reed, Thank you for your interest in joining Ramp. We greatly appreciate you considering us in your job search. We've reviewed your application and, unfortunately, will not be moving forward with your candidacy for the Research Engineer, Agentic Systems opening. Although your experience is impressive, we have received many qualified applicants for the role. We'll be sure to keep your information on file as we continue to grow. Wishing you all the best, Ramp". Pure decision notice — no security code, no deadline, no concrete next step ("keep your information on file" is not a date → no calendar note). No attachments (12,124 B). Authentic: DKIM pass d=ashbyhq.com + d=amazonses.com, SPF pass, DMARC pass (policy=quarantine), ARC pass i=1/i=2; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`, `X-SES-Outgoing: 2026.12.03-54.240.78.44`, `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe`/`List-Unsubscribe-Post` header at all → no unsubscribe (transactional application decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: stage UUID `fc0ebe44-74a1-4ec2-910c-515f220fde86`, Message-Id UUID `d0ca620d-ddc9-485c-ab24-f70bc95c44e6`, and the bounded UID field above not previously in the topic/index (repo-wide grep = 0 pre-write) → distinct event, own section; dedupe by Message-Id/stage UUID, never subject. Closes the Ramp Research Engineer, Agentic Systems track opened by UID 1578. Do not reply (unattended mailbox).
-- **Action required:** no — rejection decision, informational; no next step.
-
-### Related notes
-- [[job-applications]]
-- [[job-applications#2026-11-27 — Thank you for applying to Ramp! (UID 1578)]]
-
 ## 2026-12-03 — Sumo Logic hiring decision (not moving forward): Principal Software Engineer (UID 1805)
 
 - **Date:** 2026-12-03T03:18:28Z
@@ -1624,20 +1609,6 @@ tags: [email-triage, job-applications]
 - **Message-Id:** <20261201233624.f49270fa224d6ae8@talent.samsara.com>
 - **UID:** 1757 (INBOX)
 - **Summary:** Samsara recruiting hiring decision / rejection notice for Reed's **Staff Software Engineer** application at **Samsara**. Body: "thank you for your interest in Samsara and for applying to the Staff Software Engineer position... Unfortunately the hiring team has decided to move forward with other candidates and additional feedback won't be able to be provided at this time." Encourages watching Samsara careers and LinkedIn/Instagram/X for future opportunities. Closes the Samsara track opened by the Greenhouse CandidateAutoReply submission ack UID 1282 (2026-11-21, "Thank you for applying to Samsara"). No attachments (15,640 B, text/html, quoted-printable). Authentic: DKIM pass (talent.samsara.com s=pic, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` and `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present, but no auto-unsubscribe — this is a relevant/transactional application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail. Dedupe: Message-Id hex tail `f49270fa224d6ae8`, 14-digit Mailgun timestamp prefix `20261201233624`, and UID 1757 not previously in topic -> distinct event, own section (dedupe by Message-Id, never subject; subject collides with ack UID 1282 family but Message-Id and decision subtype differ). No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
-- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
-
-### Related notes
-- [[job-applications]]
-
-## 2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)
-
-- **Date:** 2026-12-03T15:58:44Z
-- **Sender:** no-reply@zoominfo.com (Greenhouse/Mailgun relay; `X-Mailgun-Sending-Ip: 69.72.40.96`, `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.zoominfo.com:ScheduledCandidateEmail:5c9b93574f41fe000137193c:mailgun`)
-- **To:** sutliff.reed@gmail.com (INBOX/1827; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** Your Application at ZoomInfo
-- **Message-Id:** <20261203155844.0d3923758b3a76cc@gh-mail.zoominfo.com>
-- **UID:** 1827 (INBOX)
-- **Summary:** ZoomInfo Talent Acquisition hiring decision / rejection notice for Reed's **Principal Data Engineer** application at **ZoomInfo**. Body: "After careful review of your application, we have decided to move forward with other candidates whose qualifications more closely align with the current requirements of this role." Encourages exploring other ZoomInfo openings and signing up for job alerts on the careers page. No attachments (11,142 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (gh-mail.zoominfo.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT sp=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` header present but empty — no auto-unsubscribe (transactional/relevant application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail). Dedupe: Message-Id hex tail `0d3923758b3a76cc`, 14-digit Mailgun timestamp prefix `20261203155844`, and UID 1827 not previously in topic → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior ZoomInfo rejection UID 706 (2026-11-11, Principal Applied AI Engineer - Entity Agents) — different role, different Message-Id, different UID. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
 - **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
 
 ### Related notes
