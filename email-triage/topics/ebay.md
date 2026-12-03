@@ -60,3 +60,59 @@ tags: [email-triage, ebay]
 - **Subject:** 🏷️ Narwal Freo Z... has been listed
 - **Summary:** eBay seller-side confirmation that Reed's OWN listing is live — "Reed, your listing is live" for "Narwal Freo Z Ultra - Manufacture Restore -..." at item price $150.00. Listed Fri, Nov 20, 2026; renews Sun, Dec 20, 2026; duration 29d 23h. Email Reference ID #64c77ba4-d475-3565-9536-22f22f978cc5 (dedupe token 22f22f978cc5). Auth clean (dkim/spf/dmarc p=reject/arc pass), 0 attachments. Auto-renewal is informational, not a household obligation — no calendar/bills/purchases note. This is transactional seller mail, NOT the offers thread on item 267822716429 ([[ebay#2026-11-20 — eBay offer retracted: $300.00 counteroffer to chubs230 for Narwal Freo Z Ultra (item 267822716429) (UID 1262)|UID 1262]] and siblings): no sale, no money moved. Although To contains "reed" and the mail carries an RFC 8058 one-click List-Unsubscribe header, this is transactional — no unsubscribe action.
 - **Action required:** no — informational; listing is live and auto-renews Sun, Dec 20, 2026.
+
+## 2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)
+- **Date:** 2026-11-23T18:38:48Z
+- **Sender:** eBay - lakboh33 <lakboh_esw3158ojf@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** lakboh33 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Buyer `lakboh33` (member since Dec 25 2019, Fort Smith, AR) sent Reed a direct question on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the offers thread on item 267822716429): "how much is the lowest you can take due to the high shipping? and does everything work correctly?" Buyer is fishing for a lower price citing shipping cost and asking about functionality/condition. Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay with Reed's lowest acceptable price (accounting for shipping) and answer whether everything works correctly.
+
+## 2026-11-23 — eBay buyer message from lakboh33: asks if new condition + included items (item 267849469808) (UID 1370)
+- **Date:** 2026-11-23T20:41:37Z
+- **Sender:** eBay - lakboh33 <lakboh_esw3158ojf@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** lakboh33 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Second direct question from buyer `lakboh33` (member since Dec 25 2019, Fort Smith, AR) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the offers thread on item 267822716429): "is this in new condition and does it come with the items it needs?" Follows the same buyer's first question ~2h earlier ([[ebay#2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)|UID 1368]] — lowest price citing shipping + does everything work). Buyer is probing condition and completeness; note the listing is Manufacturer Restored / Open Box, not brand new. Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay clarifying that the unit is manufacturer restored / open box (not brand new) and stating exactly which accessories/items are included.
+
+## 2026-11-23 — eBay buyer message from lakboh33: confirms purchase if everything works, wants shipping offset (item 267849469808) (UID 1371)
+- **Date:** 2026-11-23T20:43:12Z
+- **Sender:** eBay - lakboh33 <lakboh_esw3158ojf@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** lakboh33 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Third direct question in ~5 minutes from buyer `lakboh33` (member since Dec 25 2019, Fort Smith, AR) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the offers thread on item 267822716429): "and if so and everything works correctly i will be able to buy it just wanting to offset shipping price or something" (leading clause continues the buyer's prior condition/completeness question in [[ebay#2026-11-23 — eBay buyer message from lakboh33: asks if new condition + included items (item 267849469808) (UID 1370)|UID 1370]]). Buyer indicates intent to buy provided everything works, and is asking Reed to offset/shave the shipping cost. Follows the same buyer's earlier messages ([[ebay#2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)|UID 1368]] — lowest price citing shipping + does everything work). Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes (reply via eBay messaging) — confirm everything works and address the buyer's request to offset the shipping cost.
+
+## 2026-11-24 — eBay buyer message from lakboh33: asks whether unit was ever used + how it was wifi-incompatible (item 267849469808) (UID 1385)
+- **Date:** 2026-11-24T01:09:10Z
+- **Sender:** eBay - lakboh33 <lakboh_esw3158ojf@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Re: lakboh33 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Fourth direct question from buyer `lakboh33` (member since Dec 25 2019, Fort Smith, AR) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the offers thread on item 267822716429): "So it was never used? How was it incompatible? just want to check mine!" Follows the buyer's earlier condition/completeness/price/shipping messages ([[ebay#2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)|UID 1368]], [[ebay#2026-11-23 — eBay buyer message from lakboh33: asks if new condition + included items (item 267849469808) (UID 1370)|UID 1370]], [[ebay#2026-11-23 — eBay buyer message from lakboh33: confirms purchase if everything works, wants shipping offset (item 267849469808) (UID 1371)|UID 1371]]). Buyer is probing whether the unit was ever used and what the wifi incompatibility was, before committing to buy. Reed previously stated (UID 1371 thread) the unit was incompatible with his wifi and was put back in the box as received. Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay clarifying whether the unit was ever used and what the wifi incompatibility was (network/compatibility detail), since the buyer is checking before purchase.
+- **Message-ID:** <cf3104f2-966c-45bf-ad5d-aca06304d5b9@starship>
+- **UID:** 1385
+
+
+## 2026-11-24 — eBay buyer message from lakboh33: asks whether warranty is still good (item 267849469808) (UID 1395)
+- **Date:** 2026-11-24T07:03:44Z
+- **Sender:** eBay - lakboh33 <lakboh_esw3158ojf@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Re: lakboh33 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Fifth direct message from buyer `lakboh33` (member since Dec 25 2019, Fort Smith, AR) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the offers thread on item 267822716429): "is the warranty still good?" Follows the buyer's earlier condition/completeness/price/shipping/usage/wifi messages ([[ebay#2026-11-23 — eBay buyer message from lakboh33: asking lowest price + condition (item 267849469808) (UID 1368)|UID 1368]], [[ebay#2026-11-23 — eBay buyer message from lakboh33: asks if new condition + included items (item 267849469808) (UID 1370)|UID 1370]], [[ebay#2026-11-23 — eBay buyer message from lakboh33: confirms purchase if everything works, wants shipping offset (item 267849469808) (UID 1371)|UID 1371]], [[ebay#2026-11-24 — eBay buyer message from lakboh33: asks whether unit was ever used + how it was wifi-incompatible (item 267849469808) (UID 1385)|UID 1385]]). Reed previously stated the unit ran a couple of vacuum cycles but app control never worked due to 5GHz wifi (needs 2.4GHz) and offered $100 as-is. Thread is a 1:1 eBay buyer message (Feedback-ID present; no List-Unsubscribe / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay clarifying the warranty status of the manufacturer-restored / open-box unit (likely sold as-is with no manufacturer warranty) before the buyer commits.
+- **Message-ID:** <d7cac467-b7de-46de-938a-9e7ca353114a@starship>
+- **UID:** 1395
+
+
+## 2026-11-27 — eBay buyer-side offer expired: $14.53 on Elpida 8GB ECC RAM (seller electrothings) (UID 1551)
+- **Date:** 2026-11-27T11:02:11Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Offer expired for Elpida 8GB 2x4GB PC3-...
+- **Summary:** Reed's own buyer-side Best Offer of $14.53 (expired) on "Elpida 8GB 2x4GB PC3-12800E ECC Unbuffered DDR3 1600 UDIMM 662609-572 Serve..." from seller `electrothings` (2258 feedback); Buy It Now $15.29. Terminal offer-lifecycle event — no sale, no money moved, no purchase (distinct from the confirmed SK hynix ECC RAM purchase in [[ebay-orders#2026-11-21 — eBay order confirmation: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM (UID 1270)|UID 1270]] and the seller-side Narwal offers thread on this same topic). Body's "see more options / make a new offer / buy it now" is eBay upsell copy, not a household obligation. Transactional notice: DKIM d=ebay.com pass, SPF/DMARC (p=reject)/ARC pass, no List-Unsubscribe or Precedence: bulk — RELEVANT, never auto-unsubscribe even though To contains "reed". Email Reference ID #be09f8cb-92a1-4c95-9041-6c316c67fd26.
+- **Action required:** no — offer lapsed; re-offer or buy at $15.29 only if Reed still wants the item.
+- **Message-ID:** <9d92e6db-5962-3a9e-97be-3e01722b7e22@starship>
+- **UID:** 1551

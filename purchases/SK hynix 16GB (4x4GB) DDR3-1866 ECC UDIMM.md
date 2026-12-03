@@ -3,7 +3,7 @@ title: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM (HMT451U7AFR8C-RD)
 created: 2026-11-22
 tags: [purchases, homelab, hardware, ram, ebay]
 category: Purchase
-status: ordered
+status: received
 ---
 
 # SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM
@@ -23,4 +23,4 @@ status: ordered
 
 ## Notes
 
-- Order confirmation only; shipping confirmation to follow. Update status to `received` when delivered.
+- Delivered 2026-11-27 — eBay buyer-side delivery confirmation (UID 1580): "Dropped off on Fri, Nov 27 at 15:09 Local time." Arrived within the Nov 24 – Dec 01 estimated window. Order #24-15446-45567, item ID 117411016342, seller mrxtang. Source: [[ebay-orders]].

@@ -16,3 +16,29 @@ tags: [email-triage, ebay-orders]
 - **Message-ID:** <1441377c-e0eb-3ec6-a07f-c2e0d6599112@starship>
 - **UID:** 1270
 - **Related notes:** [[ebay-orders]]
+
+## 2026-11-27 — eBay package delivered: SK hynix 16GB (4x4GB) ECC UDIMM (UID 1580)
+
+- **Date:** 2026-11-27T20:12:20Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** 📦PACKAGE DELIVERED: SK hynix 16GB (4x4GB...
+- **Summary:** eBay buyer-side delivery confirmation closing the fulfillment loop for [[ebay-orders#2026-11-21 — eBay order confirmation: SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM (UID 1270)|UID 1270's order]]: "Dropped off on Fri, Nov 27 at 15:09 Local time." Item SK hynix 16GB (4x4GB) DDR3-1866 ECC UDIMM PC3-14900E (HMT451U7AFR8C-RD), Item ID 117411016342, Order #24-15446-45567, seller mrxtang — same item/order/seller as the 2026-11-21 order confirmation ($32.01 charged; arrived within the Nov 24–Dec 01 estimated window). Email Reference ID #b07b5932968e41139a7884b5993926c7. Genuine eBay mail: DKIM pass header.d=ebay.com (s=dkim1k), Received-SPF pass (66.211.184.174), DMARC pass (policy=reject) header.from=ebay.com, ARC pass google.com; forwarded to ingest@ffilt.us. Envelope To reedsut@gmail.com (contains "reed") but this is a transactional delivery notice — no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk header (Feedback-ID alone is a red herring) → no auto-unsubscribe gate, no unsubscribes row. RAM is for the Sutliff server (HP Z400 control plane, ECC UDIMM, official max 16GB) — installed/ready to install; no further action.
+- **Action required:** no — informational delivery confirmation; verify the modules on receipt if not already installed.
+- **Message-ID:** <0A4F1A86-D94F9EAD0F1-01A1B262308C-00000000020807A2@starship>
+- **UID:** 1580
+- **Related notes:** [[ebay-orders]]
+
+
+## 2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)
+
+- **Date:** 2026-12-03T04:02:25Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Order confirmed: Victorinox Fibrox Pr...
+- **Summary:** eBay buyer order confirmation for 1 item: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, Item ID 800994013706, Order #23-15488-54747, seller onestopmidwest. Subtotal $25.99, shipping $7.00, sales tax $2.23, total $35.22 charged. Ships to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, 43147-8917 OH, United States. Estimated delivery Mon, Dec 07 - Sat, Dec 12; shipping confirmation to follow. Genuine eBay mail: DKIM pass header.d=ebay.com (s=dkim1k), SPF pass, DMARC pass (policy=reject) header.from=ebay.com, ARC pass google.com; forwarded to ingest@ffilt.us. Envelope To reedsut@gmail.com (contains "reed") but transactional order confirmation — no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header → no auto-unsubscribe gate applies. Kitchen knife for household use. No sibling shipping/payment notices yet.
+- **Action required:** no — informational order confirmation; monitor for eBay shipping/delivery follow-ups.
+- **Message-ID:** <94592ff6-d0d7-3b67-9ec0-c00456a70af1@starship>
+- **UID:** 1806
+- **Folder:** INBOX
+- **Related notes:** [[purchases/Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black]] · [[calendar/2026-12-07 - eBay order 23-15488-54747 expected delivery]]

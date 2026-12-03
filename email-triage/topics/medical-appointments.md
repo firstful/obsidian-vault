@@ -339,3 +339,150 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Nationwide Children's MyChart notification addressed to Emilee Sutliff ("Hello Emilee Sutliff"): "There is a new message for Elijah in MyChart." Body contains no message content, verification code, appointment, billing, or dated event — it provides a "View message" login link (mychart.nationwidechildrens.org/MyChart/Home/LogOut?postloginurl=/s/4NMDANG66RZPDODFS24OCKULJM/Messaging) directing the recipient to log in to read the message. Patient is Elijah (proxy access under Emilee). Same family as prior NCH "New Message" notices (UIDs 768/847/1142 for Elijah). Plain-text part (200 bytes) + HTML (7,822 bytes), 0 attachments. No `List-Unsubscribe` header; To is Emilee's mailbox (non-Reed) → no unsubscribe action.
 - **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to Elijah's new message)
 - **Related notes:** [[medical-appointments]]
+
+## 2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)
+
+- **Date:** 2026-11-24T16:55:44Z (Tue 11:55:44 -0500)
+- **UID:** 1421 (INBOX) · message-id: <6ad35fab-01c8-427e-a73a-4bfe2e9ea971@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Appointment Reminder.  Please preregister.
+- **To:** emileesutliff@gmail.com (forwarded via Gmail ingest to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional telehealth appointment reminder; no List-Unsubscribe)
+- **Summary:** OSU Wexner MyChart preregistration reminder addressed to Emilee ("Hello Emilee", "You have a new check-in reminder for Reed in MyChart"): **patient is Reed**, telehealth/video visit **2026-11-25 11:35 AM EST with Jeffrey Schord, MD**. If joining, do not go to the doctor's office — join Reed's video visit online. Requests completing online preregistration via new eCheck-in link https://mychart.osu.edu/osumc/s/RPEJAXRJZPOSJJ2H774I7OW5GI/echeckin (also https://mychart.osu.edu/osumc/). This is a re-send of the SAME appointment as UIDs 1123/1124 (same patient Reed, provider Schord, date 11-25 11:35 EST) with a NEW eCheck-in token — no new calendar note; token appended to the shared note. Sibling delivery UID 1422 (To reedsut@gmail.com, message-id `<3fb47b76-...@SVR-EXCH19-VP01.OSUMC.EDU>`) is the patient's own copy of this same reminder — distinct message-id, both owe topic entries, one shared calendar note. DKIM/SPF/DMARC/ARC pass; no List-Unsubscribe; To is Emilee's mailbox (non-Reed) → no unsubscribe action.
+- **Action required:** yes (complete MyChart preregistration/eCheck-in before the 2026-11-25 11:35 AM EST telehealth visit; join online, do not travel to the office)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1422)
+
+- **Date:** 2026-11-24T16:55:45Z (Tue 11:55:45 -0500 EST)
+- **UID:** 1422 (INBOX) · message-id: <3fb47b76-3ef4-40ba-bde3-f87159c11d8c@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Appointment Reminder. Please preregister.
+- **To:** reedsut@gmail.com
+- **Classification:** relevant (transactional telehealth appointment reminder; no List-Unsubscribe)
+- **Summary:** Third preregistration reminder (after UIDs 1123 and 1124) for Reed's **telehealth / video visit on 2026-11-25 at 11:35 AM EST with Jeffrey Schord, MD** at OSU Wexner Medical Center. Addressed "Dear Reed" — patient is Reed, recipient is Reed's own Gmail. Body states it is a video visit: do NOT go to the doctor's office; join the video visit online using a computer or mobile device. Includes five video-visit tips (enable Telehealth alerts, quiet/well-lit location with strong internet, charged device on a stable surface, check camera/mic at check-in, keep medications nearby). Newest eCheck-in / preregistration link: https://mychart.osu.edu/osumc/s/A2FAJPAT4ABGTKNATSYS5WTHCQ/echeckin (sibling tokens: UID 1421 RPEJAXRJZPOSJJ2H774I7OW5GI, UID 1123 NI2ARKXE25QTZPFLEKBSGGTQ5M, UID 1124 V37DDGAFS5S3NFD2K5BBLWVNXQ). Telehealth billing: 614-293-8008; MyChart Tech Support: 614-366-6975. Same appointment as sibling UIDs 1421/1123/1124 — one shared calendar note; distinct message-id delivery so it owes its own topic entry. No `List-Unsubscribe` header and no `Precedence: bulk` → no auto-unsubscribe despite To containing "reed"; no `unsubscribes.md` row.
+- **Action required:** yes (complete MyChart preregistration / eCheck-in via the new link before the 2026-11-25 11:35 AM EST telehealth visit; test camera/mic and join online at visit time)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-25 — MyChart video visit check-in reminder (OSU Wexner, Reed; UID 1480)
+
+- **Date:** 2026-11-25T16:10:04Z (Wed 11:10:04 -0500)
+- **UID:** 1480 (INBOX) · message-id: <3f05b3f0-2137-4306-8e32-0b802af42b09@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Reminder of your upcoming video visit
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional same-day video-visit check-in reminder; no List-Unsubscribe)
+- **Summary:** Same-day check-in reminder addressed to Emilee ("Dear Emilee"): "Reed has a video visit today. Check in for your visit if you haven't done so already." Directs the patient/proxy to sign in at https://mychart.osu.edu with MyChart username/password to join the visit; no separate eCheck-in/preregistration link is included in this notice. This is the same-day check-in variant of Reed's 2026-11-25 11:35 AM EST telehealth/video visit with Jeffrey Schord, MD at OSU Wexner Medical Center (see UIDs 1123/1124/1421/1422 preregistration reminders). Carries no new appointment detail. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays).
+- **Action required:** yes (check in to MyChart to join Reed's video visit — appointment 2026-11-25 11:35 AM EST; visit is today)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-25 — MyChart video-visit check-in reminder (OSU Wexner, Reed; UID 1481)
+
+- **Date:** 2026-11-25T16:10:05Z (Wed 11:10:05 -0500)
+- **UID:** 1481 (INBOX) · message-id: <adaa1e88-9215-4c39-826e-bc4579aa0230@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Reminder of your upcoming video visit
+- **To:** reedsut@gmail.com
+- **Classification:** relevant (transactional same-day video-visit check-in reminder; no List-Unsubscribe)
+- **Summary:** Same-day check-in reminder for Reed's **2026-11-25 11:35 AM EST** telehealth visit with **Jeffrey Schord, MD** at OSU Wexner Medical Center — sent ~25 min before the visit (11:10 EST). Body: "You have an upcoming video visit today. Check in for your visit if you haven't done so already." Directs the patient to sign in at https://mychart.osu.edu with MyChart username/password to join; no separate eCheck-in/preregistration link is included in this notice. This is the check-in variant of the same appointment tracked by UIDs 1123/1124/1421/1422 (preregistration reminders); carries no new appointment detail or eCheck-in token. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m.).
+- **Action required:** yes (check in to MyChart to join the video visit — appointment 2026-11-25 11:35 EST, ~25 min after this reminder)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1483)
+
+- **Date:** 2026-11-25T16:35:08Z (Wed 11:35:08 -0500)
+- **UID:** 1483 (INBOX) · message-id: <8bc4193c-c268-424c-9db6-a1d476c875bb@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** You may now join your video visit
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional — live "join now" video-visit notice; no List-Unsubscribe)
+- **Summary:** "Join now" notice addressed to Emilee ("Dear Emilee"): "You may now join Reed's video visit. Check in before joining if you haven't done so already." Directs the patient/proxy to sign in at https://mychart.osu.edu with MyChart username/password to join the visit; no new eCheck-in token. This is the live-visit join notice for Reed's 2026-11-25 11:35 AM EST telehealth/video visit with Jeffrey Schord, MD at OSU Wexner Medical Center (same appointment tracked by UIDs 1123/1124/1421/1422 preregistration reminders and UIDs 1480/1481 same-day check-in reminders). Carries no new appointment detail. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays).
+- **Action required:** yes (sign in to MyChart and join Reed's video visit now — appointment 2026-11-25 11:35 AM EST)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+- **Sibling (triaged):** UID 1484 — Reed's own copy of this same "now join" notice (To reedsut@gmail.com, message-id <d5fb81a8-7ad7-4428-bd02-0b93588bd5ca@SVR-EXCH19-VP01.OSUMC.EDU>), sent 2026-11-25T16:35:08Z — triaged as the entry below. No `List-Unsubscribe` header and no `Precedence: bulk` → no auto-unsubscribe; no `unsubscribes.md` row.
+
+## 2026-11-25 — MyChart "You may now join your video visit" (OSU Wexner, Reed; UID 1484)
+
+- **Date:** 2026-11-25T16:35:08Z (Wed 11:35:08 -0500)
+- **UID:** 1484 (INBOX) · message-id: <d5fb81a8-7ad7-4428-bd02-0b93588bd5ca@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** You may now join your video visit
+- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via forwarding; original recipient reedsut@gmail.com)
+- **Classification:** relevant (transactional — live "join now" video-visit notice; no List-Unsubscribe)
+- **Summary:** "Join now" notice addressed to Reed ("Dear Reed"): "You may now join your video visit. Check in before joining if you haven't done so already." Directs the patient to sign in at https://mychart.osu.edu with MyChart username/password to join the visit; no new eCheck-in token. This is the live-visit join notice (Reed's own copy) for Reed's 2026-11-25 11:35 AM EST telehealth/video visit with Jeffrey Schord, MD at OSU Wexner Medical Center (same appointment tracked by UIDs 1123/1124/1421/1422 preregistration reminders and UIDs 1480/1481 same-day check-in reminders, and the proxy/Emilee copy UID 1483). Carries no new appointment detail. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays).
+- **Action required:** yes (sign in to MyChart and join the video visit now — appointment 2026-11-25 11:35 AM EST)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+- **Sibling:** UID 1483 — Emilee/proxy copy of this same "now join" notice (To emileesutliff@gmail.com), triaged above.
+
+## 2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1488)
+
+- **Date:** 2026-11-25T16:45:05Z (Wed 11:45:05 -0500)
+- **UID:** 1488 (INBOX) · message-id: <869f136b-f3a0-4065-a571-5cbcd88e48b8@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Sorry for the wait!
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **Classification:** relevant (transactional — live "provider running late" notice for an in-progress video visit; no List-Unsubscribe)
+- **Summary:** "Sorry for the wait!" notice addressed to Emilee ("Dear Emilee"): Reed's provider for the 2026-11-25 11:35 AM EST telehealth/video visit with Jeffrey Schord, MD at OSU Wexner Medical Center is running late and will join shortly; if the provider has not joined within 5 minutes, call the number in the notice (plain-text part: 614-366-2050; HTML part: 614-293-2850 — discrepancy between the two parts). Directs the patient/proxy to sign in at https://mychart.osu.edu with MyChart username/password to join the visit. Sent ~10 minutes after the scheduled 11:35 EST visit start. This is the "provider running late" variant of the same appointment tracked by UIDs 1123/1124/1421/1422 (preregistration reminders), UIDs 1480/1481 (same-day check-in reminders), and UIDs 1483/1484 ("you may now join your video visit"). Carries no new appointment detail or eCheck-in token. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays).
+- **Action required:** yes (sign in to MyChart and join Reed's video visit now — provider is running late; if the provider has not joined within 5 minutes, call the number in the notice; appointment 2026-11-25 11:35 AM EST with Jeffrey Schord, MD)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-25 — MyChart "Sorry for the wait!" provider running late (OSU Wexner, Reed; UID 1489)
+
+- **Date:** 2026-11-25T16:45:05Z (Wed 11:45:05 -0500)
+- **UID:** 1489 (INBOX) · message-id: <1201b4ab-a13e-4313-b2c5-351d5698dbf8@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Sorry for the wait!
+- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via forwarding; original recipient reedsut@gmail.com)
+- **Classification:** relevant (transactional — live "provider running late" notice for an in-progress video visit; no List-Unsubscribe)
+- **Summary:** "Sorry for the wait!" notice addressed to Reed ("Dear Reed"): Reed's provider for the 2026-11-25 11:35 AM EST telehealth/video visit with Jeffrey Schord, MD at OSU Wexner Medical Center is running late and will join shortly; if the provider has not joined within 5 minutes, call the number in the notice (plain-text part: 614-366-2050; HTML part: 614-293-2850 — discrepancy between the two parts). Directs the patient to sign in at https://mychart.osu.edu with MyChart username/password to join the visit. Sent ~10 minutes after the scheduled 11:35 EST visit start. This is the "provider running late" variant of the same appointment tracked by UIDs 1123/1124/1421/1422 (preregistration reminders), UIDs 1480/1481 (same-day check-in reminders), and UIDs 1483/1484 ("you may now join your video visit"). Carries no new appointment detail or eCheck-in token. MyChart support: 614-366-6975 / 1-866-966-6975 (Mon-Fri 9 a.m.-6 p.m., excluding holidays). Sibling (triaged): UID 1488 — Emilee/proxy copy of this same "provider running late" notice (To emileesutliff@gmail.com, message-id <869f136b-f3a0-4065-a571-5cbcd88e48b8@SVR-EXCH19-VP02.OSUMC.EDU>).
+- **Action required:** yes (sign in to MyChart and join Reed's video visit now — provider is running late; if the provider has not joined within 5 minutes, call the number in the notice; appointment 2026-11-25 11:35 AM EST with Jeffrey Schord, MD)
+- **Related:** [[calendar/2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]], [[medical-appointments]]
+
+## 2026-11-26 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1529)
+
+- **Date:** 2026-11-26T14:33:44Z (Thu 09:33:44 -0500)
+- **UID:** 1529 (INBOX) · message-id: <45545ca9-bbb4-48e8-a145-19a27663054c@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Check In for Upcoming Visits
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (transactional MyChart e-check-in reminder for upcoming pediatric visit; no List-Unsubscribe)
+- **Summary:** MyChart notification addressed to Emilee Sutliff: check in online before Elijah's upcoming visit on **2026-12-03 at 1:00 PM EST with Dr. Kent Williams** at Nationwide Children's. eCheck-in link provided: https://mychart.nationwidechildrens.org/MyChart/s/HIRNTZYGZHUWMYHSZ6LXRT2SUY/echeckin. Phone 614-722-3450 (plain text; HTML footer lists 614-938-3000).
+- **Action required:** yes (complete online e-check-in before the 2026-12-03 13:00 EST visit)
+- **Related:** [[calendar/2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]], [[medical-appointments]]
+
+
+## 2026-11-27 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1560)
+
+- **Date:** 2026-11-27T14:21:25Z (Fri 09:21:25 -0500)
+- **UID:** 1560 (INBOX) · message-id: <a6ee096d-1162-48c0-9d5b-3dda0fc66c0a@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** New Message
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk signals — DKIM/SPF/DMARC/ARC pass)
+- **Summary:** Plain-text part (200 B): "Hello Emilee Sutliff, There is a new message for Elijah in MyChart. View the message: https://mychart.nationwidechildrens.org/MyChart/Home/LogOut?postloginurl=/s/PLM6WKPWCBBAJNMAYFWTLYLHBY/Messaging". Patient is Elijah (proxy access under Emilee); the email recipient need not be the patient. No verification code, appointment, billing detail, or dated event in the body. Same family as prior NCH "New Message" portal notices (UIDs 768/847/1142/1239); distinct UID + Message-Id = distinct delivery owing its own entry.
+- **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to Elijah's new message)
+- **Related:** [[medical-appointments]]
+
+## 2026-11-30 — MyChart balance past due (OSU Wexner, Emilee; UID 1682)
+
+- **Date:** 2026-11-30T16:20:21Z (Mon)
+- **UID:** 1682 (INBOX) · message-id: <800db62b-f830-4777-ab43-263ecafda30b@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Action Needed: Your balance is now past due
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional billing notice; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Statement notice addressed to Emilee: outstanding balance from a previous statement is now past due. “Balance Not On Plan” shown as $770.47. Payment Plan Details shown (informational): remaining balance $2,794.88, remaining payments 35, monthly payment $81.00, auto pay scheduled for Dec 15 (Checking x9145). Links in email point to MyChart no-acct login flows (make payment / view balance details / update plan / manage assistance). No hard due date stated in the body beyond “past due”; this is an action-required billing notice.
+- **Action required:** yes (review balance details in MyChart and pay/update plan as appropriate; contact 614-293-2100 if needed)
+- **Related:** [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
+
+## 2026-12-02 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1788)
+
+- **Date:** 2026-12-02T18:57:41Z (Wed 13:57:41 -0500)
+- **UID:** 1788 (INBOX) · message-id: <d64a17f9-dd64-46ff-9bfd-339fafb4854a@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Check In for Upcoming Visits
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (transactional MyChart e-check-in reminder for upcoming pediatric visit; no List-Unsubscribe)
+- **Summary:** MyChart notification addressed to Emilee Sutliff: check in online before Elijah's upcoming visit on **2026-12-03 at 1:00 PM EST with Dr. Kent Williams** at Nationwide Children's. eCheck-in link provided: https://mychart.nationwidechildrens.org/MyChart/s/N44XOB3XSBC7OZMS4DDTULSFKQ/echeckin (distinct from UID 1529 link). Phone 614-722-3450 (plain text; HTML footer lists 614-938-3000). Re-send/reminder for the same appointment already ledgered as UID 1529; no duplicate calendar note created, existing calendar note updated with this UID.
+- **Action required:** yes (complete online e-check-in before the 2026-12-03 13:00 EST visit)
+- **Related:** [[calendar/2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]], [[medical-appointments]]
