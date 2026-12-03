@@ -5,6 +5,56 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)
+
+- **Date:** 2026-12-01T17:51:12Z
+- **UID:** 1729 (INBOX) · message-id: <81dbcfe7-cad6-4d15-8731-ebfb72d40516@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** You have a new statement
+- **Classification:** relevant (transactional medical billing statement / payment-plan notice; not marketing). No List-Unsubscribe/Precedence: bulk; DKIM/SPF/DMARC/ARC pass (osumc.edu/Proofpoint). No unsubscribe.
+- **Summary:** OSU Wexner Medical Center MyChart (Emilee) new statement for account ending **1707**. **Payment Plan Due: $30.00**, auto pay scheduled for **2026-12-04** from **Checking x9145**. Payment plan details: remaining balance **$535.89**, remaining payments **18**, monthly payment **$30.00**. "View balance details" link points to MyChart NoAcctLogin. Support: 614-293-2100.
+- **Action required:** no (autopay scheduled for 2026-12-04; verify funds in Checking x9145 and review in MyChart if needed)
+- **Related notes:** [[calendar/2026-12-04 - OSU Wexner MyChart payment plan autopay (acct 1707)]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional medical billing; To has no "reed").
+
+## 2026-11-30 — Synchrony Google Store Financing payment due soon (acct ending 2023) (UID 1694)
+
+- **Date:** 2026-11-30T20:02:09Z
+- **UID:** 1694 (INBOX) · message-id: <mid-17960688292941128c22ea539@servicing.synchrony.com>
+- **Sender:** Synchrony for your Google Store Financing credit card <customer.service@servicing.synchrony.com>
+- **To:** emileesutliff@gmail.com (forwarded path noted in headers; no "reed" in envelope To) — auto-unsubscribe gating does not apply (not addressed to a Reed mailbox)
+- **Subject:** Don’t forget, your Google Store Financing credit card payment is due soon
+- **Classification:** relevant (transactional account-servicing / payment-due reminder)
+- **Summary:** Reminder for Google Store Financing credit card (Synchrony), account ending **2023**. **Minimum Payment Due $22.21**, **Statement Balance $655.24**, **Current Balance $655.24**, **Payment Due Date 2026-12-05**. Message encourages paying online and enrolling in autopay; footer states it is unmonitored servicing mail and may be sent even if marketing is opted out. No amount other than the stated minimum/statement/current shown beyond those figures.
+- **Action required:** yes — pay at least the minimum ($22.21) by **2026-12-05** (or pay in full $655.24) via the Synchrony/Google Store Financing portal; consider autopay if desired.
+- **ledger-note:** no unsubscribe performed (transactional servicing notice; To is emileesutliff@gmail.com, no "reed", so no auto-unsubscribe gate). List-Unsubscribe headers present (RFC 8058 + mailto) but not acted on.
+
+## 2026-11-26 — Nationwide Children's past-due balance: $75.00 not on payment plan (UID 1544)
+
+- **Date:** 2026-11-26T23:16:07Z
+- **UID:** 1544 (INBOX) · message-id: <e1de0b31-5bfe-4668-ab1b-9ed0dd3f9822@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Action Needed: Your balance is now past due
+- **Classification:** relevant (medical billing statement — past-due balance)
+- **Summary:** "New Statement" from NCH MyChart for account ending **5519**, greeted "Hi Reed": an outstanding balance from the previous statement is **now past due**, and there is a **$75.00 balance that is not on the payment plan**. Payment-plan details: remaining balance **$978.11**, **5** remaining payments, **$225.00/month**, autopay scheduled for **Dec 15** from **Checking x9145**. Body offers "Make a payment", "Update plan", and "Manage assistance" links (MyChart single-use URLs), plus "Send us a message" / call **614-722-2055**. HTML-only; no attachments. Auth clean: SPF/DKIM/DMARC/ARC pass for nationwidechildrens.org via Proofpoint/Google — genuine NCH billing mail. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` → transactional, never unsubscribe (To is Emilee's mailbox anyway, no "reed"). Follow-up to the NCH autopay notices in this topic (UID 745) and [[medical-appointments#2026-11-15 — Nationwide Children's automatic payment processed (UID 937)]] (that payment left $150.00 off-plan; now $75.00 past due).
+- **Account:** patient account ending 5519; autopay from checking x9145; ongoing plan tracked in [[Nationwide Children's Hospital]]
+- **Action required:** yes — review the statement in MyChart and resolve the **$75.00 past-due / not-on-plan** balance (pay it or fold it into the payment plan / check financial assistance). The recurring $225 Dec 15 autopay covers the on-plan balance only; do not assume it clears the $75. Open MyChart directly rather than clicking the emailed links.
+- **ledger-note:** no unsubscribe (transactional medical billing statement, no unsubscribe offered; To has no "reed").
+
+## 2026-11-24 — Slowdive Premium subscription expired due to non-payment (UID 1389)
+
+- **Date:** 2026-11-24T03:50:39Z
+- **UID:** 1389 (INBOX) · message-id: <6b05098ec12bb_125f8376207945@emaily-consumer-7694b9759d-gf6kt.mail>
+- **Sender:** support@slowdive.app (Ascetix inc) — to emileesutliff@gmail.com, forwarded via Cloudflare Email Routing to reed@ffilt.us
+- **Subject:** Your Subscription Expired Due to Non-Payment
+- **Classification:** relevant (billing/payment failure — subscription expired)
+- **Summary:** Slowdive Premium Upgrade – 1 Month ($29.99, Google Pay) subscription has been expired because payment could not be processed. Same Ascetix inc / slowdive.app billing system as the prior dunning notices (Invoice #392381, $29.99, Nov 2 – Dec 2, 2026; billing address 12703 Stonecreek Drive, Pickerington OH 43147). Body asks recipient to update billing information via SendGrid click-tracking link; support@slowdive.app. No attachments, no `List-Unsubscribe` header. Auth clean (SPF/DKIM/DMARC/ARC pass via SendGrid). Addressed to Emilee's mailbox, not Reed's.
+- **Action required:** yes (Emilee: update payment method or cancel the premium subscription; subscription currently lapsed. Do not click links unless subscription is wanted; open Slowdive account directly.)
+- **ledger-note:** no unsubscribe performed (transactional billing notice; To is emileesutliff@gmail.com, no "reed", and no `List-Unsubscribe` header).
+
+
 ## 2026-11-22 — Columbia Gas of Ohio payment confirmed: $265.00 paid 11/22 (UID 1313)
 
 - **Date:** 2026-11-22T20:07:42Z
