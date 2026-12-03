@@ -143,6 +143,9 @@ tags: [email-triage, index]
 - [bambu-studio](topics/bambu-studio.md) — BambuStudio GitHub Actions CI failures on Reed's PRs (workflow "Build all"; dev-process facts, transactional)
   - 2026-11-24 — PR run failed: Build all - Fix small painted features dropped in multi-material slicing (edf657e), action YES (UID 1414) → [[bambu-studio#2026-11-24 — PR run failed: Build all - Fix small painted features dropped in multi-material slicing (edf657e) (UID 1414)]]
 
+- [bambu-lab](topics/bambu-lab.md) — Bambu Lab account-verification codes (transactional; notify.bambulab.com)
+  - 2026-12-03 — Your Bambu Lab verification code (account verification code 182189, 10-min validity), action YES (UID 1803) → [[bambu-lab#2026-12-03 — Your Bambu Lab verification code (UID 1803)]]
+
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
   - 2026-12-02 — Monthly statement activity update available, account 46417580, action yes (UID 1777) → [[best-egg#2026-12-02 — Monthly statement activity update available (UID 1777)]]
 - [rocket-loans](topics/rocket-loans.md) — Rocket Loans personal loan servicing: upcoming-payment reminders, payment-processed confirmations, and forwarded hardship/modification threads (transactional)
