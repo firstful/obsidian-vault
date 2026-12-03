@@ -120,7 +120,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Amazon order confirmation: 1 item (Children's Books), $4.25, order #112-2230344-2781064, action no (UID 1808) → [[amazon-orders#2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1808)]]
   - 2026-12-03 — Amazon order confirmation: 1 item (Children's Books), $7.48, order #112-6901344-4816265, action no (UID 1809) → [[amazon-orders#2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1809)]]
   - 2026-12-03 — Amazon order confirmation: 1 item (Children's Books), $18.14, order #112-9272216-7410661, action no (UID 1810) → [[amazon-orders#2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1810)]]
-  - 2026-12-03 — Amazon order confirmation: 1 item (Children's Books), $15.47, order #112-0999572-4314633, action no (UID 1812) → [[amazon-orders#2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1812)]]
+  - 2026-12-03 — Amazon order confirmation: 1 item (Children's Books), $4.09, order #112-2426761-1542628, action no (UID 1811) → [[amazon-orders#2026-12-03 — Amazon order confirmation: 1 item (Children's Books) (UID 1811)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
