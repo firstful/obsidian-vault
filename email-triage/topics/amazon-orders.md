@@ -1527,6 +1527,7 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23ab17497-7933a3f9-ead0-403f-b667-83ed9c23ab4b-000000@email.amazonses.com>
 - **UID:** 1812 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-0999572-4314633, $15.47, 1 item Children's Books; soft ETA "Arriving tomorrow", no calendar/purchase note)
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
 
 ## 2026-12-03 — Amazon delivery confirmation: 1 item (Office Electronics) (UID 1842)
 
@@ -1571,3 +1572,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 1847 (INBOX)
 - **Related notes:** [[amazon-orders]] (delivered notice for order #112-0685738-8204208, 1 item Health Care; see UID 1660 confirmation $26.68 and UID 1793 shipped $26.68 for same order — Delivered status step)
 
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
+
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
+
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
+
+- **Date:** 2026-12-03T20:23:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 9 items: Health Care, Personal Care, and more
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" / "Delivered today" / "Your package was left near the front door or porch." Recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-8734450-7333837; no Total line in the Delivered body. Amount $118.43 USD recovered from shipped sibling UID 1786 for the same order (9 items, Health Care/Personal Care/more, Total 118.43 USD) — not manufactured from this notice. Category/count "9 items: Health Care, Personal Care, and more" comes from the Subject; item-level detail not extractable from the ~109 KB HTML nav noise — do not manufacture it. Order-number grep links this to the same-order confirmation UID 1691 (2026-11-30, 11 items, $132.77, soft ETA "Arriving Thursday") and shipped siblings UID 1772 (2026-12-02, 1 item Personal Care, $6.34), UID 1786 (2026-12-02, 9 items Health Care/Personal Care/more, $118.43), UID 1798 (2026-12-02, 1 item Makeup, $10.66) — this is the Delivered status step corresponding to the 9-item shipment tracked in UID 1786, not a re-send (different UID/message-id, different event type). Per household convention, Amazon "Delivered N items" notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Soft "Delivered today" / "left near the front door or porch" ⇒ no calendar/purchase note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.181 designated permitted sender; SES client-ip 54.240.13.105), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — delivery confirmation; no household action needed.
+- **Message-ID:** <010001a23d93aef7-ec1226f2-b7d8-4d72-a97a-6b3ad2c43403-000000@email.amazonses.com>
+- **UID:** 1845 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-8734450-7333837, 9 items Health Care/Personal Care/more, $118.43 recovered from Shipped UID 1786; see UID 1691 confirmation for same order, $132.77, 11 items; UID 1772 shipped 1 item Personal Care $6.34; UID 1786 shipped 9 items $118.43; UID 1798 shipped 1 item Makeup $10.66 — Delivered status step for the 9-item shipment)
