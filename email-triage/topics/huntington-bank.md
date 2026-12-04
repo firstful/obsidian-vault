@@ -188,3 +188,14 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Security/account-change notice: Reed's Huntington card ending in 4772 was added to Google Pay. Confirmation that the card can now be used for contactless and in-app purchases at participating merchants wherever Google Pay is accepted. Mentions a unique Virtual Account Number shown under the card in Google Pay (device-bound, improves security) to use when a merchant asks for the last 4 digits of the card number. If Reed did not authorize the add, call (800) 480-1626, Monday through Sunday, 7:00 a.m. to 7:00 p.m. ET. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`); routed REEDSUT@gmail.com → reed@ffilt.us. Carries Salesforce Marketing Cloud bulk signals (`Feedback-ID: …:sfmktgcld`, `X-SFMC-Stack: 1`, second DKIM `s1.y.mc.salesforce.com`) but content is a transactional security notice, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. No account number, balance, or full card number disclosed.
 - **Action required:** no (informational) — verify the Google Pay add was Reed's own; if unrecognized, call (800) 480-1626.
 - **Related:** [[Huntington Bank]] (money/institutions); card added to Google Pay (wallet).
+
+## 2026-12-04 — You Successfully Enabled Touch ID/Fingerprint Login or Face ID!
+
+- **Date:** 2026-12-04T00:29:43Z (email dated 2026-12-03 18:29:43 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@gmail.com (delivered to reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** You Successfully Enabled Touch ID/Fingerprint Login or Face ID!
+- **UID:** 1855 (INBOX, message-id `<8c81298b-fbe7-439d-b2ed-efd1c64e454b@ind1s01mta0116.xt.local>`)
+- **Summary:** Security/account-change notice: Touch ID / Fingerprint Login or Face ID was successfully enabled for Reed's username on the Huntington Mobile app. No action requested if this was Reed; if not, call (800) 480-2265 and ask for Online Banking Support (M-F 7a-11p ET, Sat 8a-8p ET, Sun 9a-6p ET). Sent because of changes to alert devices/settings; auto-generated, do not reply. Carries a Salesforce Marketing Cloud `Feedback-ID` bulk/marketing signal (DKIM `s1.y.mc.salesforce.com`, `X-SFMC-Stack: 1`, `List-Help` subscription-center URL) but content is a transactional security alert, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No account number/balance or last-4 disclosed. Second occurrence of the same biometric-login enablement (sibling of UID 1046, 2026-11-17).
+- **Action required:** no (informational) — verify the biometric-login change was Reed's own; if unrecognized, call (800) 480-2265.
+- **Related:** [[Huntington Bank]] (money/institutions); bank account security notice; sibling of UID 1046.
