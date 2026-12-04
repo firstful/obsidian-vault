@@ -6,6 +6,8 @@ tags: [email-triage, index]
 # Email Triage Index
 
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
+- [ionos](topics/ionos.md) — IONOS marketing/promotional deal emails (marketing; no List-Unsubscribe header)
+  - 2026-12-04 — IONOS: "A deal every day – but only for 24 hours 🎁" (UID 1875), action no → [[ionos#2026-12-04 — "A deal every day – but only for 24 hours 🎁" (UID 1875)]]
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
 - [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
 - [advance-auto-parts](topics/advance-auto-parts.md) — Advance Auto Parts marketing (win-back / "We Miss You") (marketing; auto-unsubscribe attempted, not completed — truncated List-Unsubscribe JWT)
