@@ -485,6 +485,7 @@ tags: [email-triage, index]
   - 2026-12-02 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1788, action YES) → [[medical-appointments#2026-12-02 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 1788)]]
   - 2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835, action YES) → [[medical-appointments#2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835)]]
   - 2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839, action YES) → [[medical-appointments#2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839)]]
+  - 2026-12-04 — OSU Wexner MyChart automatic payment processed $30.00 (Emilee; UID 1872, action NO) → [[medical-appointments#2026-12-04 — OSU Wexner MyChart automatic payment processed (Emilee; UID 1872)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
