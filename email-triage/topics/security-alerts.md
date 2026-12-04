@@ -398,3 +398,15 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee added the passkey; yes if unrecognized (review Airbnb account security, remove the unrecognized passkey, change password).
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-04 — HealthSafe ID password changed (UID 1888)
+
+- **Date:** 2026-12-04T17:49:02Z (email Date Fri, 4 Dec 2026 17:49:02 +0000)
+- **UID:** 1888 (INBOX, message-id `<010f01a2422c7fc9-cdfb75cf-20f7-445a-a7c3-49f3e6880942-000000@us-east-2.amazonses.com>`, 14,906 B, no attachments)
+- **Sender:** HealthSafe ID-NoReply <noreply@identity.healthsafe-id.com> (Amazon SES; DKIM pass d=identity.healthsafe-id.com s=bfn4ntjf5q4twi4if6jfchzguagmrpvb + d=amazonses.com; DMARC pass p=REJECT header.from=identity.healthsafe-id.com; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Your HealthSafe ID account was updated
+- **Classification:** relevant — transactional account-security notice (password changed on HealthSafe ID account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** HealthSafe ID (Optum) notified Emilee that the password for her HealthSafe ID account was updated. If Emilee did not make this change or needs assistance, the message directs calling 1-855-427-4682. No links/attachments requiring action in the body beyond the support number; mailbox is unmonitored (do not reply).
+- **Action required:** conditional — no if Emilee changed the password; yes if unrecognized (call 1-855-427-4682 immediately and secure the HealthSafe ID account / review linked health accounts).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
