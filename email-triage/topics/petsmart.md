@@ -49,3 +49,16 @@ Order confirmations and account/transactional notices from PetSmart (mail.petsma
 - **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (forwarded chain context), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
 - **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]] and [[petsmart#2026-12-04 — Your order was received (UID 1883)]] (likely related).
 
+## 2026-12-04 — Your order is on the way! (UID 1902)
+
+- **Date:** 2026-12-04T20:25:53Z (Fri, 04 Dec 2026 14:25:53 -0600)
+- **UID:** 1902 (INBOX)
+- **Message-ID:** <ca20ca29-5d7c-4668-8b2c-d4f6c8e932b9@atl1s11mta0079.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your order is on the way!
+- **Classification:** relevant (transactional shipping/delivery update), action no
+- **Summary:** PetSmart shipping notification for Emilee Sutliff (emileesutliff@gmail.com). Order was picked up by DoorDash and is on its way (track via email links; support 1-888-839-9638). No order number or line items surfaced in the fetched body. Distinct from UID 1901 (same subject/sender, different Message-ID/UID, 20 min later); likely related to same-day PetSmart orders UID 1881 (order 1127292838) and/or UID 1883 (order 1127293835) but body does not identify which order. No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]] and [[petsmart#2026-12-04 — Your order was received (UID 1883)]] (same-day orders; body does not identify which this shipment covers).
