@@ -1,0 +1,17 @@
+# Sandy Beach Resort
+
+Transactional reservation confirmations and stay notices from Sandy Beach Resort (Guestdesk/SendGrid; sandybeachoceanfrontresort.com / guestdesk.com).
+
+## 2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767) (UID 1897)
+
+- **UID:** 1897 (INBOX)
+- **Message-ID:** `<Y_3pZ1ErRQOPqVbXM0J6qQ@geopod-ismtpd-191>`
+- **Date:** 2026-12-04T19:40:47Z
+- **From:** Sandy Beach Resort <noreply@guestdesk.com>
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Sandy Beach Resort Online Reservation Confirmation
+- **Auth:** dkim=pass (guestdesk.com s1, sendgrid.info smtpapi), spf=pass, dmarc=pass (policy=quarantine) header.from=guestdesk.com, arc=pass; List-Unsubscribe present (SendGrid HTTPS + mailto, List-Unsubscribe-Post: One-Click).
+- **Summary:** Online reservation confirmation (pending property acceptance) for Emilee Sutliff at Sandy Beach Resort. Confirmation number 416767 (pending property acceptance). Arrival 2026-12-17, departure 2026-12-20 (3 nights). Unit: Jacuzzi Suite - Magnolia. Package: 15% off 3 night stays. 2 adults, 0 children. Subtotal $166.60, tax and fees $147.13, total $313.73, deposit $95.61. Disclaimer: deposit non-refundable unless vacation protection plan purchased within 24 hours of booking; registered guest must be 25+ or accompanied by parent/legal guardian; check-in after 4:00 PM, checkout 11:00 AM; no pets; $17/day resort fee; no refunds for early departures; room/floor not guaranteed.
+- **Action required:** yes - reservation is pending property acceptance; deposit $95.61 is non-refundable unless vacation protection plan is purchased within 24 hours of booking (booking received 2026-12-04 19:40:47 UTC). Review/confirm acceptance and decide on protection plan if desired.
+- **Classification:** relevant (transactional reservation confirmation; travel/stay)
+- **Related notes:** [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
