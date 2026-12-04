@@ -410,3 +410,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee changed the password; yes if unrecognized (call 1-855-427-4682 immediately and secure the HealthSafe ID account / review linked health accounts).
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)
+
+- **Date:** 2026-12-04T18:54:33Z (email Date Fri, 04 Dec 2026 18:54:33 +0000; body event Fri, Dec 4, 2026, 1:54 PM EST)
+- **UID:** 1891 (INBOX)
+- **Message-ID:** `<DRDbHmzJQCq7H1rd5s_mtw@geopod-ismtpd-84>` (26,724 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com> (SendGrid relay; DKIM pass d=automated.airbnb.com s=s1 + d=sendgrid.info; DMARC pass p=REJECT header.from=airbnb.com; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Account activity: New payment method added
+- **Classification:** relevant — transactional account-security/billing notice (new payment method added to Airbnb account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Airbnb account-activity alert reports a new payment method was added to Emilee's Airbnb account (X-User-ID 325579391, same account as recent Airbnb security alerts). Payment method: Mastercard 4317. Event: Fri, Dec 4, 2026, 1:54 PM EST; Pickerington, United States; device Unknown Browser using Unknown OS. If Emilee added the card, no action needed. If not recognized, review the Airbnb account immediately via "Review my account", remove the unrecognized payment method, review recent activity/charges/bookings, and secure the account (change password, sign out other sessions, enable 2FA).
+- **Action required:** conditional — no if Emilee added Mastercard 4317; yes if unrecognized (review/remove payment method, check for unauthorized charges/bookings, secure account now).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
