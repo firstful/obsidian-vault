@@ -15,3 +15,18 @@ Transactional reservation confirmations and stay notices from Sandy Beach Resort
 - **Action required:** yes - reservation is pending property acceptance; deposit $95.61 is non-refundable unless vacation protection plan is purchased within 24 hours of booking (booking received 2026-12-04 19:40:47 UTC). Review/confirm acceptance and decide on protection plan if desired.
 - **Classification:** relevant (transactional reservation confirmation; travel/stay)
 - **Related notes:** [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
+
+## 2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767, confirmed) (UID 1898)
+
+- **UID:** 1898 (INBOX)
+- **Message-ID:** `<7Oqs_7S7SvyvGCxWiTJsVw@geopod-ismtpd-23>`
+- **Date:** 2026-12-04T19:52:20Z
+- **From:** Sandy Beach Resort <reservations@sandybeachoceanfrontresort.com>
+- **Reply-To:** sandybeachresortmb@gmail.com
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Your reservation confirmation for a stay at Sandy Beach Resort
+- **Auth:** dkim=pass (sandybeachoceanfrontresort.com s1, sendgrid.info smtpapi), spf=pass, dmarc=pass (policy=none) header.from=sandybeachoceanfrontresort.com, arc=pass; client-ip 168.245.24.206; List-Unsubscribe ABSENT.
+- **Summary:** Second/follow-up reservation confirmation (same reservation as UID 1897) for Emilee Sutliff at Sandy Beach Resort (201 S Ocean Blvd, Myrtle Beach, SC 29577). Confirmation #416767. Arrival 2026-12-17, departure 2026-12-20. Room: Queen Jacuzzi Suite Magnolia. 2 adults, 0 children. Deposit paid $95.61; balance due $218.12; total stay $313.73. Notes: no check-ins under 25 without parent/guardian; room/floor not guaranteed; non-smoking; free parking (1 per bedroom, extra cars fee). Vacation Protection Plan: with plan can get first-night deposit back up to 24 hours before arrival; without plan first night deposit forfeited.
+- **Action required:** yes - review reservation details; balance due $218.12 (timing not stated in email). Same reservation as UID 1897 (pending-acceptance notice); confirm details/modifications via property if needed (1-800-844-6534).
+- **Classification:** relevant (transactional reservation confirmation; travel/stay)
+- **Related notes:** [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
