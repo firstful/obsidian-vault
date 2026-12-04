@@ -75,3 +75,16 @@ Order confirmations and account/transactional notices from PetSmart (mail.petsma
 - **Action required:** no
 - **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
 - **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]], [[petsmart#2026-12-04 — Your order was received (UID 1883)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1901)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1902)]] (same-day order/shipping thread; body does not identify which order this delivery completes).
+## 2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1905)
+
+- **Date:** 2026-12-04T21:06:46Z (Fri, 04 Dec 2026 15:06:46 -0600)
+- **UID:** 1905 (INBOX)
+- **Message-ID:** <e1711c27-7732-44e7-8802-9e00aa659efe@atl1s11mta0079.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Thanks for shopping with PetSmart!
+- **Classification:** relevant (transactional delivery-complete notice), action no
+- **Summary:** PetSmart "order is complete / thanks for using our scheduled delivery" notice for Emilee Sutliff. States the order was successfully delivered by DoorDash. No order number, line items, or total surfaced in fetched body text. Distinct delivery-complete event (separate UID/Message-ID) from UID 1903 same subject; likely related to same-day PetSmart orders UID 1881 (order 1127292838) and/or UID 1883 (order 1127293835) and earlier "on the way" notices (UID 1901, 1902), but body does not identify which order this delivery completes. No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]], [[petsmart#2026-12-04 — Your order was received (UID 1883)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1901)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1902)]], [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1903)]] (same-day order/shipping thread; body does not identify which order this delivery completes).
