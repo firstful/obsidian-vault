@@ -35,3 +35,17 @@ Order confirmations and account/transactional notices from PetSmart (mail.petsma
 - **Action required:** no
 - **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom emileesutliff+caf_=ingest=ffilt.us@gmail.com), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
 - **Related notes:** [[2026-12-04 - PetSmart order 1127293835 (20 gal aquarium) expected delivery]], [[PetSmart 1127293835]]
+## 2026-12-04 — Your order is on the way! (UID 1901)
+
+- **Date:** 2026-12-04T20:05:33Z (Fri, 04 Dec 2026 14:05:33 -0600)
+- **UID:** 1901 (INBOX)
+- **Message-ID:** <04909d87-44c3-4db4-a14c-4a00bd51f40a@atl1s11mta1254.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your order is on the way!
+- **Classification:** relevant (transactional shipping/delivery update), action no
+- **Summary:** PetSmart shipping notification for Emilee Sutliff (emileesutliff@gmail.com). States order was picked up by DoorDash and is on the way (track via email links). Specific order number/items not surfaced in fetched body text; likely related to recent PetSmart orders (UID 1881/1883, 2026-12-04). No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (forwarded chain context), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]] and [[petsmart#2026-12-04 — Your order was received (UID 1883)]] (likely related).
+
