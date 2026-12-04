@@ -109,3 +109,13 @@ tags: [email-triage, paypal]
 - action-required: yes (review/resolve $522.00 PayPal debt or dispute/validate in writing by 2027-01-11 if contested; contact MRS 888-302-1369 or mrsbpo.com; same underlying debt as PayPal negative-balance notices UID 555/952/1318)
 - ledger-note: no unsubscribe performed (debt-collection/transactional, not marketing; List-Unsubscribe present but auto-unsub gate does not apply). Escalation of same $522.00 PayPal negative balance (UID 555/952/1318, calendar [[2026-11-26 - PayPal negative balance payment deadline]]). 01/11/2027 dispute/validation deadline noted; no separate calendar note added (deadline is dispute window, not a payment-due date; underlying payment deadline already calendared).
 - message-id: <KQVXhXYVQbORD7J-UOAHvQ@geopod-ismtpd-61>
+
+
+## 2026-12-04 - PayPal autopay to Patreon failed ($5.35) - UID 1857
+- date: 2026-12-04T03:08:00Z
+- sender: service@paypal.com (to reedsut@gmail.com)
+- subject: Your payment didn't go through to Patreon
+- summary: Genuine PayPal payment-failure notice (SPF, DKIM, DMARC pass, p=REJECT, From paypal.com; template RT002977). Automatic payment of $5.35 USD to Patreon did not go through; headline "Keep your plan going"; next step is add/repair a funding source in PayPal wallet (autopay billing agreement B-9JE2842230868490X). Repeat of prior notices UID 623 (2026-11-09), 798 (2026-11-13), 1021 (2026-11-17), 1726 (2026-12-01). No attachments; no List-Unsubscribe (transactional). To contains "reed" but transactional, no unsubscribe performed. Underlying cause: PayPal account still carries $522.00 negative balance (UID 555/952/1318/1850) with no working funding source; Patreon auto-renew continues to fail.
+- action-required: yes (add/repair funding source in PayPal or Patreon auto-renew lapses)
+- ledger-note: no unsubscribe performed (transactional billing notice). Fifth notice for the same $5.35 Patreon autopay (UID 623, 798, 1021, 1726, 1857).
+- message-id: <0F.52.09255.09E221B6@ccg13mail04>
