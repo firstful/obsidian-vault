@@ -374,6 +374,18 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee linked the device; yes if unrecognized (contact 614-938-3000 for MyChart Technical Support and secure the MyChart account immediately).
 - **Related notes:** [[security-alerts|Security alerts]], [[medical-appointments|Medical appointments]]
 
+## 2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858)
+
+- **Date:** 2026-12-04T03:32:10Z (email Date Fri, 04 Dec 2026 03:32:10 +0000)
+- **UID:** 1858 (INBOX, message-id `<bf7YuF4SSiC0qK1-UAFGUA@geopod-ismtpd-53>`, 26,151 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Account activity: New login from Chrome Mobile using Android 10
+- **Classification:** relevant — transactional account-security new-device login alert (not marketing). Legitimate Airbnb MTA (SendGrid/airbnb.com, DKIM/SPF/DMARC pass per headers). To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe. No List-Unsubscribe / bulk headers.
+- **Summary:** Airbnb reports a new login to Emilee's Airbnb account from a new device: Chrome Mobile using Android 10, on Thu Dec 3 2026, 10:32 PM EST, approximate location Pickerington, United States. If recognized, no action needed. If not recognized, review/secure the Airbnb account immediately (change password, review active sessions/logins, enable 2FA). Delivered to emileesutliff@gmail.com then forwarded via Cloudflare Email Routing to ingest@ffilt.us (Delivered-To reed@ffilt.us). No attachments.
+- **Action required:** conditional — no if Emilee initiated the login; yes if unrecognized (review account at Airbnb, change password, sign out of other sessions).
+- **Related notes:** [[security-alerts|Security alerts]]
+
 ## 2026-12-04 — Airbnb: passkey added (UID 1860)
 
 - **Date:** 2026-12-04T03:32:23Z (email Date Fri, 04 Dec 2026 03:32:23 UTC; body clock Thu, Dec 3, 2026, 10:32 PM EST)
