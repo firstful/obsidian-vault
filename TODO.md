@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-03
+created: 2026-12-04
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 10 | High: 19 | Medium: 28 | Low: 32
-- Retired as complete: 1
-- Generated: 2026-12-03T06:33:57Z
+- Critical: 10 | High: 23 | Medium: 29 | Low: 34
+- Retired as complete: 0
+- Generated: 2026-12-04T06:36:09Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -45,6 +45,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — near-term medical appointment prep — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Chuck E. Cheese membership $7.99 auto-charges 2026-12-03; update card via Recurly account link before then if needed, or cancel — upcoming auto-charge, avoid unwanted charge — [[2026-12-03 - Chuck E. Cheese membership renewal charge]]
+- [ ] Uber One membership paused (UID 1837) — update payment method on the Uber One account to unpause membership and resume benefits — [[uber-one]]
+- [ ] Citi missed payment notice (UID 1831) — Emilee review account and make at least min payment / confirm due date and autopay to avoid credit impact — [[citi]]
+- [ ] Read/respond to new OSU Wexner MyChart message (Emilee, UID 1839) — log in to OSU MyChart to read the new message — [[medical-appointments]]
+- [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (typical 24-48h window) — [[consulting-guidepoint]]
 
 ## Medium
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — account agreement changed; review when convenient — [[2026-11-20 - Huntington Online Services Agreement update effective]]
@@ -75,6 +79,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Follow up on LinkedIn call with Wes King (Stafford Technology) — 3:30pm 2026-11-24 occurred; review outcomes/next steps — [[recruiter-outreach]]
 - [ ] Update Google Play payment method — Spotify charged to backup card (UID 1434) — prevent future payment issues — [[google-play]]
 - [ ] Review Best Egg monthly statement (account 46417580) — log in and check upcoming payment, balance, and any account changes — [[best-egg]]
+- [ ] Reed telehealth visit (Jeffrey Schord, MD) (2026-11-25) — date passed; confirm visit occurred / review any follow-up — [[2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -109,6 +114,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — upcoming family event prep — [[2026-12-05 - Kip's First Birthday & Doljanchi]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — inbox hygiene — [[unsubscribes]]
 - [ ] Manual unsubscribe from Shop.app promotional emails (one-click POST returns 404; manual via Shop app settings) — inbox hygiene — [[unsubscribes]]
+- [ ] Nationwide Children's MyChart new device linked (UID 1836) — secure account if unrecognized (contact 614-938-3000) — [[security-alerts]]
+- [ ] eBay order 23-15488-54747 expected delivery (2026-12-07) $35.22 — track delivery — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
 
 ## Retired this run
-- [x] Suki wellness appointment (Cross Creeks Animal Hospital) (2026-12-02) — completed: invoice paid in full $410.80 (UID 1789), balance $0.00; visit occurred 2026-12-02 — [[2026-12-02 - Suki wellness appointment (Cross Creeks Animal Hospital)]], [[vet-appointments]]
+- None this run.
