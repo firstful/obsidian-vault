@@ -101,3 +101,21 @@ tags: [email-triage, paypal]
 - action-required: yes (update/repair payment method on Patreon to keep Not Another D&D Podcast membership active; verify PayPal funding source / PayPal negative-balance status)
 - ledger-note: no unsubscribe performed (transactional billing notice). Related PayPal/Patreon autopay saga (UID 623/798/1021 failures, UID 1220 succeeded $5.35, UID 1726 PayPal-side failure same day). Patreon-side hard-decline notice; distinct event.
 - message-id: <20261201153722.9d3112504d79362c@core.patreon.com>
+## 2026-12-03 - MRS BPO, LLC debt-collection notice for PayPal, Inc $522.00 - UID 1850
+- date: 2026-12-03T21:37:13Z
+- sender: message@mrsbpo.net (CUSTOMER MESSAGE / MRS BPO, LLC, SendGrid em5095.mrsbpo.net; to REED@ffilt.us)
+- subject: Reed, We Have a Message Regarding Your PayPal, Inc. Account
+- summary: Third-party debt-collection notice from MRS BPO, LLC (402 Lippincott Dr, Marlton NJ 08053, 888-302-1369) stating it is trying to collect a debt owed to PayPal, Inc (PayPal account ending 1352, MRS Acct LU1.24992158). As of 11/29/2026 owed $522.00; 11/29/2026-today: $0 additional debits, $0 interest, $0 fees, $0 paid/credited; total now $522.00. Includes validation/dispute rights: if you write by 2027-01-11 disputing any amount or requesting original-creditor name/address, MRS must pause collection on disputed amount until it sends verification (form or https://mrsbpo.com). Contains FDCPA-style "debt collector... attempting to collect a debt" language. Auth: DKIM pass mrsbpo.net, SPF pass, DMARC pass (policy=reject). No attachments. List-Unsubscribe/One-Click header present but message is debt-collection/transactional, not marketing - no unsubscribe performed.
+- action-required: yes (review/resolve $522.00 PayPal debt or dispute/validate in writing by 2027-01-11 if contested; contact MRS 888-302-1369 or mrsbpo.com; same underlying debt as PayPal negative-balance notices UID 555/952/1318)
+- ledger-note: no unsubscribe performed (debt-collection/transactional, not marketing; List-Unsubscribe present but auto-unsub gate does not apply). Escalation of same $522.00 PayPal negative balance (UID 555/952/1318, calendar [[2026-11-26 - PayPal negative balance payment deadline]]). 01/11/2027 dispute/validation deadline noted; no separate calendar note added (deadline is dispute window, not a payment-due date; underlying payment deadline already calendared).
+- message-id: <KQVXhXYVQbORD7J-UOAHvQ@geopod-ismtpd-61>
+
+
+## 2026-12-04 - PayPal autopay to Patreon failed ($5.35) - UID 1857
+- date: 2026-12-04T03:08:00Z
+- sender: service@paypal.com (to reedsut@gmail.com)
+- subject: Your payment didn't go through to Patreon
+- summary: Genuine PayPal payment-failure notice (SPF, DKIM, DMARC pass, p=REJECT, From paypal.com; template RT002977). Automatic payment of $5.35 USD to Patreon did not go through; headline "Keep your plan going"; next step is add/repair a funding source in PayPal wallet (autopay billing agreement B-9JE2842230868490X). Repeat of prior notices UID 623 (2026-11-09), 798 (2026-11-13), 1021 (2026-11-17), 1726 (2026-12-01). No attachments; no List-Unsubscribe (transactional). To contains "reed" but transactional, no unsubscribe performed. Underlying cause: PayPal account still carries $522.00 negative balance (UID 555/952/1318/1850) with no working funding source; Patreon auto-renew continues to fail.
+- action-required: yes (add/repair funding source in PayPal or Patreon auto-renew lapses)
+- ledger-note: no unsubscribe performed (transactional billing notice). Fifth notice for the same $5.35 Patreon autopay (UID 623, 798, 1021, 1726, 1857).
+- message-id: <0F.52.09255.09E221B6@ccg13mail04>

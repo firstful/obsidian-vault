@@ -42,3 +42,28 @@ tags: [email-triage, ebay-orders]
 - **UID:** 1806
 - **Folder:** INBOX
 - **Related notes:** [[purchases/Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black]] · [[calendar/2026-12-07 - eBay order 23-15488-54747 expected delivery]]
+## 2026-12-03 — eBay order update: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1829)
+
+- **Date:** 2026-12-03T16:09:12Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** 🚚 Order update: Victorinox Fibrox Pro Che...
+- **Summary:** eBay buyer-side transactional order-status update for [[ebay-orders#2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)|UID 1806's order]] (same order): "Your order is being packed." Item Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, Item ID 800994013706, Order #23-15488-54747, seller onestopmidwest — same item/order/seller as UID 1806. Ship to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, 43147-8917 OH, United States. Estimated delivery Mon, Dec 07 - Sat, Dec 12. Email Reference ID [#705806827eb34c5984f170cf2baae298]. Genuine eBay mail: DKIM pass header.d=ebay.com (s=dkim1k), SPF pass (66.211.184.181), DMARC pass (policy=reject) header.from=ebay.com, ARC pass google.com (i=1,i=2); forwarded to ingest@ffilt.us. Envelope To reedsut@gmail.com (contains "reed") but transactional fulfillment notice — no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk header (Feedback-ID present, red herring) → no auto-unsubscribe gate, no unsubscribes row. No new calendar/purchases note; existing delivery ETA notes already cover this order.
+- **Action required:** no — informational packing/update notice; monitor for shipping/delivery follow-ups.
+- **Message-ID:** <0AB8ED0A-8BC7460B6FB-01A2374CFC92-000000000027B213@starship>
+- **UID:** 1829
+- **Folder:** INBOX
+- **Related notes:** [[ebay-orders]] · [[purchases/Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black]] · [[calendar/2026-12-07 - eBay order 23-15488-54747 expected delivery]]
+
+## 2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1838)
+
+- **Date:** 2026-12-03T18:09:15Z
+- **Sender:** eBay <ebay@ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your package is now with its carrier!
+- **Summary:** eBay buyer-side transactional shipping notice for [[ebay-orders#2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)|UID 1806's order]] (same order): "Your package is now with its carrier!" / shipped with USPS. Item Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, Item ID 800994013706, Order #23-15488-54747, seller onestopmidwest — same item/order/seller as UID 1806/1829. Ship to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, 43147-8917 OH, United States. Estimated delivery Mon, Dec 07 - Sat, Dec 12. Carrier USPS. Email Reference ID [#9f3427e6-572a-3911-ba7c-1b910a0ef954]. Genuine eBay mail: DKIM pass header.d=ebay.com (s=dkim1k), SPF pass (66.211.184.92), DMARC pass (policy=reject) header.from=ebay.com, ARC pass google.com (i=2); forwarded to ingest@ffilt.us. Envelope To reedsut@gmail.com (contains "reed") but transactional fulfillment notice — no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk / Feedback-ID header → no auto-unsubscribe gate, no unsubscribes row. No new calendar/purchases note; existing delivery ETA note already covers this order.
+- **Action required:** no — informational carrier/shipping notice; monitor for delivery follow-up.
+- **Message-ID:** <9f3427e6-572a-3911-ba7c-1b910a0ef954@starship>
+- **UID:** 1838
+- **Folder:** INBOX
+- **Related notes:** [[ebay-orders]] · [[purchases/Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black]] · [[calendar/2026-12-07 - eBay order 23-15488-54747 expected delivery]]

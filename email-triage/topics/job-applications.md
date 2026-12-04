@@ -1628,3 +1628,17 @@ tags: [email-triage, job-applications]
 
 ### Related notes
 - [[job-applications]]
+
+## 2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)
+
+- **Date:** 2026-12-03T15:58:44Z
+- **Sender:** no-reply@zoominfo.com (Greenhouse/Mailgun relay; `X-Mailgun-Sending-Ip: 69.72.40.96`, `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.zoominfo.com:ScheduledCandidateEmail:5c9b93574f41fe000137193c:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1827; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your Application at ZoomInfo
+- **Message-Id:** <20261203155844.0d3923758b3a76cc@gh-mail.zoominfo.com>
+- **UID:** 1827 (INBOX)
+- **Summary:** ZoomInfo Talent Acquisition hiring decision / rejection notice for Reed's **Principal Data Engineer** application at **ZoomInfo**. Body: "After careful review of your application, we have decided to move forward with other candidates whose qualifications more closely align with the current requirements of this role." Encourages exploring other ZoomInfo openings and signing up for job alerts on the careers page. No attachments (11,142 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (gh-mail.zoominfo.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT sp=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` header present but empty — no auto-unsubscribe (transactional/relevant application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail). Dedupe: Message-Id hex tail `0d3923758b3a76cc`, 14-digit Mailgun timestamp prefix `20261203155844`, and UID 1827 not previously in topic → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior ZoomInfo rejection UID 706 (2026-11-11, Principal Applied AI Engineer - Entity Agents) — different role, different Message-Id, different UID. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
