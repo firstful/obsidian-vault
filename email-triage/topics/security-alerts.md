@@ -373,3 +373,16 @@ tags: [email-triage, security-alerts]
 - **Summary:** Nationwide Children's MyChart notified Emilee that a new mobile device was linked to her MyChart account. If Emilee made this change, no action is needed. If not, contact MyChart Technical Support at 614-938-3000. DKIM/SPF/DMARC pass (nationwidechildrens.org); no List-Unsubscribe/Precedence bulk signals.
 - **Action required:** conditional — no if Emilee linked the device; yes if unrecognized (contact 614-938-3000 for MyChart Technical Support and secure the MyChart account immediately).
 - **Related notes:** [[security-alerts|Security alerts]], [[medical-appointments|Medical appointments]]
+
+## 2026-12-04 — Airbnb: passkey added (UID 1860)
+
+- **Date:** 2026-12-04T03:32:23Z (email Date Fri, 04 Dec 2026 03:32:23 UTC; body clock Thu, Dec 3, 2026, 10:32 PM EST)
+- **UID:** 1860 (INBOX, message-id `<bgwhe3BASXS2xWDxd0P_PA@geopod-ismtpd-33>`, 26,184 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com> (SendGrid relay; DKIM pass d=automated.airbnb.com s=s1 + d=sendgrid.info; DMARC pass p=REJECT; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Account activity: Passkey added
+- **Classification:** relevant — transactional account-security notice (passkey credential added to an Airbnb account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Airbnb (X-Template TRUST_ACCOUNT_ALERT_PASSKEY_CREDENTIAL_ADDED, X-User-ID 325579391) reports a passkey was added to the Airbnb account for emileesutliff@gmail.com ("Did you add a passkey? We noticed a change to your login settings."). Event details: Thu, Dec 3, 2026, 10:32 PM EST; Pickerington, United States; device Chrome Mobile using Android 10. If Emilee added the passkey, no action needed. If not, review/secure the Airbnb account via the "Review my account" link. No attachments. DKIM/SPF/DMARC pass.
+- **Action required:** conditional — no if Emilee added the passkey; yes if unrecognized (review Airbnb account security, remove the unrecognized passkey, change password).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
