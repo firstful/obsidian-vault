@@ -542,6 +542,9 @@ tags: [email-triage, index]
   - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]
   - 2026-11-26 — "Black Friday prices are live" Black Friday promo, action no (UID 1528) → [[period-cramp-simulator#2026-11-26 — "Black Friday prices are live"]]
 
+- [petsmart](topics/petsmart.md) — PetSmart order confirmations and account/transactional notices (retail pet supplies)
+  - 2026-12-04 — PetSmart: "Your order was received" order #1127293835 (20 gal aquarium, $47.18 est total), action no (UID 1883) → [[petsmart#2026-12-04 — Your order was received (UID 1883)]]
+
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
 
