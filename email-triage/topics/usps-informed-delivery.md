@@ -371,4 +371,15 @@ Informational only; never action-required.
 - **Summary:** Daily Informed Delivery digest for Friday 4 December 2026 — 0 mailpiece(s) and 1 inbound package(s) arriving soon. Packages: Awaiting From Sender 1 item(s) (FROM: EBAY 9300111047400019506021). No mailpieces available to display. No package exceptions, bills, deadlines, or account actions referenced.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
-- **Notes:** Live triage (event id 1869). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header). Sibling Reed copy observed at triage time: UID 1870 (12:47:12Z, reedsut@gmail.com, msg-id tail 14dba8ec3a6d0f05) — same subject/day, distinct mailbox/message-id; will be a distinct ledger entry when triaged. Body fetched once via email-sync API (GET /mail/1869 envelope/body; counts from parsed body). Triage summary posted to #email-triage per inbound trigger.
+- **Notes:** Live triage (event id 1869). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no unsubscribe action run; no List-Unsubscribe header). Sibling Reed copy: UID 1870 (12:47:12Z, reedsut@gmail.com, msg-id tail 14dba8ec3a6d0f05) — same subject/day, distinct mailbox/message-id; distinct ledger entry below. Body fetched once via email-sync API (GET /mail/1869 envelope/body; counts from parsed body). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-04 12:47 — USPS Informed Delivery: "Your Daily Digest for Fri, 12/4 is ready to view" (Reed copy)
+
+- UID: 1870 (INBOX) · message-id: <20261204124712.14dba8ec3a6d0f05@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- Date: 2026-12-04T12:47:12Z
+- Summary: Daily Informed Delivery digest for Friday 4 December 2026 — 0 mailpiece(s) and 1 inbound package(s) arriving soon. Dashboard: "Expected Today 0 item(s)"; "Awaiting From Sender 1 item(s) FROM: EBAY 9300111047400019506021"; "Expected 1-2 Days 0 item(s)"; "Outbound 0 item(s)". No mailpieces/packages available to display (zero mailpiece digest). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (event id 1870). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). Sibling Emilee copy: UID 1869 (2026-12-04T12:44:09Z, emileesutliff@gmail.com, msg-id tail 4aff9f03f9fe9b92) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched via email-sync MCP (email_fetch_body reason "Triage USPS Informed Delivery daily digest #1870: need mailpiece/package counts for ledger entry"; counts parsed from raw HTML). Triage summary posted to #email-triage per inbound trigger.
+
