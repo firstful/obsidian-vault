@@ -31,3 +31,14 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
 - **Classification:** relevant (transactional booking confirmation/receipt; concrete trip dates + scheduled payment)
 - **Auth (mail_auth_digest.py):** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=V2LmEqkO; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=MYQwmHVg; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.42 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT.
+## 2026-12-04 — Airbnb host message: Hocking Hills Family Cabin reservation (Jan 8-10 2027) (UID 1893)
+
+- **Date:** 2026-12-04T18:56:08Z
+- **Sender:** "Airbnb" <express@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** RE: Reservation for Hocking Hills Family Cabin w/ Theater & Disc Golf!, Jan 8 – 10
+- **Summary:** Airbnb reservation thread message from host Sarah for "Hocking Hills Family Cabin w/ Theater & Disc Golf!" (home/apt, hosted by Sarah; Airbnb room 711665083180847426). Host thanks Emilee for booking and says detailed info/check-in instructions will be sent three days before arrival; notes firewood not provided. Reservation details: check-in Friday 2027-01-08 4:00 PM, checkout Sunday 2027-01-10 11:00 AM, 1 adult guest. Includes links to Hocking Hills food/entertainment guide, Google Maps pins, home inventory sheet, and Airbnb thread reply link. Automated host message but invites questions.
+- **Action required:** no (informational host welcome/check-in notice; no payment or response required now)
+- **Message-ID:** <J0bhtpBkQXWxFCVY886BPg@geopod-ismtpd-82>
+- **UID:** 1893 (INBOX)
+- **Related notes:** [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=express.airbnb.com header.s=s1 header.b=PxMtZ7KX; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=ISlf2GDI; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 209.85.128.171 as permitted sender). No List-Unsubscribe/Precedence/List-Id/Feedback-ID. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe.
