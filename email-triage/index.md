@@ -500,6 +500,7 @@ tags: [email-triage, index]
   - 2026-12-01 — PayPal autopay to Patreon failed ($5.35), action YES (UID 1726) → [[paypal#2026-12-01 - PayPal autopay to Patreon failed ($5.35) - UID 1726]]
   - 2026-12-01 — Patreon (NADDPod) payment failed, update payment method, action YES (UID 1727) → [[paypal#2026-12-01 - Patreon payment to Not Another D&D Podcast failed, update payment method - UID 1727]]
   - 2026-12-03 — MRS BPO, LLC debt-collection notice for PayPal $522.00, dispute/validate by 2027-01-11, action YES (UID 1850) → [[paypal#2026-12-03 - MRS BPO, LLC debt-collection notice for PayPal, Inc $522.00 - UID 1850]]
+  - 2026-12-04 — PayPal autopay to Patreon failed ($5.35), action YES (UID 1857) → [[paypal#2026-12-04 - PayPal autopay to Patreon failed ($5.35) - UID 1857]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69) (UID 1765, run 46805136310) → [[personal-blog#2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)]]
