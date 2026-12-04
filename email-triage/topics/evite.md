@@ -48,3 +48,14 @@ tags: [email-triage, evite, events]
 - **Action required:** yes (review Jessi Middleton's message via View Message/Invitation links and finalize RSVP from "Maybe" to firm yes/no ahead of Dec 5; event details in [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]])
 - **Classification:** relevant (transactional event/message notification)
 - **Notes:** UID 1796 (INBOX), message-id <010001a23871fbfc-f761934b-fe73-4e3d-8cfb-220f99aef100-000000@email.amazonses.com>. To address emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Fourth Evite variant in this thread (confirmation UID 1459, reply UID 1493, like UID 1498). Related calendar note to be updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
+
+## 2026-12-04 — Evite reminder: Kip’s First Birthday & Doljanchi is coming up (UID 1890)
+
+- **Date:** 2026-12-04T18:24:17Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: Evite <info@mailva.evite.com>)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** Reminder: Kip’s First Birthday & Doljanchi is coming up
+- **Summary:** Evite transactional reminder for "Kip’s First Birthday & Doljanchi" (hosted by Jessi Foley). Event: Saturday 2026-12-05, 1:00 PM–3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. Your RSVP is "Maybe" for 2 adults and 2 kids. Links provided to view guest list, view invitation, and send a gift; also block-host / notification settings links. Same event/RSVP thread as [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)|UID 1459]].
+- **Action required:** yes (event is tomorrow 2026-12-05; review invitation/guest list and finalize RSVP from "Maybe" to firm yes/no and confirm attendance/gift plans as needed; event details in [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]])
+- **Classification:** relevant (transactional event reminder)
+- **Notes:** UID 1890 (INBOX), message-id <010001a2424cc49e-2986bb42-dd67-4fd6-ae96-84542c542358-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional (Evite states not marketing/promotional, no unsubscribe link), no List-Unsubscribe/Precedence/List-Id, only Feedback-ID (Amazon SES). Auth: DKIM pass (mailva.evite.com, amazonses.com), DMARC pass (policy=quarantine, header.from mailva.evite.com), SPF pass, ARC pass. Fifth Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
