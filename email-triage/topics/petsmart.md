@@ -62,3 +62,16 @@ Order confirmations and account/transactional notices from PetSmart (mail.petsma
 - **Action required:** no
 - **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
 - **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]] and [[petsmart#2026-12-04 — Your order was received (UID 1883)]] (same-day orders; body does not identify which this shipment covers).
+## 2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1903)
+
+- **Date:** 2026-12-04T20:37:39Z (Fri, 04 Dec 2026 14:37:39 -0600)
+- **UID:** 1903 (INBOX)
+- **Message-ID:** <4cd822e7-9637-4d33-af1c-1437bc9cfa95@atl1s11mta1795.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Thanks for shopping with PetSmart!
+- **Classification:** relevant (transactional delivery-complete notice), action no
+- **Summary:** PetSmart "order is complete / thanks for using our scheduled delivery" notice for Emilee Sutliff. States the order was successfully delivered by DoorDash. No order number, line items, or total surfaced in fetched body text. Distinct delivery-complete event likely related to same-day PetSmart orders UID 1881 (order 1127292838) and/or UID 1883 (order 1127293835) and the earlier "on the way" notices (UID 1901, 1902); body does not identify which order. No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** see [[petsmart#2026-12-04 — Your order was received (UID 1881)]], [[petsmart#2026-12-04 — Your order was received (UID 1883)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1901)]], [[petsmart#2026-12-04 — Your order is on the way! (UID 1902)]] (same-day order/shipping thread; body does not identify which order this delivery completes).
