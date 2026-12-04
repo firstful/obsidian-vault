@@ -322,6 +322,7 @@ tags: [email-triage, index]
   - 2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647, action YES, time-sensitive) → [[security-alerts#2026-11-29 — ESPN / MyDisney one-time passcode (UID 1647)]]
   - 2026-12-03 — Branch Insurance one-time verification code (UID 1825, action YES, time-sensitive) → [[security-alerts#2026-12-03 — Branch Insurance one-time verification code (UID 1825)]]
   - 2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836, action conditional) → [[security-alerts#2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836)]]
+  - 2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858, action conditional) → [[security-alerts#2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858)]]
   - 2026-12-04 — Airbnb passkey added (UID 1860, action conditional) → [[security-alerts#2026-12-04 — Airbnb: passkey added (UID 1860)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
