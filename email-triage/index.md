@@ -188,6 +188,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
   - 2026-12-03 — Citi Simplicity Card: missed payment noticed (by 2026-11-28), no late fee/penalty rate charged; pay minimum due to avoid credit/card impact, action yes (UID 1831) → [[citi#2026-12-03 — You won’t be charged a late fee (UID 1831)]]
+  - 2026-12-04 — Citi Simplicity Card: statement available (Dec 2), balance $346.89, minimum $40.00 due 2026-12-28, action yes (UID 1874) → [[citi#2026-12-04 — Your statement is now available online (UID 1874)]]
 - [citizen](topics/citizen.md) — Citizen app local incident alerts (automated geo notifications; RELEVANT local safety facts — do NOT unsubscribe)
   - 2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting" (1999 E Hudson St, NE Columbus), action no (UID 1249) → [[citizen#2026-11-20 — Citizen: "One Dead in Northeast Columbus Shooting"]]
 - [discord](topics/discord.md) — Discord Nitro marketing (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1383) + legal/policy notices (notifications@discord.com; transactional)
