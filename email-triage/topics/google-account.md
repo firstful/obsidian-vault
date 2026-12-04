@@ -129,3 +129,15 @@ tags: [email-triage, google-account]
 - **Action required:** yes — review the result at myactivity.google.com/results-about-you and request removal if appropriate; adjust notification settings if desired.
 - **Unsubscribe:** none — transactional privacy notification; no List-Unsubscribe header. To contains "reed" but no unsubscribe attempted (would suppress legitimate personal-info exposure alerts).
 - **Related notes:** [[google-account|Google Account]]
+
+## 2026-12-04 — Google Account data shared with petco.com (UID 1885)
+
+- **Date:** 2026-12-04T17:00:58Z (Fri, 04 Dec 2026 09:00:58 -0800; body clock "December 4 at 12:00 PM")
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** You shared some Google Account data with petco.com
+- **UID / Message-ID:** 1885 (INBOX) / <6eefc9832b4b40711196ffd71fb3d59d6e8ea572-20376977-337030291@google.com> · 83236 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: emileesutliff@gmail.com used Sign in with Google to sign in to petco.com (email received 2026-12-04 17:00:58Z; body clock "December 4 at 12:00 PM"), sharing basic profile info (Emilee Sutliff, name/profile picture, email address emileesutliff@gmail.com). Google states there is nothing to do right now; access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > petco.com). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address does not contain "reed").
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke petco.com access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass (domain of emileesutliff+caf_=ingest=ffilt.us@gmail.com), dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
