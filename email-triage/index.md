@@ -561,6 +561,7 @@ tags: [email-triage, index]
   - 2026-12-04 — PetSmart: "Your order is on the way!" (shipping update, DoorDash), action no (UID 1901) → [[petsmart#2026-12-04 — Your order is on the way! (UID 1901)]]
   - 2026-12-04 — PetSmart: "Your order is on the way!" (DoorDash shipping update), action no (UID 1902) → [[petsmart#2026-12-04 — Your order is on the way! (UID 1902)]]
   - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash, action no (UID 1903) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1903)]]
+  - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash (2nd notice), action no (UID 1905) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1905)]]
 
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
