@@ -333,6 +333,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836, action conditional) → [[security-alerts#2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836)]]
   - 2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858, action conditional) → [[security-alerts#2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858)]]
   - 2026-12-04 — Airbnb passkey added (UID 1860, action conditional) → [[security-alerts#2026-12-04 — Airbnb: passkey added (UID 1860)]]
+  - 2026-12-04 — HealthSafe ID password changed (UID 1888, action conditional) → [[security-alerts#2026-12-04 — HealthSafe ID password changed (UID 1888)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
