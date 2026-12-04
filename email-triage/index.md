@@ -564,6 +564,8 @@ tags: [email-triage, index]
   - 2026-11-23 — "Direct Medical Reimbursement Form" is actually an email-verification OTP (code 613686, 6h expiry), action YES if Reed initiated the form (UID 1353) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (email verification OTP)]]
   - 2026-11-23 — "Direct Medical Reimbursement Form" submission confirmation (submission ID 4d36a9e3…), post-OTP receipt, action no (UID 1355) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (submission confirmation)]]
 
+- [us-bank](topics/us-bank.md) — U.S. Bank account/legal notices (digital services agreement updates, account communications)
+  - 2026-12-04 — Digital Services Agreement updated (effective 2026-10-31), action no (UID 1896) → [[us-bank#2026-12-04 — Digital Services Agreement updated (effective 2026-10-31)]]
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily mail/package preview digests (informational, not marketing; never unsubscribed)
   - 2026-11-20 — Fri 11/20 digest, Reed mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1231) → [[usps-informed-delivery#2026-11-20 12:57 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view"]]
   - 2026-11-21 — Sat 11/21 digest, Reed mailbox: 2 mailpieces, 1 inbound package (Amazon, expected today), action no (UID 1279) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view"]]
