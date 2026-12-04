@@ -294,6 +294,9 @@ tags: [email-triage, index]
 - [seamless](topics/seamless.md) — Seamless/Grubhub transactional delivery receipts and account/legal notices
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1778), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1778)]]
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1780, emileesutliff@gmail.com), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1780)]]
+- [sandy-beach-resort](topics/sandy-beach-resort.md) — Sandy Beach Resort (Guestdesk) transactional reservation confirmations and stay notices
+  - 2026-12-04 — Reservation confirmation Dec 17-20 2026 (conf 416767, pending acceptance, deposit $95.61), action yes (UID 1897) → [[sandy-beach-resort#2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767) (UID 1897)]]
+  - 2026-12-04 — Reservation confirmation follow-up (conf 416767, confirmed details, balance due $218.12), action yes (UID 1898) → [[sandy-beach-resort#2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767, confirmed) (UID 1898)]]
 - [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Emilee, action no (UID 1522) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing (drawnames.com)]]
@@ -321,6 +324,7 @@ tags: [email-triage, index]
   - 2026-12-01 — Run failed: Gitea mirror - main (9d37763), 44th stuck-sha failure (UID 1708, run 46562347740) → [[gitea-mirror#2026-12-01 — Run failed: Gitea mirror - main (9d37763) (UID 1708)]]
   - 2026-12-03 — Run failed: Gitea mirror - main (9d37763), 45th stuck-sha failure (UID 1813, run 47061147719) → [[gitea-mirror#2026-12-03 — Run failed: Gitea mirror - main (9d37763) (UID 1813)]]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 46th stuck-sha failure (UID 1866, run 47294144035) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1866)]]
+  - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 47th stuck-sha failure (UID 1904, run 47424098242) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1904)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
@@ -369,6 +373,8 @@ tags: [email-triage, index]
 - [google-store](topics/google-store.md) — Google Store order/receipt/subscription notices (transactional)
   - 2026-12-02 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2026-12-27, action no (UID 1759) → [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]]
   - 2026-12-03 — Backup payment methods update for Google Store subscriptions, action no (UID 1834) → [[google-store#2026-12-03 — Google Store backup payment methods update (UID 1834)]]
+- [youtube](topics/youtube.md) — YouTube / YouTube Kids marketing newsletters (promo)
+  - 2026-12-04 — YouTube Kids "Unwrap your holiday toolkit", promo/marketing, action no (UID 1907) → [[youtube#2026-12-04 — YouTube Kids: "Unwrap your holiday toolkit" (UID 1907)]]
 - [huntington-bank](topics/huntington-bank.md) — Huntington Bank notices (debit card expiration/replacement, statement available, biometric Touch ID/Face ID security alerts, verification-code requests, agreement updates) (transactional)
   - 2026-11-21 — Statement Available (account ...3792, emileesutliff) (UID 1267) → [[huntington-bank#2026-11-21 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com)]]
   - 2026-11-21 — Statement Available (account ...3792, reedsut) (UID 1268) → [[huntington-bank#2026-11-21 — Statement Available (account ...3792, REEDSUT@gmail.com)]]
@@ -414,6 +420,7 @@ tags: [email-triage, index]
   - 2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS), comp ceiling $175K + bonus, action YES (UID 1412) → [[recruiter-outreach#2026-11-24 — LinkedIn InMail reply: Nikita Narendra Gore (STEM-DTS) — comp ceiling $175K + bonus]]
   - 2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.), Review Editor, action YES (UID 1476) → [[recruiter-outreach#2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.)]]
   - 2026-12-01 — Stafford Technology (Wesley King): Principal AI Software Architect (Cass Information Systems), Westerville hybrid, action YES (UID 1723) → [[recruiter-outreach#2026-12-01 — Stafford Technology (Wesley King): Principal AI Software Architect (Cass Information Systems), Columbus/Westerville hybrid]]
+  - 2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive), action YES (UID 1908) → [[recruiter-outreach#2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
@@ -555,6 +562,10 @@ tags: [email-triage, index]
 - [petsmart](topics/petsmart.md) — PetSmart order confirmations and account/transactional notices (retail pet supplies)
   - 2026-12-04 — PetSmart: "Your order was received" order #1127292838 (filter/sand/stratum, $99.78 est total), action no (UID 1881) → [[petsmart#2026-12-04 — Your order was received (UID 1881)]]
   - 2026-12-04 — PetSmart: "Your order was received" order #1127293835 (20 gal aquarium, $47.18 est total), action no (UID 1883) → [[petsmart#2026-12-04 — Your order was received (UID 1883)]]
+  - 2026-12-04 — PetSmart: "Your order is on the way!" (shipping update, DoorDash), action no (UID 1901) → [[petsmart#2026-12-04 — Your order is on the way! (UID 1901)]]
+  - 2026-12-04 — PetSmart: "Your order is on the way!" (DoorDash shipping update), action no (UID 1902) → [[petsmart#2026-12-04 — Your order is on the way! (UID 1902)]]
+  - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash, action no (UID 1903) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1903)]]
+  - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash (2nd notice), action no (UID 1905) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1905)]]
 
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
@@ -564,6 +575,8 @@ tags: [email-triage, index]
   - 2026-11-23 — "Direct Medical Reimbursement Form" is actually an email-verification OTP (code 613686, 6h expiry), action YES if Reed initiated the form (UID 1353) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (email verification OTP)]]
   - 2026-11-23 — "Direct Medical Reimbursement Form" submission confirmation (submission ID 4d36a9e3…), post-OTP receipt, action no (UID 1355) → [[unitedhealthcare#2026-11-23 — UnitedHealthcare: "Direct Medical Reimbursement Form" (submission confirmation)]]
 
+- [us-bank](topics/us-bank.md) — U.S. Bank account/legal notices (digital services agreement updates, account communications)
+  - 2026-12-04 — Digital Services Agreement updated (effective 2026-10-31), action no (UID 1896) → [[us-bank#2026-12-04 — Digital Services Agreement updated (effective 2026-10-31)]]
 - [usps-informed-delivery](topics/usps-informed-delivery.md) — USPS Informed Delivery daily mail/package preview digests (informational, not marketing; never unsubscribed)
   - 2026-11-20 — Fri 11/20 digest, Reed mailbox: 0 mailpieces, 1 inbound package (Amazon awaiting from sender), action no (UID 1231) → [[usps-informed-delivery#2026-11-20 12:57 — USPS Informed Delivery: "Your Daily Digest for Fri, 11/20 is ready to view"]]
   - 2026-11-21 — Sat 11/21 digest, Reed mailbox: 2 mailpieces, 1 inbound package (Amazon, expected today), action no (UID 1279) → [[usps-informed-delivery#2026-11-21 13:16 — USPS Informed Delivery: "Your Daily Digest for Sat, 11/21 is ready to view"]]
