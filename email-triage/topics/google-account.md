@@ -105,3 +105,14 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-04 — Google Account data shared with Airbnb (UID 1859)
+
+- **Date:** 2026-12-04T03:32:12Z (Wed, 03 Dec 2026 19:32:12 -0800)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** You shared some Google Account data with Airbnb
+- **UID / Message-ID:** 1859 (INBOX) / <638c944a62bdd12d47088e9a820dba42c622c0be-20376977-337030291@google.com> · 83018 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: emileesutliff@gmail.com used Sign in with Google to sign in to Airbnb (email received 2026-12-04 03:32:12Z), sharing basic profile info (Emilee Sutliff, name/profile picture, email address emileesutliff@gmail.com). Google states there is nothing to do right now; access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Airbnb). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address does not contain "reed" anyway). Metadata-only triage (body not fetched); auth/List-Unsubscribe headers not re-verified but same Google OAuth-notice family as prior entries (UIDs 561/728/921/1016/1018/1258/1413/1695).
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke Airbnb access at myaccount.google.com/linkedapps if this sign-in was not expected)
