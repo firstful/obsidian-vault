@@ -7,6 +7,21 @@ tags: [email-triage, petsmart, orders, retail, transactional]
 
 Order confirmations and account/transactional notices from PetSmart (mail.petsmart.com / Salesforce Marketing Cloud). Retail pet-supply orders.
 
+
+## 2026-12-04 — Your order was received (UID 1881)
+
+- **Date:** 2026-12-04T16:52:38Z (Fri, 04 Dec 2026 10:52:38 -0600)
+- **UID:** 1881 (INBOX)
+- **Message-ID:** <81a7db4b-2488-4d59-b21f-acb2ca818361@atl1s11mta1254.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your order was received
+- **Classification:** relevant (transactional order confirmation), action no
+- **Summary:** PetSmart order confirmation for Emilee Sutliff (12703 Stonecreek Dr, Pickerington OH 43147). Order #1127292838 (3 items): Aqueon QuietFlow PRO Aquarium Power Filter (Up To 30 Gal, Item #5369268, Qty 1) $39.98; Top Fin Aquarium Sand Black 20 Lb (Item #5377527, Qty 1) $29.99; Fluval Plant & Shrimp Stratum Aquarium Substrate 8.8 Lb (Item #5162045, Qty 1) $16.99. Subtotal $86.96, delivery FREE, estimated tax $6.74, estimated total $99.78. Estimated delivery 3:00 pm - 6:00 pm ET 2026-12-04. Charged when order is ready for pickup from Dasher; delivery contact-free. No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom "emileesutliff+caf_=ingest=ffilt.us@gmail.com"), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** [[2026-12-04 - PetSmart order 1127292838 (aquarium filter sand stratum) expected delivery]], [[PetSmart 1127292838]]
+
 ## 2026-12-04 — Your order was received (UID 1883)
 
 - **Date:** 2026-12-04T17:11:40Z (Fri, 04 Dec 2026 11:11:40 -0600)
