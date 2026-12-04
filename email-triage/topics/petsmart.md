@@ -1,0 +1,22 @@
+---
+title: PetSmart (orders and account notices)
+tags: [email-triage, petsmart, orders, retail, transactional]
+---
+
+# PetSmart
+
+Order confirmations and account/transactional notices from PetSmart (mail.petsmart.com / Salesforce Marketing Cloud). Retail pet-supply orders.
+
+## 2026-12-04 — Your order was received (UID 1883)
+
+- **Date:** 2026-12-04T17:11:40Z (Fri, 04 Dec 2026 11:11:40 -0600)
+- **UID:** 1883 (INBOX)
+- **Message-ID:** <04331802-efb8-402e-b2b8-f02c708247eb@atl1s11mta0067.xt.local>
+- **Sender:** "PetSmart" <PetSmart@mail.petsmart.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your order was received
+- **Classification:** relevant (transactional order confirmation), action no
+- **Summary:** PetSmart order confirmation for Emilee Sutliff (12703 Stonecreek Dr, Pickerington OH 43147). Order #1127293835 (1 item): Aqueon Standard Open Glass Aquarium - 20 Gallon Fish Tank (Item #5345487, Size 20 Gal, Qty 1) $39.99; subtotal $39.99, delivery FREE, estimated tax $3.20, estimated total $47.18. Estimated delivery 3:00 pm - 6:00 pm ET Dec 4. Charged when order is ready for pickup from Dasher; delivery contact-free. No action required.
+- **Action required:** no
+- **Auth / delivery:** DKIM pass (mail.petsmart.com / s11.y.mc.salesforce.com), DMARC pass (policy=reject, header.from=mail.petsmart.com), SPF pass (smtp.mailfrom emileesutliff+caf_=ingest=ffilt.us@gmail.com), ARC pass. List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. Feedback-ID present (Salesforce). X-Delivery: Transactional.
+- **Related notes:** [[2026-12-04 - PetSmart order 1127293835 (20 gal aquarium) expected delivery]], [[PetSmart 1127293835]]
