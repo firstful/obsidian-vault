@@ -564,6 +564,7 @@ tags: [email-triage, index]
 
 - [sport-clips](topics/sport-clips.md) — Sport Clips haircut receipts (salonultimate.email/Sparkpost; transactional)
   - 2026-12-03 — Sport Clips Pickerington receipt: New Client Adult MVP $28.00 + $12.00 tip, total $40.00 Master ****4772, action no (UID 1824) → [[sport-clips#2026-12-03 — Email Receipt from Sport Clips Haircuts Of Pickerington (UID 1824)]]
+  - 2026-12-05 — Sport Clips: "Sharp, stylish and all you. Thanks for visiting!" (UID 1925, promo/marketing, unsubscribed), action no → [[sport-clips#2026-12-05 — Sharp, stylish and all you. Thanks for visiting! (UID 1925)]]
 
 - [period-cramp-simulator](topics/period-cramp-simulator.md) — Period Cramp Simulator product-marketing promos (Shopify; marketing)
   - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]

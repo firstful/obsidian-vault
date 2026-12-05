@@ -22,3 +22,17 @@ Transactional email receipts from Sport Clips (salonultimate.email / Sparkpost).
 - **Auth:** DKIM pass (salonultimate.email s=scph0416), SPF pass (bounces.salonspa.email / 156.70.4.131), DMARC pass (policy=none, header.from=salonultimate.email), ARC pass (google.com). List-Unsubscribe and List-Unsubscribe-Post: One-Click present; List-Id `<spc.41402.3592.sparkpostmail.com>`.
 - **Attachments:** none (12,147 bytes; HTML-only, quoted-printable; Sparkpost tracking pixel present).
 - **Related notes:** none
+
+## 2026-12-05 — Sharp, stylish and all you. Thanks for visiting! (UID 1925)
+
+- **Date:** 2026-12-05T13:00:36Z
+- **UID:** 1925 (INBOX)
+- **From:** "Sport Clips Haircuts" <no-reply@mkt.sportclips.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Sharp, stylish and all you. Thanks for visiting!
+- **Message-ID:** `<010001a2464acb59-148725fd-eca0-4851-a428-8a9a478303e0-000000@email.amazonses.com>`
+- **Summary:** Post-visit marketing/retention thank-you email from Sport Clips (mkt.sportclips.com / Amazon SES). No bill, appointment, or actionable request.
+- **Classification:** promo/marketing
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint returned HTTP 200 (0-byte body) — accepted. Logged in [[unsubscribes]].
+- **Related notes:** none
