@@ -284,6 +284,7 @@ tags: [email-triage, index]
 - [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
   - 2026-11-24 — EllaOla: "Your EllaOla upcoming shipment", subscription renewal (next charge 2026-11-27), action no (UID 1391) → [[ellaola#2026-11-24 — EllaOla: "Your EllaOla upcoming shipment" (UID 1391)]]
   - 2026-12-01 — EllaOla: "Order #2969814 confirmed!", Kids' Essential Multivitamin (Tasteless + Iron), $89.67, order #2969814, action no (UID 1711) → [[ellaola#2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)]]
+  - 2026-12-05 — EllaOla: "A shipment from order #2969814 is out for delivery", order #2969814, out for delivery (ETA 2026-12-05), action no (UID 1942) → [[ellaola#2026-12-05 — EllaOla: "A shipment from order #2969814 is out for delivery" (UID 1942)]]
 - [exa](topics/exa.md) — Exa product/marketing announcements (marketing; auto-unsubscribed where applicable)
   - 2026-12-02 — Exa: "Introducing Exa Decisions" (UID 1795), action no → [[exa#2026-12-02 — Introducing Exa Decisions (UID 1795)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
