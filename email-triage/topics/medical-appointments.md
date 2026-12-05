@@ -509,3 +509,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain notice addressed to Emilee Sutliff: "You have a new message to view in MyChart." Body contains login link (mychart.osu.edu) and support contact (614-366-6975); no verification code, appointment, billing detail, or concrete dated event. Same plain-notice family as prior OSU "New Message" / "New Link..." notices (UIDs 819/994/1010/1054/1059); distinct UID + Message-Id = distinct delivery owing its own entry.
 - **Action required:** yes (log in to OSU MyChart to read the new message)
 - **Related:** [[medical-appointments]]
+
+## 2026-12-04 — OSU Wexner MyChart automatic payment processed (Emilee; UID 1872)
+
+- **Date:** 2026-12-04T13:03:08Z (Thu 08:03:08 -0500)
+- **UID:** 1872 (INBOX) · message-id: <88e80a4a-8ac7-4cfd-bddf-23a72474eb11@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Your automatic payment has been processed
+- **To:** emileesutliff@gmail.com (original recipient; delivered to reed@ffilt.us via ingest)
+- **Classification:** relevant (transactional MyChart billing/automatic payment confirmation; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC/ARC pass)
+- **Summary:** Automated payment confirmation (OSU Wexner MyChart) for Emilee: payment plan automatic payment processed for amount $30.00 from Checking x9145 on Dec 4 (authorization code TZCMBMYTA04, account ****1707). Remaining balance shown as $505.89 (“View balance details”). Contact 614-293-2100 for questions. No due date/calendar event beyond payment date; informational confirmation.
+- **Action required:** no (informational confirmation; review MyChart if details appear unexpected)
+- **Related:** [[medical-appointments]]

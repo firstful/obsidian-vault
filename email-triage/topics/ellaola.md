@@ -25,3 +25,10 @@ Marketing / subscription-lifecycle mail from `info@ellaola.com` (EllaOla, baby s
 - Summary: Shopify order confirmation from EllaOla (store+57687900323@t.shopifyemail.com): Order #2969814, Kids' Essential Multivitamin — Tasteless + Iron, qty 1, every 4 weeks (subscription), subtotal $79.00 + shipping $5.00 + tax $5.67 = $89.67 USD. Paid via Mastercard ending 4780. Shipping to Emilee Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147. Standard shipping; HSA/FSA reimbursement eligible. Order date 2026-12-01.
 - Action required: no
 - Notes: Classified relevant (transactional order confirmation / purchase), not marketing. To lacks "reed" → no auto-unsubscribe gating (and not promo). Related purchase note: [[purchases/EllaOla Order 2969814]].
+## 2026-12-05 — EllaOla: "A shipment from order #2969814 is out for delivery" (UID 1942)
+
+- UID: 1942 (INBOX) · message-id: <E1020004-18EE778C329A2DFF-4F0B8181@shopify.com>
+- To: emileesutliff@gmail.com
+- Summary: Shopify shipping notification from EllaOla (store+57687900323@t.shopifyemail.com): Order #2969814 (Kids' Essential Multivitamin — Tasteless + Iron, qty 1, every 4 weeks subscription) is out for delivery. Estimated delivery date 2026-12-05. Tracking: VHHFTF7PAZ85G5 (Shipveho). Links to same order as UID 1711 confirmation.
+- Action required: no
+- Notes: Classified promo/marketing shipping notification (delivery status update), action no. To lacks "reed" → no auto-unsubscribe gating; no List-Unsubscribe header observed. Paper-trail entry linked to existing order confirmation UID 1711 / [[purchases/EllaOla Order 2969814]]. No calendar note (delivery ETA, not appointment/bill due date).
