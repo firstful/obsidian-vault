@@ -124,3 +124,16 @@ Recruiter/connection-request mail that carries a real hiring conversation (Rober
 - Summary: Direct recruiter outreach (person-to-person) from Wes King (Stafford Technology) about a Principal Artificial Intelligence (AI) Software Architect role at Cass Information Systems (cassinfo.com). Hybrid in Westerville, OH area; blend of .NET and AI development. Compensation stated up to $145k salary + bonus. Full responsibilities/requirements listed in original email (architect AI-driven/scalable platforms, cross-functional collaboration, tech selection, AI/ML/MLOps/DevOps best practices, mentoring, strategic alignment, compliance/ethics, engineering excellence; skills include cloud AI/ML/NLP/CV/genAI, Azure/AWS/GCP, .NET/SQL Server experience expectations per posting). No bulk/marketing unsubscribe signals in body; relevant recruiting conversation.
 - Action required: yes — decide whether to respond to Wes King about interest in a conversation/screen for the role.
 - Notes: Live triage 2026-12-01. Distinct from earlier Wes King LinkedIn InMails (UIDs 1247/1340/1386/1409) — this is an email (not LinkedIn InMail template class noted in prior entries) about a specific named role (Cass Information Systems). No unsubscribe performed (relevant recruiter outreach). Contact: (740) 252-7339, wes.king@stafford-technology.com.
+
+## 2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive)
+
+- **UID:** 1908 (INBOX)
+- **Message-ID:** `<129119908.526016.1796425309608@lor1-app119956.prod.linkedin.com>`
+- **From:** Benjamin Young <invitations@linkedin.com>
+- **To:** Reed Sutliff <reedsut@gmail.com> (Delivered-To reed@ffilt.us)
+- **Date:** 2026-12-04 23:01:49 UTC
+- **Subject:** I want to connect
+- **Summary:** LinkedIn connection invitation (person-to-person member outreach, not InMail/recruiter digest). Benjamin Young (Commercial Account Executive @ Datadog | Unified Observability & Security for DevOps & Engineering Teams, Hanover MA) invited Reed to connect: "I’d like to join your professional network". No personal note beyond the invite. Auth clean (DKIM pass linkedin.com + mailb.linkedin.com, SPF pass, DMARC pass p=reject policy=reject). Tokenized LinkedIn accept/profile URLs intentionally not copied.
+- **Action required:** yes — decide whether to accept the LinkedIn connection invitation from Benjamin Young (Datadog) or ignore.
+- **Classification:** relevant (person-to-person LinkedIn connection request / professional outreach)
+- **Notes:** Live triage 2026-12-04. No unsubscribe performed (relevant person-to-person outreach; RFC 8058 one-click/List-Unsubscribe header present but unsubscribing would only affect LinkedIn notification email, and Reed-mailbox auto-unsubscribe gate does not apply to relevant mail). No calendar note (no concrete date/time).
