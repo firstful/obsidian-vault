@@ -2,7 +2,7 @@
 title: "OSU Wexner MyChart payment plan autopay (acct 1707)"
 date: 2026-12-04
 type: bill-due
-status: upcoming
+status: paid
 amount: 30.00
 currency: USD
 payee: "OSU Wexner Medical Center"
