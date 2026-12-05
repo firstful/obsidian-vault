@@ -359,6 +359,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Google Account data shared with Airbnb (Sign in with Google), action no (UID 1859) → [[google-account#2026-12-04 — Google Account data shared with Airbnb (UID 1859)]]
   - 2026-12-04 — Google Search: Your personal info found on Google Search, action YES (UID 1861) → [[google-account#2026-12-04 — Google Search: Your personal info found on Google Search (UID 1861)]]
   - 2026-12-04 — Google Account data shared with petco.com (Sign in with Google), action no (UID 1885) → [[google-account#2026-12-04 — Google Account data shared with petco.com (UID 1885)]]
+  - 2026-12-05 — Google Account data shared with BrightBuddies (Sign in with Google), action no (UID 1912) → [[google-account#2026-12-05 — Google Account data shared with BrightBuddies (UID 1912)]]
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
   - 2026-11-20 — Important updates in Gemini Apps / Keep Activity → two settings (UID 1257, action no, Emilee) → [[google-gemini#2026-11-20 — Important updates in Gemini Apps (UID 1257)]]

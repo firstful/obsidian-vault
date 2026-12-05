@@ -141,3 +141,15 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no (informational third-party access grant; review Google linked apps and revoke petco.com access at myaccount.google.com/linkedapps if this sign-in was not expected)
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass (domain of emileesutliff+caf_=ingest=ffilt.us@gmail.com), dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-05 — Google Account data shared with BrightBuddies (UID 1912)
+
+- **Date:** 2026-12-05T04:33:14Z (Fri, 04 Dec 2026 20:33:14 -0800); body clock "December 4 at 11:33 PM" is Eastern (header PST +3h)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** reedsut@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`, Delivered-To reed@ffilt.us)
+- **Subject:** You shared some Google Account data with BrightBuddies
+- **UID / Message-ID:** 1912 (INBOX) / <23bc9d38f331291f6001f6dc663a29b3ae01df08-20376977-337030291@google.com> · 80925 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to BrightBuddies on 2026-12-05 04:33:14Z (body clock 11:33 PM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > BrightBuddies). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address contains "reed" but ignored per policy). Body fetched for triage (reason "triage-relevant"); List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy.
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke BrightBuddies access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
