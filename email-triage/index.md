@@ -139,7 +139,6 @@ tags: [email-triage, index]
   - 2026-12-03 — Amazon delivery confirmation: 1 item (Health Care), order #112-0685738-8204208, $26.68 (from chain UID 1660), action no (UID 1847) → [[amazon-orders#2026-12-03 — Amazon delivery confirmation: 1 item (Health Care) (UID 1847)]]
   - 2026-12-04 — Amazon delivery confirmation: 5 items (Children's Books), batch $37.68 (from UID 1849), action no (UID 1895) → [[amazon-orders#2026-12-04 — Amazon delivery confirmation: 5 items (Children's Books) (UID 1895)]]
   - 2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear), $8.53, order #112-5896464-8862651, action no (UID 1917) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear) (UID 1917)]]
-  - 2026-12-05 — Amazon order confirmation: 1 item (Headphones), $18.14, order #112-9993401-5835454, action no (UID 1919) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Headphones) (UID 1919)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -327,7 +326,6 @@ tags: [email-triage, index]
   - 2026-12-03 — Run failed: Gitea mirror - main (9d37763), 45th stuck-sha failure (UID 1813, run 47061147719) → [[gitea-mirror#2026-12-03 — Run failed: Gitea mirror - main (9d37763) (UID 1813)]]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 46th stuck-sha failure (UID 1866, run 47294144035) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1866)]]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 47th stuck-sha failure (UID 1904, run 47424098242) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1904)]]
-  - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 48th stuck-sha failure (UID 1921, run 47497075797) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1921)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
@@ -553,9 +551,6 @@ tags: [email-triage, index]
   - 2026-11-23 — Run failed: Deploy to Azure Static Web Apps - main (037e892) (UID 1334) → [[personal-blog#2026-11-23 — Run failed: Deploy to Azure Static Web Apps - main (037e892)]]
   - 2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a) (UID 1304) → [[personal-blog#2026-11-22 — Run failed: Deploy to Azure Static Web Apps - main (26faa0a)]]
   - 2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52) (UID 1274) → [[personal-blog#2026-11-21 — Run failed: Deploy to Azure Static Web Apps - main (9b82c52)]]
-- [shipt](topics/shipt.md) — Shipt same-day delivery welcome/onboarding marketing (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1918)
-  - 2026-12-05 — Shipt: "Welcome to Shipt, reed: your same-day delivery saver!" (UID 1918), action no → [[shipt#2026-12-05 — Welcome to Shipt, reed: your same-day delivery saver! (UID 1918)]]
-
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
   - 2026-12-03 — Shop: "Your $20 expires soon ⏳" promo, action no (UID 1826) → [[shop-app#2026-12-03 — Shop: "Your $20 expires soon ⏳" (UID 1826)]]
   - 2026-12-01 — Shop: "Your $20 is waiting 🎁" welcome-gift promo, action no (UID 1728) → [[shop-app#2026-12-01 — Shop: "Your $20 is waiting 🎁" (UID 1728)]]
@@ -609,8 +604,6 @@ tags: [email-triage, index]
   - 2026-11-30 — Mon 11/30 digest, Reed mailbox: 5 mailpieces (OneMain Financial), 1 inbound package (tracking 9200190244541326906252, expected today), action no (UID 1668) → [[usps-informed-delivery#2026-11-30 12:44 — USPS Informed Delivery: "Your Daily Digest for Mon, 11/30 is ready to view" (Reed copy)]]
   - 2026-12-01 — Tue 12/1 digest, Reed mailbox: 3 mailpieces (USPS, OneMain Financial), 0 inbound packages, action no (UID 1715) → [[usps-informed-delivery#2026-12-01 12:37 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Reed copy)]]
   - 2026-12-01 — Tue 12/1 digest, Emilee mailbox: 3 mailpieces (USPS, OneMain Financial), 0 inbound packages, action no (UID 1719) → [[usps-informed-delivery#2026-12-01 13:16 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/1 is ready to view" (Emilee copy)]]
-  - 2026-12-05 — Sat 12/5 digest, Reed mailbox: 0 mailpieces, 1 inbound package (EBAY 9300111047400019506021, awaiting from sender), action no (UID 1923) → [[usps-informed-delivery#2026-12-05 12:35 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/5 is ready to view" (Reed copy)]]
-  - 2026-12-05 — Sat 12/5 digest, Emilee mailbox: 0 mailpieces, 1 inbound package (EBAY 9300111047400019506021, awaiting from sender), action no (UID 1924) → [[usps-informed-delivery#2026-12-05 12:52 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/5 is ready to view" (Emilee copy)]]
   - 2026-12-02 — Wed 12/2 digest, Reed mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1774) → [[usps-informed-delivery#2026-12-02 12:44 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Reed copy)]]
   - 2026-12-02 — Wed 12/2 digest, Emilee mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1775) → [[usps-informed-delivery#2026-12-02 12:58 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/2 is ready to view" (Emilee copy)]]
   - 2026-12-03 — Thu 12/3 digest, Reed mailbox: 1 mailpiece, 0 inbound packages, action no (UID 1816) → [[usps-informed-delivery#2026-12-03 12:40 — USPS Informed Delivery: "Your Daily Digest for Thu, 12/3 is ready to view" (Reed copy)]]
@@ -645,6 +638,3 @@ tags: [email-triage, index]
 - [target](topics/target.md) — Target receipts/memberships (transactional) + marketing/promo blasts (Target Circle 360)
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
-
-- [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
-  - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
