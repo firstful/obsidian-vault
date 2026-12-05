@@ -391,3 +391,13 @@ Informational only; never action-required.
 - Summary: Daily Informed Delivery digest for Saturday 5 December 2026 — 0 mailpiece(s) and 1 inbound package(s) arriving soon ("You have 0 mailpiece(s) and 1 inbound package(s) arriving soon"). Dashboard: Expected Today 0 item(s) (none shown); Expected 1-2 Days 0 item(s); Awaiting From Sender 1 item(s) FROM EBAY tracking 9300111047400019506021 (carrier label shown as EBAY in dashboard text); Outbound 0 item(s). No mailpiece-scan JPEG attachments (zero-mailpiece digest); message body fetched for counts/package details. No package exceptions, bills, deadlines, or account actions referenced.
 - Action required: no
 - Notes: Inbound triage event id 1923 (Reeds trigger). No Emilee sibling section added here unless/until a separate Emilee copy arrives with its own UID/message-id; if present later, log as a distinct entry keyed on that mailbox/message-id.
+
+## 2026-12-05 12:52 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/5 is ready to view" (Emilee copy)
+
+- UID: 1924 (INBOX) · message-id: <20261205125209.b65f34897ddb9041@email.informeddelivery.usps.com>
+- To: emileesutliff@gmail.com (greeting "Hi , EMILEE !")
+- Date: 2026-12-05T12:52:09Z
+- Summary: Daily Informed Delivery digest for Saturday 5 December 2026 — 0 mailpiece(s) and 1 inbound package(s) arriving soon ("You have 0 mailpiece(s) and 1 inbound package(s) arriving soon"). Dashboard: Expected Today 0 item(s); Expected 1-2 Days 0 item(s); Awaiting From Sender 1 item(s) FROM: EBAY 9300111047400019506021; Outbound 0 item(s). No mailpieces available to display (zero-mailpiece digest, no mailpiece-scan JPEG attachments). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 1924). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header). Sibling Reed copy: UID 1923 (2026-12-05T12:35:13Z, reedsut@gmail.com, msg-id tail cf5f6f9f578e5099) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched once via email-sync API (GET /mail/1924 envelope; body parsed from /tmp/usps-1924-body.json, QP-decoded). Triage summary posted to #email-triage per inbound trigger.
