@@ -2,7 +2,7 @@
 title: PetSmart order 1127292838 (aquarium filter, sand, stratum) expected delivery
 date: 2026-12-04
 type: reminder
-status: upcoming
+status: done
 amount: 99.78
 currency: USD
 payee: PetSmart
