@@ -632,3 +632,6 @@ tags: [email-triage, index]
   - 2026-12-05 — YouTube Kids: "Unwrap your holiday toolkit" (UID 1909, reedsut@gmail.com), action no → [[youtube#2026-12-05 — YouTube Kids: "Unwrap your holiday toolkit" (UID 1909)]]
 - [couchsurfing](topics/couchsurfing.md) — Couchsurfing traveler digests for Columbus (marketing; unsubscribed)
   - 2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526), action no → [[couchsurfing#2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526)]]
+
+- [target](topics/target.md) — Target receipts/memberships (transactional)
+  - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
