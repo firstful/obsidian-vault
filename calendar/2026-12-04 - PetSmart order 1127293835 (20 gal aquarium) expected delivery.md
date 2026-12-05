@@ -29,3 +29,9 @@ Expected delivery of PetSmart order #1127293835 (1 item, $47.18 est. total) to 1
 - Ship to: Emilee Sutliff, 12703 Stonecreek Dr, Pickerington OH 43147
 
 Source: [[email-triage/topics/petsmart]] (UID 1883). Related: [[purchases/PetSmart 1127293835]].
+## Completed
+
+- **Completed:** 2026-12-04
+- **Status:** delivered by DoorDash
+- **Delivery notices:** UID 1903 and UID 1905 (PetSmart "Thanks for shopping" delivery-complete; body did not identify order #)
+- **Source:** [[email-triage/topics/petsmart]] (UID 1881, 1883, 1901, 1902, 1903, 1905)
