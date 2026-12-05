@@ -2,7 +2,7 @@
 title: PetSmart order 1127293835 (20 gal aquarium) expected delivery
 date: 2026-12-04
 type: reminder
-status: upcoming
+status: done
 amount: 47.18
 currency: USD
 payee: PetSmart
