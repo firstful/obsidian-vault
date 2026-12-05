@@ -1635,3 +1635,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2452dbddf-7e5a74a4-aa8a-4864-bc1c-1aca262ad9e0-000000@email.amazonses.com>
 - **UID:** 1917 (INBOX)
 - **Related notes:** [[purchases/Amazon 112-5896464-8862651]] (ordered, $8.53, 1 item Outdoor Gear, ETA 2026-12-08); [[calendar/2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]] (expected delivery)
+
+## 2026-12-05 — Amazon order confirmation: 1 item (Headphones) (UID 1919)
+
+- **Date:** 2026-12-05T07:53:58Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Headphones
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-9993401-5835454, 1 item (category Headphones), Grand Total $18.14 USD, ship to Emilee - PICKERINGTON, OH, expected delivery Tuesday 2026-12-08 ("Arriving Tuesday"). No item-level product name beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Expected delivery 2026-12-08 (see calendar/purchase notes).
+- **Message-ID:** <010001a245320e1f-642f73f0-f240-4af3-b1b5-bc8bf109d699-000000@email.amazonses.com>
+- **UID:** 1919 (INBOX)
+- **Related notes:** [[purchases/Amazon 112-9993401-5835454]] (ordered, $18.14, 1 item Headphones, ETA 2026-12-08); [[calendar/2026-12-08 - Amazon order 112-9993401-5835454 expected delivery]] (expected delivery)
