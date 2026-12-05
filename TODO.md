@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-04
+created: 2026-12-05
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 10 | High: 23 | Medium: 29 | Low: 34
-- Retired as complete: 0
-- Generated: 2026-12-04T06:36:09Z
+- Critical: 12 | High: 21 | Medium: 32 | Low: 40
+- Retired as complete: 3
+- Generated: 2026-12-05T06:33:32Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -22,13 +22,13 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Auto insurance installment $119.98 (overdue since 2026-11-19, Branch Insurance; manual pay) — overdue insurance payment, manual pay required — [[2026-11-19 - Auto insurance installment]]
 - [ ] PayPal negative balance payment deadline $522.00 (overdue; due 2026-11-26 passed, collections referral risk) — overdue negative balance with collections escalation risk — [[2026-11-26 - PayPal negative balance payment deadline]]
 - [ ] OSU Wexner payment plan overdue $158.00 (overdue since 2026-11-16, auto-pay suspended; $90.00 off-plan) — overdue medical plan balance, autopay suspended — [[2026-11-16 - OSU Wexner payment plan overdue]]
-- [ ] OSU Wexner MyChart balance past due $770.47 (not on plan; UID 1682, 2026-11-30) — past-due medical balance outside plan; review/pay or update plan in MyChart; contact 614-293-2100 — [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
+- [ ] OSU Wexner MyChart balance past due $770.47 (not on plan; 2026-11-30) — past-due medical balance outside plan; review/pay or update plan in MyChart; contact 614-293-2100 — [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — past-due medical balance; pay or fold into plan, Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
+- [ ] South Central Power electric bill due $331.00 (due 2026-12-04, now overdue) — utility bill past due — [[2026-12-04 - South Central Power electric bill due]]
+- [ ] Chuck E. Cheese membership $7.99 — payment declined (UID 1894); update card via Recurly account link to reactivate FUN PASS and avoid deactivation fees — payment failure — [[2026-12-03 - Chuck E. Cheese membership renewal charge]], [[chuck-e-cheese]]
 
 ## High
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
-- [ ] South Central Power electric bill due $331.00 (2026-12-04) — upcoming utility bill with fixed due date — [[2026-12-04 - South Central Power electric bill due]]
-- [ ] OSU Wexner MyChart payment plan autopay $30.00 (2026-12-04, acct 1707, Checking x9145) — verify funds for scheduled autopay to avoid missed medical payment — [[2026-12-04 - OSU Wexner MyChart payment plan autopay (acct 1707)]], [[billing]]
 - [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — upcoming financing bill due date — [[2026-12-05 - Google Store Financing payment due]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
@@ -42,13 +42,13 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry — [[job-applications]]
 - [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry — [[job-applications]]
 - [ ] Enter ngrok Inc. Greenhouse security codes and resubmit if pending (UID 1735 code 39733897, UID 1736 code 14171582) — application blocked pending code entry — [[job-applications]]
-- [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — near-term medical appointment prep — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
+- [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — date passed; confirm visit occurred / follow-up — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — unread medical portal message may contain care instructions — [[medical-appointments]]
-- [ ] Chuck E. Cheese membership $7.99 auto-charges 2026-12-03; update card via Recurly account link before then if needed, or cancel — upcoming auto-charge, avoid unwanted charge — [[2026-12-03 - Chuck E. Cheese membership renewal charge]]
 - [ ] Uber One membership paused (UID 1837) — update payment method on the Uber One account to unpause membership and resume benefits — [[uber-one]]
 - [ ] Citi missed payment notice (UID 1831) — Emilee review account and make at least min payment / confirm due date and autopay to avoid credit impact — [[citi]]
 - [ ] Read/respond to new OSU Wexner MyChart message (Emilee, UID 1839) — log in to OSU MyChart to read the new message — [[medical-appointments]]
-- [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (typical 24-48h window) — [[consulting-guidepoint]]
+- [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window) — [[consulting-guidepoint]]
+- [ ] Chase credit card payment due $402.00 (2026-12-28, ...8471) — upcoming credit card payment due — [[2026-12-28 - Chase credit card payment due]]
 
 ## Medium
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — account agreement changed; review when convenient — [[2026-11-20 - Huntington Online Services Agreement update effective]]
@@ -80,6 +80,9 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Update Google Play payment method — Spotify charged to backup card (UID 1434) — prevent future payment issues — [[google-play]]
 - [ ] Review Best Egg monthly statement (account 46417580) — log in and check upcoming payment, balance, and any account changes — [[best-egg]]
 - [ ] Reed telehealth visit (Jeffrey Schord, MD) (2026-11-25) — date passed; confirm visit occurred / review any follow-up — [[2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]]
+- [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
+- [ ] Sandy Beach Resort stay Dec 17-20 2026 (conf 416767) — balance due $218.12; review reservation details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
+- [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free cancellation until 2026-12-09; scheduled charge $585.20 on 2026-12-24 — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -111,11 +114,19 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Manual unsubscribe from Credit Karma cash-flow promo emails (UID 1653 one-click returned maintenance page, not confirmed; use Credit Karma notification prefs) — inbox hygiene — [[unsubscribes]]
 - [ ] Manual unsubscribe from ZipRecruiter job alerts (one-click POST returned 403 Cloudflare challenge) — inbox hygiene — [[unsubscribes]]
 - [ ] Review updated Discord Terms of Service/Privacy Policy/Paid Services Terms (effective 2026-12-15) — informational policy review — [[discord]]
-- [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — upcoming family event prep — [[2026-12-05 - Kip's First Birthday & Doljanchi]]
+- [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — finalize RSVP from "Maybe" to firm yes/no (Evite UID 1890) — [[2026-12-05 - Kip's First Birthday & Doljanchi]], [[evite]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — inbox hygiene — [[unsubscribes]]
 - [ ] Manual unsubscribe from Shop.app promotional emails (one-click POST returns 404; manual via Shop app settings) — inbox hygiene — [[unsubscribes]]
 - [ ] Nationwide Children's MyChart new device linked (UID 1836) — secure account if unrecognized (contact 614-938-3000) — [[security-alerts]]
 - [ ] eBay order 23-15488-54747 expected delivery (2026-12-07) $35.22 — track delivery — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
+- [ ] Review Google linked apps; revoke BrightBuddies access if the sign-in was not expected (UID 1912) — account security check — [[google-account]], [[security-alerts]]
+- [ ] Review Google linked apps; revoke petco.com access if the sign-in was not expected (UID 1885) — account security check — [[google-account]], [[security-alerts]]
+- [ ] Huntington verification code notice (UID 1887) — secure account if unrecognized (call 800-480-2265, change online-banking password) — [[huntington-bank]], [[security-alerts]]
+- [ ] HealthSafe ID password changed notice (UID 1888) — secure account if unrecognized — [[security-alerts]]
+- [ ] Airbnb new payment method added Mastercard 4317 (UID 1891) — verify if recognized; secure account if unrecognized — [[airbnb]], [[security-alerts]]
+- [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- None this run.
+- OSU Wexner MyChart payment plan autopay $30.00 (2026-12-04, acct 1707) — autopay processed (UID 1872)
+- PetSmart order 1127292838 expected delivery 2026-12-04 — delivered (UID 1903/1905)
+- PetSmart order 1127293835 expected delivery 2026-12-04 — delivered (UID 1903/1905)
