@@ -5,6 +5,22 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)
+
+- **Date:** 2026-12-05T04:34:00Z
+- **Sender:** Affirm Talent Team <no-reply@affirm.com> (Affirm; Mailgun transport via `gh-mail.affirm.com`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Native-Send: true`; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/1913; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) at Affirm!
+- **Message-Id:** <20261205043400.da98100ee2486735@gh-mail.affirm.com>
+- **UID:** 1913 (INBOX)
+- **Summary:** Affirm (Mailgun) hiring-decision / rejection notice for Reed's **Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences)** application. Body: "Hi Reed, Thank you for your interest in the Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) role at Affirm! Unfortunately we just hired someone for this role, so the position is no longer available. We know there are many options out there, and want you to know we genuinely value your interest in working with us. Wishing you the best of luck in your job search! Sincerely, Affirm Talent Team" (multipart/alternative; plain-text + HTML; includes a 1×1 tracking pixel via `email.gh-mail.affirm.com`). Pure decision notice — no security code, no deadline, no concrete next step ("stay in touch via LinkedIn" is not a date → no calendar note). No attachments (12,871 B). Authentic: DKIM pass (gh-mail.affirm.com s=krs, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1/i=2); `X-Feedback-Id: no-reply@affirm.com::...:mailgun`. Empty `List-Unsubscribe` header and no `List-Unsubscribe-Post` → no unsubscribe (transactional hiring decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261205043400.da98100ee2486735@gh-mail.affirm.com>` and UID 1913 not previously in the topic (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Sibling-in-family to the prior Affirm rejection [[job-applications#2026-11-24 — Affirm hiring decision (not moving forward): Staff Software Engineer, Backend (Search) (uid 1410)]], but a different role/Message-Id → separate track, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unmonitored mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-24 — Affirm hiring decision (not moving forward): Staff Software Engineer, Backend (Search) (uid 1410)]]
+
+
 ## 2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)
 
 - **Date:** 2026-12-03T14:21:16Z
