@@ -2,7 +2,7 @@
 title: "OSU Wexner MyChart payment plan autopay (acct 1707)"
 date: 2026-12-04
 type: bill-due
-status: upcoming
+status: paid
 amount: 30.00
 currency: USD
 payee: "OSU Wexner Medical Center"
@@ -25,3 +25,10 @@ tags:
 - Autopay is scheduled; verify funds in Checking x9145 by 2026-12-04. Review in MyChart if needed.
 - Support: 614-293-2100.
 - Source: [[email-triage/topics/billing#2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)]] (UID 1729, 2026-12-01).
+## Completed
+
+- **Completed:** 2026-12-04
+- **Amount:** $30.00 USD
+- **Method:** automatic payment (Checking x9145)
+- **Confirmation:** authorization code TZCMBMYTA04
+- **Source:** [[email-triage/topics/medical-appointments#2026-12-04 — OSU Wexner MyChart automatic payment processed (Emilee; UID 1872)]] (UID 1872)

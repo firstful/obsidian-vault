@@ -199,3 +199,14 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Security/account-change notice: Touch ID / Fingerprint Login or Face ID was successfully enabled for Reed's username on the Huntington Mobile app. No action requested if this was Reed; if not, call (800) 480-2265 and ask for Online Banking Support (M-F 7a-11p ET, Sat 8a-8p ET, Sun 9a-6p ET). Sent because of changes to alert devices/settings; auto-generated, do not reply. Carries a Salesforce Marketing Cloud `Feedback-ID` bulk/marketing signal (DKIM `s1.y.mc.salesforce.com`, `X-SFMC-Stack: 1`, `List-Help` subscription-center URL) but content is a transactional security alert, NOT marketing — no `List-Unsubscribe` header (only `List-Help`), never unsubscribe. Authentic: DKIM/SPF/DMARC pass (email.huntington.com `s=200608` + salesforce `s=fbldkim1`). No account number/balance or last-4 disclosed. Second occurrence of the same biometric-login enablement (sibling of UID 1046, 2026-11-17).
 - **Action required:** no (informational) — verify the biometric-login change was Reed's own; if unrecognized, call (800) 480-2265.
 - **Related:** [[Huntington Bank]] (money/institutions); bank account security notice; sibling of UID 1046.
+
+## 2026-12-04 — Huntington Verification Code Requested
+
+- **Date:** 2026-12-04T17:38:35Z (email dated 2026-12-04 11:38:35 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com (delivered to reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Huntington Verification Code Requested
+- **UID:** 1887 (INBOX, message-id `<76dc58be-b9e2-48b9-8fc6-599644aaed78@ind1s01mta0116.xt.local>`)
+- **Summary:** Transactional security notice: a verification code was requested for an unregistered device using the Huntington username and password as an additional security step. No code value is included in the email. If the request was made by the account holder, disregard; if unaware of the request, call (800) 480-2265. Authentic: DKIM pass (email.huntington.com s=200608), SPF pass (207.67.38.53), DMARC pass (p=REJECT), ARC pass (google.com). No account number, balance, last-4, or code disclosed.
+- **Action required:** yes (if unrecognized — username+password were used to request the code; call 800-480-2265 and change the online-banking password), no (if Emilee/Reed initiated the sign-in on an unregistered device).
+- **Related:** [[Huntington Bank]] (money/institutions); same security-notice family as UID 1083.
