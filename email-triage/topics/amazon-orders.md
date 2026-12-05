@@ -1623,3 +1623,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2427bcffc-3cde9e8b-a713-4bba-bad9-cec511752206-000000@email.amazonses.com>
 - **UID:** 1895 (INBOX)
 - **Related notes:** [[amazon-orders]] (Delivered step for 5-item Children's Books batch; see UID 1849 shipped $37.68 and confirmations UID 1807 $6.39 / UID 1808 $4.25 / UID 1809 $7.48 / UID 1811 $4.09 / UID 1812 $15.47 — same batch; body displayed order #112-0999572-4314633, track link orderId 112-2230344-2781064, no amount in Delivered body)
+
+
+## 2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear) (UID 1917)
+
+- **Date:** 2026-12-05T07:49:15Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Outdoor Gear
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-5896464-8862651, 1 item (category Outdoor Gear), Grand Total $8.53 USD, ship to Emilee - PICKERINGTON, OH, expected delivery Tuesday 2026-12-08 ("Arriving Tuesday"). No item-level product name beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Expected delivery 2026-12-08 (see calendar/purchase notes).
+- **Message-ID:** <010001a2452dbddf-7e5a74a4-aa8a-4864-bc1c-1aca262ad9e0-000000@email.amazonses.com>
+- **UID:** 1917 (INBOX)
+- **Related notes:** [[purchases/Amazon 112-5896464-8862651]] (ordered, $8.53, 1 item Outdoor Gear, ETA 2026-12-08); [[calendar/2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]] (expected delivery)
