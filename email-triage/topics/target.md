@@ -5,7 +5,7 @@ tags: [email-triage, target, receipts, membership, subscription]
 
 # Target
 
-Transactional receipts and account notices from Target (orders@oe1.target.com / Salesforce Marketing Cloud). No auto-unsubscribe; relevant purchase/subscription records.
+Transactional receipts and account notices from Target (orders@oe1.target.com / Salesforce Marketing Cloud). No auto-unsubscribe; relevant purchase/subscription records. Marketing/promo blasts from Target (orders@oe.target.com) are also tracked here with unsubscribe attempts.
 
 ## 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)
 
@@ -22,3 +22,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (94,610 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
 - **Related notes:** [[Target Circle 360]]
 - **ledger-note:** no unsubscribe (transactional receipt, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
+
+## 2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)
+
+- **Date:** 2026-12-05T07:30:43Z
+- **UID:** 1916 (INBOX) · message-id: `<09dcff7c-b068-49ca-aafe-72d7454cb736@atl1s07mta1082.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Salesforce Marketing Cloud, oe.target.com; reply-to reply-5IX33PHEERQEPLOKLYVE7FD5IE.70267@oe.target.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Welcome to Target Circle 360 🎉
+- **Classification:** promo/marketing (welcome/marketing blast for Target Circle 360)
+- **Summary:** Welcome/marketing email for the Target Circle 360 monthly membership; states a $0 charge for the nonrefundable monthly membership fee to Mastercard ending 4780. No actionable account security or payment due. Promo/marketing.
+- **Action required:** no
+- **Unsubscribe:** no List-Unsubscribe/List-Unsubscribe-Post header present; List-Help subscription center URL (click.oe.target.com/subscription_center.aspx?jwt=eyJhbG...atWA) carries a truncated/malformed JWT and is not automatable. No unsubscribe attempted (method none, n/a). Auto-unsubscribe gate applied (To contains "reed") but no automatable mechanism available.
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (p=REJECT), ARC pass. Feedback-ID 7284873:247707:13.111.21.221:sfmktgcld. List-Help present; no List-Unsubscribe/List-Unsubscribe-Post/List-Id/Precedence.
+- **Attachments:** none (84,832 bytes; multipart/alternative).
+- **Related notes:** [[Target Circle 360]]
+- **ledger-note:** unsubscribe row logged in [[unsubscribes]] (method none, n/a — truncated List-Help JWT). No broader vault note (promo-only).
