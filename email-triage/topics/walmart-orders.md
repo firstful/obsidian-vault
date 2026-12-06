@@ -167,3 +167,14 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1953
 - **Folder:** INBOX
 
+## 2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T18:41:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Hershey's Natural Unsw... +14 items
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). Driver TRACEY completed the delivery from store at 1:41pm on Sun, Dec 6 (dropped off; refrigerate perishables promptly). 15 items arrived (shopped as ordered); 3 items named in HTML image alt text: Hershey's Natural Unsweetened Cocoa Powder Can 8 oz (subject lead), Great Value Large White Eggs 18 Count, Wilton Meringue Powder for Baking and Decorating Egg White Substitute 4 oz No Flavor; remaining 12 items not named in email body (shown as "+12"). No unavailable-items count shown. Delivery-proof photo attachment (deliveryProofLabel, image/jpeg). Payment ending 4780 charged for the final total (no explicit dollar amount in email); bank to remove temporary hold within ~7 days, any unused temporary-charge amount refunded (posts ~3 hours). No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. No deadline. Tracked in [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]].
+- **Message-ID:** <20261206184158.9dfdcfce43d22e2b@prod.walmart.com>
+- **UID:** 1962
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]]
