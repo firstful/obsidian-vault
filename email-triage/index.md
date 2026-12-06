@@ -289,8 +289,6 @@ tags: [email-triage, index]
   - 2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, $35.22, action no (UID 1806) → [[ebay-orders#2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)]]
   - 2026-12-03 — eBay order update: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, being packed, est. Dec 07-12, action no (UID 1829) → [[ebay-orders#2026-12-03 — eBay order update: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1829)]]
   - 2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, USPS, est. Dec 07-12, action no (UID 1838) → [[ebay-orders#2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1838)]]
-- [elevenlabs](topics/elevenlabs.md) — ElevenLabs hiring/application interview invitations and next steps (relevant)
-  - 2026-12-06 — ElevenLabs: "Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]" (UID 1971), action YES → [[elevenlabs#2026-12-06 — Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11] (UID 1971)]]
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
   - 2026-11-23 — DSN: ingest@ffilt.us blocked, 554 5.7.1 DMARC policy rejected (Atlas Obscura newsletter forwarded via Gmail), action YES (UID 1343) → [[email-delivery#2026-11-23 | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)]]
 - [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
@@ -455,6 +453,7 @@ tags: [email-triage, index]
   - 2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive), action YES (UID 1908) → [[recruiter-outreach#2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
+  - 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971), action no → [[job-applications#2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)]]
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
   - 2026-11-19 — PlanetScale Greenhouse security code (45477767, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1195)]]
   - 2026-11-19 — PlanetScale Greenhouse security code (72859400, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1197)]]
@@ -508,7 +507,6 @@ tags: [email-triage, index]
   - 2026-11-29 — AppOmni Greenhouse CandidateAutoReply submission ack (no role named; UID 1640) → [[job-applications#2026-11-29 — Thank you for applying to AppOmni (UID 1640)]]
   - 2026-11-29 — Nextiva Greenhouse CandidateAutoReply submission ack (Staff AI Engineer; UID 1642) → [[job-applications#2026-11-29 — Thank you for applying to Nextiva! (UID 1642)]]
   - 2026-11-29 — ElevenLabs Ashby ATS application ACK (Forward Deployed Engineer - Software Engineer - USA; UID 1652) → [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]]
-  - 2026-12-06 — ElevenLabs AI pre-screen interview invite (optional, Ashby submission follow-up context) (Forward Deployed Engineer - Software Engineer - USA; UID 1971) → [[job-applications#2026-12-06 — ElevenLabs AI pre-screen interview invite (optional): Forward Deployed Engineer - Software Engineer - USA (UID 1971)]]
   - 2026-11-30 — NetDocuments Greenhouse security code (07719106, action YES; UID 1663) → [[job-applications#2026-11-30 — Security code for your application to NetDocuments (UID 1663)]]
   - 2026-11-30 — NetDocuments Greenhouse CandidateAutoReply submission ack (Principal Software Engineer; UID 1664) → [[job-applications#2026-11-30 — Thank you for applying to NetDocuments (UID 1664)]]
   - 2026-11-30 — Salesloft hiring decision, role closed (Principal Software Engineer, AI; UID 1673) → [[job-applications#2026-11-30 — We appreciate your interest in the Principal Software Engineer, AI role at Salesloft! (UID 1673)]]
