@@ -146,6 +146,9 @@ tags: [email-triage, index]
   - 2026-11-25 — Walmart unavailable items / act by 6:59pm: 5 unavailable on order #2000155-34096682, 2 deliverable later free (Melatonin), action YES for Emilee (UID 1503) → [[walmart-orders#2026-11-25 — Walmart unavailable items / take action by 6:59pm (UID 1503, Order 2000155-34096682)]]
   - 2026-11-25 — Walmart order delivered: 3 items arrived (Zicam RapidMelts, Rold Gold pretzels, porcelain ramekins), 6 unavailable, order #2000155-34096682, action no (UID 1506) → [[walmart-orders#2026-11-25 — Walmart order delivered (UID 1506, Order 2000155-34096682)]]
   - 2026-11-28 — Walmart order delivered (2nd drop-off): 2 items arrived (Melatonin Qty 2 — previously unavailable), 6 still unavailable, order #2000155-34096682, action no (UID 1618) → [[walmart-orders#2026-11-28 — Walmart order delivered (second drop-off, UID 1618, Order 2000155-34096682)]]
+  - 2026-12-06 — Walmart delivery order confirmed: 17 items (15 store delivery Sun Dec 6 1-3pm + 1 Tue Dec 8 + 1 Fri Dec 11–Sat Dec 12), order #2000155-96395644, action no (UID 1948) → [[walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)]]
+- [walmart-recalls](topics/walmart-recalls.md) — Walmart product recall / safety notifications (action required when affected product may be owned)
+  - 2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard; 7 Berry Crunch/Colossal Crunch products, check pantry/discard/refund), action YES (UID 1926) → [[walmart-recalls#2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard) (UID 1926)]]
 - [wonderbly](topics/wonderbly.md) — Wonderbly Books personalized children's books: $15 credit/promo mail (marketing)
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
 - [warner-records](topics/warner-records.md) — Warner Records / Mac Miller artist marketing mail (promo)
@@ -184,6 +187,7 @@ tags: [email-triage, index]
   - 2026-11-23 — "You did it, Reed!" — issuer confirms Quicksilver ...4809 officially up to date / out of Collections; action no (UID 1373) → [[capital-one#2026-11-23 — "You did it, Reed!" — account officially out of Collections (UID 1373)]]
   - 2026-11-26 — CreditWise score improved +16 points (window Nov 11–25, FICO 8/TransUnion, no absolute score in mail); action no (UID 1541) → [[capital-one#2026-11-26 — Reed, your credit score has improved (UID 1541) — +16 points]]
   - 2026-12-02 — CreditWise alert: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1767) → [[capital-one#2026-12-02 — Reed, a credit account reached $0 (UID 1767)]]
+  - 2026-12-06 — CreditWise alert: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1947) → [[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)]]
   - 2026-12-02 — CreditWise alert (Emilee): a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1768) → [[capital-one#2026-12-02 — Emilee, a credit account reached $0 (UID 1768)]]
   - 2026-12-01 — CreditWise score improved +12 points (window Nov 26–30, FICO 8/TransUnion, no absolute score in mail); action no (UID 1751) → [[capital-one#2026-12-01 — Reed, your credit score has improved (UID 1751) — +12 points]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
@@ -194,6 +198,7 @@ tags: [email-triage, index]
 - [chuck-e-cheese](topics/chuck-e-cheese.md) — Chuck E. Cheese membership account notices — automatic monthly charge reminders (transactional, not marketing)
   - 2026-11-28 — Upcoming Membership Charge Reminder: $7.99 monthly fee charged Dec 3, action no (UID 1623) → [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
   - 2026-12-04 — Payment declined: FUN PASS paused, $7.99 charge issue, action YES (Emilee update payment via Recurly, UID 1894) → [[chuck-e-cheese#2026-12-04 — Your Payment Was Declined! (UID 1894)]]
+  - 2026-12-05 — Let’s Fix This Together! (payment-declined follow-up): FUN PASS still paused, $7.99 charge, action YES (Emilee update payment via Recurly, UID 1938) → [[chuck-e-cheese#2026-12-05 — Let’s Fix This Together! (UID 1938)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
@@ -225,6 +230,8 @@ tags: [email-triage, index]
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
 - [donatos](topics/donatos.md) — Donatos Pizza pickup order confirmations and receipts
 - [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
+- [magnolia-thunderpussy](topics/magnolia-thunderpussy.md) — Magnolia Thunderpussy (Broadtime) music newsletter promos (marketing)
+  - 2026-12-05 — Now Hear This! - December 2026 (UID 1933), action no → [[magnolia-thunderpussy#2026-12-05 - Now Hear This! - December 2026 (UID 1933)]]
 - [mcdonalds](topics/mcdonalds.md) — McDonald's Mobile Order & Pay receipts (transactional)
   - 2026-11-20 — McDonald's mobile order receipt: $16.26, Order# RC63 (Reynoldsburg), action no (UID 1260) → [[mcdonalds#2026-11-20 — McDonald's mobile order receipt: $16.26 (UID 1260)]]
   - 2026-11-29 — McDonald's mobile order receipt: $23.78, Order# YJ85 (Reynoldsburg), action no (UID 1648) → [[mcdonalds#2026-11-29 — McDonald's mobile order receipt: $23.78 (UID 1648)]]
@@ -279,6 +286,7 @@ tags: [email-triage, index]
 - [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
   - 2026-11-24 — EllaOla: "Your EllaOla upcoming shipment", subscription renewal (next charge 2026-11-27), action no (UID 1391) → [[ellaola#2026-11-24 — EllaOla: "Your EllaOla upcoming shipment" (UID 1391)]]
   - 2026-12-01 — EllaOla: "Order #2969814 confirmed!", Kids' Essential Multivitamin (Tasteless + Iron), $89.67, order #2969814, action no (UID 1711) → [[ellaola#2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)]]
+  - 2026-12-05 — EllaOla: "A shipment from order #2969814 is out for delivery", order #2969814, out for delivery (ETA 2026-12-05), action no (UID 1942) → [[ellaola#2026-12-05 — EllaOla: "A shipment from order #2969814 is out for delivery" (UID 1942)]]
 - [exa](topics/exa.md) — Exa product/marketing announcements (marketing; auto-unsubscribed where applicable)
   - 2026-12-02 — Exa: "Introducing Exa Decisions" (UID 1795), action no → [[exa#2026-12-02 — Introducing Exa Decisions (UID 1795)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
@@ -328,6 +336,8 @@ tags: [email-triage, index]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 46th stuck-sha failure (UID 1866, run 47294144035) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1866)]]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 47th stuck-sha failure (UID 1904, run 47424098242) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1904)]]
   - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 48th stuck-sha failure (UID 1921, run 47497075797) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1921)]]
+  - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 49th stuck-sha failure (UID 1941, run 47566910565) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1941)]]
+  - 2026-12-06 — Run failed: Gitea mirror - main (9d37763), 50th stuck-sha failure (UID 1950, run 47624732472) → [[gitea-mirror#2026-12-06 — Run failed: Gitea mirror - main (9d37763) (UID 1950)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
@@ -363,6 +373,8 @@ tags: [email-triage, index]
   - 2026-12-04 — Google Search: Your personal info found on Google Search, action YES (UID 1861) → [[google-account#2026-12-04 — Google Search: Your personal info found on Google Search (UID 1861)]]
   - 2026-12-04 — Google Account data shared with petco.com (Sign in with Google), action no (UID 1885) → [[google-account#2026-12-04 — Google Account data shared with petco.com (UID 1885)]]
   - 2026-12-05 — Google Account data shared with BrightBuddies (Sign in with Google), action no (UID 1912) → [[google-account#2026-12-05 — Google Account data shared with BrightBuddies (UID 1912)]]
+- [google-drive-shares](topics/google-drive-shares.md) — Google Drive file/folder shares (personal/family shares requiring review)
+  - 2026-12-05 — Folder shared by Peggy Sutliff: "MIMI AND POPPO TONIE PROJECT" (Tonie MP3s/stories), action YES (UID 1931) → [[google-drive-shares#2026-12-05 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff)]]
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
   - 2026-11-20 — Important updates in Gemini Apps / Keep Activity → two settings (UID 1257, action no, Emilee) → [[google-gemini#2026-11-20 — Important updates in Gemini Apps (UID 1257)]]
@@ -374,6 +386,7 @@ tags: [email-triage, index]
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices, order receipts
   - 2026-11-24 — Spotify Premium Individual renewed via backup Mastercard-4809 ($14.03, primary -4309 failed), action no (UID 1434) → [[google-play#2026-11-24 — Google Play order receipt: Spotify Premium Individual renewed via backup card (UID 1434)]]
   - 2026-11-28 — Google One 200 GB renewed via backup Visa-5030 ($3.23, primary Mastercard-4780 failed), action no (UID 1619) → [[google-play#2026-11-28 — Google Play order receipt: Google One 200 GB renewed via backup card (UID 1619)]]
+  - 2026-12-05 — Purchase verification changing to biometrics by default (upcoming), action no (UID 1932) → [[google-play#2026-12-05 — Google Play purchase verification changing to biometrics by default (UID 1932)]]
 - [google-store](topics/google-store.md) — Google Store order/receipt/subscription notices (transactional)
   - 2026-12-02 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2026-12-27, action no (UID 1759) → [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]]
   - 2026-12-03 — Backup payment methods update for Google Store subscriptions, action no (UID 1834) → [[google-store#2026-12-03 — Google Store backup payment methods update (UID 1834)]]
@@ -406,6 +419,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Run failed: Playwright Tests - main (4018ba5) (UID 1854, run 47219240490) → [[intel-web#2026-12-03 — Run failed: Playwright Tests - main (4018ba5) (UID 1854)]]
   - 2026-12-02 — Run failed: Playwright Tests - main (4018ba5) (UID 1794) → [[intel-web#2026-12-02 — Run failed: Playwright Tests - main (4018ba5) (UID 1794)]]
   - 2026-12-05 — Run failed: Playwright Tests - main (4018ba5) (UID 1914, run 47481409835) → [[intel-web#2026-12-05 — Run failed: Playwright Tests - main (4018ba5) (UID 1914)]]
+  - 2026-12-06 — Run failed: Playwright Tests - main (4018ba5) (UID 1946, run 47609266850) → [[intel-web#2026-12-06 — Run failed: Playwright Tests - main (4018ba5) (UID 1946)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
@@ -497,6 +511,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Ramp hiring decision, not moving forward (Research Engineer, Agentic Systems; UID 1821) → [[job-applications#2026-12-03 — Update on your application to Ramp (not moving forward): Research Engineer, Agentic Systems (UID 1821)]]
   - 2026-12-03 — ZoomInfo hiring decision, not moving forward (Principal Data Engineer; UID 1827) → [[job-applications#2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)]]
   - 2026-12-05 — Affirm hiring decision, not moving forward (Senior Staff SWE, Fullstack (Marketplace and Consumer Experiences); UID 1913) → [[job-applications#2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)]]
+  - 2026-12-05 — Reddit hiring decision, not moving forward (Principal Data Scientist, Ads; UID 1929) → [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -543,6 +558,7 @@ tags: [email-triage, index]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117) (UID 1863, run 47295016350) → [[personal-blog#2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117)]]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
+  - 2026-12-06 — Run failed: Deploy to Azure Static Web Apps - main (def54d8) (UID 1949, run 47625177436) → [[personal-blog#2026-12-06 — Run failed: Deploy to Azure Static Web Apps - main (def54d8)]]
   - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69) (UID 1765, run 46805136310) → [[personal-blog#2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)]]
   - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]

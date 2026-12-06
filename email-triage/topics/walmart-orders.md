@@ -143,3 +143,15 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1618
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-11-28 - Walmart order 2000155-34096682 second delivery]]
+
+
+## 2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T07:37:59Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-96395644 (order date Sun, Dec 6, 2026). Delivery from store: 15 items (first shown "Katbite Silicone Bakin..." + 16 more overall) arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Two additional shipments to the same address: Part 1 of 2 — 1 item arriving Tue, Dec 8; Part 2 of 2 — 1 item arriving Fri, Dec 11 – Sat, Dec 12. Changes can be made until Sun, Dec 6, 10am. Order total not extracted (email body truncated at 200KB); see Walmart app/order details for final total and item-level pricing.
+- **Action required:** no — informational order confirmation; monitor deliveries, verify items on arrival, and make changes in the Walmart app before Sun, Dec 6, 10am if needed.
+- **Message-ID:** <9405cd3b4fb4fe65c62467b0759a182b3d03866fb5d85b5f0a33c945e9c67a91@walmart.com>
+- **UID:** 1948
+- **Folder:** INBOX

@@ -292,3 +292,14 @@ tags: [email-triage, capital-one]
 - **Summary:** CreditWise from Capital One alert notifying Emilee that one of her credit accounts reached an outstanding balance of $0.00. The message is informational/celebratory ("Good news, Emilee..." / "keep it up") and directs Emilee to the Alerts section of CreditWise to review the recent change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the email body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states unsubscribing from these emails requires unenrolling from CreditWise, so no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
 - **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
 - **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts; see recent $0-balance and score-improvement milestones)
+
+## 2026-12-06 — Reed, a credit account reached $0 (UID 1947)
+
+- **Date:** 2026-12-06T05:56:04Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us via Gmail forwarding / Cloudflare Email Routing)
+- **Subject:** Reed, a credit account reached $0
+- **UID:** 1947 (INBOX, message-id `<26.3C.36427.4F8F41B6@i-092a34752009ae680.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise from Capital One alert notifying Reed that one of his credit accounts reached an outstanding balance of $0.00. Informational/celebratory ("Good news, Reed... keep it up") and directs Reed to the Alerts section of CreditWise to review the recent change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the email body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states unsubscribing from these emails requires unenrolling from CreditWise, so no auto-unsubscribe despite the Reed mailbox. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments. Recurring CreditWise $0-balance alert (compare UID 1767, 2026-12-02).
+- **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts; see recent $0-balance and score-improvement milestones)

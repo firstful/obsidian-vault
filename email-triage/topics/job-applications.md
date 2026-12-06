@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)
+
+- **Date:** 2026-12-05T14:47:17Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id` absent in parsed headers)
+- **To:** sutliff.reed@gmail.com (INBOX/1929; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update from Reddit
+- **Message-Id:** <20261205144717.639dbc72f47770c8@us.greenhouse-mail.io>
+- **UID:** 1929 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring-decision / rejection notice for Reed's **Principal Data Scientist, Ads** application at **Reddit**. Body: "Hi Reed, Thanks for your interest in Reddit! Unfortunately, the Principal Data Scientist, Ads position you've applied for has been filled. We are flattered by the huge number of applications we receive from exceptional candidates and while exciting, this also makes the hiring process that much more challenging. That said, we're growing rapidly and encourage you to continue checking our careers page for any roles that might be a fit. Thanks again for your interest in Reddit and we wish you the best of luck in your search. Sincerely, The Reddit Team". Pure decision notice — no security code, no deadline, no concrete next step ("continue checking our careers page" is not a date → no calendar note). No attachments (11,312 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass (google.com forward), DMARC pass (p=none, header.from=us.greenhouse-mail.io), ARC pass (i=2 google.com); `X-Jellyfish-No-Auto-Response` present in transit. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers → no unsubscribe (transactional application decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261205144717.639dbc72f47770c8@us.greenhouse-mail.io>` and UID 1929 not previously in the topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Sibling-in-family to prior Reddit rejection [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]], but a different role/Message-Id → separate track, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unmonitored mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]
+
 ## 2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)
 
 - **Date:** 2026-12-05T04:34:00Z
