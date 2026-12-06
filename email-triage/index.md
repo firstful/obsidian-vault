@@ -186,6 +186,7 @@ tags: [email-triage, index]
   - 2026-11-23 — "You did it, Reed!" — issuer confirms Quicksilver ...4809 officially up to date / out of Collections; action no (UID 1373) → [[capital-one#2026-11-23 — "You did it, Reed!" — account officially out of Collections (UID 1373)]]
   - 2026-11-26 — CreditWise score improved +16 points (window Nov 11–25, FICO 8/TransUnion, no absolute score in mail); action no (UID 1541) → [[capital-one#2026-11-26 — Reed, your credit score has improved (UID 1541) — +16 points]]
   - 2026-12-02 — CreditWise alert: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1767) → [[capital-one#2026-12-02 — Reed, a credit account reached $0 (UID 1767)]]
+  - 2026-12-06 — CreditWise alert: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1947) → [[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)]]
   - 2026-12-02 — CreditWise alert (Emilee): a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 1768) → [[capital-one#2026-12-02 — Emilee, a credit account reached $0 (UID 1768)]]
   - 2026-12-01 — CreditWise score improved +12 points (window Nov 26–30, FICO 8/TransUnion, no absolute score in mail); action no (UID 1751) → [[capital-one#2026-12-01 — Reed, your credit score has improved (UID 1751) — +12 points]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
