@@ -5,20 +5,6 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
-## 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
-
-- **Date:** 2026-12-06T23:02:30Z
-- **Sender:** ElevenLabs Hiring Team <ai-interviewer@elevenlabs.io> (Gmail; DKIM pass elevenlabs.io, DMARC pass p=quarantine, ARC pass)
-- **To:** sutliff.reed@gmail.com (INBOX/1971; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** "ElevenLabs | Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]"
-- **Message-Id:** <CACy+FJskLGr6PCc_QHGt7JDRCRNmtJqUeQ=nOmSAY39BxbMz7g@mail.gmail.com>
-- **UID:** 1971 (INBOX)
-- **Summary:** ElevenLabs invites Reed to an optional conversational AI pre-screen (ElevenAgents voice interview) for the Forward Deployed Engineer - Software Engineer - USA application. Email states: no calendar/timezone scheduling; every response reviewed by a human Talent team member who makes decisions; opting in may speed evaluation; optional and opting out will not affect application (reviewed as normal). Personalized interview link included in email (UID 1971). No deadline/date specified → no calendar note. No attachments (15,561 B). No List-Unsubscribe header observed in fetched headers; not marketing/bulk promo (transactional application next-step). Dedupe: Message-Id/UID 1971 not previously in topic (checked before write) → distinct event.
-- **Action required:** no — optional AI pre-screen; no stated deadline; opting out does not affect application. If interested, use the interview link in the email.
-
-### Related notes
-- [[job-applications]]
-
 ## 2026-12-06 — Your application to Freenome has been received! (UID 1956)
 
 - **Date:** 2026-12-06T13:22:05Z
