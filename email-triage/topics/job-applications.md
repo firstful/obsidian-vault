@@ -1704,3 +1704,16 @@ tags: [email-triage, job-applications]
 
 ### Related notes
 - [[job-applications]]
+## 2026-12-06 — ElevenLabs AI pre-screen interview invite (optional): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
+
+- **Date:** 2026-12-06T23:02:30Z
+- **Sender:** ElevenLabs Hiring Team <ai-interviewer@elevenlabs.io> (ElevenLabs conversational pre-screen / ElevenAgents platform; not Ashby ATS, not Greenhouse/Gem)
+- **To:** sutliff.reed@gmail.com (INBOX/1971; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** ElevenLabs | Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]
+- **Message-Id:** <CACy+FJskLGr6PCc_QHGt7JDRCRNmtJqUeQ=nOmSAY39BxbMz7g@mail.gmail.com>
+- **UID:** 1971 (INBOX)
+- **Summary:** ElevenLabs follow-up "next steps" email inviting Reed to complete an optional AI conversational pre-screen (ElevenAgents voice interview, no calendar/time-slot booking) for the **Forward Deployed Engineer - Software Engineer - USA** role at **ElevenLabs**. Body says a human Talent team member reviews every response and makes all decisions; opting in may speed evaluation; optional (ignoring does not affect application, which will be reviewed as normal). Includes an interview link (elevenlabs.io/interview/...). No concrete deadline/date, no attachments (15,561 B). Authentic: DKIM pass (elevenlabs.io), SPF pass, DMARC pass (policy=quarantine), ARC pass. No List-Unsubscribe header → no unsubscribe (transactional/application-process mail; recipient-based auto-unsubscribe gate does not apply). No calendar/bills/purchases/money note — no concrete date or appointment. Dedupe: Message-Id tail `nOmSAY39BxbMz7g` and UID 1971 not previously in topic (distinct from Ashby ACK UID 1652 for the same role/employer, which was a submission receipt from no-reply@ashbyhq.com). Related earlier event: [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]].
+- **Action required:** yes — optional but recommended: complete the ElevenLabs AI pre-screen conversation if Reed wants to advance this application faster (can ignore without penalty per email, but it's a next-step opportunity).
+
+### Related notes
+- [[job-applications]]
