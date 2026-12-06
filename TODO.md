@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-05
+created: 2026-12-06
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 12 | High: 21 | Medium: 32 | Low: 40
-- Retired as complete: 3
-- Generated: 2026-12-05T06:33:32Z
+- Critical: 12 | High: 21 | Medium: 35 | Low: 40
+- Retired as complete: 0
+- Generated: 2026-12-06T06:34:58Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -29,7 +29,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 
 ## High
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
-- [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — upcoming financing bill due date — [[2026-12-05 - Google Store Financing payment due]]
+- [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — due date passed; verify payment posted (autopay?) — [[2026-12-05 - Google Store Financing payment due]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
@@ -83,6 +83,9 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Sandy Beach Resort stay Dec 17-20 2026 (conf 416767) — balance due $218.12; review reservation details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
 - [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free cancellation until 2026-12-09; scheduled charge $585.20 on 2026-12-24 — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
+- [ ] Review Google Drive folder "MIMI AND POPPO TONIE PROJECT" (shared by Peggy Sutliff) — pick which MP3s/stories to put on a Tonie for the kids; confirm Editor access on subfolders; watch for storytelling recordings ~next week — [[google-drive-shares]]
+- [ ] Check pantry for recalled Post/Malt-O-Meal/Great Value berry crunch cereals (potential choking hazard) — do not consume; discard/return to Walmart for full refund if possessed; contact Post Consumer Brands 1-800-431-7678 — [[walmart-recalls]]
+- [ ] Target Circle 360 membership — 3-month free trial started 2026-12-05 ($0.00 charged); $10.99/mo after ~2027-03-05; cancel before first charge if unwanted — [[Target Circle 360]], [[target]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -127,6 +130,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- OSU Wexner MyChart payment plan autopay $30.00 (2026-12-04, acct 1707) — autopay processed (UID 1872)
-- PetSmart order 1127292838 expected delivery 2026-12-04 — delivered (UID 1903/1905)
-- PetSmart order 1127293835 expected delivery 2026-12-04 — delivered (UID 1903/1905)
+- None this run.

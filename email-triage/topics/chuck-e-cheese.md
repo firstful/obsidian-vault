@@ -32,3 +32,17 @@ Chuck E. Cheese membership account notices — automatic monthly charge reminder
 - **Action required:** yes — Emilee needs to update the card on file via the Recurly account link to reactivate the FUN PASS and avoid deactivation fees. (To Emilee mailbox; no Rook action.)
 - **Related notes:** [[bills]] · [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]]
 - **ledger-note:** no unsubscribe (transactional billing/account notice, not marketing). Auto-unsubscribe gate does not apply — To is emileesutliff@gmail.com (no "reed") and no List-Unsubscribe mechanism present.
+
+## 2026-12-05 — Let’s Fix This Together! (UID 1938)
+
+- **Date:** 2026-12-05T19:00:00Z
+- **UID:** 1938 (INBOX) · message-id: <6b1331a6ce9a7_125381190340a6@emaily-consumer-5994ff8766-62nvk.mail>
+- **Sender:** Chuck E. Cheese <memberservices@news.chuckecheese.com> (CEC Entertainment, 4650 Regent Blvd. Suite 100, Irving, TX 75063)
+- **To:** emileesutliff@gmail.com (Emilee's mailbox; forwarded X-Forwarded-For emileesutliff@gmail.com → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Let’s Fix This Together!
+- **Classification:** relevant (transactional account/payment-failure notice; FUN PASS paused)
+- **Summary:** Chuck E. Cheese FUN PASS monthly payment of $7.99 did not go through and the FUN PASS is currently on pause. Email urges updating payment details now to avoid deactivation fees and restore the pass. Recurly account link provided to update billing: https://chuckecheese.recurly.com/account/s5k3aYFwHaK1mbVxvChJUtMBAbq6f8PE. No concrete deactivation date stated (only "fix it right now" / avoid deactivation fees). Attachment: invoice_9094356.pdf (254,974 bytes, not fetched/parsed). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers. Distinct event from UID 1894 (same subject family, different UID/message-id/date; same invoice attachment name/size observed) — recurring payment-failure nudge; account still not restored.
+- **Action required:** yes — Emilee needs to update the card on file via the Recurly account link to reactivate the FUN PASS and avoid deactivation fees. (To Emilee mailbox; no Rook action.)
+- **Related notes:** [[bills]] · [[chuck-e-cheese#2026-12-04 — Your Payment Was Declined! (UID 1894)]] · [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]]
+- **ledger-note:** no unsubscribe (transactional billing/account notice, not marketing). Auto-unsubscribe gate does not apply — To is emileesutliff@gmail.com (no "reed") and no List-Unsubscribe mechanism present.
+
