@@ -557,6 +557,7 @@ tags: [email-triage, index]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117) (UID 1863, run 47295016350) → [[personal-blog#2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117)]]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
+  - 2026-12-06 — Run failed: Deploy to Azure Static Web Apps - main (def54d8) (UID 1949, run 47625177436) → [[personal-blog#2026-12-06 — Run failed: Deploy to Azure Static Web Apps - main (def54d8)]]
   - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69) (UID 1765, run 46805136310) → [[personal-blog#2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)]]
   - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]
