@@ -182,6 +182,8 @@ tags: [email-triage, index]
   - 2026-11-23 — Payment processed: $153.61 withdrawn from bank ••••3792, action no (UID 1359) → [[rocket-loans#2026-11-23 — Payment processed: $153.61 withdrawn (UID 1359)]]
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
 - [book-review-requests](topics/book-review-requests.md) — Personalized one-to-one book/manuscript review requests (publishers, editors, authors)
+- [cash-app](topics/cash-app.md) — Cash App Terms of Service and Cardholder Agreements legal notices (transactional, not marketing)
+  - 2026-12-06 — We've updated the Cash App Terms of Service and Cardholder Agreements (effective 2026-12-15), action no (UID 1951) → [[cash-app#2026-12-06 — We've updated the Cash App Terms of Service and Cardholder Agreements (UID 1951)]]
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations/holds & funds-availability alerts, and CreditWise credit-score alerts
   - 2026-11-23 — Capital One (Medallia) 2-minute customer survey reminder (Emilee), available until 2026-11-25, action no (UID 1329) → [[capital-one#2026-11-23 — Reminder: Capital One survey - 2 minutes (UID 1329)]]
   - 2026-11-23 — "You did it, Reed!" — issuer confirms Quicksilver ...4809 officially up to date / out of Collections; action no (UID 1373) → [[capital-one#2026-11-23 — "You did it, Reed!" — account officially out of Collections (UID 1373)]]
@@ -337,6 +339,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 47th stuck-sha failure (UID 1904, run 47424098242) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1904)]]
   - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 48th stuck-sha failure (UID 1921, run 47497075797) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1921)]]
   - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 49th stuck-sha failure (UID 1941, run 47566910565) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1941)]]
+  - 2026-12-06 — Run failed: Gitea mirror - main (9d37763), 50th stuck-sha failure (UID 1950, run 47624732472) → [[gitea-mirror#2026-12-06 — Run failed: Gitea mirror - main (9d37763) (UID 1950)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
