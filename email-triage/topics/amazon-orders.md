@@ -1657,3 +1657,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a24cf87e01-7bc29af9-b0a2-49fa-b345-9bda31ef39c3-000000@email.amazonses.com>
 - **UID:** 1963 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step for displayed order #112-0436852-3841838, $40.54; see UID 1697 confirmation for same displayed order # — count/category/amount differ; canned invoice link references 112-9993401-5835454 / UID 1919)
+
+## 2026-12-06 — Amazon shipping notification: 1 item (Books) — Shipped (UID 1970)
+
+- **Date (UTC):** 2026-12-06T21:23:07Z
+- **From:** Amazon.com <shipment-tracking@amazon.com>
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Shipped 1 item: Books
+- **Summary:** Amazon shipping notification (Shipped step) for 1 item (Books category as stated in subject). Metadata-only triage (email-sync /mail/1970 body endpoint not available via fetch); order number/total/carrier not extracted from envelope metadata. Classification: promo/marketing shipping notification (per triage policy) — informational, no unsubscribe action (To is emilee, not reed; no List-Unsubscribe headers checked because body/meta endpoint returned envelope only).
+- **Action required:** no — shipping notification, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a24d3d3874-20678878-982c-40b0-883a-d87d678fa453-000000@email.amazonses.com>
+- **UID:** 1970 (INBOX)
+- **Related notes:** [[amazon-orders]]
