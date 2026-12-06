@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
+
+- **Date:** 2026-12-06T23:02:30Z
+- **Sender:** ElevenLabs Hiring Team <ai-interviewer@elevenlabs.io> (Gmail; DKIM pass elevenlabs.io, DMARC pass p=quarantine, ARC pass)
+- **To:** sutliff.reed@gmail.com (INBOX/1971; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "ElevenLabs | Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]"
+- **Message-Id:** <CACy+FJskLGr6PCc_QHGt7JDRCRNmtJqUeQ=nOmSAY39BxbMz7g@mail.gmail.com>
+- **UID:** 1971 (INBOX)
+- **Summary:** ElevenLabs invites Reed to an optional conversational AI pre-screen (ElevenAgents voice interview) for the Forward Deployed Engineer - Software Engineer - USA application. Email states: no calendar/timezone scheduling; every response reviewed by a human Talent team member who makes decisions; opting in may speed evaluation; optional and opting out will not affect application (reviewed as normal). Personalized interview link included in email (UID 1971). No deadline/date specified → no calendar note. No attachments (15,561 B). No List-Unsubscribe header observed in fetched headers; not marketing/bulk promo (transactional application next-step). Dedupe: Message-Id/UID 1971 not previously in topic (checked before write) → distinct event.
+- **Action required:** no — optional AI pre-screen; no stated deadline; opting out does not affect application. If interested, use the interview link in the email.
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-06 — Your application to Freenome has been received! (UID 1956)
 
 - **Date:** 2026-12-06T13:22:05Z
@@ -1701,19 +1715,6 @@ tags: [email-triage, job-applications]
 - **UID:** 1827 (INBOX)
 - **Summary:** ZoomInfo Talent Acquisition hiring decision / rejection notice for Reed's **Principal Data Engineer** application at **ZoomInfo**. Body: "After careful review of your application, we have decided to move forward with other candidates whose qualifications more closely align with the current requirements of this role." Encourages exploring other ZoomInfo openings and signing up for job alerts on the careers page. No attachments (11,142 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (gh-mail.zoominfo.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT sp=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` header present but empty — no auto-unsubscribe (transactional/relevant application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail). Dedupe: Message-Id hex tail `0d3923758b3a76cc`, 14-digit Mailgun timestamp prefix `20261203155844`, and UID 1827 not previously in topic → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior ZoomInfo rejection UID 706 (2026-11-11, Principal Applied AI Engineer - Entity Agents) — different role, different Message-Id, different UID. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
 - **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
-
-### Related notes
-- [[job-applications]]
-## 2026-12-06 — ElevenLabs AI pre-screen interview invite (optional): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
-
-- **Date:** 2026-12-06T23:02:30Z
-- **Sender:** ElevenLabs Hiring Team <ai-interviewer@elevenlabs.io> (ElevenLabs conversational pre-screen / ElevenAgents platform; not Ashby ATS, not Greenhouse/Gem)
-- **To:** sutliff.reed@gmail.com (INBOX/1971; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
-- **Subject:** ElevenLabs | Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]
-- **Message-Id:** <CACy+FJskLGr6PCc_QHGt7JDRCRNmtJqUeQ=nOmSAY39BxbMz7g@mail.gmail.com>
-- **UID:** 1971 (INBOX)
-- **Summary:** ElevenLabs follow-up "next steps" email inviting Reed to complete an optional AI conversational pre-screen (ElevenAgents voice interview, no calendar/time-slot booking) for the **Forward Deployed Engineer - Software Engineer - USA** role at **ElevenLabs**. Body says a human Talent team member reviews every response and makes all decisions; opting in may speed evaluation; optional (ignoring does not affect application, which will be reviewed as normal). Includes an interview link (elevenlabs.io/interview/...). No concrete deadline/date, no attachments (15,561 B). Authentic: DKIM pass (elevenlabs.io), SPF pass, DMARC pass (policy=quarantine), ARC pass. No List-Unsubscribe header → no unsubscribe (transactional/application-process mail; recipient-based auto-unsubscribe gate does not apply). No calendar/bills/purchases/money note — no concrete date or appointment. Dedupe: Message-Id tail `nOmSAY39BxbMz7g` and UID 1971 not previously in topic (distinct from Ashby ACK UID 1652 for the same role/employer, which was a submission receipt from no-reply@ashbyhq.com). Related earlier event: [[job-applications#2026-11-29 — Application received: Forward Deployed Engineer - Software Engineer - USA at ElevenLabs (UID 1652)]].
-- **Action required:** yes — optional but recommended: complete the ElevenLabs AI pre-screen conversation if Reed wants to advance this application faster (can ignore without penalty per email, but it's a next-step opportunity).
 
 ### Related notes
 - [[job-applications]]
