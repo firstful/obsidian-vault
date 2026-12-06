@@ -289,6 +289,8 @@ tags: [email-triage, index]
   - 2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, $35.22, action no (UID 1806) → [[ebay-orders#2026-12-03 — eBay order confirmation: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1806)]]
   - 2026-12-03 — eBay order update: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, being packed, est. Dec 07-12, action no (UID 1829) → [[ebay-orders#2026-12-03 — eBay order update: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1829)]]
   - 2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, USPS, est. Dec 07-12, action no (UID 1838) → [[ebay-orders#2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1838)]]
+- [elevenlabs](topics/elevenlabs.md) — ElevenLabs hiring/application interview invitations and next steps (relevant)
+  - 2026-12-06 — ElevenLabs: "Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]" (UID 1971), action YES → [[elevenlabs#2026-12-06 — Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11] (UID 1971)]]
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
   - 2026-11-23 — DSN: ingest@ffilt.us blocked, 554 5.7.1 DMARC policy rejected (Atlas Obscura newsletter forwarded via Gmail), action YES (UID 1343) → [[email-delivery#2026-11-23 | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)]]
 - [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
