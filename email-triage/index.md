@@ -516,6 +516,7 @@ tags: [email-triage, index]
   - 2026-12-03 — ZoomInfo hiring decision, not moving forward (Principal Data Engineer; UID 1827) → [[job-applications#2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)]]
   - 2026-12-05 — Affirm hiring decision, not moving forward (Senior Staff SWE, Fullstack (Marketplace and Consumer Experiences); UID 1913) → [[job-applications#2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)]]
   - 2026-12-05 — Reddit hiring decision, not moving forward (Principal Data Scientist, Ads; UID 1929) → [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]]
+  - 2026-12-06 — Freenome application received (Staff Software Engineer; UID 1956, action no) → [[job-applications#2026-12-06 — Your application to Freenome has been received! (UID 1956)]]
   - 2026-12-06 — Freenome Greenhouse security code (20508192, action YES; UID 1955) → [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
