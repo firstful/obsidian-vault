@@ -243,6 +243,7 @@ tags: [email-triage, index]
 - [meta-legal-notices](topics/meta-legal-notices.md) — Meta legal/compliance notices — Model API sub-processor list updates (transactional/legal, not marketing)
   - 2026-12-02 — Meta Model API sub-processor list updated (UID 1800), action no → [[meta-legal-notices#2026-12-02 — Meta Model API sub-processor list updated (UID 1800)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
+  - 2026-12-06 — Mixtiles: "Today Only: 50% Off Your Favorite Holiday Decor" (UID 1954), action no → [[mixtiles#2026-12-06 — Mixtiles: "Today Only: 50% Off Your Favorite Holiday Decor" (UID 1954)]]
   - 2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820), action no → [[mixtiles#2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
