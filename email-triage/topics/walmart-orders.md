@@ -155,3 +155,15 @@ tags: [email-triage, walmart-orders, purchases]
 - **Message-ID:** <9405cd3b4fb4fe65c62467b0759a182b3d03866fb5d85b5f0a33c945e9c67a91@walmart.com>
 - **UID:** 1948
 - **Folder:** INBOX
+
+## 2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T12:59:02Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Reminder for your upcoming order
+- **Summary:** Transactional Walmart order reminder for order #2000155-96395644 (order date Sun, Dec 6, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948]]). Last chance to add last-minute items until 10:00am Sun, Dec 6. Delivery from store: 15 items arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147; plus two additional shipments (Part 1 of 2 — 1 item Tue, Dec 8; Part 2 of 2 — 1 item Fri, Dec 11–Sat, Dec 12). No List-Unsubscribe header; To is non-Reed ⇒ no unsubscribe.
+- **Action required:** no — informational reminder; optional to add last-minute items in the Walmart app before Sun, Dec 6 10am; otherwise monitor delivery and verify items on arrival.
+- **Message-ID:** <62b9ab3e35924c76ef4bf647ad8353f9860e144ba7132f5d8994d2d7454c1fd5@walmart.com>
+- **UID:** 1953
+- **Folder:** INBOX
+
