@@ -5,6 +5,66 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
+
+- **Date:** 2026-12-06T23:02:30Z
+- **Sender:** ElevenLabs Hiring Team <ai-interviewer@elevenlabs.io> (Gmail; DKIM pass elevenlabs.io, DMARC pass p=quarantine, ARC pass)
+- **To:** sutliff.reed@gmail.com (INBOX/1971; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "ElevenLabs | Forward Deployed Engineer - Software Engineer - USA | Next Steps [EL-11]"
+- **Message-Id:** <CACy+FJskLGr6PCc_QHGt7JDRCRNmtJqUeQ=nOmSAY39BxbMz7g@mail.gmail.com>
+- **UID:** 1971 (INBOX)
+- **Summary:** ElevenLabs invites Reed to an optional conversational AI pre-screen (ElevenAgents voice interview) for the Forward Deployed Engineer - Software Engineer - USA application. Email states: no calendar/timezone scheduling; every response reviewed by a human Talent team member who makes decisions; opting in may speed evaluation; optional and opting out will not affect application (reviewed as normal). Personalized interview link included in email (UID 1971). No deadline/date specified → no calendar note. No attachments (15,561 B). No List-Unsubscribe header observed in fetched headers; not marketing/bulk promo (transactional application next-step). Dedupe: Message-Id/UID 1971 not previously in topic (checked before write) → distinct event.
+- **Action required:** no — optional AI pre-screen; no stated deadline; opting out does not affect application. If interested, use the interview link in the email.
+
+### Related notes
+- [[job-applications]]
+
+## 2026-12-06 — Your application to Freenome has been received! (UID 1956)
+
+- **Date:** 2026-12-06T13:22:05Z
+- **Sender:** no-reply@freenome.com (Freenome Talent Acquisition; Mailgun transport via `gh-mail.freenome.com`, `X-Mailgun-Tag: CandidateAutoReply`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/1956; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Your application to Freenome has been received!"
+- **Message-Id:** <20261206132205.1fe5615b5d368dd3@gh-mail.freenome.com>
+- **UID:** 1956 (INBOX)
+- **Summary:** Freenome (Mailgun) job-application submission ACK for Reed's **Staff Software Engineer** application at **Freenome** (early cancer screening). Body: "Dear Reed, Thank you for taking the time to apply for the Staff Software Engineer position at Freenome... We will review your application and should your qualifications align with our needs, we will be in touch to discuss next steps." Encourages connecting on LinkedIn for updates. No specific deadline or next step (no security code, no date → no calendar note). No attachments (12,223 B, multipart/alternative; plain-text + HTML; 1×1 tracking pixel via `email.gh-mail.freenome.com`). Authentic: DKIM pass (gh-mail.freenome.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1, i=2); `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but empty, no `List-Unsubscribe-Post` → no unsubscribe (transactional application ACK; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261206132205.1fe5615b5d368dd3@gh-mail.freenome.com>` and UID 1956 not previously in the topic (repo-wide grep = 0 pre-write) → distinct event, own section (Greenhouse/Mailgun CandidateAutoReply submission-ack subtype; dedupe by Message-Id, never subject). Sibling-in-family to the Freenome security-code interstitial [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]] (UID 1955, 13:18:29Z, code 20508192) — different Message-Id/UID → separate track, not a duplicate; the security code (UID 1955) likely gated the actual submission that this ACK (UID 1956) confirms. Do not reply (unattended mailbox).
+
+- **Action required:** no — submission acknowledged; awaiting review/next steps. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]]
+
+## 2026-12-06 — Security code for your application to Freenome (UID 1955)
+
+- **Date:** 2026-12-06T13:18:29Z
+- **Sender:** Greenhouse <no-reply@us.greenhouse-mail.io> (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/1955; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Security code for your application to Freenome"
+- **Message-Id:** <6b1560a5776ed_1020ac4c681995a3@prod-jben-web-5dc59b5cf6-vnm85.mail>
+- **UID:** 1955 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's **Freenome** job application. Body: "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 20508192. Time-sensitive transactional/application verification (not marketing) — no `X-Mailgun-Tag: CandidateAutoReply`. 1 inline image attachment (Greenhouse Recruiting logo, image/png, 6756 B); 18,324 B, multipart/related. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=1, i=2); `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe (transactional security code; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date or deadline. Dedupe: Message-Id `<6b1560a5776ed_1020ac4c681995a3@prod-jben-web-5dc59b5cf6-vnm85.mail>` (prod-jben-web security-code form, hex tail `681995a3`), code `20508192`, and UID 1955 not previously in the topic (repo-wide grep = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Do not reply (unattended mailbox).
+- **Action required:** yes — enter code 20508192 in the Freenome application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+
+## 2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)
+
+- **Date:** 2026-12-05T14:47:17Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id` absent in parsed headers)
+- **To:** sutliff.reed@gmail.com (INBOX/1929; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update from Reddit
+- **Message-Id:** <20261205144717.639dbc72f47770c8@us.greenhouse-mail.io>
+- **UID:** 1929 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring-decision / rejection notice for Reed's **Principal Data Scientist, Ads** application at **Reddit**. Body: "Hi Reed, Thanks for your interest in Reddit! Unfortunately, the Principal Data Scientist, Ads position you've applied for has been filled. We are flattered by the huge number of applications we receive from exceptional candidates and while exciting, this also makes the hiring process that much more challenging. That said, we're growing rapidly and encourage you to continue checking our careers page for any roles that might be a fit. Thanks again for your interest in Reddit and we wish you the best of luck in your search. Sincerely, The Reddit Team". Pure decision notice — no security code, no deadline, no concrete next step ("continue checking our careers page" is not a date → no calendar note). No attachments (11,312 B). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass (google.com forward), DMARC pass (p=none, header.from=us.greenhouse-mail.io), ARC pass (i=2 google.com); `X-Jellyfish-No-Auto-Response` present in transit. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers → no unsubscribe (transactional application decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261205144717.639dbc72f47770c8@us.greenhouse-mail.io>` and UID 1929 not previously in the topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Sibling-in-family to prior Reddit rejection [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]], but a different role/Message-Id → separate track, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unmonitored mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]
+
 ## 2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)
 
 - **Date:** 2026-12-05T04:34:00Z

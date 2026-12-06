@@ -143,3 +143,38 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1618
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-11-28 - Walmart order 2000155-34096682 second delivery]]
+
+
+## 2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T07:37:59Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-96395644 (order date Sun, Dec 6, 2026). Delivery from store: 15 items (first shown "Katbite Silicone Bakin..." + 16 more overall) arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Two additional shipments to the same address: Part 1 of 2 — 1 item arriving Tue, Dec 8; Part 2 of 2 — 1 item arriving Fri, Dec 11 – Sat, Dec 12. Changes can be made until Sun, Dec 6, 10am. Order total not extracted (email body truncated at 200KB); see Walmart app/order details for final total and item-level pricing.
+- **Action required:** no — informational order confirmation; monitor deliveries, verify items on arrival, and make changes in the Walmart app before Sun, Dec 6, 10am if needed.
+- **Message-ID:** <9405cd3b4fb4fe65c62467b0759a182b3d03866fb5d85b5f0a33c945e9c67a91@walmart.com>
+- **UID:** 1948
+- **Folder:** INBOX
+
+## 2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T12:59:02Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Reminder for your upcoming order
+- **Summary:** Transactional Walmart order reminder for order #2000155-96395644 (order date Sun, Dec 6, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948]]). Last chance to add last-minute items until 10:00am Sun, Dec 6. Delivery from store: 15 items arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147; plus two additional shipments (Part 1 of 2 — 1 item Tue, Dec 8; Part 2 of 2 — 1 item Fri, Dec 11–Sat, Dec 12). No List-Unsubscribe header; To is non-Reed ⇒ no unsubscribe.
+- **Action required:** no — informational reminder; optional to add last-minute items in the Walmart app before Sun, Dec 6 10am; otherwise monitor delivery and verify items on arrival.
+- **Message-ID:** <62b9ab3e35924c76ef4bf647ad8353f9860e144ba7132f5d8994d2d7454c1fd5@walmart.com>
+- **UID:** 1953
+- **Folder:** INBOX
+
+## 2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T18:41:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Hershey's Natural Unsw... +14 items
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). Driver TRACEY completed the delivery from store at 1:41pm on Sun, Dec 6 (dropped off; refrigerate perishables promptly). 15 items arrived (shopped as ordered); 3 items named in HTML image alt text: Hershey's Natural Unsweetened Cocoa Powder Can 8 oz (subject lead), Great Value Large White Eggs 18 Count, Wilton Meringue Powder for Baking and Decorating Egg White Substitute 4 oz No Flavor; remaining 12 items not named in email body (shown as "+12"). No unavailable-items count shown. Delivery-proof photo attachment (deliveryProofLabel, image/jpeg). Payment ending 4780 charged for the final total (no explicit dollar amount in email); bank to remove temporary hold within ~7 days, any unused temporary-charge amount refunded (posts ~3 hours). No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. No deadline. Tracked in [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]].
+- **Message-ID:** <20261206184158.9dfdcfce43d22e2b@prod.walmart.com>
+- **UID:** 1962
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]]
