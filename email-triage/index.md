@@ -659,6 +659,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Evite: Jessi Middleton liked your RSVP — Kip's First Birthday & Doljanchi (UID 1498), action no → [[evite#2026-11-25 — Evite: Jessi Middleton liked your RSVP — Kip's First Birthday & Doljanchi (UID 1498)]]
   - 2026-12-02 — Evite: Jessi Middleton sent a message in the event — Kip's First Birthday & Doljanchi (UID 1796), action yes → [[evite#2026-12-02 — Evite: Jessi Middleton sent a message in the event — Kip's First Birthday & Doljanchi (UID 1796)]]
   - 2026-12-04 — Evite reminder: Kip’s First Birthday & Doljanchi is coming up (UID 1890), action yes → [[evite#2026-12-04 — Evite reminder: Kip’s First Birthday & Doljanchi is coming up (UID 1890)]]
+  - 2026-12-06 — Evite: 8 new photos posted in event — Kip’s First Birthday and Doljanchi (UID 1964), action no → [[evite#2026-12-06 — Evite: 8 new photos posted in event — Kip’s First Birthday and Doljanchi (UID 1964)]]
   - 2026-12-06 — Evite: 6 new photos posted to Kip’s First Birthday & Doljanchi (UID 1959), action no → [[evite#2026-12-06 — Evite: 6 new photos posted to Kip’s First Birthday & Doljanchi (UID 1959)]]
   - 2026-12-06 — Evite: 4 new photos posted to Kip’s First Birthday & Doljanchi (UID 1960), action no → [[evite#2026-12-06 — Evite: 4 new photos posted to Kip’s First Birthday & Doljanchi (UID 1960)]]
 
