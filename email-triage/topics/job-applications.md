@@ -5,6 +5,22 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-06 — Your application to Freenome has been received! (UID 1956)
+
+- **Date:** 2026-12-06T13:22:05Z
+- **Sender:** no-reply@freenome.com (Freenome Talent Acquisition; Mailgun transport via `gh-mail.freenome.com`, `X-Mailgun-Tag: CandidateAutoReply`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/1956; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Your application to Freenome has been received!"
+- **Message-Id:** <20261206132205.1fe5615b5d368dd3@gh-mail.freenome.com>
+- **UID:** 1956 (INBOX)
+- **Summary:** Freenome (Mailgun) job-application submission ACK for Reed's **Staff Software Engineer** application at **Freenome** (early cancer screening). Body: "Dear Reed, Thank you for taking the time to apply for the Staff Software Engineer position at Freenome... We will review your application and should your qualifications align with our needs, we will be in touch to discuss next steps." Encourages connecting on LinkedIn for updates. No specific deadline or next step (no security code, no date → no calendar note). No attachments (12,223 B, multipart/alternative; plain-text + HTML; 1×1 tracking pixel via `email.gh-mail.freenome.com`). Authentic: DKIM pass (gh-mail.freenome.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1, i=2); `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe` header present but empty, no `List-Unsubscribe-Post` → no unsubscribe (transactional application ACK; recipient-based auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261206132205.1fe5615b5d368dd3@gh-mail.freenome.com>` and UID 1956 not previously in the topic (repo-wide grep = 0 pre-write) → distinct event, own section (Greenhouse/Mailgun CandidateAutoReply submission-ack subtype; dedupe by Message-Id, never subject). Sibling-in-family to the Freenome security-code interstitial [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]] (UID 1955, 13:18:29Z, code 20508192) — different Message-Id/UID → separate track, not a duplicate; the security code (UID 1955) likely gated the actual submission that this ACK (UID 1956) confirms. Do not reply (unattended mailbox).
+
+- **Action required:** no — submission acknowledged; awaiting review/next steps. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]]
+
 ## 2026-12-06 — Security code for your application to Freenome (UID 1955)
 
 - **Date:** 2026-12-06T13:18:29Z
