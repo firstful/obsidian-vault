@@ -182,6 +182,8 @@ tags: [email-triage, index]
   - 2026-11-23 — Payment processed: $153.61 withdrawn from bank ••••3792, action no (UID 1359) → [[rocket-loans#2026-11-23 — Payment processed: $153.61 withdrawn (UID 1359)]]
 - [bible-gateway](topics/bible-gateway.md) — Bible Gateway Deals promos and editorial/devotional newsletters (marketing)
 - [book-review-requests](topics/book-review-requests.md) — Personalized one-to-one book/manuscript review requests (publishers, editors, authors)
+- [cash-app](topics/cash-app.md) — Cash App Terms of Service and Cardholder Agreements legal notices (transactional, not marketing)
+  - 2026-12-06 — We've updated the Cash App Terms of Service and Cardholder Agreements (effective 2026-12-15), action no (UID 1951) → [[cash-app#2026-12-06 — We've updated the Cash App Terms of Service and Cardholder Agreements (UID 1951)]]
 - [capital-one](topics/capital-one.md) — Capital One credit card: collections/late-payment notices, payment confirmations/holds & funds-availability alerts, and CreditWise credit-score alerts
   - 2026-11-23 — Capital One (Medallia) 2-minute customer survey reminder (Emilee), available until 2026-11-25, action no (UID 1329) → [[capital-one#2026-11-23 — Reminder: Capital One survey - 2 minutes (UID 1329)]]
   - 2026-11-23 — "You did it, Reed!" — issuer confirms Quicksilver ...4809 officially up to date / out of Collections; action no (UID 1373) → [[capital-one#2026-11-23 — "You did it, Reed!" — account officially out of Collections (UID 1373)]]
