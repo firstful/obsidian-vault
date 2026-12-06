@@ -92,3 +92,13 @@ tags: [email-triage, evite, events]
 - **Action required:** no (informational post-event photo activity; view photos via invitation link if desired. Prior RSVP remained "Maybe" in earlier thread; event already passed on 2026-12-05.)
 - **Classification:** relevant (transactional event/activity notification)
 - **Notes:** UID 1964 (INBOX), message-id <010001a24d014130-3207e1d6-f8f3-4e9d-bd58-5f04b6a3e413-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Sixth Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
+## 2026-12-06 — Evite: 2 new photos posted to Kip’s First Birthday & Doljanchi (UID 1966)
+
+- **Date:** 2026-12-06T20:53:26Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: no-reply@evite.com)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** New Activity: 2 new photos have been posted to Kip’s First Birthday & Doljanchi
+- **Summary:** Evite transactional event-activity notification — 2 new photos were posted to the event thread for "Kip's First Birthday & Doljanchi" (hosted by Jessi Foley). GUEST_FEED_COMMENT_BATCH pattern (photo-activity family). Body is minimal (no photo contents inline); view via invitation/event links. Same event/RSVP thread as prior notices (UIDs 1459, 1493, 1498, 1796, 1890, 1959, 1960, 1964). Event occurred Saturday 2026-12-05, 1:00 PM–3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. No List-Unsubscribe/Precedence/List-Id; only Feedback-ID (Amazon SES). Explicitly transactional, not marketing.
+- **Action required:** no (informational post-event photo notification; view photos via View Invitation/Event links if desired; event already occurred 2026-12-05)
+- **Classification:** relevant (transactional event-activity/photo notification)
+- **Notes:** UID 1966 (INBOX), message-id <010001a24d220c7c-8469c547-5829-42d8-a06b-742f5afa3294-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Another Evite photo-activity notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890, photos UIDs 1959/1960/1964). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].

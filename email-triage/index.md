@@ -662,6 +662,7 @@ tags: [email-triage, index]
   - 2026-12-06 — Evite: 8 new photos posted in event — Kip’s First Birthday and Doljanchi (UID 1964), action no → [[evite#2026-12-06 — Evite: 8 new photos posted in event — Kip’s First Birthday and Doljanchi (UID 1964)]]
   - 2026-12-06 — Evite: 6 new photos posted to Kip’s First Birthday & Doljanchi (UID 1959), action no → [[evite#2026-12-06 — Evite: 6 new photos posted to Kip’s First Birthday & Doljanchi (UID 1959)]]
   - 2026-12-06 — Evite: 4 new photos posted to Kip’s First Birthday & Doljanchi (UID 1960), action no → [[evite#2026-12-06 — Evite: 4 new photos posted to Kip’s First Birthday & Doljanchi (UID 1960)]]
+  - 2026-12-06 — Evite: 2 new photos posted to Kip’s First Birthday & Doljanchi (UID 1966), action no → [[evite#2026-12-06 — Evite: 2 new photos posted to Kip’s First Birthday & Doljanchi (UID 1966)]]
 
 - [espn-fantasy-football](topics/espn-fantasy-football.md) — ESPN Fantasy Football notifications for league "Foxen Fantasy 2026": trade proposals and league activity (relevant; action required)
   - 2026-11-26 — ESPN Fantasy Football: trade proposal — CeeDee Lamb (WR, DAL) for Bijan Robinson (RB, ATL) (UID 1514) → [[espn-fantasy-football#2026-11-26 — ESPN Fantasy Football: trade proposal — CeeDee Lamb (WR, DAL) for Bijan Robinson (RB, ATL) (UID 1514)]]
