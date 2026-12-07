@@ -401,3 +401,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 1924). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header). Sibling Reed copy: UID 1923 (2026-12-05T12:35:13Z, reedsut@gmail.com, msg-id tail cf5f6f9f578e5099) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched once via email-sync API (GET /mail/1924 envelope; body parsed from /tmp/usps-1924-body.json, QP-decoded). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-07 13:05 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/7 is ready to view" (Emilee copy)
+
+- UID: 1993 (INBOX) · message-id: <20261207130530.575876ea9d62b20e@email.informeddelivery.usps.com>
+- To: emileesutliff@gmail.com (greeting "Hi , EMILEE !")
+- Date: 2026-12-07T13:05:30Z
+- Summary: Daily Informed Delivery digest for Monday 7 December 2026 — 2 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 2 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 2 item(s)" (mail), no packages available to display. Sender shown: Army Navy Game. 3 mailpiece/scan JPEG attachments (mailer-61160.jpg, 66598 bytes; content-61160.jpg, 76972 bytes; 2881770184-010.jpg, 30160 bytes; message 279028 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound email event id 1993). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (no 2026-12-07 Reed section in topic/index). Body fetched via email.ffilt.us /mail/1993/body (raw RFC822); counts parsed from QP-decoded/HTML text. Triage summary posted to #email-triage (Discord message 1579490436261609606).
