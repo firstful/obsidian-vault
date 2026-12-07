@@ -24,3 +24,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (transfer already initiated; verify the $195.00 deposit in Huntington around 11/25)
 - related: [[Venmo - Personal]], [[calendar/2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - message-id: <010001a205110062-d7e4eeb8-f8f6-4778-8abe-97890ac49615-000000@email.amazonses.com>
+
+## 2026-12-07 - Martha Colegrove paid you $200.00 - UID 1975
+- date: 2026-12-07T02:18:09Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: Martha Colegrove paid you $200.00
+- summary: Venmo payment received: Martha Colegrove paid $200.00 to @Reed-Sutliff, note "Christmas gifts", transaction ID 4746625797472708526, dated Dec 06 2026. Funds credited to Venmo account. Venmo is a PayPal service. Transactional payment email; no List-Unsubscribe header (Venmo states payment emails cannot be unsubscribed: "For security reasons, you cannot unsubscribe from payment emails"). To contains "reed" but no unsubscribe permitted → no auto-unsubscribe.
+- action-required: no (funds credited; no action needed; transfer to bank if desired)
+- related: [[Venmo - Personal]]
+- message-id: <010001a24e4b55f6-b015d45c-293b-48e9-a030-64e744743135-000000@email.amazonses.com>
