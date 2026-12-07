@@ -551,6 +551,7 @@ tags: [email-triage, index]
   - 2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835, action YES) → [[medical-appointments#2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835)]]
   - 2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839, action YES) → [[medical-appointments#2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839)]]
   - 2026-12-04 — OSU Wexner MyChart automatic payment processed $30.00 (Emilee; UID 1872, action NO) → [[medical-appointments#2026-12-04 — OSU Wexner MyChart automatic payment processed (Emilee; UID 1872)]]
+  - 2026-12-07 — Bright Echoes Christmas week (off 12/25, 1/01) + make-up slot 12/22 08:30 offered (Emilee; UID 1991, action YES) → [[medical-appointments#2026-12-07 — Christmas week schedule / make-up slot offered (Bright Echoes Therapy, Emilee; UID 1991)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
