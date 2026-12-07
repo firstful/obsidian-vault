@@ -179,6 +179,19 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]]
 
+## 2026-12-07 — Walmart package arriving (UID 2008, Order 2000155-96395644)
+
+- **Date:** 2026-12-07T23:37:03Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Package arriving by Tue, Dec 8
+- **Summary:** Transactional Walmart shipping/tracking notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). "Your package is on the way, emilee!" — 1 item arriving Tue, Dec 8 to 12703 Stonecreek Dr, Pickerington, OH 43147, USA. Item: Katbite Silicone Baking Mat Set 11 6 in x 16 5 in Reusable Nonstick Bakeware Liners 3 Pieces (item name from image alt text; the subject truncates it to "Katbite Silicone Bakin..." and the email HTML strips decimal points from the dimensions). Sold by katbite Pro Seller, fulfilled by Walmart. Track your package: 55517318538294506652. This is the "Part 1 of 2" additional shipment for this order; the main store delivery for the same order (15 items) already went out and was delivered Sun, Dec 6 1:41pm. Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948 confirmation]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)|UID 1953 reminder]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)|UID 1962 delivered]]. No payment amount, payment method, or temporary hold is stated in this notice. DKIM pass (header.d=ib.transaction.walmart.com), DMARC pass (policy=reject), SPF pass, ARC pass. No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational shipping/tracking notice; no deadline. Verify the item on arrival Tue, Dec 8. Tracked in [[calendar/2026-12-08 - Walmart order 2000155-96395644 expected delivery]].
+- **Message-ID:** <653c2563519e1bed23c55c659ea48b20b8ababa3a89d386492a3f3ffe885a6d9@walmart.com>
+- **UID:** 2008 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional shipping/tracking notice / informational)
+- **Calendar:** [[calendar/2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
+
 ## 2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)
 
 - **Date:** 2026-12-07T02:36:51Z
