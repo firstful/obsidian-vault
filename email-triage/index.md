@@ -241,6 +241,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Debit card deactivated (Credit Karma Checking), action YES (order replacement card) (UID 1521) → [[credit-karma#2026-11-26 — Debit card deactivated - Credit Karma Checking (UID 1521)]]
   - 2026-11-26 — Credit Karma Checking account closed (not funded within first 180 days), action no (UID 1520) → [[credit-karma#2026-11-26 — Important Information Regarding your Account. (UID 1520)]]
 - [cvs-pharmacy](topics/cvs-pharmacy.md) — CVS Pharmacy prescription order confirmations (pickup/payment)
+  - 2026-12-07 — Caregiver access accepted: Emilee now manages Reed's CVS prescriptions (informational), action no (UID 1999) → [[cvs-pharmacy#2026-12-07 — Caregiver access accepted: manage Reed's CVS prescriptions (UID 1999)]]
 - [lowes](topics/lowes.md) — Lowe's Credit Services (Synchrony) credit-card promos (marketing)
   - 2026-11-26 — Nail your next project with Black Friday deals!, action no (UID 1530) → [[lowes#2026-11-26 — Nail your next project with Black Friday deals! (UID 1530)]]
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
