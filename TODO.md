@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-06
+created: 2026-12-07
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 12 | High: 21 | Medium: 35 | Low: 40
-- Retired as complete: 0
-- Generated: 2026-12-06T06:34:58Z
+- Critical: 12 | High: 22 | Medium: 37 | Low: 39
+- Retired as complete: 1
+- Generated: 2026-12-07T06:31:37Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -42,6 +42,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry — [[job-applications]]
 - [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry — [[job-applications]]
 - [ ] Enter ngrok Inc. Greenhouse security codes and resubmit if pending (UID 1735 code 39733897, UID 1736 code 14171582) — application blocked pending code entry — [[job-applications]]
+- [ ] Enter Freenome Greenhouse security code (UID 1955, 2026-12-06) in application and resubmit if pending — application blocked pending code entry — [[job-applications]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — complete e-check-in — date passed; confirm visit occurred / follow-up — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Uber One membership paused (UID 1837) — update payment method on the Uber One account to unpause membership and resume benefits — [[uber-one]]
@@ -54,6 +55,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — account agreement changed; review when convenient — [[2026-11-20 - Huntington Online Services Agreement update effective]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — domain verification deadline to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
 - [ ] Manning book review questionnaire deadline (2026-12-13) — optional deadline, low consequence if missed — [[2026-12-13 - Manning book review questionnaire deadline]]
+- [ ] Cash App Terms of Service and Cardholder Agreements effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Cash App Terms of Service and Cardholder Agreements effective]], [[cash-app]]
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
 - [ ] Water/Sewage next expected issue $349.99 (2027-01-15, Fairfield County Utilities) — future utility bill to budget for — [[2027-01-15 - Water Sewage next expected issue]]
@@ -61,7 +63,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) (2027-01-19) — future medical appointment to keep on radar — [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
 - [ ] Notion account deletion deadline (Emilee) (2027-02-13) — account/data deletion deadline if action desired — [[2027-02-13 - Notion account deletion deadline (Emilee)]]
 - [ ] T-Mobile bill $22.60 AutoPay 12/10 — verify replacement card 4772 stays on file before payment (UID 1367) — prevent autopay failure — [[t-mobile]]
-- [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — watch for delivery/charge — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
+- [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — watch for delivery/charge; confirm delivered — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] Return Spectrum modem — household errand, avoid unreturned-equipment charges — [[Todos]]
 - [ ] Cancel T-Mobile Home Internet — household/admin errand, avoid ongoing charges — [[Todos]]
 - [ ] Return equipment — household errand (clarify which equipment) — [[Todos]]
@@ -86,6 +88,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Review Google Drive folder "MIMI AND POPPO TONIE PROJECT" (shared by Peggy Sutliff) — pick which MP3s/stories to put on a Tonie for the kids; confirm Editor access on subfolders; watch for storytelling recordings ~next week — [[google-drive-shares]]
 - [ ] Check pantry for recalled Post/Malt-O-Meal/Great Value berry crunch cereals (potential choking hazard) — do not consume; discard/return to Walmart for full refund if possessed; contact Post Consumer Brands 1-800-431-7678 — [[walmart-recalls]]
 - [ ] Target Circle 360 membership — 3-month free trial started 2026-12-05 ($0.00 charged); $10.99/mo after ~2027-03-05; cancel before first charge if unwanted — [[Target Circle 360]], [[target]]
+- [ ] Complete ElevenLabs optional AI pre-screen for Forward Deployed Engineer - Software Engineer - USA (UID 1971, 2026-12-06) if interested — optional/no stated deadline; opting out does not affect application — [[elevenlabs]], [[job-applications]]
 
 ## Low
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
@@ -117,7 +120,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Manual unsubscribe from Credit Karma cash-flow promo emails (UID 1653 one-click returned maintenance page, not confirmed; use Credit Karma notification prefs) — inbox hygiene — [[unsubscribes]]
 - [ ] Manual unsubscribe from ZipRecruiter job alerts (one-click POST returned 403 Cloudflare challenge) — inbox hygiene — [[unsubscribes]]
 - [ ] Review updated Discord Terms of Service/Privacy Policy/Paid Services Terms (effective 2026-12-15) — informational policy review — [[discord]]
-- [ ] Kip's First Birthday & Doljanchi prep (2026-12-05) — finalize RSVP from "Maybe" to firm yes/no (Evite UID 1890) — [[2026-12-05 - Kip's First Birthday & Doljanchi]], [[evite]]
 - [ ] Manual unsubscribe from Ticketmaster promotional emails (one-click POST 400 / GET 302 failed; mailto recorded) — inbox hygiene — [[unsubscribes]]
 - [ ] Manual unsubscribe from Shop.app promotional emails (one-click POST returns 404; manual via Shop app settings) — inbox hygiene — [[unsubscribes]]
 - [ ] Nationwide Children's MyChart new device linked (UID 1836) — secure account if unrecognized (contact 614-938-3000) — [[security-alerts]]
@@ -130,4 +132,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- None this run.
+- [x] Kip's First Birthday & Doljanchi prep (2026-12-05) — finalize RSVP from "Maybe" to firm yes/no (Evite UID 1890) — event passed 2026-12-05; RSVP window closed (photos posted post-event) — [[2026-12-05 - Kip's First Birthday & Doljanchi]], [[evite]]
