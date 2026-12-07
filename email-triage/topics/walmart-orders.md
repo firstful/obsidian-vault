@@ -178,3 +178,14 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1962
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]]
+
+## 2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T02:36:51Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-48635248 (order date Sun, Dec 6, 2026). Delivery from store: 12 items arriving Mon, Dec 7, 6am–8am to 12703 Stonecreek Dr, Pickerington, OH 43147. Named items in email preview: Great Value Whole Vitamin D Milk (qty 10), Little Live Pets My Magical Dragon Skye Interactive Plush, Toymendous Rainbow 3D Pin Art, Mixed Up Chameleon Board Book (+8 more not named in body). Additional shipment: 1 item arriving Sat, Dec 12 to same address. Changes can be made until Mon, Dec 7, 3am. Order total $84.78 (includes all fees, taxes, discounts); saved $9.95. Payment method ending 4780; temporary hold $86.90. No List-Unsubscribe header; To is non-Reed (emilee.sutliff@gmail.com) ⇒ no unsubscribe.
+- **Action required:** no — informational order confirmation; monitor deliveries, verify items on arrival, and make changes in the Walmart app before Mon, Dec 7, 3am if needed.
+- **Message-ID:** <0ca852f7dd20b6b438f70840f6221ce31320d18d4288b6f9780cd90d97144e6a@walmart.com>
+- **UID:** 1977
+- **Folder:** INBOX
