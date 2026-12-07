@@ -423,3 +423,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee added Mastercard 4317; yes if unrecognized (review/remove payment method, check for unauthorized charges/bookings, secure account now).
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-07 — Upwork: unknown device or browser login (UID 1996)
+
+- **Date:** 2026-12-07T15:56:03Z (email Date Mon, 07 Dec 2026 15:56:03 +0000; body event clock Dec 07, 2026 10:56 AM)
+- **UID:** 1996 (INBOX, message-id `<20261207155603.e23224325a5a4fd0@mg.upwork.com>`, 25,259 B, no attachments)
+- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** An unknown device or browser has been used to access your account
+- **Classification:** relevant — transactional account-security alert (unrecognized-login notification). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers (X-Mailgun-Tag `template:tnsdecision/hr_login`).
+- **Summary:** Upwork reports a login to the account **eizooz** from an unfamiliar location or device. Event details: December 07, 2026 10:56 AM; DETROIT*, MICHIGAN, UNITED STATES (*city may be the nearest city, not exact). Upwork states no action is needed if the login was expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) in Password and Security settings. Household is in Pickerington, OH — Detroit is out of area, so this needs a human confirm.
+- **Action required:** yes — confirm whether this login was Reed (e.g. VPN/private browsing can trigger it); if unrecognized, reset the Upwork password and enable 2FA.
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and relevant mail is never auto-unsubscribed even though To contains "reed".
+- **Related notes:** [[security-alerts|Security alerts]]
