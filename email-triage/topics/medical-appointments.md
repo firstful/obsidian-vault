@@ -521,3 +521,14 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Automated payment confirmation (OSU Wexner MyChart) for Emilee: payment plan automatic payment processed for amount $30.00 from Checking x9145 on Dec 4 (authorization code TZCMBMYTA04, account ****1707). Remaining balance shown as $505.89 (“View balance details”). Contact 614-293-2100 for questions. No due date/calendar event beyond payment date; informational confirmation.
 - **Action required:** no (informational confirmation; review MyChart if details appear unexpected)
 - **Related:** [[medical-appointments]]
+## 2026-12-07 — Christmas week schedule / make-up slot offered (Bright Echoes Therapy, Emilee; UID 1991)
+
+- **Date:** 2026-12-07T13:00:23Z (Mon 08:00:23 -0500)
+- **UID:** 1991 (INBOX) · message-id: <CAJapq8-gBQ0vLrmDpE8wvDoJ3yM5YF2TDVv3T1KhNxppAw969g@mail.gmail.com>
+- **Sender:** Courtney Bardelang <courtneyb@brightechoestherapy.com> — Bright Echoes Therapy LLC, Speech-Language Pathologist (M.A., CCC-SLP) / PLAY Project Consultant, 614-398-0063
+- **Subject:** Christmas week
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Classification:** relevant (personal therapy scheduling notice from known provider; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Courtney followed up (after speaking with Reed) with Christmas-week schedule: Bright Echoes will be off 2026-12-25 and 2027-01-01. A make-up spot is available 2026-12-22 08:30 (ET); Reed indicated the family might be traveling. Asks Emilee to confirm whether she wants the 2026-12-22 08:30 make-up slot.
+- **Action required:** yes (reply to Courtney to accept or decline the 2026-12-22 08:30 make-up slot)
+- **Related:** [[calendar/2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]

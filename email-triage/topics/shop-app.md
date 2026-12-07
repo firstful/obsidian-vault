@@ -72,3 +72,15 @@ tags: [email-triage, shop-app]
 - Action required: no
 - Classification: promo/marketing.
 - Auto-unsubscribe: NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
+## 2026-12-07 — Shop: "Your cart? It's saved on Shop ☃️" (UID 1976)
+
+- **UID / Message-ID:** 1976 (INBOX) / <E1020100-18EED7E9680B19F5-FC78180C@shopify.com>
+- **Date:** 2026-12-07T02:31:39Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your cart? It's saved on Shop ☃️
+- **Summary:** Cart-abandonment promo from the Shop app (Shopify) reminding the recipient that a saved cart is waiting on Shop. Marketing only — no order, billing, deadline, or household action. 109,085 bytes, no attachments.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
