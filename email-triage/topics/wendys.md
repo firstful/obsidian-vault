@@ -16,3 +16,15 @@ tags: [email-triage, wendys]
 - **Message-ID:** `<EF.07.64498.56D7CFA6@i-091e3fcac1942758c.mta1vrest.sd.prd.sparkpost>`
 - **Auth:** DKIM pass (header.d=notifications.wendys.com, s=scph0923), SPF pass, DMARC pass (p=reject) header.from=wendys.com, ARC pass. SparkPost MTA.
 - **Related notes:** [[wendys]]; sibling earlier receipt UID 394 (2026-11-10) recorded as transactional/skipped in [[unsubscribes]] — no unsubscribe performed for this message either (transactional receipt).
+
+## 2026-12-07 — Wendy's delivery order receipt: $67.01 (UID 2001)
+
+- **UID:** 2001 (INBOX)
+- **Date:** 2026-12-07T18:41:46Z (estimated delivery Today, Dec 7, 2026 1:58 PM – 2:08 PM local)
+- **Sender:** Wendy's <noreply@order.online> (To: emilee.sutliff@gmail.com, forwarded via Cloudflare Email Routing -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Your order from Wendy's (order #b6cdf3bd)
+- **Summary:** Transactional order confirmation and receipt for a Wendy's **delivery** order placed in the Wendy's app/website (Olo `order.online` platform, fulfilled by DoorDash). Order #b6cdf3bd, store Wendy's 1085 Hill Road North, Pickerington, OH 43147, delivered to 12703 Stonecreek Dr, Pickerington, OH 43147. Items: 1× 10 PC. Crispy Chicken Nuggets $6.04; 2× Wendy's Holiday Box (Large Combo: 10 PC. Crispy Chicken Nuggets + large Natural-Cut Fries + large Peppermint Frosty Swirl, Chocolate + Collectible Knit Hat) $32.04; 1× Wendy's Holiday Box (Dave's Double Small Combo: Dave's Double, small fries, small Peppermint Frosty Swirl + Collectible Knit Hat) $15.36. Subtotal $53.44, Delivery fee $0.99, Service fee $8.02, Taxes $0.06, Tip $4.50, **Total charged $67.01** to MasterCard ***4780 on 2026-12-07. No attachments. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers — transactional receipt, not marketing.
+- **Action required:** no (receipt only; no issue, refund, or follow-up requested — support line (855) 552-5444 via DoorDash if the delivery has a problem)
+- **Message-ID:** `<1UqozIrSTxav2e2n8OMMWA@geopod-ismtpd-1>`
+- **Auth:** DKIM pass (header.d=order.online s=s1; header.d=sendgrid.info s=smtpapi), SPF pass (asp-relay-pe.jellyfish.systems), DMARC pass (policy=reject) header.from=order.online, ARC pass. SendGrid MTA via Jellyfish relay.
+- **Related notes:** [[wendys]]; other Wendy's receipts UID 1048 (drive-thru, `mywendys@notifications.wendys.com`) and UID 394. Distinct from the Uber Eats-delivered Wendy's receipts UID 711/716 ([[uber-eats]]) — this one is Wendy's own app order with DoorDash logistics.
