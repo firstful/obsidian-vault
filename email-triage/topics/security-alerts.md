@@ -436,3 +436,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — confirm whether this login was Reed (e.g. VPN/private browsing can trigger it); if unrecognized, reset the Upwork password and enable 2FA.
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and relevant mail is never auto-unsubscribed even though To contains "reed".
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-07 — Upwork: second unknown device/browser login, Reynoldsburg OH (UID 1997)
+
+- **Date:** 2026-12-07T16:21:33Z (email Date Mon, 07 Dec 2026 16:21:33 +0000; body event Dec 07, 2026 11:21 AM EST)
+- **UID:** 1997 (INBOX, message-id `<20261207162133.7b3be80f4154d123@mg.upwork.com>`, 25,252 B, no attachments)
+- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com; `X-Mailgun-Tag: template:tnsdecision/hr_login`, Feedback-Id tail `550b37b963badc4cf8629b40`)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** An unknown device or browser has been used to access your account
+- **Classification:** relevant — transactional account-security alert (unrecognized-login notification), second Upwork alert of the day. Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
+- **Summary:** Upwork reports another login to account **eizooz** from an unfamiliar location or device: December 07, 2026 11:21 AM, REYNOLDSBURG*, OHIO, UNITED STATES (*city may be the nearest city, not exact). This arrives 25 minutes after the first alert (10:56 AM, DETROIT MI — UID 1996) and is a distinct event (different message-id, different event timestamp/location), not a re-send. Reynoldsburg is in the household's own metro (~20 mi from Pickerington, OH), unlike the out-of-area Detroit login — the sequence is consistent with a local sign-in right after the first notice, but that is an inference and needs a human confirm. Upwork: no further action if expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) under Password and Security settings.
+- **Action required:** yes — confirm both today's Upwork logins (10:56 AM Detroit and 11:21 AM Reynoldsburg). If either was not Reed, reset the Upwork password and enable 2FA; two alerts in 25 minutes warrants a password change regardless.
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and security alerts are never auto-unsubscribed even though To contains "reed".
+- **Related notes:** [[security-alerts|Security alerts]] — earlier same-day alert [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
