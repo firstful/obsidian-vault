@@ -376,6 +376,7 @@ tags: [email-triage, index]
   - 2026-12-04 — HealthSafe ID password changed (UID 1888, action conditional) → [[security-alerts#2026-12-04 — HealthSafe ID password changed (UID 1888)]]
   - 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891, action conditional) → [[security-alerts#2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)]]
   - 2026-12-07 — Upwork unknown device/browser login, account eizooz, Detroit MI, action YES if unrecognized (UID 1996) → [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
+  - 2026-12-07 — Upwork second unknown device/browser login, account eizooz, Reynoldsburg OH (in-area), action YES if unrecognized (UID 1997) → [[security-alerts#2026-12-07 — Upwork: second unknown device or browser login, Reynoldsburg OH (UID 1997)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
