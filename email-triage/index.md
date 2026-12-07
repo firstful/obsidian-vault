@@ -162,6 +162,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard; 7 Berry Crunch/Colossal Crunch products, check pantry/discard/refund), action YES (UID 1926) → [[walmart-recalls#2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard) (UID 1926)]]
 - [wonderbly](topics/wonderbly.md) — Wonderbly Books personalized children's books: $15 credit/promo mail (marketing)
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
+  - 2026-12-07 — Wonderbly: "You've got $20 credit to spend" ($20 USD credit, expires midnight in 2 days; claim via account creation), action no (UID 2004) → [[wonderbly#2026-12-07 — Wonderbly: "You've got $20 credit to spend" (UID 2004)]]
 - [warner-records](topics/warner-records.md) — Warner Records / Mac Miller artist marketing mail (promo)
   - 2026-12-04 — Mac Miller "The Divine Feminine Live" streaming promo, action no (UID 1889) → [[warner-records#2026-12-04 — Mac Miller "The Divine Feminine Live" streaming promo (UID 1889)]]
 - [welo](topics/welo.md) — Welo (joinwelo.com) account/payment-method notices (card on file expiring, etc.) (transactional)
