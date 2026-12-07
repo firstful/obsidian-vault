@@ -587,6 +587,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Shipt: "Welcome to Shipt, reed: your same-day delivery saver!" (UID 1918), action no → [[shipt#2026-12-05 — Welcome to Shipt, reed: your same-day delivery saver! (UID 1918)]]
 
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
+  - 2026-12-07 — Shop: "Your cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1976) → [[shop-app#2026-12-07 — Shop: "Your cart? It's saved on Shop ☃️" (UID 1976)]]
   - 2026-12-03 — Shop: "Your $20 expires soon ⏳" promo, action no (UID 1826) → [[shop-app#2026-12-03 — Shop: "Your $20 expires soon ⏳" (UID 1826)]]
   - 2026-12-01 — Shop: "Your $20 is waiting 🎁" welcome-gift promo, action no (UID 1728) → [[shop-app#2026-12-01 — Shop: "Your $20 is waiting 🎁" (UID 1728)]]
   - 2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" cart-abandonment promo, action no (UID 1487) → [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️" (UID 1487)]]
