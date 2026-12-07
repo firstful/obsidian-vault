@@ -201,3 +201,15 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1984
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivery window]]
+## 2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T11:53:30Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Take action by 2:00pm to receive unavailable item later for free
+- **Summary:** Transactional Walmart order update for order #2000155-48635248 (order date Sun, Dec 6, 2026). 1 item is unavailable and will not arrive with this order, but can be delivered later for free if Emilee accepts the alternate delivery option by 2:00pm (ET) on 2026-12-07: Toymendous Rainbow 3D Pin Art - Novelty & Gag Toys, Kids, Unisex Ages 3+ (Qty 1, $6.97). If no action is taken, the unavailable item will be removed from the order and only received items will be charged. Payment ending 4780; temporary hold $86.90 (not the final charge). No List-Unsubscribe / bulk headers; To is non-Reed => no unsubscribe.
+- **Action required:** yes — Emilee must review/accept the alternate delivery option (or let the item be removed) in the Walmart app/site before 2:00pm ET on 2026-12-07. Rook takes no action. Tracked in [[calendar/2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]].
+- **Message-ID:** <f07ab898d949dc29c836e88226d305441df21c63caeb601eee854541c0fc5dcf@walmart.com>
+- **UID:** 1989 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional order update / action required)
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]]
