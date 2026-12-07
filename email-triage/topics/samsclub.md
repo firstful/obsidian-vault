@@ -7,6 +7,17 @@ tags: [email-triage, samsclub]
 
 Sam's Club emails: member marketing blasts and transactional order confirmations.
 
+## 2026-12-07 — Sam's Club order confirmation (UID 2002)
+
+- **Date:** 2026-12-07T18:46:28Z
+- **Sender:** SamsClub.com <No-reply@transaction.samsclub.com> · **To:** reedsut@gmail.com
+- **Subject:** Reed, thanks for your order
+- **Message-ID:** <20261207184628.acfb19afcec0d651@prod.samsclub.com>
+- **Classification:** relevant (transactional order confirmation; not marketing). No `List-Unsubscribe` / `List-Unsubscribe-Post` / `List-Id` / `Precedence` / `Feedback-ID` headers; no unsubscribe action despite To containing "reed". Auth all pass: DKIM (`d=prod.samsclub.com s=prodmg`, plus `d=mailgun.org s=mg`), SPF pass (Cloudflare Email Routing forward, `Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`), DMARC pass (`p=reject`, header.from=samsclub.com), ARC pass (google.com). HTML-only (137 KB), no attachments.
+- **Summary:** Order **8000-0011-8924-681** (order date Mon, Dec 7, 2026). Shipping, expected **Tue, Dec 8, 2026**, to 12703 Stonecreek Drive, Pickerington, OH 43147 (**9 items**). Order total **$220.23** (includes all fees, taxes, discounts and driver tip). Payment: credit card ending **4780** for $220.23 — "credit cards aren't charged until your order ships or you pick it up at the club"; any earlier pending charge is an authorization hold. Body carries no itemized list ("View order details to see itemized receipt") and no per-item pricing. Same sender and subject as the Nov 12 confirmation (UID 785, order 8000-0010-8326-586) but a distinct order with a new order number.
+- **Action required:** no (track delivery; card charges at ship/pickup).
+- **Related notes:** [[calendar/2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[purchases/Sam's Club 8000-0011-8924-681]].
+
 ## 2026-11-22 — In-store purchase receipt (UID 1327)
 
 - **Date:** 2026-11-22T22:20:49Z (receipt time Sun, Nov 22 5:20 pm -0600)
