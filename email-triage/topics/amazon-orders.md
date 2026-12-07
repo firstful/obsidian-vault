@@ -1680,3 +1680,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a24e5eae8f-c2f6357c-207c-4451-9ecd-3d025e3c1815-000000@email.amazonses.com>
 - **UID:** 1978 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-07 — Amazon shipping notification: 1 item (Toys & Games) — Shipped (UID 2005)
+
+- **Date:** 2026-12-07T20:13:13Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Toys & Games
+- **Summary:** Amazon shipping notification (Shipped step) for 1 item (Toys & Games). Order #112-0996391-0449006, Total $32.01 USD, ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative ⇒ no calendar/purchase note). Order-number grep found no prior Amazon ledger entry for this order — standalone, no confirmation sibling. Item-level detail not extractable from the body. Both canned links (Track package + invoice) name the body's order (matching-link case). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.173 designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a25223946b-e79e8c7e-7275-4fca-aa5e-34c167c8f449-000000@email.amazonses.com>
+- **UID:** 2005 (INBOX)
+- **Related notes:** [[amazon-orders]]
