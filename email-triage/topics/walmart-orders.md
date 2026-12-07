@@ -213,3 +213,15 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional order update / action required)
 - **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]]
+## 2026-12-07 — Walmart order delivered (UID 1990, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T12:09:04Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Little Live Pets My Ma... +10 items
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-48635248 (order date Sun, Dec 6, 2026). Driver BRADLEY completed the delivery from store at 7:04am on Mon, Dec 7 (dropped off; refrigerate perishable items as soon as possible). 11 items arrived, 1 item unavailable (per notice). Arrived items (from image alt attrs): Little Live Pets My Magical Dragon Skye Interactive Plush with 60 Sounds Reactions (qty 1) and Great Value Whole Vitamin D Milk Gallon (qty 10). Unavailable item shown: Toymendous Rainbow 3D Pin Art Novelty Gag Toys Kids Unisex Ages 3 (qty 1) — the same item flagged in [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)|UID 1989 unavailable-item notice]] (remained unavailable at delivery). Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)|UID 1977 confirmation]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart reminder for upcoming order (UID 1984, Order 2000155-48635248)|UID 1984 reminder]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)|UID 1989 unavailable-item act-by-2:00pm]]. Payment method ending 4780; charged final total (no explicit dollar amount stated in email); temporary holds typically removed in ~7 days. No explicit Walmart Cash amount shown.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. The unavailable Toymendous pin art remained unavailable in this drop-off; see UID 1989 for the earlier 2:00pm act-by deadline to receive it later for free. No new deadline. Tracked in [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]].
+- **Message-ID:** <624cbe72e24e6e16588a837ce9f048fba63d8d1de003dbf785f8078e2762c8b5@walmart.com>
+- **UID:** 1990 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery completion / informational)
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]]
