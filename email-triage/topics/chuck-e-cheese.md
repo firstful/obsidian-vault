@@ -46,3 +46,15 @@ Chuck E. Cheese membership account notices — automatic monthly charge reminder
 - **Related notes:** [[bills]] · [[chuck-e-cheese#2026-12-04 — Your Payment Was Declined! (UID 1894)]] · [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]]
 - **ledger-note:** no unsubscribe (transactional billing/account notice, not marketing). Auto-unsubscribe gate does not apply — To is emileesutliff@gmail.com (no "reed") and no List-Unsubscribe mechanism present.
 
+## 2026-12-07 — Don’t Miss Out on the Fun! (UID 2003)
+
+- **Date:** 2026-12-07T19:00:00Z
+- **UID:** 2003 (INBOX) · message-id: <6b15d4a852ea0_123f8226224962@emaily-consumer-5994ff8766-vd2ht.mail>
+- **Sender:** Chuck E. Cheese <memberservices@news.chuckecheese.com> (CEC Entertainment, Irving, TX)
+- **To:** emileesutliff@gmail.com (Emilee's mailbox; forwarded emileesutliff@gmail.com → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Don’t Miss Out on the Fun!
+- **Classification:** relevant (transactional billing/account notice — follow-up on the failed FUN PASS charge; promo-style subject but payment-specific body, no marketing headers)
+- **Summary:** Greeting "Hi Reed!". Body says the $7.99 FUN PASS payment didn't go through and the FUN PASS is currently on pause; urges updating payment details "right now" to avoid deactivation fees, with the Recurly account link https://chuckecheese.recurly.com/account/s5k3aYFwHaK1mbVxvChJUtMBAbq6f8PE. No new deactivation date stated. Attachment invoice_9094356.pdf = invoice #9094356: billed Dec 3 2026, terms on-receipt, **PAST DUE**, $7.99 Bronze Membership covering Dec 3 2026 – Jan 3 2027, paid $0.00, amount due $7.99, bill-to Reed Sutliff / club Chuck E Cheese 736, 2711 Martin Rd, Dublin OH. Membership terms: $10 deactivation fee on late payments, 12-month minimum commitment, monthly auto-renew. Fourth payment-failure notice in the failed Dec 3 charge thread after UID 1623 (renewal reminder), UID 1894 ("Your Payment Was Declined!") and UID 1938 ("Let's Fix This Together!") — the account is still not restored and the invoice is now formally past due. Auth: DKIM pass (news.chuckecheese.com + sendgrid.info), DMARC pass (policy=reject), SPF pass via Gmail forward, ARC pass; no List-Unsubscribe / List-Unsubscribe-Post / Precedence headers.
+- **Action required:** yes — update the card on file via the Recurly link to clear the $7.99 past-due invoice and reactivate the FUN PASS before the $10 late-payment fee applies (account action by Reed/Emilee; no automated action possible).
+- **Related notes:** [[bills]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]] · [[chuck-e-cheese#2026-12-05 — Let’s Fix This Together! (UID 1938)]] · [[chuck-e-cheese#2026-12-04 — Your Payment Was Declined! (UID 1894)]]
+- **ledger-note:** no unsubscribe — transactional billing/account notice, not marketing. Auto-unsubscribe gate does not apply (To is emileesutliff@gmail.com, no "reed") and no unsubscribe mechanism is offered.
