@@ -683,3 +683,6 @@ tags: [email-triage, index]
 
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
+
+- [skybuds](topics/skybuds.md) — SkyBuds (Firefly Jar, Inc.) "Ash" plush AI toy promos (marketing; no auto-unsubscribe — To lacks "reed")
+  - 2026-12-07 — SkyBuds: "Say hi to Ash" (UID 1973), action no → [[skybuds#2026-12-07 — SkyBuds: "Say hi to Ash" (UID 1973)]]
