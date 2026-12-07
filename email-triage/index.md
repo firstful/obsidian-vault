@@ -679,6 +679,9 @@ tags: [email-triage, index]
   - 2026-12-07 — Martha Colegrove paid you $200.00 (Christmas gifts), action no (UID 1975) → [[venmo#2026-12-07 - Martha Colegrove paid you $200.00 - UID 1975]]
   - 2026-12-07 — Tawnya Jackson paid you $262.00 (Condo), action no (UID 2000) → [[venmo#2026-12-07 - Tawnya Jackson paid you $262.00 - UID 2000]]
 
+- [wendys](topics/wendys.md) — Wendy's order receipts (mywendys@notifications.wendys.com digital-order receipts + order.online/DoorDash app delivery receipts; transactional)
+  - 2026-12-07 — Wendy's app delivery order #b6cdf3bd: $67.01 (Holiday Boxes), action no (UID 2001) → [[wendys#2026-12-07 — Wendy's delivery order receipt: $67.01 (UID 2001)]]
+
 - [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
   - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
   - 2026-11-25 — Evite: host replied to your RSVP — Kip's First Birthday & Doljanchi (UID 1493), action yes → [[evite#2026-11-25 — Evite: host replied to your RSVP — Kip's First Birthday & Doljanchi (UID 1493)]]
