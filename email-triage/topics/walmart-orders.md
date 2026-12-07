@@ -189,3 +189,15 @@ tags: [email-triage, walmart-orders, purchases]
 - **Message-ID:** <0ca852f7dd20b6b438f70840f6221ce31320d18d4288b6f9780cd90d97144e6a@walmart.com>
 - **UID:** 1977
 - **Folder:** INBOX
+
+## 2026-12-07 — Walmart reminder for upcoming order (UID 1984, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T05:57:02Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Reminder for your upcoming order
+- **Summary:** Transactional Walmart reminder for upcoming delivery order #2000155-48635248 (order date Sun, Dec 6, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)|order confirmed UID 1977]]). "Last chance to add more items" — add-items window stated until 03:00am Mon, Dec 7. Delivery from store: arriving Mon, Dec 7, 6am–8am to 12703 Stonecreek Dr, Pickerington, OH 43147 (Emilee Sutliff). No List-Unsubscribe / bulk headers; To is non-Reed (emilee.sutliff@gmail.com) ⇒ no unsubscribe.
+- **Action required:** no — informational reminder; delivery window already scheduled. Change/add-items window (until 3:00am Mon Dec 7) has passed at triage time.
+- **Message-ID:** <5fd0780654086e0f237c4a512673c7bfc2c2c22771a0a84f7d86125b08edb2b2@walmart.com>
+- **UID:** 1984
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivery window]]
