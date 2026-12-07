@@ -2,7 +2,7 @@
 title: "Walmart order 2000155-48635248 — act by 2:00pm to receive unavailable item later (free)"
 date: 2026-12-07
 type: reminder
-status: upcoming
+status: done
 created: 2026-12-07
 tags: [calendar, walmart, delivery]
 source: "[[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)]]"
@@ -21,3 +21,7 @@ recurrence: none
 
 - Source: [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)]]
 - Related: [[email-triage/topics/walmart-orders]]
+
+## Completed
+
+- Delivery completed Mon, Dec 7 2026 7:04am (UID 1990, driver BRADLEY). The Toymendous Rainbow 3D Pin Art remained unavailable in this drop-off (not delivered). See [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]] and [[email-triage/topics/walmart-orders#2026-12-07 — Walmart order delivered (UID 1990, Order 2000155-48635248)]].
