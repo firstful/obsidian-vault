@@ -321,3 +321,16 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/47625177436
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 25th consecutive daily failure at the "Build & Deploy" job (2026-11-09 -> 2026-12-06); broken deploy pipeline, not a flake. Same "Build & Deploy" job as prior days; changing commit sha is a red herring.
+
+## 2026-12-07 — Run failed: Deploy to Azure Static Web Apps - main (af8689b)
+
+- **Date:** 2026-12-07T08:42:41Z (message date 2026-12-07 00:42:41 -0800; uid 1986)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (Cc ci_activity@noreply.github.com; routed via sutliff.reed@gmail.com -> ingest@ffilt.us)
+- **Subject:** [firstful/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (af8689b)
+- **Message-ID:** <firstful/personal-blog/check-suites/CS_kwDOUWGd288AAAAeE9CfeA/1796632941@github.com>
+- **UID:** 1986 (INBOX)
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in firstful/personal-blog failed on main (commit af8689b6c928c1b4fa9385e4056165010b222a63, run 47782714153, run #47, display title "recent-work: 2026-12-07 update"). Job "Build & Deploy" failed (2 annotations) in 42s; step "Deploy to staging" (step 8) failed with "Process completed with exit code 1." at .github:18. Downstream "Wait for staging to be healthy" and "Deploy to production" skipped; "PR Test" skipped. Annotations: Node.js 20 deprecation warning (actions/checkout@v4, actions/setup-node@v4); failure-level "Process completed with exit code 1." at .github:18. Duration 46.0s (finished 2026-12-07 08:42:21 UTC). Public API enrichment: run/jobs/annotations fetched (200). SPF/DKIM/DMARC pass for github.com. Raw job logs require repo admin rights; annotation is best-available detail.
+- **Run:** https://github.com/firstful/personal-blog/actions/runs/47782714153
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 26th consecutive daily failure at the "Build & Deploy" / "Deploy to staging" step (2026-11-09 -> 2026-12-07); broken deploy pipeline, not a flake. Same staging step as prior days; changing commit sha is a red herring.
