@@ -436,3 +436,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee/Reed household initiated the profile move; yes if unrecognized (use the disavow/secure link in the original email immediately, review Meta Accounts Center for unauthorized changes, change password, and review sessions/devices).
 - **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed").
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-08 — Meta: unknown profile moved into Meta Account (UID 2014)
+
+- **Date:** 2026-12-08T07:53:10Z (email Date Mon, 7 Dec 2026 23:53:10 -0800; event shown as 23:53 7 Dec 2026)
+- **UID:** 2014 (INBOX, message-id `<b3bf79a3-5885-4ba4-ac2b-9c366e23c936@email.meta.com>`, 20,980 B, no attachments)
+- **Sender:** Meta <notification@email.meta.com> (mail-mail.facebook.com; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass p=REJECT header.from=email.meta.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Có phải bạn vừa chuyển các trang cá nhân của mình vào cùng một Tài khoản Meta không? (Vietnamese: "Did you just move your profiles into the same Meta Account?")
+- **Classification:** relevant — transactional Meta account-security alert (profile/account-link change, X-FB-Internal-Notiftype fx_rl_account_link_disavow). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
+- **Summary:** Meta notified Emilee (in Vietnamese) that Instagram profile **kelseypaynebd967** was moved into the same Meta Account as Emilee's profiles: Emilee Sutliff (Facebook), emilee_sut (Instagram), survival_asthe_notsofit (Instagram), Sutliff Emilee (AI/devices and more), and emilee_sut (Threads). Reported event details: 23:53 7 Dec 2026; near Los Angeles, United States; Chrome, Windows. The email offers "This wasn't me" (links to auth.meta.com/forgot_password) and says no action is needed if it was Emilee. Location/device are out of household pattern (household is Pickerington, OH; this shows Los Angeles / Chrome on Windows) and the added Instagram handle is not a known household profile — treat as suspicious unless Emilee confirms.
+- **Action required:** yes (conditional) — if Emilee did NOT move kelseypaynebd967 into her Meta Account, use "This wasn't me" / reset password immediately, review Meta Account Center profiles/devices/sessions, remove the unknown profile, and enable 2FA; if Emilee did this intentionally, no action needed.
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
