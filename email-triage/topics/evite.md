@@ -48,3 +48,57 @@ tags: [email-triage, evite, events]
 - **Action required:** yes (review Jessi Middleton's message via View Message/Invitation links and finalize RSVP from "Maybe" to firm yes/no ahead of Dec 5; event details in [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]])
 - **Classification:** relevant (transactional event/message notification)
 - **Notes:** UID 1796 (INBOX), message-id <010001a23871fbfc-f761934b-fe73-4e3d-8cfb-220f99aef100-000000@email.amazonses.com>. To address emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Fourth Evite variant in this thread (confirmation UID 1459, reply UID 1493, like UID 1498). Related calendar note to be updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
+
+## 2026-12-04 — Evite reminder: Kip’s First Birthday & Doljanchi is coming up (UID 1890)
+
+- **Date:** 2026-12-04T18:24:17Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: Evite <info@mailva.evite.com>)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** Reminder: Kip’s First Birthday & Doljanchi is coming up
+- **Summary:** Evite transactional reminder for "Kip’s First Birthday & Doljanchi" (hosted by Jessi Foley). Event: Saturday 2026-12-05, 1:00 PM–3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. Your RSVP is "Maybe" for 2 adults and 2 kids. Links provided to view guest list, view invitation, and send a gift; also block-host / notification settings links. Same event/RSVP thread as [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)|UID 1459]].
+- **Action required:** yes (event is tomorrow 2026-12-05; review invitation/guest list and finalize RSVP from "Maybe" to firm yes/no and confirm attendance/gift plans as needed; event details in [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]])
+- **Classification:** relevant (transactional event reminder)
+- **Notes:** UID 1890 (INBOX), message-id <010001a2424cc49e-2986bb42-dd67-4fd6-ae96-84542c542358-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional (Evite states not marketing/promotional, no unsubscribe link), no List-Unsubscribe/Precedence/List-Id, only Feedback-ID (Amazon SES). Auth: DKIM pass (mailva.evite.com, amazonses.com), DMARC pass (policy=quarantine, header.from mailva.evite.com), SPF pass, ARC pass. Fifth Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
+
+## 2026-12-06 — Evite: 6 new photos posted to Kip's First Birthday & Doljanchi (UID 1959)
+
+- **Date:** 2026-12-06T15:06:28Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: no-reply@evite.com)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** New Activity: 6 new photos have been posted to Kip's First Birthday & Doljanchi
+- **Summary:** Evite transactional event-activity notification — 6 new photos have been posted to the event thread for "Kip's First Birthday & Doljanchi" (hosted by Jessi Foley). X-Flood-Message-Type: GUEST_FEED_COMMENT_BATCH. Event occurred Saturday 2026-12-05, 1:00 PM-3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. Post-event photo share; no action expected beyond viewing. Same event/RSVP thread as prior notices (UIDs 1459, 1493, 1498, 1796, 1890). No List-Unsubscribe header; transactional, not promo/marketing.
+- **Action required:** no (informational photo notification; view photos via View Invitation/Event links if desired; event already occurred 2026-12-05)
+- **Classification:** relevant (transactional event-activity/photo notification)
+- **Notes:** UID 1959 (INBOX), message-id <010001a24be46182-d7783a69-be27-48e2-9591-59226099e796-000000@email.amazonses.com>. To address emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Sixth Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890). Related calendar note: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]] (event already occurred).
+
+
+## 2026-12-06 — Evite: 4 new photos posted to Kip's First Birthday & Doljanchi (UID 1960)
+
+- **Date:** 2026-12-06T15:21:25Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: no-reply@evite.com)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** New Activity: 4 new photos have been posted to Kip's First Birthday & Doljanchi
+- **Summary:** Evite transactional event-activity notification. 4 new photos have been posted to the event thread for "Kip's First Birthday & Doljanchi" (hosted by Jessi Foley). X-Flood-Message-Type: GUEST_FEED_COMMENT_BATCH. Event occurred Saturday 2026-12-05, 1:00 PM-3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. Post-event photo share; no action expected beyond viewing. Same event/RSVP thread as prior notices (UIDs 1459, 1493, 1498, 1796, 1890, 1959). No List-Unsubscribe header; transactional, not promo/marketing.
+- **Action required:** no (informational photo notification; view photos via View Invitation/Event links if desired; event already occurred 2026-12-05)
+- **Classification:** relevant (transactional event-activity/photo notification)
+- **Notes:** UID 1960 (INBOX), message-id <010001a24bf21342-b72540d0-7957-486b-9508-031d3eb2d313-000000@email.amazonses.com>. To address emileesutliff@gmail.com (no "reed"). Auto-unsubscribe not applicable; transactional, not promo/marketing. Seventh Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890, photos UID 1959). Related calendar note: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]] (event already occurred).
+## 2026-12-06 — Evite: 8 new photos posted in event — Kip’s First Birthday and Doljanchi (UID 1964)
+
+- **Date:** 2026-12-06T20:17:37Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: Evite <no-reply@evite.com>)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** New Activity: 8 new photos have been posted to Kip’s First Birthday & Doljanchi
+- **Summary:** Evite transactional event-activity notification — 8 new photos were posted to "Kip's First Birthday and Doljanchi" (hosted by Jessi Foley). Body shows "8 new photos" and View Invitation / Change Notification Settings links; no photo contents are inline (review via invitation link). Same event thread as [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)|UID 1459]] (RSVP remained "Maybe" for 2 adults + 2 kids in prior notices). Event: Saturday 2026-12-05, 1:00 PM–3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229 (event has passed). Explicitly transactional ("not marketing or promotional", no unsubscribe link); no List-Unsubscribe/Precedence/List-Id, only Feedback-ID (Amazon SES).
+- **Action required:** no (informational post-event photo activity; view photos via invitation link if desired. Prior RSVP remained "Maybe" in earlier thread; event already passed on 2026-12-05.)
+- **Classification:** relevant (transactional event/activity notification)
+- **Notes:** UID 1964 (INBOX), message-id <010001a24d014130-3207e1d6-f8f3-4e9d-bd58-5f04b6a3e413-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Sixth Evite notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].
+## 2026-12-06 — Evite: 2 new photos posted to Kip’s First Birthday & Doljanchi (UID 1966)
+
+- **Date:** 2026-12-06T20:53:26Z
+- **Sender:** Evite <info@mailva.evite.com> (Reply-To: no-reply@evite.com)
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Subject:** New Activity: 2 new photos have been posted to Kip’s First Birthday & Doljanchi
+- **Summary:** Evite transactional event-activity notification — 2 new photos were posted to the event thread for "Kip's First Birthday & Doljanchi" (hosted by Jessi Foley). GUEST_FEED_COMMENT_BATCH pattern (photo-activity family). Body is minimal (no photo contents inline); view via invitation/event links. Same event/RSVP thread as prior notices (UIDs 1459, 1493, 1498, 1796, 1890, 1959, 1960, 1964). Event occurred Saturday 2026-12-05, 1:00 PM–3:00 PM (America/New_York) at Dwell Church — Office Auditorium, 1340 Community Park Dr, Columbus, OH 43229. No List-Unsubscribe/Precedence/List-Id; only Feedback-ID (Amazon SES). Explicitly transactional, not marketing.
+- **Action required:** no (informational post-event photo notification; view photos via View Invitation/Event links if desired; event already occurred 2026-12-05)
+- **Classification:** relevant (transactional event-activity/photo notification)
+- **Notes:** UID 1966 (INBOX), message-id <010001a24d220c7c-8469c547-5829-42d8-a06b-742f5afa3294-000000@email.amazonses.com>. To emileesutliff@gmail.com (no "reed") — auto-unsubscribe not applicable; transactional, not promo/marketing. Another Evite photo-activity notice in this thread (confirmation UID 1459, reply UID 1493, like UID 1498, host message UID 1796, reminder UID 1890, photos UIDs 1959/1960/1964). Related calendar note updated: [[calendar/2026-12-05 - Kip's First Birthday & Doljanchi]].

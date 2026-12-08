@@ -5,6 +5,18 @@ tags: [email-triage, experian]
 
 # Experian — credit-report change / FICO-score alert mail (marketing teasers)
 
+## 2026-12-03 — Experian Alerts: ", awaiting review: Your FICO® Score's been updated!" (UID 1848)
+
+- **UID:** 1848 (INBOX)
+- **Date:** 2026-12-03T20:28:41Z (header Date: Thu, 03 Dec 2026 14:28:41 -0600)
+- **From:** Experian Alerts <support@s.usa.experian.com>
+- **To:** reedsut@gmail.com (forwarded via Cloudflare Email Routing `reedsut+caf_=ingest=ffilt.us@gmail.com` → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** , awaiting review: Your FICO® Score's been updated!
+- **Message-ID:** `<b01c9dd6-65f8-4cca-a3cd-bc87a0af40aa@atl1s07mta0855.xt.local>`
+- **Summary:** Experian engagement/teaser mail stating Reed's FICO® Score has been updated ("Your score has changed"), but provides no specifics — no score value, no direction (up/down), no tradeline/account, creditor, change date, or amount. Details gated behind "Complete your account activation to see specifics" / "Finish signing up"; "Why am I getting this?" block states this is derived from an unfinished free Experian account signup: "You started setting up a free Experian account. We found this update based on the info you gave us. To review, first complete your account setup." Carries Membership ID# 10016947390332 and sign-in/activation CTAs only.
+- **Action required:** no
+- **Classification:** Promo/marketing — same family as [[experian#2026-11-26 — Experian Alerts: "Awaiting review: Change to your Experian credit report" (UID 1516)|UID 1516]] / [[experian#2026-11-25 — Experian Alerts: ", awaiting review: Your FICO® Score's been updated!" (UID 1482)|UID 1482]] / [[experian#2026-11-18 — Experian: "Your monthly account statement is here, Reed" (UID 1125)|UID 1125]] / UID 956 / UID 674. Sender `support@s.usa.experian.com`, marketing/tracking links (`click.e.usa.experian.com`), Salesforce Marketing Cloud plumbing (`Feedback-ID: 7327132:5978667:13.111.65.221:sfmktgcld`, Reply-To token `reply-M6GEZVAKOBTE5NOMPGXG46XXLU.70268@e.usa.experian.com`, message-id `@atl1s07mta0855.xt.local`, DKIM d=s.usa.experian.com/s7.y.mc.salesforce.com pass, DMARC pass policy=reject header.from=s.usa.experian.com, SPF pass). Subject trap: "Your FICO® Score's been updated!" reads like a credit-monitoring alert, but the payload is an account-activation nudge with no score value — judge on payload. No `List-Unsubscribe` header, no `List-Unsubscribe-Post`, no `List-Id`, no `Precedence: bulk`, no mailto unsubscribe; unsubscribe not automatable (`none / n/a`) logged in [[unsubscribes|unsubscribes]]. 58,781 bytes, 0 attachments.
+
 ## 2026-11-11 — Experian Alerts: "Awaiting review: Change to your Experian credit report"
 
 - UID 674 (INBOX) · message-id: <f4eb96fb-66ec-4cff-9c7a-229885d3cea0@atl1s07mta0856.xt.local>

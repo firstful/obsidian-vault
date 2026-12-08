@@ -292,3 +292,36 @@ tags: [email-triage, capital-one]
 - **Summary:** CreditWise from Capital One alert notifying Emilee that one of her credit accounts reached an outstanding balance of $0.00. The message is informational/celebratory ("Good news, Emilee..." / "keep it up") and directs Emilee to the Alerts section of CreditWise to review the recent change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the email body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states unsubscribing from these emails requires unenrolling from CreditWise, so no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
 - **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
 - **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts; see recent $0-balance and score-improvement milestones)
+
+## 2026-12-06 — Reed, a credit account reached $0 (UID 1947)
+
+- **Date:** 2026-12-06T05:56:04Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us via Gmail forwarding / Cloudflare Email Routing)
+- **Subject:** Reed, a credit account reached $0
+- **UID:** 1947 (INBOX, message-id `<26.3C.36427.4F8F41B6@i-092a34752009ae680.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise from Capital One alert notifying Reed that one of his credit accounts reached an outstanding balance of $0.00. Informational/celebratory ("Good news, Reed... keep it up") and directs Reed to the Alerts section of CreditWise to review the recent change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the email body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states unsubscribing from these emails requires unenrolling from CreditWise, so no auto-unsubscribe despite the Reed mailbox. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments. Recurring CreditWise $0-balance alert (compare UID 1767, 2026-12-02).
+- **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts; see recent $0-balance and score-improvement milestones)
+
+## 2026-12-06 — Reed, your credit score has improved (UID 1967) — +16 points
+
+- **Date:** 2026-12-06T21:08:07Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Reed, your credit score has improved
+- **UID:** 1967 (INBOX, message-id `<0F.39.29353.7BEC51B6@i-052407b4cdf7ba651.mta2vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise from Capital One score-change alert for Reed — FICO® Score 8 (TransUnion data) **improved by 16 points** over the monitoring window **December 01, 2026 – December 04, 2026**. The delta is the only number in the message: the `text/plain` part shows a bare `[16]` next to "Credit score change" (consistent with prior CreditWise alerts); the body contains **no absolute score value** (only a "See my score" link to the CreditWise dashboard), so the resulting score is unknown from the mail. Subject "improved" establishes direction. Follows the +12 improvement ([[capital-one#2026-12-01 — Reed, your credit score has improved (UID 1751) — +12 points|UID 1751, 2026-12-01]]) and the recent $0-balance alert ([[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)|UID 1947, 2026-12-06]]) — continued positive credit-health signal. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` header — footer states unenrolling from CreditWise is required to stop these emails — transactional account alert, never unsubscribe despite the Reed mailbox.
+- **Action required:** no (informational credit-health fact; optional — sign in to CreditWise to view the actual score)
+- **Related notes:** [[capital-one|UID 1751]] (prior +12 improvement), [[capital-one|UID 1947]] (same-day $0-balance alert), [[capital-one|UID 1373]] (out of Collections), [[money/Debt Catalog]] (…4809 trade-line context)
+
+## 2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points
+
+- **Date:** 2026-12-07T21:27:12Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Emilee, your credit score has improved
+- **UID:** 2007 (INBOX, message-id `<D2.64.05751.0B4271B6@i-0960891294fa5ba3d.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** CreditWise from Capital One score-change alert for Emilee — FICO® Score 8 (TransUnion data) **improved by 5 points** over the monitoring window **December 01, 2026 – December 06, 2026**. The delta is the only number in the message: the `text/plain` part shows a bare `[5]` next to "Credit score change", corroborated by the score-change image `alt` value `5` and its tracking param `mi_score=5` (the graphic is `3100470_creditUp_x2.gif` — an upward-change asset); the body contains **no absolute score value** (only a "See my score" smart.link to the CreditWise dashboard), so the resulting score is unknown from the mail. Subject "improved" establishes direction. This is Emilee's first score-change alert in the ledger — her only prior Capital One entry is the $0-balance alert ([[capital-one#2026-12-02 — Emilee, a credit account reached $0 (UID 1768)|UID 1768, 2026-12-02]]); Reed's parallel alerts in the same period: [[capital-one#2026-12-06 — Reed, your credit score has improved (UID 1967) — +16 points|UID 1967]] (+16, window Dec 1–4) and [[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)|UID 1947]]. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` header — footer requires unenrolling from CreditWise to stop these emails — transactional account alert, never unsubscribe (and the To is Emilee's mailbox, not a Reed mailbox, so the unsub gate would not fire anyway).
+- **Action required:** no (informational credit-health fact; optional — sign in to CreditWise to view the actual score)
+- **Related notes:** [[capital-one|UID 1768]] (Emilee prior $0-balance alert), [[capital-one|UID 1967]] (Reed +16 same window), [[capital-one|UID 1947]] (Reed $0-balance, 2026-12-06)
