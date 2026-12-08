@@ -449,3 +449,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — confirm both today's Upwork logins (10:56 AM Detroit and 11:21 AM Reynoldsburg). If either was not Reed, reset the Upwork password and enable 2FA; two alerts in 25 minutes warrants a password change regardless.
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and security alerts are never auto-unsubscribed even though To contains "reed".
 - **Related notes:** [[security-alerts|Security alerts]] — earlier same-day alert [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
+
+## 2026-12-08 — Meta profile moved out of Meta Account (Instagram kelseypaynebd967; UID 2016)
+
+- **UID:** 2016 (INBOX)
+- **Date:** 2026-12-08 07:55:58Z (Mon, 07 Dec 2026 23:55:58 -0800)
+- **From:** Meta <security@facebookmail.com>
+- **To:** Emilee Sutliff <emilee.sutliff@gmail.com>
+- **Subject:** Did you just move a profile out of your Meta Account?
+- **Message-ID:** `<588c179c-6297-4c79-a7b6-31f6a4ac3765@facebookmail.com>`
+- **Classification:** relevant — Meta/Facebook account-security alert (profile removed from Meta Account / possible unauthorized account change). Not marketing.
+- **Summary:** Meta notified Emilee that Instagram profile `kelseypaynebd967` was moved out of the same Meta Account as Emilee Sutliff (Facebook), `emilee_sut` (Instagram), `survival_asthe_notsofit` (Instagram), `Sutliff Emilee` (AI, devices and more), and `emilee_sut` (Threads). Reported change details: Tuesday, December 8, 2026 at 2:55 PM (+07); near Los Angeles, United States; Chrome, Windows. Email states the moved profile was not deleted so it can be restored if unauthorized. Auth: DKIM pass (facebookmail.com, s1024-2013-q3), SPF pass, DMARC pass (policy=reject) per transit headers; ARC pass. No List-Unsubscribe headers. To is Emilee's mailbox (not Reed).
+- **Action required:** yes (if Emilee did not move `kelseypaynebd967` out of her Meta Account, use the "This wasn't me" / disavow flow in the email immediately, review Meta Account Center linked profiles/devices, and secure the account; if Emilee made this change, no action needed).
+- **Related notes:** [[security-alerts]]
