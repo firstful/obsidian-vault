@@ -7,6 +7,17 @@ tags: [email-triage, samsclub]
 
 Sam's Club emails: member marketing blasts and transactional order confirmations.
 
+## 2026-12-08 — Sam's Club order items delayed (UID 2012)
+
+- **Date:** 2026-12-08T02:59:23Z
+- **Sender:** SamsClub.com <No-reply@transaction.samsclub.com> · **To:** reedsut@gmail.com
+- **Subject:** Your items are delayed ⚠️
+- **Message-ID:** <013fb00e1474f043f668a7ad534c95184a3e77df4cd2188cecc314c4fcb9bb21@transaction.samsclub.com>
+- **Classification:** relevant (transactional shipping-delay notice; not marketing). No `List-Unsubscribe` / `List-Unsubscribe-Post` / `List-Id` / `Precedence` headers; no unsubscribe action despite To containing "reed". Auth all pass: DKIM (`d=ib.transaction.transaction.samsclub.com s=smtp1`), SPF pass (Cloudflare Email Routing forward), DMARC pass (`p=reject`, header.from=samsclub.com), ARC pass. HTML-only (79,881 bytes), no attachments.
+- **Summary:** Delay notice for order **8000-0011-8924-681** (order date Mon, Dec 7, 2026): some items will arrive later than planned; the email lists **Member's Mark Premium Baby Diapers, sizes newborn (pkg of 8), qty 3** among the delayed items. Cancellation can be requested in order details if the delay doesn't work. No revised delivery date given. Original expected delivery was Tue, Dec 8, 2026 to 12703 Stonecreek Drive, Pickerington, OH 43147.
+- **Action required:** no (optional cancellation via order details if the delay is unacceptable; otherwise await an updated delivery notice).
+- **Related notes:** [[purchases/Sam's Club 8000-0011-8924-681]], [[calendar/2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]].
+
 ## 2026-12-07 — Sam's Club order confirmation (UID 2002)
 
 - **Date:** 2026-12-07T18:46:28Z
