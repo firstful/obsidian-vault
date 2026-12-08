@@ -146,7 +146,8 @@ tags: [email-triage, index]
   - 2026-12-06 — Amazon shipping notification: 3 items (Headphones, Outdoor Gear, and more), $40.54, order #112-0436852-3841838, action no (UID 1963) → [[amazon-orders#2026-12-06 — Amazon shipping notification: 3 items (Headphones, Outdoor Gear, and more) (UID 1963)]]
   - 2026-12-07 — Amazon order confirmation: 5 items (Shoes, Learning & Education, and more), $96.63, order #112-9927733-8331458, action no (UID 1978) → [[amazon-orders#2026-12-07 — Amazon order confirmation: 5 items (Shoes, Learning & Education, and more) (UID 1978)]]
   - 2026-12-07 — Amazon shipping notification: 1 item (Toys & Games), $32.01, order #112-0996391-0449006, action no (UID 2005) → [[amazon-orders#2026-12-07 — Amazon shipping notification: 1 item (Toys & Games) — Shipped (UID 2005)]]
-- [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
+- [walmart-orders](topics/walmart-orders.md)
+  - 2026-12-08 — Walmart package arriving Wed Dec 9 (UID 2013, Order 2000155-96395644, VivaBella, FedEx 554352737657), action no → [[walmart-orders#2026-12-08 — Walmart package arriving (UID 2013, Order 2000155-96395644)]]
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
   - 2026-11-25 — Walmart unavailable items / act by 6:59pm: 5 unavailable on order #2000155-34096682, 2 deliverable later free (Melatonin), action YES for Emilee (UID 1503) → [[walmart-orders#2026-11-25 — Walmart unavailable items / take action by 6:59pm (UID 1503, Order 2000155-34096682)]]
