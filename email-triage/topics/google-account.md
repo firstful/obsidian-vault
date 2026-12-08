@@ -105,3 +105,51 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-04 — Google Account data shared with Airbnb (UID 1859)
+
+- **Date:** 2026-12-04T03:32:12Z (Wed, 03 Dec 2026 19:32:12 -0800)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** You shared some Google Account data with Airbnb
+- **UID / Message-ID:** 1859 (INBOX) / <638c944a62bdd12d47088e9a820dba42c622c0be-20376977-337030291@google.com> · 83018 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: emileesutliff@gmail.com used Sign in with Google to sign in to Airbnb (email received 2026-12-04 03:32:12Z), sharing basic profile info (Emilee Sutliff, name/profile picture, email address emileesutliff@gmail.com). Google states there is nothing to do right now; access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Airbnb). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address does not contain "reed" anyway). Metadata-only triage (body not fetched); auth/List-Unsubscribe headers not re-verified but same Google OAuth-notice family as prior entries (UIDs 561/728/921/1016/1018/1258/1413/1695).
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke Airbnb access at myaccount.google.com/linkedapps if this sign-in was not expected)
+
+## 2026-12-04 — Google Search: Your personal info found on Google Search (UID 1861)
+
+- **Date:** 2026-12-04T05:51:53Z (Thu, 03 Dec 2026 21:51:53 -0800 / Fri, 04 Dec 2026 00:51:53 -0500)
+- **From:** Google Search <search-noreply@google.com>
+- **To:** reedsut@gmail.com (routed to ingest@ffilt.us via Cloudflare Email Routing; Delivered-To reed@ffilt.us; Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Your personal info found on Google Search
+- **UID / Message-ID:** 1861 (INBOX) / <bed9ea436031caca7ff0b98e5e46c6d39b9e83de-20247755-111269244@google.com> · 21313 B · 0 attachments
+- **Classification:** relevant — Google Search "results about you" privacy notification (opt-in). New search result matches Reed's name and personal info; offers request to remove from Google Search. NOT marketing; no List-Unsubscribe header. Transactional/privacy notification.
+- **Summary:** Google Search notified reedsut@gmail.com that a new search result matches their name and personal info, and that they can make a request to have it removed from Google Search. Opt-in notification ("You're receiving this email because you opted in to receive notifications if your personal info shows up in Google Search results"). Review link: https://accounts.google.com/AccountChooser?Email=reedsut@gmail.com&continue=https%3A%2F%2Fmyactivity.google.com%2Fresults-about-you%3Fsummary%3Dtrue. Change notification settings: https://accounts.google.com/AccountChooser?Email=reedsut@gmail.com&continue=https%3A%2F%2Fmyactivity.google.com%2Fresults-about-you%3Fsettings%3Dtrue. Auth: DKIM pass (google.com, s=20260707), SPF pass, DMARC pass (p=REJECT). 0 attachments.
+- **Action required:** yes — review the result at myactivity.google.com/results-about-you and request removal if appropriate; adjust notification settings if desired.
+- **Unsubscribe:** none — transactional privacy notification; no List-Unsubscribe header. To contains "reed" but no unsubscribe attempted (would suppress legitimate personal-info exposure alerts).
+- **Related notes:** [[google-account|Google Account]]
+
+## 2026-12-04 — Google Account data shared with petco.com (UID 1885)
+
+- **Date:** 2026-12-04T17:00:58Z (Fri, 04 Dec 2026 09:00:58 -0800; body clock "December 4 at 12:00 PM")
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** You shared some Google Account data with petco.com
+- **UID / Message-ID:** 1885 (INBOX) / <6eefc9832b4b40711196ffd71fb3d59d6e8ea572-20376977-337030291@google.com> · 83236 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: emileesutliff@gmail.com used Sign in with Google to sign in to petco.com (email received 2026-12-04 17:00:58Z; body clock "December 4 at 12:00 PM"), sharing basic profile info (Emilee Sutliff, name/profile picture, email address emileesutliff@gmail.com). Google states there is nothing to do right now; access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > petco.com). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address does not contain "reed").
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke petco.com access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass (domain of emileesutliff+caf_=ingest=ffilt.us@gmail.com), dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-05 — Google Account data shared with BrightBuddies (UID 1912)
+
+- **Date:** 2026-12-05T04:33:14Z (Fri, 04 Dec 2026 20:33:14 -0800); body clock "December 4 at 11:33 PM" is Eastern (header PST +3h)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** reedsut@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`, Delivered-To reed@ffilt.us)
+- **Subject:** You shared some Google Account data with BrightBuddies
+- **UID / Message-ID:** 1912 (INBOX) / <23bc9d38f331291f6001f6dc663a29b3ae01df08-20376977-337030291@google.com> · 80925 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to BrightBuddies on 2026-12-05 04:33:14Z (body clock 11:33 PM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > BrightBuddies). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address contains "reed" but ignored per policy). Body fetched for triage (reason "triage-relevant"); List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy.
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke BrightBuddies access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.

@@ -486,3 +486,49 @@ tags: [email-triage, medical-appointments]
 - **Summary:** MyChart notification addressed to Emilee Sutliff: check in online before Elijah's upcoming visit on **2026-12-03 at 1:00 PM EST with Dr. Kent Williams** at Nationwide Children's. eCheck-in link provided: https://mychart.nationwidechildrens.org/MyChart/s/N44XOB3XSBC7OZMS4DDTULSFKQ/echeckin (distinct from UID 1529 link). Phone 614-722-3450 (plain text; HTML footer lists 614-938-3000). Re-send/reminder for the same appointment already ledgered as UID 1529; no duplicate calendar note created, existing calendar note updated with this UID.
 - **Action required:** yes (complete online e-check-in before the 2026-12-03 13:00 EST visit)
 - **Related:** [[calendar/2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]], [[medical-appointments]]
+## 2026-12-03 — NCH MyChart verification code / login OTP (Emilee; UID 1835)
+
+- **Date:** 2026-12-03T17:26:36Z (Thu 12:26:36 -0500)
+- **UID:** 1835 (INBOX) · message-id: <6df5707a-ab96-448c-9105-8ec75c014ff9@H2PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** NCH MyChart Verification Code
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart one-time security code; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Plain-text body: "Dear Emilee Sutliff, Please enter the code shown below on the Additional Security Verification screen. This code expires at 12:36 PM EST. Code: 995437. Nationwide Children's Hospital." ~10-minute validity; likely expired by triage time. Auth: DKIM pass (nationwidechildrens.org), DMARC pass (policy=reject), ARC pass, SPF pass.
+- **Action required:** yes (time-sensitive - enter code at Nationwide Children's MyChart if Emilee initiated the login; request a new code if expired; treat as security concern if not initiated)
+- **Related:** [[medical-appointments]]
+
+## 2026-12-03 — New MyChart message (OSU Wexner, Emilee; UID 1839)
+
+- **Date:** 2026-12-03T18:23:59Z (Thu 13:23:59 -0500)
+- **UID:** 1839 (INBOX) · message-id: <f2d0786e-21b7-4b35-b6c1-c3fb5f438ea8@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** MyChart - New Message
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC pass)
+- **Summary:** Plain notice addressed to Emilee Sutliff: "You have a new message to view in MyChart." Body contains login link (mychart.osu.edu) and support contact (614-366-6975); no verification code, appointment, billing detail, or concrete dated event. Same plain-notice family as prior OSU "New Message" / "New Link..." notices (UIDs 819/994/1010/1054/1059); distinct UID + Message-Id = distinct delivery owing its own entry.
+- **Action required:** yes (log in to OSU MyChart to read the new message)
+- **Related:** [[medical-appointments]]
+
+## 2026-12-04 — OSU Wexner MyChart automatic payment processed (Emilee; UID 1872)
+
+- **Date:** 2026-12-04T13:03:08Z (Thu 08:03:08 -0500)
+- **UID:** 1872 (INBOX) · message-id: <88e80a4a-8ac7-4cfd-bddf-23a72474eb11@SVR-EXCH19-VP01.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center MyChart)
+- **Subject:** Your automatic payment has been processed
+- **To:** emileesutliff@gmail.com (original recipient; delivered to reed@ffilt.us via ingest)
+- **Classification:** relevant (transactional MyChart billing/automatic payment confirmation; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC/ARC pass)
+- **Summary:** Automated payment confirmation (OSU Wexner MyChart) for Emilee: payment plan automatic payment processed for amount $30.00 from Checking x9145 on Dec 4 (authorization code TZCMBMYTA04, account ****1707). Remaining balance shown as $505.89 (“View balance details”). Contact 614-293-2100 for questions. No due date/calendar event beyond payment date; informational confirmation.
+- **Action required:** no (informational confirmation; review MyChart if details appear unexpected)
+- **Related:** [[medical-appointments]]
+## 2026-12-07 — Christmas week schedule / make-up slot offered (Bright Echoes Therapy, Emilee; UID 1991)
+
+- **Date:** 2026-12-07T13:00:23Z (Mon 08:00:23 -0500)
+- **UID:** 1991 (INBOX) · message-id: <CAJapq8-gBQ0vLrmDpE8wvDoJ3yM5YF2TDVv3T1KhNxppAw969g@mail.gmail.com>
+- **Sender:** Courtney Bardelang <courtneyb@brightechoestherapy.com> — Bright Echoes Therapy LLC, Speech-Language Pathologist (M.A., CCC-SLP) / PLAY Project Consultant, 614-398-0063
+- **Subject:** Christmas week
+- **To:** Emilee Sutliff <emileesutliff@gmail.com>
+- **Classification:** relevant (personal therapy scheduling notice from known provider; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Courtney followed up (after speaking with Reed) with Christmas-week schedule: Bright Echoes will be off 2026-12-25 and 2027-01-01. A make-up spot is available 2026-12-22 08:30 (ET); Reed indicated the family might be traveling. Asks Emilee to confirm whether she wants the 2026-12-22 08:30 make-up slot.
+- **Action required:** yes (reply to Courtney to accept or decline the 2026-12-22 08:30 make-up slot)
+- **Related:** [[calendar/2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]

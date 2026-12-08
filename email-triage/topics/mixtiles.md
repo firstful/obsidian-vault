@@ -41,3 +41,15 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 1820 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` likely present per family, but envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed.
+
+## 2026-12-06 — Mixtiles: "Today Only: 50% Off Your Favorite Holiday Decor" (UID 1954)
+
+- **Date:** 2026-12-06T13:14:30Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** Today Only: 50% Off Your Favorite Holiday Decor
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, clicks.mixtiles.com tracking). Subject advertises 50% off favorite holiday decor, today only. Promotional sale only — optional shopping, no bill/event/important fact.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <D0.52.28166.6BF551B6@i-02f81cf1730eb47f9.mta1vrest.sd.prd.sparkpost>
+- **UID:** 1954 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` likely present per family, but envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed.

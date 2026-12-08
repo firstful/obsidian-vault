@@ -1527,4 +1527,177 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a23ab17497-7933a3f9-ead0-403f-b667-83ed9c23ab4b-000000@email.amazonses.com>
 - **UID:** 1812 (INBOX)
 - **Related notes:** [[amazon-orders]] (new standalone order #112-0999572-4314633, $15.47, 1 item Children's Books; soft ETA "Arriving tomorrow", no calendar/purchase note)
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
 
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Office Electronics) (UID 1842)
+
+- **Date:** 2026-12-03T20:23:36Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Office Electronics
+- **Summary:** Amazon delivery notification (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" Delivered today; package left near the front door or porch (Emilee - PICKERINGTON, OH). Order #112-0525503-7253823, 1 item Office Electronics, $36.44 USD (amount/category consistent with same-order chain; item-level detail not extractable from ~127 KB HTML nav noise). Order-number grep links this to UID 1709 (2026-12-01 confirmation, $36.44, 1 item Office Electronics, soft ETA "Arriving Thursday") and UID 1802 (2026-12-02 shipped notice) — this is the Delivered status step for that same order, not a new order and not a re-send (different UID/message-id, different event type). Per household convention, Amazon Delivered notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Genuine Amazon mail: DKIM pass (amazon.com, amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off). No calendar/purchase note.
+- **Action required:** no — informational delivery confirmation; verify contents on arrival if needed.
+- **Message-ID:** <010001a23d93a86c-66726d66-5a41-4dc8-96d1-8ade5d4a5e6e-000000@email.amazonses.com>
+- **UID:** 1842 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered for order #112-0525503-7253823, $36.44, 1 item Office Electronics; see UID 1709 confirmation and UID 1802 shipped for same order)
+
+## 2026-12-03 - Amazon delivery confirmation: 1 item (Phone Accessories) (UID 1843)
+
+- **Date:** 2026-12-03T20:23:37Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Phone Accessories
+- **Summary:** Amazon delivery confirmation for Order #112-8615293-5557807 (Phone Accessories, $80.06 USD, amount recovered from sibling confirmation UID 1692 / Shipped UID 1804; Delivered body carries no Total line). "Delivered today" / "Your package was left near the front door or porch" (Emilee - PICKERINGTON, OH). Track-package link names the same order (#112-8615293-5557807, shipmentId=NqVSzDSNK). Genuine Amazon: DKIM pass amazon.com + amazonses.com, SPF pass (Gmail forwarder designated; SES/bounces path per ARC/Received-SPF), DMARC pass (quarantine), ARC pass google.com; Feedback-ID present; List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id all ABSENT. To emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe. Soft "Delivered today" => no calendar/purchase note.
+- **Action required:** no - delivery notification; review/return/replace in Your Orders if needed.
+- **Message-ID:** <010001a23d93ab5e-cc85d737-08d8-4cc5-b290-bf4f53b50883-000000@email.amazonses.com>
+- **UID:** 1843 (INBOX)
+- **Related notes:** [[amazon-orders]] (order #112-8615293-5557807, $80.06, Phone Accessories; confirmation UID 1692 -> Shipped UID 1804 -> Delivered UID 1843)
+
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Personal Care) (UID 1846)
+
+- **Date:** 2026-12-03T20:23:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Personal Care
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today," "Your package was left near the front door or porch," recipient Emilee - PICKERINGTON, OH. Order #112-8734450-7333837 (Personal Care, 1 item). This is the final "Delivered" step for the 1-item Personal Care shipment on this order (see UID 1772 "Shipped 1 item (Personal Care), $6.34" same order; parent confirmation UID 1691). This delivery body carries no amount line — $6.34 comes from sibling UID 1772. Delivery/status notification → promo/marketing, action no; logged as a compact paper-trail entry per household convention (not Discord-only). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass; Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe. Soft "Delivered today" ⇒ no calendar/purchase note.
+- **Action required:** no — informational delivery confirmation; chain complete for this 1-item Personal Care shipment.
+- **Message-ID:** <010001a23d93ad40-faf1fa14-b506-4e4a-84b1-7640b56b6eab-000000@email.amazonses.com>
+- **UID:** 1846 (INBOX)
+- **Related notes:** [[amazon-orders]] (final delivery step for 1-item Personal Care shipment on #112-8734450-7333837 — see UID 1772 "Shipped" $6.34, UID 1691 order confirmation)
+
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Makeup) (UID 1844)
+- **Date:** 2026-12-03T20:23:37Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Makeup
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" / "Delivered today," "Your package was left near the front door or porch," recipient Emilee - PICKERINGTON, OH. Order #112-8734450-7333837 (Makeup, 1 item). This is the delivered status step for the same-order Makeup shipment tracked by UID 1798 (2026-12-02, shipped 1 item Makeup, $10.66); same order as confirmation UID 1691 (2026-11-30, 11 items, $132.77) and shipped siblings UID 1772 (1 item Personal Care $6.34) and UID 1786 (9 items Health Care/Personal Care/more $118.43). Delivery body carries no amount line — $10.66 USD comes from sibling shipped notice UID 1798. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.178; SES client-ip 54.240.13.27), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe. Soft "Delivered today" → no calendar/purchase note.
+- **Action required:** no — informational delivery confirmation; monitor contents on arrival if needed.
+- **Message-ID:** <010001a23d93ace6-6b31791b-64db-442d-882f-734e6b71bfbf-000000@email.amazonses.com>
+- **UID:** 1844 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered step for order #112-8734450-7333837, 1 item Makeup; see UID 1798 shipped $10.66 same shipment, UID 1691 confirmation $132.77 11 items, UID 1772 shipped Personal Care $6.34, UID 1786 shipped 9 items $118.43 — same order)
+## 2026-12-03 — Amazon delivery confirmation: 1 item (Health Care) (UID 1847)
+- **Date:** 2026-12-03T20:23:36Z
+- **Subject:** Delivered 1 item: Health Care
+- **Summary:** Amazon delivery notification (`order-update@amazon.com`): "Emilee, your package was delivered!" — final Delivered step, recipient Emilee - PICKERINGTON, OH. Body states "Delivered today" / "Your package was left near the front door or porch." Order #112-0685738-8204208. Category/count "1 item: Health Care" comes from the Subject; item-level detail and dollar Total are not extractable from the ~127 KB HTML nav noise — do not manufacture them. Order-number grep links this to the same-order confirmation UID 1660 (2026-11-30, 1 item, $26.68, Health Care, soft ETA "Arriving Thursday") and shipped UID 1793 (2026-12-02, 1 item, $26.68, Health Care) — this is the Delivered status step for that order, not a new order and not a re-send (different UID/message-id, different event type). Per household convention, Amazon delivery notices are promo/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder designated 209.85.128.174; SES client-ip 54.240.13.32), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID 1193965070::1.us-east-1.ZHcGJK6s+x+i9lRHKog4RW3tECwWIf1xzTYCZyUaiec=:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — informational final delivery step; no Rook action, no dated obligation.
+- **Message-ID:** <010001a23d93a909-15ee2c64-f867-4469-8866-12324d5035e6-000000@email.amazonses.com>
+- **UID:** 1847 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-0685738-8204208, 1 item Health Care; see UID 1660 confirmation $26.68 and UID 1793 shipped $26.68 for same order — Delivered status step)
+
+## 2026-12-03 - Amazon delivery confirmation: 9 items (Health Care, Personal Care, and more) (UID 1845)
+
+- **Date:** 2026-12-03T20:23:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 9 items: Health Care, Personal Care, and more
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your Cyber Monday Deals package is here!" / "Delivered today" / "Your package was left near the front door or porch." Recipient Emilee - PICKERINGTON, OH. Body exposed one order number, #112-8734450-7333837; no Total line in the Delivered body. Amount $118.43 USD recovered from shipped sibling UID 1786 for the same order (9 items, Health Care/Personal Care/more, Total 118.43 USD) — not manufactured from this notice. Category/count "9 items: Health Care, Personal Care, and more" comes from the Subject; item-level detail not extractable from the ~109 KB HTML nav noise — do not manufacture it. Order-number grep links this to the same-order confirmation UID 1691 (2026-11-30, 11 items, $132.77, soft ETA "Arriving Thursday") and shipped siblings UID 1772 (2026-12-02, 1 item Personal Care, $6.34), UID 1786 (2026-12-02, 9 items Health Care/Personal Care/more, $118.43), UID 1798 (2026-12-02, 1 item Makeup, $10.66) — this is the Delivered status step corresponding to the 9-item shipment tracked in UID 1786, not a re-send (different UID/message-id, different event type). Per household convention, Amazon "Delivered N items" notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line. Soft "Delivered today" / "left near the front door or porch" ⇒ no calendar/purchase note. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.181 designated permitted sender; SES client-ip 54.240.13.105), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES, all links amazon.com. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off).
+- **Action required:** no — delivery confirmation; no household action needed.
+- **Message-ID:** <010001a23d93aef7-ec1226f2-b7d8-4d72-a97a-6b3ad2c43403-000000@email.amazonses.com>
+- **UID:** 1845 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-8734450-7333837, 9 items Health Care/Personal Care/more, $118.43 recovered from Shipped UID 1786; see UID 1691 confirmation for same order, $132.77, 11 items; UID 1772 shipped 1 item Personal Care $6.34; UID 1786 shipped 9 items $118.43; UID 1798 shipped 1 item Makeup $10.66 — Delivered status step for the 9-item shipment)
+
+## 2026-12-03 — Amazon shipping notification: 5 items (Children's Books) — Shipped (UID 1849)
+
+- **Date:** 2026-12-03T21:12:48Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 5 items: Children's Books
+- **Summary:** Amazon shipment-tracking notification (`shipment-tracking@amazon.com`): "Emilee, your package was shipped!" status step Shipped (Ordered → Shipped → Out for delivery → Delivered), recipient Emilee - PICKERINGTON, OH. Body plain text exposed Order #112-2076983-6309056 and Total 37.68 USD (label "Total", not "Grand Total:"); subject/category "5 items: Children's Books". Soft ETA "Arriving tomorrow" (relative, no hard calendar date) ⇒ no calendar/purchase note. The canned "Track package" and "Your invoice can be accessed here" links carry a different orderId (112-6901344-4816265) than the body's Order # field, and the transactionTag references 112-2076983-6309056 — same boilerplate/non-evidence trap as prior Shipped notices (UIDs 1433/1454/1501); record only the body's Order # field and do not derive full shipment composition from canned links. Order-number grep links the exposed body order to confirmation UID 1807 (2026-12-03, 1 item Children's Books, $6.39, soft ETA "Arriving tomorrow", same order #112-2076983-6309056); the link-referenced order #112-6901344-4816265 matches confirmation UID 1809 (2026-12-03, 1 item Children's Books, $7.48). The $37.68 Total exceeds either single confirmation and the subject says 5 items, but remaining item/order composition is not extractable from the body — do not manufacture it. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.180 designated; SES client-ip 54.240.13.134), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Feedback-ID present; List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; also shipping/promo-class notice). Per household convention, Amazon shipment-tracking "Shipped N items" notices are PROMO/marketing (action no) but still get a compact paper-trail entry in topics/amazon-orders.md + index sub-line.
+- **Action required:** no — informational shipped status; no Rook action, no dated obligation.
+- **Message-ID:** <010001a23dc0b31d-926745e3-5089-4529-b642-e39c3c769502-000000@email.amazonses.com>
+- **UID:** 1849 (INBOX)
+- **Related notes:** [[amazon-orders]] (shipped notice for body Order #112-2076983-6309056, Total $37.68, 5 items Children's Books; see UID 1807 confirmation $6.39 same order; track/invoice links also reference #112-6901344-4816265 matching UID 1809 confirmation $7.48 — canned links non-evidence for composition, remaining items/orders not extractable)
+
+## 2026-12-03 - Amazon item cancelled: Vitamin B Complex with Vitamin D3 B12 B6 Magnesium Bisglycinate and Folate (UID 1853)
+
+- **Date:** 2026-12-03T21:38:40Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Item cancelled: "Vitamin B Complex with..."
+- **Summary:** Amazon successful cancellation notice (`payments-update@amazon.com`): "Your items were cancelled" / "Your order was cancelled. You have not been charged for this order." Recipient Emilee - PICKERINGTON, OH. Order #114-3102547-5883406. Body exposed item "Vitamin B Complex with Vitamin D3 B12 B6 Magnesium Bisglycinate and Folate | Doctor Formulated Methylated B Complex Supplement Without Niacin 60 caps" (Quantity 1, 21.99 USD line item). No Grand Total line in this notice; prior decline notices for the same order (UID 1750, UID 1799) reported Total 21.20 USD. Order-number grep links this to the earlier payment-decline chain for the same order: UID 1750 (2026-12-01, first decline, action YES for Emilee) and UID 1799 (2026-12-02, repeat decline, action YES for Emilee) — this cancellation is the terminal outcome; the order is dead, nothing owed, nothing arriving. Not a re-send (new UID/message-id, different event type). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.181 designated permitted sender; SES client-ip 54.240.13.99), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, Message-ID @email.amazonses.com, Feedback-ID ...:AmazonSES. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional).
+- **Action required:** no — cancellation succeeded and Amazon states you have not been charged. Optional: if Emilee still wants the item, update/verify payment method with bank/Amazon and re-place the order. No Rook action.
+- **Message-ID:** <010001a23dd85ff0-2c0f7ddb-f3d8-4645-9c45-6d882bebaa14-000000@email.amazonses.com>
+- **UID:** 1853 (INBOX)
+- **Related notes:** [[amazon-orders]] (successful cancellation, terminal for order #114-3102547-5883406; see UID 1750 first payment decline $21.20 and UID 1799 repeat decline $21.20 for same order)
+
+## 2026-12-04 — Amazon delivery confirmation: 5 items (Children's Books) (UID 1895)
+
+- **Date:** 2026-12-04T19:15:40Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 5 items: Children's Books
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today," "Package was left in a secure location," recipient Emilee - PICKERINGTON, OH. Body displayed Order #112-0999572-4314633; the "Track package" link references a different orderId (112-2230344-2781064) — same canned-link/display mismatch seen on prior Shipped/Delivered notices (e.g. UID 1849), so the track-link orderId is not evidence of composition. No amount line in this Delivered body (no dollar total extractable). Category/count "5 items: Children's Books" comes from the Subject; item-level detail not extractable from the ~127 KB HTML nav noise — do not manufacture it. The 5-item Children's Books count/category and timing match the shipped notice UID 1849 (2026-12-03, Shipped 5 items Children's Books, Total 37.68 USD, body Order #112-2076983-6309056) and the five 2026-12-03 single-item Children's Books confirmations whose totals sum to 37.68 USD: UID 1807 (#112-2076983-6309056, $6.39), UID 1808 (#112-2230344-2781064, $4.25), UID 1809 (#112-6901344-4816265, $7.48), UID 1811 (#112-2426761-1542628, $4.09), UID 1812 (#112-0999572-4314633, $15.47). This is the Delivered status step for that 5-book batch (body-displayed order matches UID 1812; track-link matches UID 1808). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; promo-class notice).
+- **Action required:** no — informational delivery confirmation; no Rook action, no dated obligation.
+- **Message-ID:** <010001a2427bcffc-3cde9e8b-a713-4bba-bad9-cec511752206-000000@email.amazonses.com>
+- **UID:** 1895 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered step for 5-item Children's Books batch; see UID 1849 shipped $37.68 and confirmations UID 1807 $6.39 / UID 1808 $4.25 / UID 1809 $7.48 / UID 1811 $4.09 / UID 1812 $15.47 — same batch; body displayed order #112-0999572-4314633, track link orderId 112-2230344-2781064, no amount in Delivered body)
+
+
+## 2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear) (UID 1917)
+
+- **Date:** 2026-12-05T07:49:15Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Outdoor Gear
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-5896464-8862651, 1 item (category Outdoor Gear), Grand Total $8.53 USD, ship to Emilee - PICKERINGTON, OH, expected delivery Tuesday 2026-12-08 ("Arriving Tuesday"). No item-level product name beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Expected delivery 2026-12-08 (see calendar/purchase notes).
+- **Message-ID:** <010001a2452dbddf-7e5a74a4-aa8a-4864-bc1c-1aca262ad9e0-000000@email.amazonses.com>
+- **UID:** 1917 (INBOX)
+- **Related notes:** [[purchases/Amazon 112-5896464-8862651]] (ordered, $8.53, 1 item Outdoor Gear, ETA 2026-12-08); [[calendar/2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]] (expected delivery)
+
+## 2026-12-05 — Amazon order confirmation: 1 item (Headphones) (UID 1919)
+
+- **Date:** 2026-12-05T07:53:58Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Headphones
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-9993401-5835454, 1 item (category Headphones), Grand Total $18.14 USD, ship to Emilee - PICKERINGTON, OH, expected delivery Tuesday 2026-12-08 ("Arriving Tuesday"). No item-level product name beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Expected delivery 2026-12-08 (see calendar/purchase notes).
+- **Message-ID:** <010001a245320e1f-642f73f0-f240-4af3-b1b5-bc8bf109d699-000000@email.amazonses.com>
+- **UID:** 1919 (INBOX)
+- **Related notes:** [[purchases/Amazon 112-9993401-5835454]] (ordered, $18.14, 1 item Headphones, ETA 2026-12-08); [[calendar/2026-12-08 - Amazon order 112-9993401-5835454 expected delivery]] (expected delivery)
+
+## 2026-12-06 — Amazon shipping notification: 3 items (Headphones, Outdoor Gear, and more) (UID 1963)
+
+- **Date:** 2026-12-06T20:08:03Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 3 items: Headphones, Outdoor Gear, and more
+- **Summary:** Amazon shipping notification (`shipment-tracking@amazon.com`): "Emilee, your Cyber Monday Deals package is on the way!" — standard shipment step (Ordered → Shipped → Out for delivery → Delivered), recipient Emilee - PICKERINGTON, OH. Body displayed Order #112-0436852-3841838, Total 40.54 USD (clean, no float artifact). Category/count "3 items: Headphones, Outdoor Gear, and more" comes from the Subject; item-level detail is not extractable from the ~137 KB HTML nav noise — do not manufacture it. ETA prose is "Arriving Tuesday" (soft relative weekday, no hard date/time window) ⇒ no calendar/purchase note. Body also contains a canned invoice link referencing a different orderId (112-9993401-5835454, same as UID 1919 Headphones confirmation) — known Amazon canned-link/display mismatch; displayed order/total remain the authoritative body values. Displayed order #112-0436852-3841838 matches the earlier confirmation UID 1697 (2026-11-30, 2 items Books, $24.49, soft ETA "Arriving December 8") but count/category/amount differ (3 items Headphones/Outdoor Gear vs 2 items Books; $40.54 vs $24.49) — recorded as the Shipped status notice for the displayed order number; discrepancy noted, not resolved from this body alone. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder designated permitted sender; SES client-ip 54.240.13.81), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; promo-class shipping notice).
+- **Action required:** no — shipping notification, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a24cf87e01-7bc29af9-b0a2-49fa-b345-9bda31ef39c3-000000@email.amazonses.com>
+- **UID:** 1963 (INBOX)
+- **Related notes:** [[amazon-orders]] (Shipped step for displayed order #112-0436852-3841838, $40.54; see UID 1697 confirmation for same displayed order # — count/category/amount differ; canned invoice link references 112-9993401-5835454 / UID 1919)
+
+## 2026-12-06 — Amazon shipping notification: 1 item (Books) — Shipped (UID 1970)
+
+- **Date (UTC):** 2026-12-06T21:23:07Z
+- **From:** Amazon.com <shipment-tracking@amazon.com>
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Shipped 1 item: Books
+- **Summary:** Amazon shipping notification (Shipped step) for 1 item (Books category as stated in subject). Metadata-only triage (email-sync /mail/1970 body endpoint not available via fetch); order number/total/carrier not extracted from envelope metadata. Classification: promo/marketing shipping notification (per triage policy) — informational, no unsubscribe action (To is emilee, not reed; no List-Unsubscribe headers checked because body/meta endpoint returned envelope only).
+- **Action required:** no — shipping notification, informational; no Rook action, no dated obligation.
+- **Message-ID:** <010001a24d3d3874-20678878-982c-40b0-883a-d87d678fa453-000000@email.amazonses.com>
+- **UID:** 1970 (INBOX)
+- **Related notes:** [[amazon-orders]]
+
+## 2026-12-07 — Amazon order confirmation: 5 items (Shoes, Learning & Education, and more) (UID 1978)
+
+- **Date:** 2026-12-07T02:39:17Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 5 items: Shoes, Learning & Education, and more
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-9927733-8331458, 5 items (category Shoes, Learning & Education, and 3 others), Grand Total $96.63 USD, ship to Emilee - PICKERINGTON, OH, expected delivery "Arriving Friday" (soft bare weekday ⇒ no calendar/purchase note). No item-level product names beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.170 designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Soft "Arriving Friday" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a24e5eae8f-c2f6357c-207c-4451-9ecd-3d025e3c1815-000000@email.amazonses.com>
+- **UID:** 1978 (INBOX)
+- **Related notes:** [[amazon-orders]]
+## 2026-12-08 — Amazon shipping notification: 5 items (Shoes, Learning & Education, and more) — Shipped (UID 2020)
+
+- **Date:** 2026-12-08 09:41:31 +0000
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 5 items: Shoes, Learning & Education, and more
+- **Summary:** Amazon shipment-tracking notice (`shipment-tracking@amazon.com`): "Emilee, your package was shipped!" / status step Shipped. Order #112-9927733-8331458 (same order as confirmation UID 1978, 2026-12-07, 5 items, Shoes/Learning & Education/and more, $96.63). Total $96.63 (from body). ETA "Arriving Thursday" (soft — no calendar note). No List-Unsubscribe/Precedence/List-Id headers; To is Emilee (not a Reed mailbox) so no auto-unsubscribe. Promo/marketing shipping notice but logged as Amazon paper trail per household convention.
+- **Action required:** no — informational shipping notice; no Rook action.
+- **Message-ID:** <010001a25507993a-21e040fd-ff41-4197-b2e1-3a96805a4d18-000000@email.amazonses.com>
+- **UID:** 2020 (INBOX)
+- **Related notes:** [[amazon-orders]] (same order as [[amazon-orders#2026-12-07 — Amazon order confirmation: 5 items (Shoes, Learning & Education, and more) (UID 1978)|UID 1978 confirmation]])
+
+## 2026-12-07 — Amazon shipping notification: 1 item (Toys & Games) — Shipped (UID 2005)
+
+- **Date:** 2026-12-07T20:13:13Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Toys & Games
+- **Summary:** Amazon shipping notification (Shipped step) for 1 item (Toys & Games). Order #112-0996391-0449006, Total $32.01 USD, ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative ⇒ no calendar/purchase note). Order-number grep found no prior Amazon ledger entry for this order — standalone, no confirmation sibling. Item-level detail not extractable from the body. Both canned links (Track package + invoice) name the body's order (matching-link case). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.173 designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a25223946b-e79e8c7e-7275-4fca-aa5e-34c167c8f449-000000@email.amazonses.com>
+- **UID:** 2005 (INBOX)
+- **Related notes:** [[amazon-orders]]

@@ -143,3 +143,111 @@ tags: [email-triage, walmart-orders, purchases]
 - **UID:** 1618
 - **Folder:** INBOX
 - **Calendar:** [[calendar/2026-11-28 - Walmart order 2000155-34096682 second delivery]]
+
+
+## 2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T07:37:59Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-96395644 (order date Sun, Dec 6, 2026). Delivery from store: 15 items (first shown "Katbite Silicone Bakin..." + 16 more overall) arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Two additional shipments to the same address: Part 1 of 2 — 1 item arriving Tue, Dec 8; Part 2 of 2 — 1 item arriving Fri, Dec 11 – Sat, Dec 12. Changes can be made until Sun, Dec 6, 10am. Order total not extracted (email body truncated at 200KB); see Walmart app/order details for final total and item-level pricing.
+- **Action required:** no — informational order confirmation; monitor deliveries, verify items on arrival, and make changes in the Walmart app before Sun, Dec 6, 10am if needed.
+- **Message-ID:** <9405cd3b4fb4fe65c62467b0759a182b3d03866fb5d85b5f0a33c945e9c67a91@walmart.com>
+- **UID:** 1948
+- **Folder:** INBOX
+
+## 2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T12:59:02Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Reminder for your upcoming order
+- **Summary:** Transactional Walmart order reminder for order #2000155-96395644 (order date Sun, Dec 6, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948]]). Last chance to add last-minute items until 10:00am Sun, Dec 6. Delivery from store: 15 items arriving Sun, Dec 6, 1pm–3pm to 12703 Stonecreek Dr, Pickerington, OH 43147; plus two additional shipments (Part 1 of 2 — 1 item Tue, Dec 8; Part 2 of 2 — 1 item Fri, Dec 11–Sat, Dec 12). No List-Unsubscribe header; To is non-Reed ⇒ no unsubscribe.
+- **Action required:** no — informational reminder; optional to add last-minute items in the Walmart app before Sun, Dec 6 10am; otherwise monitor delivery and verify items on arrival.
+- **Message-ID:** <62b9ab3e35924c76ef4bf647ad8353f9860e144ba7132f5d8994d2d7454c1fd5@walmart.com>
+- **UID:** 1953
+- **Folder:** INBOX
+
+## 2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)
+
+- **Date:** 2026-12-06T18:41:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Hershey's Natural Unsw... +14 items
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). Driver TRACEY completed the delivery from store at 1:41pm on Sun, Dec 6 (dropped off; refrigerate perishables promptly). 15 items arrived (shopped as ordered); 3 items named in HTML image alt text: Hershey's Natural Unsweetened Cocoa Powder Can 8 oz (subject lead), Great Value Large White Eggs 18 Count, Wilton Meringue Powder for Baking and Decorating Egg White Substitute 4 oz No Flavor; remaining 12 items not named in email body (shown as "+12"). No unavailable-items count shown. Delivery-proof photo attachment (deliveryProofLabel, image/jpeg). Payment ending 4780 charged for the final total (no explicit dollar amount in email); bank to remove temporary hold within ~7 days, any unused temporary-charge amount refunded (posts ~3 hours). No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. No deadline. Tracked in [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]].
+- **Message-ID:** <20261206184158.9dfdcfce43d22e2b@prod.walmart.com>
+- **UID:** 1962
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-12-06 - Walmart order 2000155-96395644 delivered]]
+
+## 2026-12-07 — Walmart package arriving (UID 2008, Order 2000155-96395644)
+
+- **Date:** 2026-12-07T23:37:03Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Package arriving by Tue, Dec 8
+- **Summary:** Transactional Walmart shipping/tracking notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). "Your package is on the way, emilee!" — 1 item arriving Tue, Dec 8 to 12703 Stonecreek Dr, Pickerington, OH 43147, USA. Item: Katbite Silicone Baking Mat Set 11 6 in x 16 5 in Reusable Nonstick Bakeware Liners 3 Pieces (item name from image alt text; the subject truncates it to "Katbite Silicone Bakin..." and the email HTML strips decimal points from the dimensions). Sold by katbite Pro Seller, fulfilled by Walmart. Track your package: 55517318538294506652. This is the "Part 1 of 2" additional shipment for this order; the main store delivery for the same order (15 items) already went out and was delivered Sun, Dec 6 1:41pm. Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948 confirmation]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)|UID 1953 reminder]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)|UID 1962 delivered]]. No payment amount, payment method, or temporary hold is stated in this notice. DKIM pass (header.d=ib.transaction.walmart.com), DMARC pass (policy=reject), SPF pass, ARC pass. No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational shipping/tracking notice; no deadline. Verify the item on arrival Tue, Dec 8. Tracked in [[calendar/2026-12-08 - Walmart order 2000155-96395644 expected delivery]].
+- **Message-ID:** <653c2563519e1bed23c55c659ea48b20b8ababa3a89d386492a3f3ffe885a6d9@walmart.com>
+- **UID:** 2008 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional shipping/tracking notice / informational)
+- **Calendar:** [[calendar/2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
+
+## 2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T02:36:51Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-48635248 (order date Sun, Dec 6, 2026). Delivery from store: 12 items arriving Mon, Dec 7, 6am–8am to 12703 Stonecreek Dr, Pickerington, OH 43147. Named items in email preview: Great Value Whole Vitamin D Milk (qty 10), Little Live Pets My Magical Dragon Skye Interactive Plush, Toymendous Rainbow 3D Pin Art, Mixed Up Chameleon Board Book (+8 more not named in body). Additional shipment: 1 item arriving Sat, Dec 12 to same address. Changes can be made until Mon, Dec 7, 3am. Order total $84.78 (includes all fees, taxes, discounts); saved $9.95. Payment method ending 4780; temporary hold $86.90. No List-Unsubscribe header; To is non-Reed (emilee.sutliff@gmail.com) ⇒ no unsubscribe.
+- **Action required:** no — informational order confirmation; monitor deliveries, verify items on arrival, and make changes in the Walmart app before Mon, Dec 7, 3am if needed.
+- **Message-ID:** <0ca852f7dd20b6b438f70840f6221ce31320d18d4288b6f9780cd90d97144e6a@walmart.com>
+- **UID:** 1977
+- **Folder:** INBOX
+
+## 2026-12-07 — Walmart reminder for upcoming order (UID 1984, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T05:57:02Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Reminder for your upcoming order
+- **Summary:** Transactional Walmart reminder for upcoming delivery order #2000155-48635248 (order date Sun, Dec 6, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)|order confirmed UID 1977]]). "Last chance to add more items" — add-items window stated until 03:00am Mon, Dec 7. Delivery from store: arriving Mon, Dec 7, 6am–8am to 12703 Stonecreek Dr, Pickerington, OH 43147 (Emilee Sutliff). No List-Unsubscribe / bulk headers; To is non-Reed (emilee.sutliff@gmail.com) ⇒ no unsubscribe.
+- **Action required:** no — informational reminder; delivery window already scheduled. Change/add-items window (until 3:00am Mon Dec 7) has passed at triage time.
+- **Message-ID:** <5fd0780654086e0f237c4a512673c7bfc2c2c22771a0a84f7d86125b08edb2b2@walmart.com>
+- **UID:** 1984
+- **Folder:** INBOX
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivery window]]
+## 2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T11:53:30Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Take action by 2:00pm to receive unavailable item later for free
+- **Summary:** Transactional Walmart order update for order #2000155-48635248 (order date Sun, Dec 6, 2026). 1 item is unavailable and will not arrive with this order, but can be delivered later for free if Emilee accepts the alternate delivery option by 2:00pm (ET) on 2026-12-07: Toymendous Rainbow 3D Pin Art - Novelty & Gag Toys, Kids, Unisex Ages 3+ (Qty 1, $6.97). If no action is taken, the unavailable item will be removed from the order and only received items will be charged. Payment ending 4780; temporary hold $86.90 (not the final charge). No List-Unsubscribe / bulk headers; To is non-Reed => no unsubscribe.
+- **Action required:** yes — Emilee must review/accept the alternate delivery option (or let the item be removed) in the Walmart app/site before 2:00pm ET on 2026-12-07. Rook takes no action. Tracked in [[calendar/2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]].
+- **Message-ID:** <f07ab898d949dc29c836e88226d305441df21c63caeb601eee854541c0fc5dcf@walmart.com>
+- **UID:** 1989 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional order update / action required)
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]]
+## 2026-12-07 — Walmart order delivered (UID 1990, Order 2000155-48635248)
+
+- **Date:** 2026-12-07T12:09:04Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Little Live Pets My Ma... +10 items
+- **Summary:** Transactional Walmart delivery-completion notice for order #2000155-48635248 (order date Sun, Dec 6, 2026). Driver BRADLEY completed the delivery from store at 7:04am on Mon, Dec 7 (dropped off; refrigerate perishable items as soon as possible). 11 items arrived, 1 item unavailable (per notice). Arrived items (from image alt attrs): Little Live Pets My Magical Dragon Skye Interactive Plush with 60 Sounds Reactions (qty 1) and Great Value Whole Vitamin D Milk Gallon (qty 10). Unavailable item shown: Toymendous Rainbow 3D Pin Art Novelty Gag Toys Kids Unisex Ages 3 (qty 1) — the same item flagged in [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)|UID 1989 unavailable-item notice]] (remained unavailable at delivery). Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)|UID 1977 confirmation]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart reminder for upcoming order (UID 1984, Order 2000155-48635248)|UID 1984 reminder]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)|UID 1989 unavailable-item act-by-2:00pm]]. Payment method ending 4780; charged final total (no explicit dollar amount stated in email); temporary holds typically removed in ~7 days. No explicit Walmart Cash amount shown.
+- **Action required:** no — informational terminal delivery event; verify items/refrigerate perishables and start a return from order details if needed. The unavailable Toymendous pin art remained unavailable in this drop-off; see UID 1989 for the earlier 2:00pm act-by deadline to receive it later for free. No new deadline. Tracked in [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]].
+- **Message-ID:** <624cbe72e24e6e16588a837ce9f048fba63d8d1de003dbf785f8078e2762c8b5@walmart.com>
+- **UID:** 1990 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery completion / informational)
+- **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]]
+
+## 2026-12-08 — Walmart package arriving (UID 2013, Order 2000155-96395644)
+
+- **Date:** 2026-12-08T04:06:03Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Package arriving by Wed, Dec 9
+- **Summary:** Transactional Walmart shipping/tracking notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). "Your package is on the way, emilee!" — 1 item arriving Wed, Dec 9 (marked "Arrives early") to 12703 Stonecreek Dr, Pickerington, OH 43147, USA. Sold and shipped by VivaBella; FedEx tracking number 554352737657. Item name not exposed in extracted text (email renders item image/name in HTML). Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948 confirmation]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)|UID 1953 reminder]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)|UID 1962 delivered]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart package arriving (UID 2008, Order 2000155-96395644)|UID 2008 arriving Tue Dec 8]]. No payment amount, payment method, or temporary hold stated. No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational shipping/tracking notice; verify item on arrival Wed, Dec 9.
+- **Message-ID:** <8c789c91426bdd5a7a7f6189f3ffb3c345a10b010c2047794c5dbf0cd58f9e31@walmart.com>
+- **UID:** 2013 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional shipping/tracking notice / informational)
+- **Calendar:** [[calendar/2026-12-09 - Walmart order 2000155-96395644 expected delivery]]
