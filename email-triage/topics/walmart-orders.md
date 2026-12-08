@@ -238,3 +238,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery completion / informational)
 - **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]]
+
+## 2026-12-08 — Walmart package arriving (UID 2013, Order 2000155-96395644)
+
+- **Date:** 2026-12-08T04:06:03Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Package arriving by Wed, Dec 9
+- **Summary:** Transactional Walmart shipping/tracking notice for order #2000155-96395644 (order date Sun, Dec 6, 2026). "Your package is on the way, emilee!" — 1 item arriving Wed, Dec 9 (marked "Arrives early") to 12703 Stonecreek Dr, Pickerington, OH 43147, USA. Sold and shipped by VivaBella; FedEx tracking number 554352737657. Item name not exposed in extracted text (email renders item image/name in HTML). Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-06 — Walmart delivery order confirmed (UID 1948, Order 2000155-96395644)|UID 1948 confirmation]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart reminder for upcoming order (UID 1953, Order 2000155-96395644)|UID 1953 reminder]], [[email-triage/topics/walmart-orders#2026-12-06 — Walmart order delivered (UID 1962, Order 2000155-96395644)|UID 1962 delivered]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart package arriving (UID 2008, Order 2000155-96395644)|UID 2008 arriving Tue Dec 8]]. No payment amount, payment method, or temporary hold stated. No List-Unsubscribe / bulk / Precedence headers; To is non-Reed (emilee.sutliff@gmail.com) => no unsubscribe.
+- **Action required:** no — informational shipping/tracking notice; verify item on arrival Wed, Dec 9.
+- **Message-ID:** <8c789c91426bdd5a7a7f6189f3ffb3c345a10b010c2047794c5dbf0cd58f9e31@walmart.com>
+- **UID:** 2013 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional shipping/tracking notice / informational)
+- **Calendar:** [[calendar/2026-12-09 - Walmart order 2000155-96395644 expected delivery]]
