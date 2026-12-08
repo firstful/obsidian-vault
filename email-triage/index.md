@@ -579,6 +579,8 @@ tags: [email-triage, index]
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
+- [openrouter](topics/openrouter.md) — OpenRouter account/legal notices — Privacy Policy + Data Processing Agreement updates (transactional/legal, not marketing)
+  - 2026-12-08 — OpenRouter: Privacy Policy + Data Processing Agreement updates (UID 2010), action yes → [[openrouter#2026-12-08 — OpenRouter: Privacy Policy + Data Processing Agreement updates (UID 2010)]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
