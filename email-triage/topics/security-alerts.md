@@ -424,28 +424,40 @@ tags: [email-triage, security-alerts]
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
 
-## 2026-12-07 — Upwork: unknown device or browser login (UID 1996)
+## 2026-12-08 — Meta/Instagram: profile moved into a new Meta Account (UID 2015)
 
-- **Date:** 2026-12-07T15:56:03Z (email Date Mon, 07 Dec 2026 15:56:03 +0000; body event clock Dec 07, 2026 10:56 AM)
-- **UID:** 1996 (INBOX, message-id `<20261207155603.e23224325a5a4fd0@mg.upwork.com>`, 25,259 B, no attachments)
-- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com)
-- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
-- **Subject:** An unknown device or browser has been used to access your account
-- **Classification:** relevant — transactional account-security alert (unrecognized-login notification). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers (X-Mailgun-Tag `template:tnsdecision/hr_login`).
-- **Summary:** Upwork reports a login to the account **eizooz** from an unfamiliar location or device. Event details: December 07, 2026 10:56 AM; DETROIT*, MICHIGAN, UNITED STATES (*city may be the nearest city, not exact). Upwork states no action is needed if the login was expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) in Password and Security settings. Household is in Pickerington, OH — Detroit is out of area, so this needs a human confirm.
-- **Action required:** yes — confirm whether this login was Reed (e.g. VPN/private browsing can trigger it); if unrecognized, reset the Upwork password and enable 2FA.
-- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and relevant mail is never auto-unsubscribed even though To contains "reed".
+- **Date:** 2026-12-08T07:55:58Z (email Date Mon, 7 Dec 2026 23:55:58 -0800)
+- **UID:** 2015 (INBOX, message-id `<dc542c85-7f40-4d88-9e3a-025d7d1b957b@account.meta.com>`, 18,236 B, no attachments)
+- **Sender:** Meta <noreply@account.meta.com> (DKIM pass d=account.meta.com s=s2048-2024-q3; DMARC pass p=REJECT; SPF pass; ARC pass)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Did you just move a profile into your new Meta Account?
+- **Classification:** relevant — transactional account-security notice (Meta Account profile move). Not marketing; List-Unsubscribe header present (Instagram one-click) but this is a security/account-change notice, not promo. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta notified that Instagram profile `kelseypaynebd967` was moved out of the same Meta Account as Emilee Sutliff (Facebook), `emilee_sut` (Instagram), `survival_asthe_notsofit` (Instagram), `Sutliff Emilee` (AI profile), and `emilee_sut` (Threads), and moved into a "new Meta Account" containing only `kelseypaynebd967` (Instagram). If Emilee did not make this change, the email provides a "secure your Meta Account here" disavow link (tokenized; see original email).
+- **Action required:** conditional — no if Emilee/Reed household initiated the profile move; yes if unrecognized (use the disavow/secure link in the original email immediately, review Meta Accounts Center for unauthorized changes, change password, and review sessions/devices).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed").
 - **Related notes:** [[security-alerts|Security alerts]]
 
-## 2026-12-07 — Upwork: second unknown device/browser login, Reynoldsburg OH (UID 1997)
+## 2026-12-08 — Meta: unknown profile moved into Meta Account (UID 2014)
 
-- **Date:** 2026-12-07T16:21:33Z (email Date Mon, 07 Dec 2026 16:21:33 +0000; body event Dec 07, 2026 11:21 AM EST)
-- **UID:** 1997 (INBOX, message-id `<20261207162133.7b3be80f4154d123@mg.upwork.com>`, 25,252 B, no attachments)
-- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com; `X-Mailgun-Tag: template:tnsdecision/hr_login`, Feedback-Id tail `550b37b963badc4cf8629b40`)
-- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
-- **Subject:** An unknown device or browser has been used to access your account
-- **Classification:** relevant — transactional account-security alert (unrecognized-login notification), second Upwork alert of the day. Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
-- **Summary:** Upwork reports another login to account **eizooz** from an unfamiliar location or device: December 07, 2026 11:21 AM, REYNOLDSBURG*, OHIO, UNITED STATES (*city may be the nearest city, not exact). This arrives 25 minutes after the first alert (10:56 AM, DETROIT MI — UID 1996) and is a distinct event (different message-id, different event timestamp/location), not a re-send. Reynoldsburg is in the household's own metro (~20 mi from Pickerington, OH), unlike the out-of-area Detroit login — the sequence is consistent with a local sign-in right after the first notice, but that is an inference and needs a human confirm. Upwork: no further action if expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) under Password and Security settings.
-- **Action required:** yes — confirm both today's Upwork logins (10:56 AM Detroit and 11:21 AM Reynoldsburg). If either was not Reed, reset the Upwork password and enable 2FA; two alerts in 25 minutes warrants a password change regardless.
-- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and security alerts are never auto-unsubscribed even though To contains "reed".
-- **Related notes:** [[security-alerts|Security alerts]] — earlier same-day alert [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
+- **Date:** 2026-12-08T07:53:10Z (email Date Mon, 7 Dec 2026 23:53:10 -0800; event shown as 23:53 7 Dec 2026)
+- **UID:** 2014 (INBOX, message-id `<b3bf79a3-5885-4ba4-ac2b-9c366e23c936@email.meta.com>`, 20,980 B, no attachments)
+- **Sender:** Meta <notification@email.meta.com> (mail-mail.facebook.com; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass p=REJECT header.from=email.meta.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Có phải bạn vừa chuyển các trang cá nhân của mình vào cùng một Tài khoản Meta không? (Vietnamese: "Did you just move your profiles into the same Meta Account?")
+- **Classification:** relevant — transactional Meta account-security alert (profile/account-link change, X-FB-Internal-Notiftype fx_rl_account_link_disavow). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
+- **Summary:** Meta notified Emilee (in Vietnamese) that Instagram profile **kelseypaynebd967** was moved into the same Meta Account as Emilee's profiles: Emilee Sutliff (Facebook), emilee_sut (Instagram), survival_asthe_notsofit (Instagram), Sutliff Emilee (AI/devices and more), and emilee_sut (Threads). Reported event details: 23:53 7 Dec 2026; near Los Angeles, United States; Chrome, Windows. The email offers "This wasn't me" (links to auth.meta.com/forgot_password) and says no action is needed if it was Emilee. Location/device are out of household pattern (household is Pickerington, OH; this shows Los Angeles / Chrome on Windows) and the added Instagram handle is not a known household profile — treat as suspicious unless Emilee confirms.
+- **Action required:** yes (conditional) — if Emilee did NOT move kelseypaynebd967 into her Meta Account, use "This wasn't me" / reset password immediately, review Meta Account Center profiles/devices/sessions, remove the unknown profile, and enable 2FA; if Emilee did this intentionally, no action needed.
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-08 — TeamViewer critical security update (CVE-2026-125690, RCE) (UID 2019)
+
+- **Date:** 2026-12-08T09:32:06Z (email Date Tue, 08 Dec 2026 10:32:06 +0100)
+- **UID:** 2019 (INBOX, message-id `<INX.17111cf420dd87e12c928fe836e.1d7c.1d2f2c3.318c0.1a254da89cd548a@services.teamviewer.com>`, 51,149 B, no attachments)
+- **Sender:** TeamViewer Service <info@services.teamviewer.com> (DKIM pass d=services.teamviewer.com s=inx18316232 + d=inxserver.com; DMARC pass p=reject header.from=services.teamviewer.com; SPF pass; ARC pass google.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Critical security update: Please update TeamViewer now
+- **Classification:** relevant — vendor security advisory / critical patch notice (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers; List-Id present (ESP/template id) but content is a security bulletin, not promo.
+- **Summary:** TeamViewer reports a chain of security vulnerabilities tracked as CVE-2026-125690 that could potentially allow unauthorized remote code execution on affected devices. No indication of active exploitation at time of notice. TeamViewer released security updates and strongly recommends updating all affected installations immediately. Server-side mitigation: devices on affected versions will only accept connections from partners that have successfully connected before; new connections blocked until updated (mitigation does not replace patching). References Security Bulletin TV-2026-1017 (teamviewer.com trust-center) for fixed versions per client/platform and further updates.
+- **Action required:** yes — if any TeamViewer installation is in use on household devices (sutliffserver, desktops, laptops, phones), update to the fixed version listed in TV-2026-1017 ASAP and review managed devices for outdated installs. If TeamViewer is not used, no action needed.
+- **Unsubscribe:** none — transactional security notice; no List-Unsubscribe header; To contains "reed" but message is not promo so no auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]

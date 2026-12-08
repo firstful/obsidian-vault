@@ -1680,6 +1680,16 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a24e5eae8f-c2f6357c-207c-4451-9ecd-3d025e3c1815-000000@email.amazonses.com>
 - **UID:** 1978 (INBOX)
 - **Related notes:** [[amazon-orders]]
+## 2026-12-08 — Amazon shipping notification: 5 items (Shoes, Learning & Education, and more) — Shipped (UID 2020)
+
+- **Date:** 2026-12-08 09:41:31 +0000
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 5 items: Shoes, Learning & Education, and more
+- **Summary:** Amazon shipment-tracking notice (`shipment-tracking@amazon.com`): "Emilee, your package was shipped!" / status step Shipped. Order #112-9927733-8331458 (same order as confirmation UID 1978, 2026-12-07, 5 items, Shoes/Learning & Education/and more, $96.63). Total $96.63 (from body). ETA "Arriving Thursday" (soft — no calendar note). No List-Unsubscribe/Precedence/List-Id headers; To is Emilee (not a Reed mailbox) so no auto-unsubscribe. Promo/marketing shipping notice but logged as Amazon paper trail per household convention.
+- **Action required:** no — informational shipping notice; no Rook action.
+- **Message-ID:** <010001a25507993a-21e040fd-ff41-4197-b2e1-3a96805a4d18-000000@email.amazonses.com>
+- **UID:** 2020 (INBOX)
+- **Related notes:** [[amazon-orders]] (same order as [[amazon-orders#2026-12-07 — Amazon order confirmation: 5 items (Shoes, Learning & Education, and more) (UID 1978)|UID 1978 confirmation]])
 
 ## 2026-12-07 — Amazon shipping notification: 1 item (Toys & Games) — Shipped (UID 2005)
 
