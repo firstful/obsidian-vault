@@ -424,53 +424,15 @@ tags: [email-triage, security-alerts]
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
 
-## 2026-12-07 — Upwork: unknown device or browser login (UID 1996)
+## 2026-12-08 — Meta/Instagram: profile moved into a new Meta Account (UID 2015)
 
-- **Date:** 2026-12-07T15:56:03Z (email Date Mon, 07 Dec 2026 15:56:03 +0000; body event clock Dec 07, 2026 10:56 AM)
-- **UID:** 1996 (INBOX, message-id `<20261207155603.e23224325a5a4fd0@mg.upwork.com>`, 25,259 B, no attachments)
-- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com)
-- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
-- **Subject:** An unknown device or browser has been used to access your account
-- **Classification:** relevant — transactional account-security alert (unrecognized-login notification). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers (X-Mailgun-Tag `template:tnsdecision/hr_login`).
-- **Summary:** Upwork reports a login to the account **eizooz** from an unfamiliar location or device. Event details: December 07, 2026 10:56 AM; DETROIT*, MICHIGAN, UNITED STATES (*city may be the nearest city, not exact). Upwork states no action is needed if the login was expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) in Password and Security settings. Household is in Pickerington, OH — Detroit is out of area, so this needs a human confirm.
-- **Action required:** yes — confirm whether this login was Reed (e.g. VPN/private browsing can trigger it); if unrecognized, reset the Upwork password and enable 2FA.
-- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and relevant mail is never auto-unsubscribed even though To contains "reed".
+- **Date:** 2026-12-08T07:55:58Z (email Date Mon, 7 Dec 2026 23:55:58 -0800)
+- **UID:** 2015 (INBOX, message-id `<dc542c85-7f40-4d88-9e3a-025d7d1b957b@account.meta.com>`, 18,236 B, no attachments)
+- **Sender:** Meta <noreply@account.meta.com> (DKIM pass d=account.meta.com s=s2048-2024-q3; DMARC pass p=REJECT; SPF pass; ARC pass)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Did you just move a profile into your new Meta Account?
+- **Classification:** relevant — transactional account-security notice (Meta Account profile move). Not marketing; List-Unsubscribe header present (Instagram one-click) but this is a security/account-change notice, not promo. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta notified that Instagram profile `kelseypaynebd967` was moved out of the same Meta Account as Emilee Sutliff (Facebook), `emilee_sut` (Instagram), `survival_asthe_notsofit` (Instagram), `Sutliff Emilee` (AI profile), and `emilee_sut` (Threads), and moved into a "new Meta Account" containing only `kelseypaynebd967` (Instagram). If Emilee did not make this change, the email provides a "secure your Meta Account here" disavow link (tokenized; see original email).
+- **Action required:** conditional — no if Emilee/Reed household initiated the profile move; yes if unrecognized (use the disavow/secure link in the original email immediately, review Meta Accounts Center for unauthorized changes, change password, and review sessions/devices).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed").
 - **Related notes:** [[security-alerts|Security alerts]]
-
-## 2026-12-07 — Upwork: second unknown device/browser login, Reynoldsburg OH (UID 1997)
-
-- **Date:** 2026-12-07T16:21:33Z (email Date Mon, 07 Dec 2026 16:21:33 +0000; body event Dec 07, 2026 11:21 AM EST)
-- **UID:** 1997 (INBOX, message-id `<20261207162133.7b3be80f4154d123@mg.upwork.com>`, 25,252 B, no attachments)
-- **Sender:** Upwork Notification <donotreply@upwork.com> (Mailgun relay mg.upwork.com; DKIM pass d=mg.upwork.com s=k1 + d=mailgun.org s=mg; SPF pass; DMARC pass policy=reject header.from=upwork.com; ARC pass google.com; `X-Mailgun-Tag: template:tnsdecision/hr_login`, Feedback-Id tail `550b37b963badc4cf8629b40`)
-- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
-- **Subject:** An unknown device or browser has been used to access your account
-- **Classification:** relevant — transactional account-security alert (unrecognized-login notification), second Upwork alert of the day. Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
-- **Summary:** Upwork reports another login to account **eizooz** from an unfamiliar location or device: December 07, 2026 11:21 AM, REYNOLDSBURG*, OHIO, UNITED STATES (*city may be the nearest city, not exact). This arrives 25 minutes after the first alert (10:56 AM, DETROIT MI — UID 1996) and is a distinct event (different message-id, different event timestamp/location), not a re-send. Reynoldsburg is in the household's own metro (~20 mi from Pickerington, OH), unlike the out-of-area Detroit login — the sequence is consistent with a local sign-in right after the first notice, but that is an inference and needs a human confirm. Upwork: no further action if expected; otherwise reset the password immediately via the emailed link and optionally enable two-step verification (text message) under Password and Security settings.
-- **Action required:** yes — confirm both today's Upwork logins (10:56 AM Detroit and 11:21 AM Reynoldsburg). If either was not Reed, reset the Upwork password and enable 2FA; two alerts in 25 minutes warrants a password change regardless.
-- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header, and security alerts are never auto-unsubscribed even though To contains "reed".
-- **Related notes:** [[security-alerts|Security alerts]] — earlier same-day alert [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
-
-## 2026-12-08 — Meta profile moved out of Meta Account (Instagram kelseypaynebd967; UID 2016)
-
-- **UID:** 2016 (INBOX)
-- **Date:** 2026-12-08 07:55:58Z (Mon, 07 Dec 2026 23:55:58 -0800)
-- **From:** Meta <security@facebookmail.com>
-- **To:** Emilee Sutliff <emilee.sutliff@gmail.com>
-- **Subject:** Did you just move a profile out of your Meta Account?
-- **Message-ID:** `<588c179c-6297-4c79-a7b6-31f6a4ac3765@facebookmail.com>`
-- **Classification:** relevant — Meta/Facebook account-security alert (profile removed from Meta Account / possible unauthorized account change). Not marketing.
-- **Summary:** Meta notified Emilee that Instagram profile `kelseypaynebd967` was moved out of the same Meta Account as Emilee Sutliff (Facebook), `emilee_sut` (Instagram), `survival_asthe_notsofit` (Instagram), `Sutliff Emilee` (AI, devices and more), and `emilee_sut` (Threads). Reported change details: Tuesday, December 8, 2026 at 2:55 PM (+07); near Los Angeles, United States; Chrome, Windows. Email states the moved profile was not deleted so it can be restored if unauthorized. Auth: DKIM pass (facebookmail.com, s1024-2013-q3), SPF pass, DMARC pass (policy=reject) per transit headers; ARC pass. No List-Unsubscribe headers. To is Emilee's mailbox (not Reed).
-- **Action required:** yes (if Emilee did not move `kelseypaynebd967` out of her Meta Account, use the "This wasn't me" / disavow flow in the email immediately, review Meta Account Center linked profiles/devices, and secure the account; if Emilee made this change, no action needed).
-- **Related notes:** [[security-alerts]]
-## 2026-12-08 — Meta account suspended / suspicious activity (checkpoint recovery) (UID 2017)
-
-- **Date:** 2026-12-08T07:57:32Z (email Date Mon, 07 Dec 2026 23:57:32 -0800)
-- **UID:** 2017 (INBOX, message-id `<f2468a20-af68-436c-acfd-49caf8d758f7@email.meta.com>`, 17,247 B, no attachments)
-- **Sender:** Meta <notification@email.meta.com> (ZuckMail; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass policy=reject header.from=email.meta.com; ARC pass google.com)
-- **To:** emilee.sutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
-- **Subject:** Hành vi đáng ngờ trên Tài khoản Meta của bạn (Vietnamese: "Suspicious activity on your Meta account")
-- **Classification:** relevant — account-security alert / account suspension notice (possible unauthorized access). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
-- **Summary:** Meta notified Emilee (in Vietnamese) that her Meta account was suspended to protect her because someone else may have accessed it without authorization. To regain access, Meta requires completing recovery steps (enter code sent to email/phone, review account info, change password). If recovery is not completed, the account remains suspended. Email includes a Meta checkpoint recovery CTA (auth.meta.com checkpoint link). Auth headers pass (DKIM/SPF/DMARC/ARC).
-- **Action required:** yes — if Emilee owns this Meta account and recognizes the lockout, complete recovery via official Meta flow (prefer navigating directly in Meta app/site rather than trusting email links blindly). If unrecognized or she did not trigger this, treat as a potential account-compromise signal: do not use the link, check account security directly via official Meta surfaces, change password, and review sessions/devices.
-- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
-- **Related notes:** [[security-alerts|Security alerts]] — same-day related Meta alert [[security-alerts#2026-12-08 — Meta profile moved out of Meta Account (Instagram kelseypaynebd967; UID 2016)]]
