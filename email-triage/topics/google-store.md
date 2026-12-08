@@ -17,3 +17,15 @@ tags: [email-triage, google-store]
 - **Action required:** no (informational receipt; optional: review/cancel subscription in Google Store before 2026-12-27 if unwanted)
 - **Classification:** relevant (transactional subscription receipt/billing)
 - **Related notes:** [[2026-12-27 - Pixel Care+ renewal charge]]
+
+## 2026-12-03 — Google Store backup payment methods update (UID 1834)
+
+- **UID:** 1834 (INBOX)
+- **Date:** 2026-12-03T17:24:15Z
+- **Sender:** Google Payments <payments-noreply@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** We're updating how backup payment methods work on the Google Store
+- **Message-ID:** <e7a32db83aef37cdcbbcc1b355da009f12a27e1b-20420813-111927760@google.com>
+- **Summary:** Mandatory Google Payments service announcement. Starting soon (rolling out over the next few months), if backup payment methods are turned on, Google Store subscriptions will use selected backup payment methods when the primary payment method fails. If backup payment methods were previously turned off, review settings to add/remove backups. Review/manage backup payment settings link provided. No specific amount, due date, or required action stated. Auth: DKIM pass (google.com), SPF pass, DMARC pass (policy=reject), ARC pass; no List-Unsubscribe headers observed.
+- **Action required:** no (informational service announcement; optional: review backup payment settings)
+- **Classification:** relevant (transactional Google Store/Payments policy update)

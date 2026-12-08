@@ -350,3 +350,114 @@ tags: [email-triage, security-alerts]
 - **Summary:** MyDisney/ESPN sent a one-time passcode for an ESPN sign-in to reedsut@gmail.com. Unlike the Meta/Instagram login-code family (UIDs 1218/1219/1224/1428), the code is NOT in the subject — it is body-only, so no audited body fetch was made and the short-lived bearer secret is deliberately not recorded in the vault. If Reed did not initiate the ESPN sign-in, treat as a potential account-takeover attempt and secure the ESPN/MyDisney account (change password, review active sessions, enable 2FA).
 - **Action required:** yes (time-sensitive) — enter the code at ESPN if Reed initiated the sign-in; if not requested, change the ESPN/MyDisney account password immediately and review account security / active sessions.
 - **Related notes:** [[security-alerts|Security alerts]], [[espn-fantasy-football|ESPN fantasy football]]
+
+## 2026-12-03 — Branch Insurance one-time verification code (UID 1825)
+
+- **Date:** 2026-12-03T15:34:37Z (email Date Thu, 03 Dec 2026 15:34:37 +0000)
+- **UID:** 1825 (INBOX, message-id <udK0xFFUTO6Vv5xBzO8bCg@geopod-ismtpd-20>, 17,315 B, no attachments)
+- **Sender:** Branch Insurance <donotreply@ourbranch.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your Branch Verification Code
+- **Classification:** relevant — transactional account-security/verification one-time code (not marketing). No List-Unsubscribe / bulk headers. To contains "reed" but this is transactional security mail → no auto-unsubscribe.
+- **Summary:** Branch Insurance sent a one-time verification code for account sign-in/verification to reedsut@gmail.com. The code is in the message body (not the subject); the short-lived bearer code was not recorded in the vault. If Reed did not initiate the Branch verification, treat as a potential account-takeover attempt and secure the Branch account (change password, review account activity/sessions, enable 2FA if available).
+- **Action required:** yes (time-sensitive) — enter the code at Branch if Reed initiated the verification; if not requested, secure the Branch account immediately.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-03 — Nationwide Children's MyChart new device linked (UID 1836)
+
+- **Date:** 2026-12-03T17:26:52Z (email Date Thu, 3 Dec 2026 12:26:52 -0500)
+- **UID:** 1836 (INBOX, message-id <7d22cea7-6a83-47dc-abe1-120593a1587f@H2PWEXCHSVR02.childrensroot.net>, 13,711 B, no attachments)
+- **Sender:** Nationwide Children's MyChart <donotreply@nationwidechildrens.org>
+- **To:** emileesutliff@gmail.com
+- **Subject:** New Device Linked to your Nationwide Children's MyChart Account
+- **Classification:** relevant — transactional account-security notice (new mobile device linked to MyChart account). Not marketing; no List-Unsubscribe. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Nationwide Children's MyChart notified Emilee that a new mobile device was linked to her MyChart account. If Emilee made this change, no action is needed. If not, contact MyChart Technical Support at 614-938-3000. DKIM/SPF/DMARC pass (nationwidechildrens.org); no List-Unsubscribe/Precedence bulk signals.
+- **Action required:** conditional — no if Emilee linked the device; yes if unrecognized (contact 614-938-3000 for MyChart Technical Support and secure the MyChart account immediately).
+- **Related notes:** [[security-alerts|Security alerts]], [[medical-appointments|Medical appointments]]
+
+## 2026-12-04 — Airbnb new login from Chrome Mobile using Android 10 (UID 1858)
+
+- **Date:** 2026-12-04T03:32:10Z (email Date Fri, 04 Dec 2026 03:32:10 +0000)
+- **UID:** 1858 (INBOX, message-id `<bf7YuF4SSiC0qK1-UAFGUA@geopod-ismtpd-53>`, 26,151 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Account activity: New login from Chrome Mobile using Android 10
+- **Classification:** relevant — transactional account-security new-device login alert (not marketing). Legitimate Airbnb MTA (SendGrid/airbnb.com, DKIM/SPF/DMARC pass per headers). To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe. No List-Unsubscribe / bulk headers.
+- **Summary:** Airbnb reports a new login to Emilee's Airbnb account from a new device: Chrome Mobile using Android 10, on Thu Dec 3 2026, 10:32 PM EST, approximate location Pickerington, United States. If recognized, no action needed. If not recognized, review/secure the Airbnb account immediately (change password, review active sessions/logins, enable 2FA). Delivered to emileesutliff@gmail.com then forwarded via Cloudflare Email Routing to ingest@ffilt.us (Delivered-To reed@ffilt.us). No attachments.
+- **Action required:** conditional — no if Emilee initiated the login; yes if unrecognized (review account at Airbnb, change password, sign out of other sessions).
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-04 — Airbnb: passkey added (UID 1860)
+
+- **Date:** 2026-12-04T03:32:23Z (email Date Fri, 04 Dec 2026 03:32:23 UTC; body clock Thu, Dec 3, 2026, 10:32 PM EST)
+- **UID:** 1860 (INBOX, message-id `<bgwhe3BASXS2xWDxd0P_PA@geopod-ismtpd-33>`, 26,184 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com> (SendGrid relay; DKIM pass d=automated.airbnb.com s=s1 + d=sendgrid.info; DMARC pass p=REJECT; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Account activity: Passkey added
+- **Classification:** relevant — transactional account-security notice (passkey credential added to an Airbnb account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Airbnb (X-Template TRUST_ACCOUNT_ALERT_PASSKEY_CREDENTIAL_ADDED, X-User-ID 325579391) reports a passkey was added to the Airbnb account for emileesutliff@gmail.com ("Did you add a passkey? We noticed a change to your login settings."). Event details: Thu, Dec 3, 2026, 10:32 PM EST; Pickerington, United States; device Chrome Mobile using Android 10. If Emilee added the passkey, no action needed. If not, review/secure the Airbnb account via the "Review my account" link. No attachments. DKIM/SPF/DMARC pass.
+- **Action required:** conditional — no if Emilee added the passkey; yes if unrecognized (review Airbnb account security, remove the unrecognized passkey, change password).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-04 — HealthSafe ID password changed (UID 1888)
+
+- **Date:** 2026-12-04T17:49:02Z (email Date Fri, 4 Dec 2026 17:49:02 +0000)
+- **UID:** 1888 (INBOX, message-id `<010f01a2422c7fc9-cdfb75cf-20f7-445a-a7c3-49f3e6880942-000000@us-east-2.amazonses.com>`, 14,906 B, no attachments)
+- **Sender:** HealthSafe ID-NoReply <noreply@identity.healthsafe-id.com> (Amazon SES; DKIM pass d=identity.healthsafe-id.com s=bfn4ntjf5q4twi4if6jfchzguagmrpvb + d=amazonses.com; DMARC pass p=REJECT header.from=identity.healthsafe-id.com; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail → Cloudflare Email Routing → ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Your HealthSafe ID account was updated
+- **Classification:** relevant — transactional account-security notice (password changed on HealthSafe ID account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** HealthSafe ID (Optum) notified Emilee that the password for her HealthSafe ID account was updated. If Emilee did not make this change or needs assistance, the message directs calling 1-855-427-4682. No links/attachments requiring action in the body beyond the support number; mailbox is unmonitored (do not reply).
+- **Action required:** conditional — no if Emilee changed the password; yes if unrecognized (call 1-855-427-4682 immediately and secure the HealthSafe ID account / review linked health accounts).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)
+
+- **Date:** 2026-12-04T18:54:33Z (email Date Fri, 04 Dec 2026 18:54:33 +0000; body event Fri, Dec 4, 2026, 1:54 PM EST)
+- **UID:** 1891 (INBOX)
+- **Message-ID:** `<DRDbHmzJQCq7H1rd5s_mtw@geopod-ismtpd-84>` (26,724 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com> (SendGrid relay; DKIM pass d=automated.airbnb.com s=s1 + d=sendgrid.info; DMARC pass p=REJECT header.from=airbnb.com; SPF pass; ARC pass google.com)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Account activity: New payment method added
+- **Classification:** relevant — transactional account-security/billing notice (new payment method added to Airbnb account). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Airbnb account-activity alert reports a new payment method was added to Emilee's Airbnb account (X-User-ID 325579391, same account as recent Airbnb security alerts). Payment method: Mastercard 4317. Event: Fri, Dec 4, 2026, 1:54 PM EST; Pickerington, United States; device Unknown Browser using Unknown OS. If Emilee added the card, no action needed. If not recognized, review the Airbnb account immediately via "Review my account", remove the unrecognized payment method, review recent activity/charges/bookings, and secure the account (change password, sign out other sessions, enable 2FA).
+- **Action required:** conditional — no if Emilee added Mastercard 4317; yes if unrecognized (review/remove payment method, check for unauthorized charges/bookings, secure account now).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-08 — Meta/Instagram: profile moved into a new Meta Account (UID 2015)
+
+- **Date:** 2026-12-08T07:55:58Z (email Date Mon, 7 Dec 2026 23:55:58 -0800)
+- **UID:** 2015 (INBOX, message-id `<dc542c85-7f40-4d88-9e3a-025d7d1b957b@account.meta.com>`, 18,236 B, no attachments)
+- **Sender:** Meta <noreply@account.meta.com> (DKIM pass d=account.meta.com s=s2048-2024-q3; DMARC pass p=REJECT; SPF pass; ARC pass)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Did you just move a profile into your new Meta Account?
+- **Classification:** relevant — transactional account-security notice (Meta Account profile move). Not marketing; List-Unsubscribe header present (Instagram one-click) but this is a security/account-change notice, not promo. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta notified that Instagram profile `kelseypaynebd967` was moved out of the same Meta Account as Emilee Sutliff (Facebook), `emilee_sut` (Instagram), `survival_asthe_notsofit` (Instagram), `Sutliff Emilee` (AI profile), and `emilee_sut` (Threads), and moved into a "new Meta Account" containing only `kelseypaynebd967` (Instagram). If Emilee did not make this change, the email provides a "secure your Meta Account here" disavow link (tokenized; see original email).
+- **Action required:** conditional — no if Emilee/Reed household initiated the profile move; yes if unrecognized (use the disavow/secure link in the original email immediately, review Meta Accounts Center for unauthorized changes, change password, and review sessions/devices).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed").
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-08 — Meta: unknown profile moved into Meta Account (UID 2014)
+
+- **Date:** 2026-12-08T07:53:10Z (email Date Mon, 7 Dec 2026 23:53:10 -0800; event shown as 23:53 7 Dec 2026)
+- **UID:** 2014 (INBOX, message-id `<b3bf79a3-5885-4ba4-ac2b-9c366e23c936@email.meta.com>`, 20,980 B, no attachments)
+- **Sender:** Meta <notification@email.meta.com> (mail-mail.facebook.com; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass p=REJECT header.from=email.meta.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Có phải bạn vừa chuyển các trang cá nhân của mình vào cùng một Tài khoản Meta không? (Vietnamese: "Did you just move your profiles into the same Meta Account?")
+- **Classification:** relevant — transactional Meta account-security alert (profile/account-link change, X-FB-Internal-Notiftype fx_rl_account_link_disavow). Not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
+- **Summary:** Meta notified Emilee (in Vietnamese) that Instagram profile **kelseypaynebd967** was moved into the same Meta Account as Emilee's profiles: Emilee Sutliff (Facebook), emilee_sut (Instagram), survival_asthe_notsofit (Instagram), Sutliff Emilee (AI/devices and more), and emilee_sut (Threads). Reported event details: 23:53 7 Dec 2026; near Los Angeles, United States; Chrome, Windows. The email offers "This wasn't me" (links to auth.meta.com/forgot_password) and says no action is needed if it was Emilee. Location/device are out of household pattern (household is Pickerington, OH; this shows Los Angeles / Chrome on Windows) and the added Instagram handle is not a known household profile — treat as suspicious unless Emilee confirms.
+- **Action required:** yes (conditional) — if Emilee did NOT move kelseypaynebd967 into her Meta Account, use "This wasn't me" / reset password immediately, review Meta Account Center profiles/devices/sessions, remove the unknown profile, and enable 2FA; if Emilee did this intentionally, no action needed.
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-08 — TeamViewer critical security update (CVE-2026-125690, RCE) (UID 2019)
+
+- **Date:** 2026-12-08T09:32:06Z (email Date Tue, 08 Dec 2026 10:32:06 +0100)
+- **UID:** 2019 (INBOX, message-id `<INX.17111cf420dd87e12c928fe836e.1d7c.1d2f2c3.318c0.1a254da89cd548a@services.teamviewer.com>`, 51,149 B, no attachments)
+- **Sender:** TeamViewer Service <info@services.teamviewer.com> (DKIM pass d=services.teamviewer.com s=inx18316232 + d=inxserver.com; DMARC pass p=reject header.from=services.teamviewer.com; SPF pass; ARC pass google.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Critical security update: Please update TeamViewer now
+- **Classification:** relevant — vendor security advisory / critical patch notice (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers; List-Id present (ESP/template id) but content is a security bulletin, not promo.
+- **Summary:** TeamViewer reports a chain of security vulnerabilities tracked as CVE-2026-125690 that could potentially allow unauthorized remote code execution on affected devices. No indication of active exploitation at time of notice. TeamViewer released security updates and strongly recommends updating all affected installations immediately. Server-side mitigation: devices on affected versions will only accept connections from partners that have successfully connected before; new connections blocked until updated (mitigation does not replace patching). References Security Bulletin TV-2026-1017 (teamviewer.com trust-center) for fixed versions per client/platform and further updates.
+- **Action required:** yes — if any TeamViewer installation is in use on household devices (sutliffserver, desktops, laptops, phones), update to the fixed version listed in TV-2026-1017 ASAP and review managed devices for outdated installs. If TeamViewer is not used, no action needed.
+- **Unsubscribe:** none — transactional security notice; no List-Unsubscribe header; To contains "reed" but message is not promo so no auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]

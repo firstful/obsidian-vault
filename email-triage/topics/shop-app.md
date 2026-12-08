@@ -5,6 +5,18 @@ tags: [email-triage, shop-app]
 
 # Shop app (Shopify) — Gift Shop gift-guide and product-recommendation marketing
 
+## 2026-12-03 — Shop: "Your $20 expires soon ⏳" (UID 1826)
+
+- **UID / Message-ID:** 1826 (INBOX) / <E1020100-18EDC95F4D95DD9E-7CC864C3@shopify.com>
+- **Date:** 2026-12-03T15:53:57Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your $20 expires soon ⏳
+- **Summary:** Promotional Shop app (Shopify) reminder that a $20 welcome-gift discount expires soon — "Your $20 welcome gift is waiting / Spend it in any store you like on Shop / Get $20", with a December 5, 2026 claim-by deadline for a $20 discount valid with this email, plus a product carousel (Invizi USA Nundies Youth Pants - Medium $11.50, Loops Lab Starter Set $139.00, Advwin LED Sensory Activity Table with Storage $154.99) and "Get $20" CTA. Footer states "This email contains promotional or sponsored content" and points at Shopify, 151 O'Connor Street, Ground floor, Ottawa ON, K2P 2L8. 70,583 bytes, HTML-only (no text/plain part), no attachments. DKIM pass on email.shop.app (s1) and sendgrid.info (smtpapi), DMARC pass (reject, policy=reject), ARC pass via Gmail forward, SPF pass. RFC 8058 one-click List-Unsubscribe present (shop.app/unsubscribe) with List-Unsubscribe-Post: List-Unsubscribe=One-Click. No order, cart, billing, account, or household action. The December 5 claim window is a promo deadline, not a household obligation — no calendar note.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
 ## 2026-11-10 — Shop: "Need gift recs? Explore the Gift Shop 🎁"
 
 - UID: 672 (INBOX) · message-id: <E1020100-18E6CE241A0869AB-719DED09@shopify.com>
@@ -60,3 +72,15 @@ tags: [email-triage, shop-app]
 - Action required: no
 - Classification: promo/marketing.
 - Auto-unsubscribe: NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
+## 2026-12-07 — Shop: "Your cart? It's saved on Shop ☃️" (UID 1976)
+
+- **UID / Message-ID:** 1976 (INBOX) / <E1020100-18EED7E9680B19F5-FC78180C@shopify.com>
+- **Date:** 2026-12-07T02:31:39Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your cart? It's saved on Shop ☃️
+- **Summary:** Cart-abandonment promo from the Shop app (Shopify) reminding the recipient that a saved cart is waiting on Shop. Marketing only — no order, billing, deadline, or household action. 109,085 bytes, no attachments.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
