@@ -385,6 +385,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Airbnb passkey added (UID 1860, action conditional) → [[security-alerts#2026-12-04 — Airbnb: passkey added (UID 1860)]]
   - 2026-12-04 — HealthSafe ID password changed (UID 1888, action conditional) → [[security-alerts#2026-12-04 — HealthSafe ID password changed (UID 1888)]]
   - 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891, action conditional) → [[security-alerts#2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)]]
+  - 2026-12-08 — Meta profile moved out of Meta Account (kelseypaynebd967, Instagram; Los Angeles/Chrome/Windows; action YES if not Emilee) (UID 2016) → [[security-alerts#2026-12-08 — Meta profile moved out of Meta Account (Instagram kelseypaynebd967; UID 2016)]]
   - 2026-12-07 — Upwork unknown device/browser login, account eizooz, Detroit MI, action YES if unrecognized (UID 1996) → [[security-alerts#2026-12-07 — Upwork: unknown device or browser login (UID 1996)]]
   - 2026-12-07 — Upwork second unknown device/browser login, account eizooz, Reynoldsburg OH (in-area), action YES if unrecognized (UID 1997) → [[security-alerts#2026-12-07 — Upwork: second unknown device or browser login, Reynoldsburg OH (UID 1997)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
