@@ -449,3 +449,15 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes (conditional) — if Emilee did NOT move kelseypaynebd967 into her Meta Account, use "This wasn't me" / reset password immediately, review Meta Account Center profiles/devices/sessions, remove the unknown profile, and enable 2FA; if Emilee did this intentionally, no action needed.
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-08 — TeamViewer critical security update (CVE-2026-125690, RCE) (UID 2019)
+
+- **Date:** 2026-12-08T09:32:06Z (email Date Tue, 08 Dec 2026 10:32:06 +0100)
+- **UID:** 2019 (INBOX, message-id `<INX.17111cf420dd87e12c928fe836e.1d7c.1d2f2c3.318c0.1a254da89cd548a@services.teamviewer.com>`, 51,149 B, no attachments)
+- **Sender:** TeamViewer Service <info@services.teamviewer.com> (DKIM pass d=services.teamviewer.com s=inx18316232 + d=inxserver.com; DMARC pass p=reject header.from=services.teamviewer.com; SPF pass; ARC pass google.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Critical security update: Please update TeamViewer now
+- **Classification:** relevant — vendor security advisory / critical patch notice (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers; List-Id present (ESP/template id) but content is a security bulletin, not promo.
+- **Summary:** TeamViewer reports a chain of security vulnerabilities tracked as CVE-2026-125690 that could potentially allow unauthorized remote code execution on affected devices. No indication of active exploitation at time of notice. TeamViewer released security updates and strongly recommends updating all affected installations immediately. Server-side mitigation: devices on affected versions will only accept connections from partners that have successfully connected before; new connections blocked until updated (mitigation does not replace patching). References Security Bulletin TV-2026-1017 (teamviewer.com trust-center) for fixed versions per client/platform and further updates.
+- **Action required:** yes — if any TeamViewer installation is in use on household devices (sutliffserver, desktops, laptops, phones), update to the fixed version listed in TV-2026-1017 ASAP and review managed devices for outdated installs. If TeamViewer is not used, no action needed.
+- **Unsubscribe:** none — transactional security notice; no List-Unsubscribe header; To contains "reed" but message is not promo so no auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]
