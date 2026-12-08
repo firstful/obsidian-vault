@@ -23,3 +23,8 @@ Expected delivery of Sam's Club order 8000-0011-8924-681 (9 items, $220.23 incl.
 - Payment: card ending 4780 ($220.23), charged at ship/pickup
 
 Source: email-triage ledger entry (UID 2002). Set `status: done` once delivered.
+
+
+## Delay notice (UID 2012, 2026-12-08)
+
+Sam's Club notified that some items in this order will arrive later than planned (Member's Mark Premium Baby Diapers, sizes newborn, qty 3 among them). No revised delivery date provided; cancellation can be requested in order details. Original expected delivery Tue, Dec 8, 2026 no longer applies — await updated delivery notice.
