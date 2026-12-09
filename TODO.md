@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-08
+created: 2026-12-09
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 12 | High: 25 | Medium: 42 | Low: 38
-- Retired as complete: 2
-- Generated: 2026-12-08T06:41:55Z
+- Critical: 13 | High: 25 | Medium: 43 | Low: 39
+- Retired as complete: 0
+- Generated: 2026-12-09T06:31:31Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -26,13 +26,14 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — past-due medical balance; pay or fold into plan, Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
 - [ ] South Central Power electric bill due $331.00 (due 2026-12-04, now overdue) — utility bill past due — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Chuck E. Cheese FUN PASS $7.99 PAST DUE (invoice 9094356, billed 2026-12-03, Dec 3–Jan 3; membership paused) — 4th notice (UID 2003, 2026-12-07); update card via Recurly to reactivate and avoid $10 late-payment deactivation fee — [[2026-12-03 - Chuck E. Cheese membership renewal charge]], [[chuck-e-cheese]]
+- [ ] Airbnb free cancellation deadline (Logan OH stay HM3C83929K) 2026-12-09 — free-cancel window closes today; decide today — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 
 ## High
+- [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if Emilee did not make this change, use the "This wasn't me" disavow flow in the email immediately, review Meta Account Center linked profiles/devices, and secure the account; if Emilee made it, no action needed — [[security-alerts]]
 - [ ] Upwork: confirm two unknown device/browser logins (2026-12-07 ~10:56 AM Detroit + 11:21 AM Reynoldsburg, OH; UIDs 1996/1997) — if either not Reed, reset password and enable 2FA; two alerts in 25 min warrants password change regardless — [[security-alerts]]
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — due date passed; verify payment posted (autopay?) — [[2026-12-05 - Google Store Financing payment due]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] Airbnb free cancellation deadline (Logan OH stay HM3C83929K) 2026-12-09 — decide before free-cancel window closes (tomorrow) — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 - [ ] T-Mobile bill due $22.60 (2026-12-10) — upcoming bill; verify replacement card 4772 stays on file before AutoPay — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
 - [ ] Manning book review questionnaire deadline (2026-12-13) — deadline approaching; respond or skip — [[2026-12-13 - Manning book review questionnaire deadline]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
@@ -66,6 +67,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
 - [ ] Sam's Club order 8000-0011-8924-681 expected delivery 2026-12-08 $220.23 (9 items, card 4780) — track delivery/receipt — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
 - [ ] Amazon order 112-5896464-8862651 expected delivery 2026-12-08 $8.53 — track delivery/receipt — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
+- [ ] Walmart order 2000155-96395644 expected delivery 2026-12-08/2026-12-09 — track delivery/receipt — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
 - [ ] eBay order 23-15488-54747 expected delivery 2026-12-07 $35.22 — date passed; confirm received — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
 - [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — date passed; confirm delivered/charged — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] Sandy Beach Resort stay Dec 17-20 2026 (conf 416767) — balance due $218.12; review reservation details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
@@ -102,6 +104,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Bambu Lab verification code (UID 1998, 2026-12-07) — confirm request was self-initiated; if not, secure account (code likely expired) — [[bambu-lab]], [[security-alerts]]
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
 - [ ] Temu Terms of Use and Privacy Policy effective (2026-12-07) — informational policy update, review if desired — [[2026-12-07 - Temu Terms of Use and Privacy Policy effective]]
+- [ ] OpenRouter DPA update effective (2027-01-10) — informational policy update; review sensitive-data routing if desired — [[2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
 - [ ] Foxen 2027 benefits plan year begins (2027-01-01) — future benefits milestone, review when closer — [[2027-01-01 - Foxen 2027 benefits plan year begins]]
 - [ ] Auto insurance installment $119.98 (2027-02-19, Branch Insurance) — future scheduled installment — [[2027-02-19 - Auto insurance installment]]
 - [ ] Auto insurance installment $119.98 (2027-03-19, Branch Insurance) — future scheduled installment — [[2027-03-19 - Auto insurance installment]]
@@ -139,5 +142,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- [x] Walmart order 2000155-48635248 delivery window (2026-12-07 6am-8am) — delivered 2026-12-07 7:04am (11 items arrived, 1 unavailable; act-by window closed) — [[2026-12-07 - Walmart order 2000155-48635248 delivered]], [[walmart-orders]]
-- [x] Walmart order 2000155-48635248 unavailable item act-by 2:00pm (2026-12-07) — act-by window passed and topic updated/closed — [[2026-12-07 - Walmart order 2000155-48635248 unavailable item act by 2-00pm]], [[walmart-orders]]
+- None
