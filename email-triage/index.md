@@ -143,6 +143,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear), $8.53, order #112-5896464-8862651, action no (UID 1917) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear) (UID 1917)]]
   - 2026-12-05 — Amazon order confirmation: 1 item (Headphones), $18.14, order #112-9993401-5835454, action no (UID 1919) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Headphones) (UID 1919)]]
   - 2026-12-08 — Amazon shipped: 5 items (Shoes, Learning & Education, and more), $96.63, order #112-9927733-8331458, action no (UID 2020) → [[amazon-orders#2026-12-08 — Amazon shipping notification: 5 items (Shoes, Learning & Education, and more) — Shipped (UID 2020)]]
+  - 2026-12-10 — Amazon order confirmation: 6 items (Tea, Snacks, and more), $177.95, order #112-4748303-8797849, action no (UID 2119) → [[amazon-orders#2026-12-10 — Amazon order confirmation: 6 items (Tea, Snacks, and more) (UID 2119)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
