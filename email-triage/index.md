@@ -669,6 +669,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
   - 2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120), $42.69, arrives Sat Dec 12, action no → [[target#2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120)]]
+  - 2026-12-10 — Target Same Day Delivery order confirmed: furReal Gabby the Grow and Roar Tiger (UID 2125, order #912004057941355, $79.99), action no → [[target#2026-12-10 — Target Same Day Delivery order confirmed (UID 2125)]]
   - 2026-12-10 — Target order confirmation: 4 toys (UID 2124), $34.26, arrives Sat Dec 12 / Sun Dec 13, action no → [[target#2026-12-10 — Target order confirmation: 4 toys (UID 2124)]]
   - 2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123, order 912004057941357), $49.09, arrives Mon Dec 14, action no → [[target#2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123)]]
 
