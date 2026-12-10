@@ -101,3 +101,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (81,614 bytes; multipart/alternative text/plain + text/html; tracking pixel present).
 - **Related notes:** (none yet; consider adding a purchase note/calendar if delivery date finalized)
 - **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
+
+## 2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164)
+
+- **Date:** 2026-12-10T21:02:21Z (Thu, 10 Dec 2026 15:02:21 -0600)
+- **UID:** 2164 (INBOX) · message-id: `<f8311de2-8580-4b57-a76d-835cbe518a1f@atl1s07mta1127.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Get ready for something special! Items from order #912004057941356 are about to ship.
+- **Classification:** relevant (transactional shipping notice / payment processed) — the prompt's shipping-notification promo bucket does not override the Target transactional family (X-Delivery: Transactional, order-specific tracking/payment facts); same paper-trail treatment as the Amazon/Walmart shipping conventions.
+- **Summary:** Shipping notice for order #912004057941356 (fulfills the UID 2124 order confirmation, $34.26). Body: "we're getting ready to ship your order — Your shipping label has been created and we processed a payment of $34.26 for your items." Single UPS tracking # 1ZV984250300855093 covers both shipment groups: group 1 (Pets Alive Squirrel Acorn Animal Figure, B. toys Make a Melody Tambourine) and group 2 (Dr. Seuss Plush Grinch: Christmas, Dyson Cord Free Toy Vacuum: Housekeeping Playset). This shipping email states NO arrival dates — "Please allow 24 hours for tracking info to become available" — so the Sat Dec 12 / Sun Dec 13 ETAs from the UID 2124 confirmation stand unchanged; no new calendar notes. Ships to Reed Reed, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Processed payment $34.26 matches the confirmation total exactly (not a re-charge).
+- **Action required:** no — label created, payment processed; track via UPS #1ZV984250300855093 / Target order details. Deliveries expected Sat Dec 12 and Sun Dec 13 per UID 2124.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers (scanned both MIME parts). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass (google.com). Feedback-ID 7284873:250042:136.147.131.4:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (136,130 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** shipping notice for order already ledgered under UID 2124; no unsubscribe (transactional).
