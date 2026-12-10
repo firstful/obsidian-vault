@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage) (UID 2116)
+
+- **Date:** 2026-12-10T00:32:17Z
+- **UID:** 2116 (INBOX, message-id <010001a25d5d7d0e-b3c071a3-541b-487f-9643-dd4b29865dcb-000000@email.amazonses.com>, size 51151, attachments 1: Plaid-2026-12-Invoice.pdf application/pdf 31750B)
+- **Sender:** Plaid <billing@plaid.com> (Amazon SES; dkim/spf/dmarc/arc pass for plaid.com/amazonses.com, policy=reject)
+- **To:** Reed Sutliff <reedsut@gmail.com> (forwarded to reed@ffilt.us; To contains "reed")
+- **Subject:** Plaid Invoice S-384YX9Z2EV-2611 paid for November 2026
+- **Classification:** relevant (transactional billing receipt / invoice-paid notice; not marketing). No List-Unsubscribe/Precedence: bulk observed; Feedback-ID present (Amazon SES). No unsubscribe.
+- **Summary:** Plaid confirmed invoice S-384YX9Z2EV-2611 for service month November 2026 was paid: "We successfully charged your card on file today, December 12 2026." PDF invoice attached (Plaid-2026-12-Invoice.pdf); amount/details are in the attachment (not parsed). Usage also available in Plaid Dashboard. Links point to dashboard.plaid.com (usage/billing/support) and plaid.com/docs/support.plaid.com billing help — no lookalike hosts.
+- **Action required:** no (invoice already charged/paid; informational receipt). Review dashboard/invoice PDF if you want to confirm amount.
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
 ## 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)
 
 - **Date:** 2026-12-01T17:51:12Z
