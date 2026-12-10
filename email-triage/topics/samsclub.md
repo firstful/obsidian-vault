@@ -7,6 +7,17 @@ tags: [email-triage, samsclub]
 
 Sam's Club emails: member marketing blasts and transactional order confirmations.
 
+## 2026-12-10 — Sam's Club order delivery delayed (UID 2129)
+
+- **Date:** 2026-12-10T08:13:40Z
+- **Sender:** SamsClub.com <No-reply@transaction.samsclub.com> · **To:** reedsut@gmail.com
+- **Subject:** Order update: your delivery is delayed.
+- **Message-ID:** <c0eb672c31309e925fab6e02e42835834c3d26c5c636b030fe3049049b941c86@transaction.samsclub.com>
+- **Classification:** relevant (transactional shipping-delay notice; not marketing). No `List-Unsubscribe` / `List-Unsubscribe-Post` / `List-Id` / `Precedence` / `Feedback-ID` headers; no unsubscribe action despite To containing "reed". Auth all pass: DKIM (`d=ib.transaction.transaction.samsclub.com s=smtp1`), SPF pass (Cloudflare Email Routing forward, `Return-Path: <reedsut+caf_=ingest=ffilt.us@gmail.com>`), DMARC pass (`p=reject`, header.from=samsclub.com), ARC pass (google.com). HTML-only (~82 KB raw), no attachments.
+- **Summary:** Delivery-delay update for order **8000-0011-8924-681** (order date Mon, Dec 7, 2026; same order as UID 2002 confirmation and UID 2012 delay notice). Message states "Your recent order will arrive later than planned" and "Your delivery is now expected in the next 1–4 days" (no specific revised delivery date). Delayed items shown: **Member's Mark Premium Baby Diapers, Sizes Newborn - 8** (qty 3, $39.98 ea, $119.94 line). No order total, no payment method, and no cancellation deadline stated. Optional cancellation available via order details if delay is unacceptable.
+- **Action required:** no (optional cancellation via order details if the delay is unacceptable; otherwise await updated delivery notice).
+- **Related notes:** [[purchases/Sam's Club 8000-0011-8924-681]], [[calendar/2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]].
+
 ## 2026-12-08 — Sam's Club order items delayed (UID 2012)
 
 - **Date:** 2026-12-08T02:59:23Z
