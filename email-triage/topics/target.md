@@ -85,3 +85,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (116,357 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
 - **Related notes:** [[purchases/Target 912004057941357]], [[calendar/2026-12-14 - Target order 912004057941357 delivery]]
 - **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+
+## 2026-12-10 — Target Same Day Delivery order confirmed (UID 2125)
+
+- **Date:** 2026-12-10T05:29:34Z
+- **UID:** 2125 (INBOX) · message-id: `<e22d7af3-d2ac-42b9-a600-256908a36918@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** All set! Your Same Day Delivery order ending in 1355 is confirmed.
+- **Classification:** relevant (transactional Same Day Delivery order confirmation)
+- **Summary:** Same Day Delivery order confirmation (order ending 1355). **Order #912004057941355** (2026-12-09 context). Item: furReal Gabby the Grow and Roar Tiger Interactive Growing Plush Tiger, **$79.99 x 1**. Target Circle 360 membership noted (“Delivered free with your membership”). No itemized subtotal/tax/delivery breakdown shown in this email; **temporary card authorization** noted as **$60.53** (stated as order total + 25% to cover special requests/substitutions); final charge reflects items received after delivery and bank authorization may linger 3–5 business days. Shopper will contact once shopping begins; edits allowed until shopper starts.
+- **Action required:** no — order placed; track/manage via Target order details. Expect shopper contact and final receipt after delivery.
+- **Unsubscribe:** n/a — transactional confirmation (no List-Unsubscribe/List-Unsubscribe-Post; Feedback-ID present). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains “reed”.
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass (asp-relay via 209.85.167.47 context per envelope), DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com i=2). Present: Feedback-ID 100019899:1274296:13.111.200.233:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (81,614 bytes; multipart/alternative text/plain + text/html; tracking pixel present).
+- **Related notes:** (none yet; consider adding a purchase note/calendar if delivery date finalized)
+- **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
