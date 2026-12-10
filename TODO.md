@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-09
+created: 2026-12-10
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 13 | High: 25 | Medium: 43 | Low: 39
-- Retired as complete: 0
-- Generated: 2026-12-09T06:31:31Z
+- Critical: 13 | High: 25 | Medium: 47 | Low: 39
+- Retired as complete: 1
+- Generated: 2026-12-10T06:30:12Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -26,7 +26,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — past-due medical balance; pay or fold into plan, Dec 15 autopay covers on-plan only — [[bills/Nationwide Children's Hospital]]
 - [ ] South Central Power electric bill due $331.00 (due 2026-12-04, now overdue) — utility bill past due — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Chuck E. Cheese FUN PASS $7.99 PAST DUE (invoice 9094356, billed 2026-12-03, Dec 3–Jan 3; membership paused) — 4th notice (UID 2003, 2026-12-07); update card via Recurly to reactivate and avoid $10 late-payment deactivation fee — [[2026-12-03 - Chuck E. Cheese membership renewal charge]], [[chuck-e-cheese]]
-- [ ] Airbnb free cancellation deadline (Logan OH stay HM3C83929K) 2026-12-09 — free-cancel window closes today; decide today — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
+- [ ] Airbnb free cancellation deadline PASSED (Logan OH stay HM3C83929K, was 2026-12-09) — free-cancel window closed; decide if you still want the stay or accept paid terms / cancel with penalty — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 
 ## High
 - [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if Emilee did not make this change, use the "This wasn't me" disavow flow in the email immediately, review Meta Account Center linked profiles/devices, and secure the account; if Emilee made it, no action needed — [[security-alerts]]
@@ -34,7 +34,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — due date passed; verify payment posted (autopay?) — [[2026-12-05 - Google Store Financing payment due]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] T-Mobile bill due $22.60 (2026-12-10) — upcoming bill; verify replacement card 4772 stays on file before AutoPay — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
+- [ ] T-Mobile bill due $22.60 (2026-12-10, due today) — verify replacement card 4772 stays on file before AutoPay and confirm payment posts — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
 - [ ] Manning book review questionnaire deadline (2026-12-13) — deadline approaching; respond or skip — [[2026-12-13 - Manning book review questionnaire deadline]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
@@ -65,14 +65,19 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
-- [ ] Sam's Club order 8000-0011-8924-681 expected delivery 2026-12-08 $220.23 (9 items, card 4780) — track delivery/receipt — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
-- [ ] Amazon order 112-5896464-8862651 expected delivery 2026-12-08 $8.53 — track delivery/receipt — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
-- [ ] Walmart order 2000155-96395644 expected delivery 2026-12-08/2026-12-09 — track delivery/receipt — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
+- [ ] Sam's Club order 8000-0011-8924-681 $220.23 (9 items, card 4780) — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
+- [ ] Amazon order 112-5896464-8862651 $8.53 — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
+- [ ] Walmart order 2000155-96395644 — expected 2026-12-08/2026-12-09, dates passed; confirm delivered/received — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
+- [ ] Walmart order 2000155-48635248 — delivery window 2026-12-07 passed and additional shipment expected 2026-12-12; confirm what arrived and track remaining shipment — [[2026-12-07 - Walmart order 2000155-48635248 delivery window]], [[2026-12-12 - Walmart order 2000155-48635248 expected delivery]]
 - [ ] eBay order 23-15488-54747 expected delivery 2026-12-07 $35.22 — date passed; confirm received — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
 - [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — date passed; confirm delivered/charged — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
+- [ ] Target order 912003908636568 (Sony WH-CH530 headphones) $42.69 — expected delivery 2026-12-12; track delivery/receipt — [[2026-12-12 - Target order 912003908636568 delivery]]
+- [ ] Target order 912004057941356 (2 items) $27.48 — expected delivery 2026-12-12; track delivery/receipt — [[2026-12-12 - Target order 912004057941356 delivery (2 items)]]
+- [ ] Target order 912004057941356 (2 items) $14.98 — expected delivery 2026-12-13; track delivery/receipt — [[2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- [ ] Target order 912004057941357 (Costway Kids Drum Set) $49.09 — expected delivery 2026-12-14; track delivery/receipt — [[2026-12-14 - Target order 912004057941357 delivery]]
 - [ ] Sandy Beach Resort stay Dec 17-20 2026 (conf 416767) — balance due $218.12; review reservation details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
-- [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
-- [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free cancellation until 2026-12-09; confirm plan and payment method — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
+- [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (note: free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
+- [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free-cancel window passed 2026-12-09; confirm plan and payment method — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
 - [ ] Water/Sewage next expected issue $349.99 (2027-01-15, Fairfield County Utilities) — future utility bill to budget for — [[2027-01-15 - Water Sewage next expected issue]]
 - [ ] Auto insurance installment $119.98 (2027-01-19, Branch Insurance) — future scheduled installment — [[2027-01-19 - Auto insurance installment]]
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) (2027-01-19) — future medical appointment to keep on radar — [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
@@ -101,6 +106,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Complete ElevenLabs optional AI pre-screen for Forward Deployed Engineer - Software Engineer - USA (UID 1971, 2026-12-06) if interested — optional/no stated deadline; opting out does not affect application — [[elevenlabs]], [[job-applications]]
 
 ## Low
+- [ ] Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118, 2026-12-10) — no action now; follow up if no recruiting response in ~2 weeks — [[job-applications]]
 - [ ] Bambu Lab verification code (UID 1998, 2026-12-07) — confirm request was self-initiated; if not, secure account (code likely expired) — [[bambu-lab]], [[security-alerts]]
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
 - [ ] Temu Terms of Use and Privacy Policy effective (2026-12-07) — informational policy update, review if desired — [[2026-12-07 - Temu Terms of Use and Privacy Policy effective]]
@@ -114,7 +120,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Homeowners policy renewal review (2027-11-13, Branch Insurance) — future renewal review — [[2027-11-13 - Homeowners policy renewal review]]
 - [ ] Put on screen protector — small household errand — [[Todos]]
 - [ ] Potty button — small household errand — [[Todos]]
-- [ ] Order headphones — small household purchase errand — [[Todos]]
 - [ ] Text back peggy — personal communication follow-up — [[Todos]]
 - [ ] Put turkey in bag — time-sensitive household chore; do if still relevant — [[Todos]]
 - [ ] Fish tanks — household maintenance errand — [[Todos]]
@@ -142,4 +147,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- None
+- [x] Order headphones — retired as complete (Target order 912003908636568 placed 2026-12-09 for Sony WH-CH530 headphones, delivery 2026-12-12; [[2026-12-12 - Target order 912003908636568 delivery]])

@@ -5,6 +5,34 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-10 — Thank you for applying to Customer.io (UID 2133)
+
+- **Date:** 2026-12-10T10:25:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2133; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Customer.io
+- **Message-Id:** <20261210102502.945928fdba685535@us.greenhouse-mail.io>
+- **UID:** 2133 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Customer.io**, role **Staff Software Engineer, Product/AI**. Body: "Thanks for applying to our Staff Software Engineer, Product/AI position and expressing interest in Customer.io! We've received your application..." + promise to carefully review and update on match + Careers Page link. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,332 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "1527", "person_id": "517559362", "silo_id": "1", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `945928fdba685535`, 14-digit Mailgun timestamp prefix `20261010102502`, and UID 2133 not previously in topic (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). First Customer.io entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("promise to give you an update" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118)
+
+- **Date:** 2026-12-10T01:47:58Z
+- **Sender:** Talent at Linear <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: 42f68fdc-8bf8-494d-ba1d-094d4c0dc1a3`; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2118; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Thank you for applying to Linear"
+- **Message-Id:** <010001a25da2c684-1d30a547-8061-487f-b705-24bc2ee49155-000000@email.amazonses.com>
+- **UID:** 2118 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's **Senior / Staff Product Engineer, Applied AI** application at **Linear**. Body: thanks for applying; recruiting team reviews every application; if potential fit they'll reach out directly with next steps; if not, they'll close the loop so Reed isn't left wondering; aim to follow up within a week or two (some roles take longer depending on volume/timing). Links: Linear's Blog (Designing remote work at Linear), Sequoia Capital Spotlight (Designing for the Developer), First Round Capital (Linear's Path to Product-Market Fit). No attachments (14,713 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=QUARANTINE), ARC pass (i=1,i=2). No `List-Unsubscribe` header observed — transactional application ACK, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail. Dedupe: Message-Id/UID 2118 not previously in topic → distinct event.
+- **Action required:** no — submission ACK; no next step or deadline. Await recruiting review; follow-up expected within ~1-2 weeks.
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
 
 - **Date:** 2026-12-06T23:02:30Z

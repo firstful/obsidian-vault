@@ -9,7 +9,9 @@ tags: [email-triage, index]
 - [ionos](topics/ionos.md) — IONOS marketing/promotional deal emails (marketing; no List-Unsubscribe header)
   - 2026-12-04 — IONOS: "A deal every day – but only for 24 hours 🎁" (UID 1875), action no → [[ionos#2026-12-04 — "A deal every day – but only for 24 hours 🎁" (UID 1875)]]
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
-- [aerozone](topics/aerozone.md) — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
+- [aerozone](topics/aerozone.md)
+- [plaid](topics/plaid.md) — Plaid payment/billing notices (accounts-receivable/billing via NetSuite; transactional)
+  - 2026-12-10 — Thank you for your payment to Plaid (UID 2115), action no → [[plaid#2026-12-10 — Thank you for your payment to Plaid (UID 2115)]] — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
 - [advance-auto-parts](topics/advance-auto-parts.md) — Advance Auto Parts marketing (win-back / "We Miss You") (marketing; auto-unsubscribe attempted, not completed — truncated List-Unsubscribe JWT)
   - 2026-11-17 — Advance Auto Parts: "We Miss You!" (UID 1035), action no → [[advance-auto-parts#2026-11-17 — "We Miss You!" (UID 1035)]]
   - 2026-12-01 — Advance Auto Parts: "It's Been a While" (UID 1714), action no → [[advance-auto-parts#2026-12-01 — "It's Been a While" (UID 1714)]]
@@ -141,6 +143,8 @@ tags: [email-triage, index]
   - 2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear), $8.53, order #112-5896464-8862651, action no (UID 1917) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Outdoor Gear) (UID 1917)]]
   - 2026-12-05 — Amazon order confirmation: 1 item (Headphones), $18.14, order #112-9993401-5835454, action no (UID 1919) → [[amazon-orders#2026-12-05 — Amazon order confirmation: 1 item (Headphones) (UID 1919)]]
   - 2026-12-08 — Amazon shipped: 5 items (Shoes, Learning & Education, and more), $96.63, order #112-9927733-8331458, action no (UID 2020) → [[amazon-orders#2026-12-08 — Amazon shipping notification: 5 items (Shoes, Learning & Education, and more) — Shipped (UID 2020)]]
+  - 2026-12-10 — Amazon order confirmation: 6 items (Tea, Snacks, and more), $177.95, order #112-4748303-8797849, action no (UID 2119) → [[amazon-orders#2026-12-10 — Amazon order confirmation: 6 items (Tea, Snacks, and more) (UID 2119)]]
+  - 2026-12-10 — Amazon order confirmation: 1 item (Kitchen & Dining), $26.68, order #112-2046212-2890658, Arriving Dec 17, action no (UID 2126) → [[amazon-orders#2026-12-10 — Amazon order confirmation: 1 item (Kitchen & Dining) (UID 2126)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -160,6 +164,8 @@ tags: [email-triage, index]
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
+  - 2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026; UID 2127, action NO) → [[billing#2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026) (UID 2127)]]
+  - 2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage, paid Dec 12; UID 2116, action NO) → [[billing#2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage) (UID 2116)]]
   - 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay, acct 1707, Emilee; UID 1729, action NO) → [[billing#2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)]]
   - 2026-11-30 — Synchrony Google Store Financing payment due 2026-12-05 $22.21 min / $655.24 stmt (acct 2023, Emilee; UID 1694, action YES) → [[billing#2026-11-30 — Synchrony Google Store Financing payment due soon (acct ending 2023) (UID 1694)]]
   - 2026-11-26 — Nationwide Children's past-due balance: $75.00 not on plan, autopay Dec 15 (Emilee; UID 1544, action YES) → [[billing#2026-11-26 — Nationwide Children's past-due balance: $75.00 not on payment plan (UID 1544)]]
@@ -237,6 +243,8 @@ tags: [email-triage, index]
   - 2026-12-03 — McDonald's mobile order receipt: $19.05, Order# EC73 (Columbus/Main), action no (UID 1841) → [[mcdonalds#2026-12-03 — McDonald's mobile order receipt: $19.05 (UID 1841)]]
 - [meta-legal-notices](topics/meta-legal-notices.md) — Meta legal/compliance notices — Model API sub-processor list updates (transactional/legal, not marketing)
   - 2026-12-02 — Meta Model API sub-processor list updated (UID 1800), action no → [[meta-legal-notices#2026-12-02 — Meta Model API sub-processor list updated (UID 1800)]]
+- [meta-platform-notices](topics/meta-platform-notices.md) — Meta/Facebook platform/product notices (retention/policy changes affecting accounts; transactional, not marketing)
+  - 2026-12-10 — Facebook message requests and Marketplace chats retention change (UID 2128), action no → [[meta-platform-notices#2026-12-10 — Facebook message requests and Marketplace chats retention change (UID 2128)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820), action no → [[mixtiles#2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
@@ -252,6 +260,8 @@ tags: [email-triage, index]
   - 2026-12-03 — Your Uber One benefits are still paused ⏰, action YES (UID 1837) → [[uber-one#2026-12-03 — Your Uber One benefits are still paused (UID 1837)]]
   - 2026-11-18 — Reed, your Uber One membership has been paused, action YES (UID 1132) → [[uber-one#2026-11-18 — Reed, your Uber One membership has been paused (UID 1132)]]
   - 2026-11-16 — Reed, add a different payment method, action YES (UID 973) → [[uber-one#2026-11-16 — Reed, add a different payment method (UID 973)]]
+- [upwork](topics/upwork.md) — Upwork marketing/promo emails (Freelancer Plus, profile visibility) (marketing; auto-unsubscribed via RFC 8058 one-click, UID 2117)
+  - 2026-12-10 — Upwork: "Stay visible and respond fast when the right job posts" (UID 2117), action no → [[upwork#2026-12-10 — Upwork: "Stay visible and respond fast when the right job posts" (UID 2117)]]
 - [roosters](topics/roosters.md) — Roosters (Pickerington) Toast pickup-order confirmations and receipts
 - [tim-hortons](topics/tim-hortons.md) — Tim Hortons itemized delivery-order receipts (Tims Rewards; transactional)
   - 2026-11-27 — Tim Hortons delivery order receipt: $30.36, Order# 9897, action no (UID 1562) → [[tim-hortons#2026-11-27 — Tim Hortons delivery order receipt: $30.36 (UID 1562)]]
@@ -333,6 +343,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 46th stuck-sha failure (UID 1866, run 47294144035) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1866)]]
   - 2026-12-04 — Run failed: Gitea mirror - main (9d37763), 47th stuck-sha failure (UID 1904, run 47424098242) → [[gitea-mirror#2026-12-04 — Run failed: Gitea mirror - main (9d37763) (UID 1904)]]
   - 2026-12-05 — Run failed: Gitea mirror - main (9d37763), 48th stuck-sha failure (UID 1921, run 47497075797) → [[gitea-mirror#2026-12-05 — Run failed: Gitea mirror - main (9d37763) (UID 1921)]]
+  - 2026-12-10 — Run failed: Gitea mirror - main (9d37763) (UID 2121, run 48463544056) → [[gitea-mirror#2026-12-10 — Run failed: Gitea mirror - main (9d37763) (UID 2121)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
@@ -357,6 +368,7 @@ tags: [email-triage, index]
   - 2026-12-04 — HealthSafe ID password changed (UID 1888, action conditional) → [[security-alerts#2026-12-04 — HealthSafe ID password changed (UID 1888)]]
   - 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891, action conditional) → [[security-alerts#2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
+  - 2026-12-10 — Order delivery delayed, order 8000-0011-8924-681 (next 1-4 days), action no (UID 2129) → [[samsclub#2026-12-10 — Sam's Club order delivery delayed (UID 2129)]]
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
   - 2026-11-22 — In-store purchase receipt, Reynoldsburg #6326, 99 items, TC# 7738058687663000896056, action no (UID 1327) → [[samsclub#2026-11-22 — In-store purchase receipt (UID 1327)]]
   - 2026-11-19 — Sign-in from new device (UID 1204) → [[samsclub#2026-11-19 — Sign-in from new device (UID 1204)]]
@@ -398,6 +410,7 @@ tags: [email-triage, index]
   - 2026-11-23 — Huntington card ending 4772 added to Google Pay, action no (UID 1342) → [[huntington-bank#2026-11-23 — Your Huntington card ending in 4772 has been added to Google Pay]]
   - 2026-12-04 — Touch ID/Fingerprint or Face ID enabled on Huntington Mobile app, action no (UID 1855) → [[huntington-bank#2026-12-04 — You Successfully Enabled Touch ID/Fingerprint Login or Face ID!]]
   - 2026-12-04 — Huntington Verification Code Requested (unregistered device), action conditional (UID 1887) → [[huntington-bank#2026-12-04 — Huntington Verification Code Requested]]
+  - 2026-12-10 — Statement Available (account ...4710, REEDSUT@gmail.com), action yes (UID 2131) → [[huntington-bank#2026-12-10 — Statement Available (account ...4710, REEDSUT@gmail.com)]]
 - [idme](topics/idme.md) — ID.me / IDMe Wallet welcome and email-confirmation messages (transactional)
   - 2026-11-24 — Welcome to IDMe: new Wallet sign-up for Emilee, email confirmation required (15-min expiry), action YES (Emilee) (UID 1416) → [[idme#2026-11-24 — Welcome to IDMe (UID 1416)]]
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
@@ -510,6 +523,8 @@ tags: [email-triage, index]
   - 2026-12-03 — ZoomInfo hiring decision, not moving forward (Principal Data Engineer; UID 1827) → [[job-applications#2026-12-03 — ZoomInfo hiring decision (not moving forward): Principal Data Engineer (UID 1827)]]
   - 2026-12-05 — Affirm hiring decision, not moving forward (Senior Staff SWE, Fullstack (Marketplace and Consumer Experiences); UID 1913) → [[job-applications#2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)]]
   - 2026-12-05 — Reddit hiring decision, not moving forward (Principal Data Scientist, Ads; UID 1929) → [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]]
+  - 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118) → [[job-applications#2026-12-10 — Thank you for applying to Linear (UID 2118)]]
+  - 2026-12-10 — Customer.io Greenhouse CandidateAutoReply submission ack (Staff Software Engineer, Product/AI; UID 2133) → [[job-applications#2026-12-10 — Thank you for applying to Customer.io (UID 2133)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -659,6 +674,11 @@ tags: [email-triage, index]
 - [target](topics/target.md) — Target receipts/memberships (transactional) + marketing/promo blasts (Target Circle 360)
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
+  - 2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120), $42.69, arrives Sat Dec 12, action no → [[target#2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120)]]
+  - 2026-12-10 — Target Same Day Delivery order confirmed: furReal Gabby the Grow and Roar Tiger (UID 2125, order #912004057941355, $79.99), action no → [[target#2026-12-10 — Target Same Day Delivery order confirmed (UID 2125)]]
+  - 2026-12-10 — Target order confirmation: 4 toys (UID 2124), $34.26, arrives Sat Dec 12 / Sun Dec 13, action no → [[target#2026-12-10 — Target order confirmation: 4 toys (UID 2124)]]
+  - 2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123, order 912004057941357), $49.09, arrives Mon Dec 14, action no → [[target#2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123)]]
+  - 2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164), UPS 1ZV984250300855093, $34.26 processed, arrives Sat Dec 12 / Sun Dec 13 per UID 2124, action no → [[target#2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164)]]
 
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
