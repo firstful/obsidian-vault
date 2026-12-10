@@ -1701,3 +1701,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a25223946b-e79e8c7e-7275-4fca-aa5e-34c167c8f449-000000@email.amazonses.com>
 - **UID:** 2005 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-10 — Amazon order confirmation: 6 items (Tea, Snacks, and more) (UID 2119)
+
+- **Date:** 2026-12-10T01:52:03Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 6 items: Tea, Snacks, and more
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-4748303-8797849, 6 items (category Tea, Snacks, and more), Grand Total $177.95 USD, ship to Emilee - PICKERINGTON, OH, expected delivery "Arriving Sunday" (soft bare weekday ⇒ no calendar/purchase note). No item-level product names beyond category; no action required. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.179 designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Soft "Arriving Sunday" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a25da68457-b41d74a3-0db2-4cfa-99e6-a29c35576cc1-000000@email.amazonses.com>
+- **UID:** 2119 (INBOX)
+- **Related notes:** [[amazon-orders]]
