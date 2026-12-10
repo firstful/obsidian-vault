@@ -255,6 +255,8 @@ tags: [email-triage, index]
   - 2026-12-03 — Your Uber One benefits are still paused ⏰, action YES (UID 1837) → [[uber-one#2026-12-03 — Your Uber One benefits are still paused (UID 1837)]]
   - 2026-11-18 — Reed, your Uber One membership has been paused, action YES (UID 1132) → [[uber-one#2026-11-18 — Reed, your Uber One membership has been paused (UID 1132)]]
   - 2026-11-16 — Reed, add a different payment method, action YES (UID 973) → [[uber-one#2026-11-16 — Reed, add a different payment method (UID 973)]]
+- [upwork](topics/upwork.md) — Upwork marketing/promo emails (Freelancer Plus, profile visibility) (marketing; auto-unsubscribed via RFC 8058 one-click, UID 2117)
+  - 2026-12-10 — Upwork: "Stay visible and respond fast when the right job posts" (UID 2117), action no → [[upwork#2026-12-10 — Upwork: "Stay visible and respond fast when the right job posts" (UID 2117)]]
 - [roosters](topics/roosters.md) — Roosters (Pickerington) Toast pickup-order confirmations and receipts
 - [tim-hortons](topics/tim-hortons.md) — Tim Hortons itemized delivery-order receipts (Tims Rewards; transactional)
   - 2026-11-27 — Tim Hortons delivery order receipt: $30.36, Order# 9897, action no (UID 1562) → [[tim-hortons#2026-11-27 — Tim Hortons delivery order receipt: $30.36 (UID 1562)]]
