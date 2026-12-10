@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118)
+
+- **Date:** 2026-12-10T01:47:58Z
+- **Sender:** Talent at Linear <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: 42f68fdc-8bf8-494d-ba1d-094d4c0dc1a3`; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2118; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Thank you for applying to Linear"
+- **Message-Id:** <010001a25da2c684-1d30a547-8061-487f-b705-24bc2ee49155-000000@email.amazonses.com>
+- **UID:** 2118 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's **Senior / Staff Product Engineer, Applied AI** application at **Linear**. Body: thanks for applying; recruiting team reviews every application; if potential fit they'll reach out directly with next steps; if not, they'll close the loop so Reed isn't left wondering; aim to follow up within a week or two (some roles take longer depending on volume/timing). Links: Linear's Blog (Designing remote work at Linear), Sequoia Capital Spotlight (Designing for the Developer), First Round Capital (Linear's Path to Product-Market Fit). No attachments (14,713 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=QUARANTINE), ARC pass (i=1,i=2). No `List-Unsubscribe` header observed — transactional application ACK, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail. Dedupe: Message-Id/UID 2118 not previously in topic → distinct event.
+- **Action required:** no — submission ACK; no next step or deadline. Await recruiting review; follow-up expected within ~1-2 weeks.
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-06 — ElevenLabs next steps (optional AI pre-screen): Forward Deployed Engineer - Software Engineer - USA (UID 1971)
 
 - **Date:** 2026-12-06T23:02:30Z
