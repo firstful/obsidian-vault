@@ -38,3 +38,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (84,832 bytes; multipart/alternative).
 - **Related notes:** [[Target Circle 360]]
 - **ledger-note:** unsubscribe row logged in [[unsubscribes]] (method none, n/a — truncated List-Help JWT). No broader vault note (promo-only).
+
+## 2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120)
+
+- **Date:** 2026-12-10T02:04:07Z
+- **UID:** 2120 (INBOX) · message-id: `<03f0b6b6-dc78-40db-86e3-7499165caac4@dfw1s10mta1860.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud stack 10; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Thanks for shopping with us! Here's your order #:912003908636568.
+- **Classification:** relevant (transactional order confirmation / purchase)
+- **Summary:** Order #912003908636568 placed December 9, 2026. Item: Sony WH-CH530 Bluetooth Wireless Headphones with Microphone - Black, Qty 1, $39.99/ea. Subtotal $39.99, delivery Free, estimated taxes $2.70 (based on 43147), **total $42.69**. Charged to Mastercard *4780. Ships to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Arrives Sat, Dec 12. Transactional (X-Delivery: Transactional); marketing cross-sell footer (SMS signup, recommended products) incidental.
+- **Action required:** no — order placed; delivery expected Sat Dec 12. Track via Target order details.
+- **Unsubscribe:** n/a — transactional order confirmation (X-Delivery: Transactional); List-Help present, no List-Unsubscribe/List-Unsubscribe-Post headers. Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (p=REJECT), ARC pass (google.com i=1/i=2).
+- **Attachments:** none (111,825 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
+- **Related notes:** [[purchases/Target 912003908636568]], [[calendar/2026-12-12 - Target order 912003908636568 delivery]]
+- **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
