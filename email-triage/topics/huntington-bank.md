@@ -210,3 +210,13 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Transactional security notice: a verification code was requested for an unregistered device using the Huntington username and password as an additional security step. No code value is included in the email. If the request was made by the account holder, disregard; if unaware of the request, call (800) 480-2265. Authentic: DKIM pass (email.huntington.com s=200608), SPF pass (207.67.38.53), DMARC pass (p=REJECT), ARC pass (google.com). No account number, balance, last-4, or code disclosed.
 - **Action required:** yes (if unrecognized — username+password were used to request the code; call 800-480-2265 and change the online-banking password), no (if Emilee/Reed initiated the sign-in on an unregistered device).
 - **Related:** [[Huntington Bank]] (money/institutions); same security-notice family as UID 1083.
+## 2026-12-10 — Statement Available (account ...4710, REEDSUT@gmail.com)
+
+- **Date:** 2026-12-10T09:34:57Z (email dated 2026-12-10 03:34:57 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@gmail.com (delivered to reed@ffilt.us)
+- **Subject:** Statement Available
+- **UID:** 2131 (INBOX, message-id `<f9658f63-8f16-4f7a-a385-f328b4237d6e@ind1s01mta0115.xt.local>`)
+- **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...4710. The message says the statement may contain important information, including possible account changes. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (Feedback-ID/X-SFMC-Stack/List-Help, second DKIM s1.y.mc.salesforce.com) but content is transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce fbldkim1), SPF pass (209.85.167.54 / mta.huntington-email.com path), DMARC pass (p=REJECT), ARC pass. No balance, statement period, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...4710.
+- **Related:** [[Huntington Bank]] (money/institutions); similar prior statement notices include UID 1268 (account ...3792, REEDSUT) and UID 1267 (account ...3792, Emilee).
