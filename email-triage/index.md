@@ -678,6 +678,7 @@ tags: [email-triage, index]
   - 2026-12-10 — Target Same Day Delivery order confirmed: furReal Gabby the Grow and Roar Tiger (UID 2125, order #912004057941355, $79.99), action no → [[target#2026-12-10 — Target Same Day Delivery order confirmed (UID 2125)]]
   - 2026-12-10 — Target order confirmation: 4 toys (UID 2124), $34.26, arrives Sat Dec 12 / Sun Dec 13, action no → [[target#2026-12-10 — Target order confirmation: 4 toys (UID 2124)]]
   - 2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123, order 912004057941357), $49.09, arrives Mon Dec 14, action no → [[target#2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123)]]
+  - 2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164), UPS 1ZV984250300855093, $34.26 processed, arrives Sat Dec 12 / Sun Dec 13 per UID 2124, action no → [[target#2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164)]]
 
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
