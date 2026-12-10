@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-10 — Thank you for applying to Customer.io (UID 2133)
+
+- **Date:** 2026-12-10T10:25:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2133; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Customer.io
+- **Message-Id:** <20261210102502.945928fdba685535@us.greenhouse-mail.io>
+- **UID:** 2133 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Customer.io**, role **Staff Software Engineer, Product/AI**. Body: "Thanks for applying to our Staff Software Engineer, Product/AI position and expressing interest in Customer.io! We've received your application..." + promise to carefully review and update on match + Careers Page link. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,332 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "1527", "person_id": "517559362", "silo_id": "1", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `945928fdba685535`, 14-digit Mailgun timestamp prefix `20261010102502`, and UID 2133 not previously in topic (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). First Customer.io entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("promise to give you an update" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118)
 
 - **Date:** 2026-12-10T01:47:58Z
