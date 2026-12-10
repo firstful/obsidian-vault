@@ -668,6 +668,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
   - 2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120), $42.69, arrives Sat Dec 12, action no → [[target#2026-12-10 — Target order confirmation: Sony WH-CH530 headphones (UID 2120)]]
+  - 2026-12-10 — Target order confirmation: 4 toys (UID 2124), $34.26, arrives Sat Dec 12 / Sun Dec 13, action no → [[target#2026-12-10 — Target order confirmation: 4 toys (UID 2124)]]
 
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
