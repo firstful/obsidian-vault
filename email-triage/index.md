@@ -410,6 +410,7 @@ tags: [email-triage, index]
   - 2026-11-23 — Huntington card ending 4772 added to Google Pay, action no (UID 1342) → [[huntington-bank#2026-11-23 — Your Huntington card ending in 4772 has been added to Google Pay]]
   - 2026-12-04 — Touch ID/Fingerprint or Face ID enabled on Huntington Mobile app, action no (UID 1855) → [[huntington-bank#2026-12-04 — You Successfully Enabled Touch ID/Fingerprint Login or Face ID!]]
   - 2026-12-04 — Huntington Verification Code Requested (unregistered device), action conditional (UID 1887) → [[huntington-bank#2026-12-04 — Huntington Verification Code Requested]]
+  - 2026-12-10 — Statement Available (account ...4710, REEDSUT@gmail.com), action yes (UID 2131) → [[huntington-bank#2026-12-10 — Statement Available (account ...4710, REEDSUT@gmail.com)]]
 - [idme](topics/idme.md) — ID.me / IDMe Wallet welcome and email-confirmation messages (transactional)
   - 2026-11-24 — Welcome to IDMe: new Wallet sign-up for Emilee, email confirmation required (15-min expiry), action YES (Emilee) (UID 1416) → [[idme#2026-11-24 — Welcome to IDMe (UID 1416)]]
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
