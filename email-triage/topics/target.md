@@ -54,3 +54,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (111,825 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
 - **Related notes:** [[purchases/Target 912003908636568]], [[calendar/2026-12-12 - Target order 912003908636568 delivery]]
 - **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+
+## 2026-12-10 — Target order confirmation: 4 toys (UID 2124)
+
+- **Date:** 2026-12-10T05:29:34Z
+- **UID:** 2124 (INBOX) · message-id: `<e212d857-2c7e-4a05-b8bc-6318c8f5458f@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud stack 10; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Thanks for shopping with us! Here's your order #:912004057941356.
+- **Classification:** relevant (transactional order confirmation / purchase)
+- **Summary:** Order #912004057941356 (placed 2026-12-09). 4 items: Pets Alive Squirrel Acorn Animal Figure ($9.99, arrives Sun Dec 13), B. toys Make a Melody Tambourine ($4.99, arrives Sun Dec 13), Dr. Seuss Plush Grinch: Christmas ($4.99, arrives Sat Dec 12), Dyson Cord Free Toy Vacuum: Housekeeping Playset ($22.49, arrives Sat Dec 12). Subtotal $42.46, discount "Spend $100 Save $25 Select Toys & Craft Supplies" -$10.37, delivery Free, est. tax $2.17 (based on 43147), **total $34.26** charged to Mastercard *4780. Ships to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Two shipments: Sat Dec 12 and Sun Dec 13.
+- **Action required:** no — order placed; deliveries expected Sat Dec 12 and Sun Dec 13. Track via Target order details.
+- **Unsubscribe:** n/a — transactional order confirmation (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers. Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com). Feedback-ID 100019899:1274296:13.111.200.232:sfmktgcld. No List-Unsubscribe/List-Unsubscribe-Post.
+- **Attachments:** none (132,313 bytes; multipart/alternative).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
