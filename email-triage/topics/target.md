@@ -70,3 +70,18 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (132,313 bytes; multipart/alternative).
 - **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+## 2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123)
+
+- **Date:** 2026-12-10T05:29:34Z (Wed, 09 Dec 2026 23:29:34 -0600)
+- **UID:** 2123 (INBOX) · message-id: `<f04f0a8f-629b-4ac3-8401-ac414666b5aa@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud stack 10; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Thanks for shopping with us! Here's your order #:912004057941357.
+- **Classification:** relevant (transactional order confirmation / purchase)
+- **Summary:** Order #912004057941357 placed December 9, 2026. Item: Costway Kids Drum Set Educational Percussion Musical Instrument Toy with Bass Drum (sold and shipped by Target + Partner Costway), Qty 1, $45.99/ea. Subtotal $45.99 (1 item), delivery Free, estimated taxes $3.10 (based on 43147), **total $49.09**. Charged to Mastercard *4780 ($49.09). Ships to Reed Reed, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Arrives Mon, Dec 14. Target+ Partner note: item may arrive in partner packaging; Target return policy still applies. Transactional (X-Delivery: Transactional); marketing cross-sell footer (SMS signup, recommended products) incidental.
+- **Action required:** no — order placed; delivery expected Mon Dec 14. Track via Target order details.
+- **Unsubscribe:** n/a — transactional order confirmation (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers (List-Help present). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass (bounce.oe1.target.com / 13.111.200.234), DMARC pass (p=REJECT, header.from=oe1.target.com), ARC pass (google.com i=2). Feedback-ID 100019899:1274296:13.111.200.234:sfmktgcld.
+- **Attachments:** none (116,357 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
+- **Related notes:** [[purchases/Target 912004057941357]], [[calendar/2026-12-14 - Target order 912004057941357 delivery]]
+- **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
