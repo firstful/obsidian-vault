@@ -153,3 +153,15 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no (informational third-party access grant; review Google linked apps and revoke BrightBuddies access at myaccount.google.com/linkedapps if this sign-in was not expected)
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-11 — Google Account data shared with Citizen (UID 2230)
+
+- **Date:** 2026-12-11T21:52:37Z (Fri, 11 Dec 2026 13:52:37 -0800); body clock "December 11 at 4:52 PM" is Eastern (header PST +3h)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** reedsut@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`, Delivered-To reed@ffilt.us)
+- **Subject:** You shared some Google Account data with Citizen
+- **UID / Message-ID:** 2230 (INBOX) / <5206173c1065312014382f951022fb0bfe840fc3-20376977-337030291@google.com> · 82766 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to Citizen on 2026-12-11 21:52:37Z (body clock 4:52 PM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Citizen). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address contains "reed" but ignored per policy). Body fetched for triage; List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy. Same family as Umami/Blizzard/Seamless/Spotify/Pirate Ship/Whatnot/drawnames.com/Airbnb/petco.com/BrightBuddies (UIDs 561/728/921/1018/1258/1413/1695/1859/1885/1912).
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke Citizen access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
