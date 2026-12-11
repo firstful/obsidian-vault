@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-11 — Thank you for your application to Figma (UID 2221)
+
+- **Date:** 2026-12-11T19:45:12Z
+- **Sender:** no-reply@figma.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@figma.com:CandidateAutoReply:61280fca6b169fb220614f5f:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2221; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your application to Figma
+- **Message-Id:** <20261211194512.3eff0cc16882177f@figma.com>
+- **UID:** 2221 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Software Engineer - Application Platform** at **Figma**. Body: "Hi Reed, Thank you for your interest in Figma! We wanted to let you know we received your application for Software Engineer - Application Platform..." + recruiting team will contact if strong match. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,103 B, multipart/alternative). Authentic: DKIM pass (figma.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (policy=quarantine), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4001745004", "person_id": "174837167004", "silo_id": "4", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `3eff0cc16882177f`, 14-digit Mailgun timestamp prefix `20261211194512`, and UID 2221 not previously in topic (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2221/Figma) → distinct event, own section (dedupe by Message-Id, never subject). First Figma entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("will contact you" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
 
 ## 2026-12-11 — DataAnnotation Coder Starter Assessment to complete (UID 2218)
 
