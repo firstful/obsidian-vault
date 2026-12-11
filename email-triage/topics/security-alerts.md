@@ -513,3 +513,15 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — time-sensitive. Use code 5771 only if initiating Steak 'n Shake verification now; if not requested, do not use it and review Steak 'n Shake account security (change password if concerned).
 - **Unsubscribe:** none — transactional verification mail; no List-Unsubscribe header; no auto-unsubscribe (not promo).
 - **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-11 — Microsoft Entra ID: SMS/voice auth retirement reminder (UID 2190)
+
+- **Date:** 2026-12-11T06:43:02Z (Fri, 11 Dec 2026 06:43:02 +0000)
+- **UID:** 2190 (INBOX, message-id `<nam-cu03_492c9401-eade-43ac-b024-99ac9a3f735e@meo-prod.az.southcentralus.microsoft.com>`, 46,807 B, no attachments)
+- **Sender:** Microsoft <microsoft-noreply@microsoft.com> (DKIM pass d=microsoft.com s=s1024-meo; SPF pass; DMARC pass p=REJECT header.from=microsoft.com; ARC pass google.com i=1/i=2/i=3)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Reminder: Microsoft-provided SMS and voice authentication retire February 1, 2027
+- **Classification:** relevant — Microsoft platform/security authentication retirement notice (Entra ID). Not marketing/promo; no List-Unsubscribe header observed. Actionable deadline.
+- **Summary:** Microsoft reminder (originally announced 2026-07-13) that Microsoft-provided SMS and voice authentication in Microsoft Entra ID will retire starting 2027-02-01. Customer-managed telecom providers configured through Microsoft Security Store are not affected. Recommended migration is to passkeys/other supported methods (SMS/voice vulnerable to phishing/SIM-swap). At rollout, users with another registered method will use it; users whose only method is SMS/voice will be forced to verify via SMS/voice then register a passkey before completing sign-in. Required actions before 2027-02-01 (if tenant uses Microsoft-provided SMS/voice): identify affected users, migrate them to passkeys/other supported methods, or configure CYOT (or BYOT only if CYOT doesn't meet needs), and notify users. Links: migration guidance https://aka.ms/passkeybydefault ; retirement behavior https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience .
+- **Action required:** yes (conditional) — if any Microsoft Entra ID tenant Reed administers/uses relies on Microsoft-provided SMS or voice MFA, migrate affected users to passkeys or another supported method, or configure CYOT/BYOT, before 2027-02-01 to avoid sign-in disruption. If no such tenant/use, no action.
+- **Unsubscribe:** none — transactional/platform security notice; no List-Unsubscribe header; no auto-unsubscribe (not promo).
+- **Related notes:** [[calendar/2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline|Calendar: 2027-02-01 Microsoft Entra SMS/voice auth retirement deadline]] · [[security-alerts|Security alerts]]
