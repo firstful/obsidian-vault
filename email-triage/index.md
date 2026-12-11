@@ -256,6 +256,8 @@ tags: [email-triage, index]
   - 2026-12-10 — Facebook message requests and Marketplace chats retention change (UID 2128), action no → [[meta-platform-notices#2026-12-10 — Facebook message requests and Marketplace chats retention change (UID 2128)]]
 - [mixtiles](topics/mixtiles.md) — Mixtiles (hi@team.mixtiles.com) photo-tile / holiday sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820), action no → [[mixtiles#2026-12-03 — Mixtiles: "Create Holiday Feeling From Floor to Ceiling" (UID 1820)]]
+  - 2026-12-06 — Mixtiles: "Today Only: 50% Off Your Favorite Holiday Decor" (UID 1954), action no → [[mixtiles#2026-12-06 — Mixtiles: "Today Only: 50% Off Your Favorite Holiday Decor" (UID 1954)]]
+  - 2026-12-11 — Mixtiles: "Black Friday's Back: 6 Tiles for $30!" (UID 2232), action no → [[mixtiles#2026-12-11 — Mixtiles: "Black Friday's Back: 6 Tiles for $30!" (UID 2232)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
