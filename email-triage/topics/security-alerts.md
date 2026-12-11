@@ -500,3 +500,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes (conditional, time-sensitive) — if Emilee requested this account recovery, enter code 946190 promptly via the official Meta/Facebook recovery flow. If Emilee did NOT request it, do not use/share the code; secure the account immediately (change password, review active sessions/devices, enable 2FA/passkey) as someone may be attempting account access.
 - **Unsubscribe:** none — transactional security message; no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Steak 'n Shake verification code (UID 2183)
+
+- **Date:** 2026-12-11T03:15:07Z (Fri, 11 Dec 2026 03:15:07 +0000)
+- **UID:** 2183 (INBOX, message-id `<011101a26318eb40-a31aa8d9-eb9d-46d3-8de3-31198cb71c99-000000@us-west-1.amazonses.com>`, 10,281 B, no attachments)
+- **Sender:** Steak 'n Shake <no-reply@steaknshakeorders.com> (Amazon SES us-west-1; DKIM pass d=steaknshakeorders.com and d=amazonses.com; SPF pass; DMARC pass p=QUARANTINE header.from=steaknshakeorders.com; ARC pass via Gmail)
+- **To (per headers/forwarding):** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Steak 'N Shake - Verification Code
+- **Classification:** relevant — transactional account/login one-time verification code (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id headers in the fetched body; content is a verification code. To is not a Reed mailbox literal in the envelope but this was routed into the Reed ingest pipeline; no auto-unsubscribe attempted (transactional, not promo).
+- **Summary:** Steak 'n Shake sent a one-time verification code to reedsut@gmail.com via the ingest pipeline. Verification code: 5771. Use only if Reed initiated this Steak 'n Shake sign-in/verification now; if not requested, ignore the code and consider whether the Steak 'n Shake account/email was targeted.
+- **Action required:** yes — time-sensitive. Use code 5771 only if initiating Steak 'n Shake verification now; if not requested, do not use it and review Steak 'n Shake account security (change password if concerned).
+- **Unsubscribe:** none — transactional verification mail; no List-Unsubscribe header; no auto-unsubscribe (not promo).
+- **Related notes:** [[security-alerts|Security alerts]]
