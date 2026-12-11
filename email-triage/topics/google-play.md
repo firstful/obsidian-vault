@@ -47,3 +47,12 @@ tags: [email-triage, google-play]
 - Subject: Your Google Play Order Receipt from Dec 6, 2026
 - Summary: Transactional Google Play order receipt for reedsut@gmail.com — the combined "Google AI Plus (2 TB) + YouTube Premium Individual Add On" subscription from Google LLC on Google Play renewed on Dec 6, 2026 9:11:19 AM EST. Itemized monthly cost: Google AI Plus (2 TB) $9.99/month + YouTube Premium Individual Add On $11.99/month; state sales tax $1.26 + local sales tax $0.49 → total $23.73/month. Charged to Mastercard-0916. Order number SOP.3365-9405-4685-98039..1; "Keep this for your records." Genuine Google mail: Message-ID <8d2c1bc67d83bac3c0f0ca182b5a4e1458897ab0-10044049-110294243@google.com>, Gmail-forwarded via caf_=ingest=ffilt.us; DKIM/SPF/DMARC/ARC pass. No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk — only a Feedback-ID bulk-style header, so this is a transactional receipt, NOT marketing; no unsubscribe performed even though the To address contains "reed" (receipts are never unsubscribed, and no List-Unsubscribe mechanism exists). Auto-renewing monthly charge to a single charged card (Mastercard-0916); no failed-primary/backup-card scenario. Body invites Reed to manage/cancel the subscription in Google Play if desired.
 - Action required: no (informational receipt; optional: manage/cancel the subscription in Google Play if unwanted)
+
+## 2026-12-11 — Backup payment method charged for No Ads (Solitaire Associations Journey) (UID 2188)
+
+- Date: 2026-12-11T06:33:37Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Backup payment method used on Dec 11, 2026 for No Ads (Solitaire Associations Journey) plan from Solitaire Associations Journey | Your Google Play Order Receipt
+- Summary: Google Play transactional order receipt. Purchase: "No Ads (Solitaire Associations Journey)" from Solitaire Associations Journey (HITAPPS GAMES LTD). Order number GPA.3307-9132-4470-91160; order date Dec 11, 2026 1:33:34 AM EST. Total $10.78. Primary payment method Mastercard-4780 failed/was not charged; backup Visa-5030 was charged instead. Google notes backup payment methods can be reviewed/updated in Google Play.
+- Action required: no (informational receipt; review if unexpected or if the primary card failure needs attention)
