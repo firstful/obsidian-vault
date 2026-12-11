@@ -1745,3 +1745,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2670a1253-1a5b8c8e-2696-4874-acbf-15bfbe736b84-000000@email.amazonses.com>
 - **UID:** 2228 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-11 — Amazon delivery confirmation: 1 item (Photo Printer Cartridges) (UID 2231)
+
+- **Date:** 2026-12-11T22:00:52Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Photo Printer Cartridges
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." Recipient Emilee - PICKERINGTON, OH. Body exposed Order #112-7552321-0840251; Track package link carries the same orderId with shipmentId=NvXN7z5TX. The Delivered body carried no Total/Grand Total line; the $34.15 Grand Total is recovered from the earlier order confirmation for this same order (UID 1693, $34.15, Printer Supplies category). No Shipped/Out-for-delivery sibling found by order-number grep in topics/amazon-orders.md, so the chain is confirmation UID 1693 → Delivered UID 2231. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.177 designated permitted sender; SES client-ip 54.240.13.93), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; promo-class delivery notice paper-trail entry per household convention).
+- **Action required:** no — delivery confirmation, informational; no Rook action. Soft "Delivered today" ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2671f9575-e6ba4cbc-111b-4af4-a9d5-e12ddf80d1a7-000000@email.amazonses.com>
+- **UID:** 2231 (INBOX)
+- **Related notes:** [[amazon-orders]] (final Delivered step for order #112-7552321-0840251; see UID 1693 — order confirmation for the same order, $34.15 Printer Supplies; no Shipped sibling found)
