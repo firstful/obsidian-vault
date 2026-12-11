@@ -137,3 +137,16 @@ Recruiter/connection-request mail that carries a real hiring conversation (Rober
 - **Action required:** yes — decide whether to accept the LinkedIn connection invitation from Benjamin Young (Datadog) or ignore.
 - **Classification:** relevant (person-to-person LinkedIn connection request / professional outreach)
 - **Notes:** Live triage 2026-12-04. No unsubscribe performed (relevant person-to-person outreach; RFC 8058 one-click/List-Unsubscribe header present but unsubscribing would only affect LinkedIn notification email, and Reed-mailbox auto-unsubscribe gate does not apply to relevant mail). No calendar note (no concrete date/time).
+
+## 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET call timing, action YES (UID 2223)
+
+- **UID:** 2223 (INBOX)
+- **Message-ID:** `<496344258.12582867.1797022363072@lva2-app66596.prod.linkedin.com>`
+- **From:** Debbie Reger <hit-reply@linkedin.com>
+- **To:** Reed Sutliff <reedsut@gmail.com> (Delivered-To reed@ffilt.us)
+- **Date:** 2026-12-11 20:52:43 UTC
+- **Subject:** Message replied: .NET
+- **Classification:** relevant (person-to-person recruiter InMail reply)
+- **Summary:** InMail reply (X-LinkedIn-Class: INMAIL, template email_hire_inmail_reply_to_member_01) from Debbie Reger, Sr. Technical Recruiter at The Judge Group, Columbus, Ohio, in the ".NET" thread (follow-up to UID 2202 earlier today in the same thread). Reply text: "No worries! Is now an okay time?" She is asking to connect now for a phone call. Person-to-person recruiter outreach tied to Reed's active job search, not a bulk digest. Auth clean (DKIM pass mailb.linkedin.com + linkedin.com, SPF pass, DMARC pass p=reject). Reply via LinkedIn (Reply-To is a LinkedIn proxy at reply.linkedin.com); tokenized thread/profile/reply URLs intentionally not copied.
+- **Action required:** yes — reply to Debbie Reger about whether now is an okay time for the call, or propose a time.
+- **Notes:** Live triage 2026-12-11. Follow-up in the same ".NET" InMail thread as UID 2202 ("Message replied: .NET", Debbie Reger, The Judge Group); dedupe by exact UID + message-id, not by the generic subject form. No calendar note — "Is now an okay time?" names no fixed time (contrast UID 1409's "3:30pm today"). No unsubscribe performed (relevant person-to-person recruiter outreach, not marketing — the RFC 8058 one-click header only unsubscribes LinkedIn notification email; the Reed-mailbox auto-unsubscribe gate does not apply to relevant mail).
