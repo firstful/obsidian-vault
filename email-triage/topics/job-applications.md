@@ -5,6 +5,21 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-11 — DataAnnotation Coder Starter Assessment to complete (UID 2218)
+
+- **Date:** 2026-12-11T18:48:17Z
+- **Sender:** DataAnnotation <noreply@mail.dataannotation.tech> (DataAnnotation direct via Iterable; `Feedback-ID: 22957827:17634604:94079:iterable`)
+- **To:** reedsut@gmail.com (INBOX/2218; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** You're almost there! Complete your Coder Starter Assessment.
+- **Message-Id:** <20261211184817.d72bf7cfa5249fc0@mail.dataannotation.tech>
+- **UID:** 2218 (INBOX)
+- **Summary:** Direct DataAnnotation application-process mail (NOT a ZipRecruiter job-alert digest — prior DataAnnotation entries in [[job-alerts]] were ZipRecruiter-sourced promos). Body (plain text): "Hello Reed, To finish applying to DataAnnotation, please complete your Coder Starter Assessment. The Starter Assessment evaluates your proficiency with coding concepts, AI training, and data annotation. If you pass, you'll gain access to paid work on the platform. Sign in today to complete your Starter Assessment and continue your application." + Log back in link (app.dataannotation.tech sign-in). No deadline/date stated; no attachments (31,395 B). Authentic: DKIM pass (mail.dataannotation.tech s=k1 + mailgun.org s=mg), SPF pass, DMARC pass (policy=none, header.from=dataannotation.tech), ARC pass. `List-Unsubscribe` (314 chars) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present via Iterable, but no auto-unsubscribe — this is relevant application mail with an action, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail even though To contains "reed"; no unsubscribes.md row. Dedupe: Message-Id hex tail `d72bf7cfa5249fc0` and UID 2218 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2218) -> distinct event, own section (dedupe by Message-Id, never subject). First direct DataAnnotation application entry in this topic. No calendar/bills/purchases/money note — no concrete date or deadline ("sign in today" is urgency copy, not a date). Do not reply (unattended mailbox).
+- **Action required:** yes — sign in to DataAnnotation and complete the Coder Starter Assessment to continue the application; passing grants access to paid platform work. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-alerts]] (prior DataAnnotation mentions there are ZipRecruiter promo alerts, a different sender family)
+
 ## 2026-12-10 — Thank you for applying to Customer.io (UID 2133)
 
 - **Date:** 2026-12-10T10:25:02Z
