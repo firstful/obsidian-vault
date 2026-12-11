@@ -590,6 +590,7 @@ tags: [email-triage, index]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
   - 2026-11-28 — Order #950481204 delivered, no action (UID 1615) → [[optum-specialty-pharmacy#2026-11-28 — Optum Specialty Pharmacy order delivered (UID 1615)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
+  - 2026-12-11 — Communication During Crisis, PLSD safety letter: Pickerington Central threat rumors unfounded, action YES (UID 2224) → [[pickerington-schools#2026-12-11 — Communication During Crisis (UID 2224)]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 749) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 750) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
   - 2026-11-12 — A message from PICKERINGTON EARLY LEARNING CENTER (BusRight, UID 759) → [[pickerington-schools#2026-11-12 — A message from PICKERINGTON EARLY LEARNING CENTER]]
