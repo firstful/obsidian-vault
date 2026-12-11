@@ -550,6 +550,7 @@ tags: [email-triage, index]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
+  - 2026-12-11 — Expired credit card blocks auto-renewal for privateemail-launch (ffilt.us, $14.88, renews 2027-01-16; window 2026-12-17–2027-01-15), action YES (UID 2182) → [[namecheap#2026-12-11 — Expired credit card blocks auto-renewal (privateemail-launch for ffilt.us) (UID 2182)]]
   - 2026-11-20 — Verify contact info for arewefucked.xyz by 2026-12-05 or domain suspended (re-send of UID 1265, same verification key), action YES (UID 1266) → [[namecheap#2026-11-20 — Verify contact information for domain(s) — arewefucked.xyz (UID 1266, re-send of UID 1265)]]
   - 2026-11-20 — Verify contact info for arewefucked.xyz by 2026-12-05 or domain suspended, action YES (UID 1265) → [[namecheap#2026-11-20 — Verify contact information for domain(s) — arewefucked.xyz (UID 1265)]]
   - 2026-11-20 — Order summary: domain registration arewebfucked.xyz, $1.70, order #220122484, action no (UID 1264) → [[namecheap#2026-11-20 — Namecheap order summary: domain registration, order #220122484]]

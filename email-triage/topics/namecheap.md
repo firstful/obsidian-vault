@@ -6,6 +6,16 @@ tags: [email-triage, namecheap]
 
 # Namecheap — account, domain verification, order/billing & Private Email mail
 
+## 2026-12-11 — Expired credit card blocks auto-renewal (privateemail-launch for ffilt.us) (UID 2182)
+
+- Date: 2026-12-11 03:03 UTC
+- UID: 2182 (INBOX) · message-id: <k6GJZvuZSzmi9gIhe4NaDg@geopod-ismtpd-9>
+- Sender: Namecheap Renewals <renewals@namecheap.com>
+- To: reedsut+namecheap@gmail.com (delivered to reed@ffilt.us via ingest)
+- Subject: Reed, update expired credit card for auto-renewal
+- Summary: Namecheap reports the default credit card on file has expired. Auto-renewal for **privateemail-launch for ffilt.us** (expires/renews Jan 16, 2027; renewal cost $14.88, total $14.88* before applicable fees/taxes) will not succeed during the auto-renewal window **2026-12-17 to 2027-01-15** unless the card is updated. Namecheap will try account funds first, then the default card. No `List-Unsubscribe` / marketing headers; transactional billing/account notice. Auth clean (DKIM pass namecheap.com + sendgrid.info, SPF/DMARC pass). Action/deadline tracked in [[calendar/2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]].
+- Action required: yes (update/replace expired credit card on Namecheap before 2026-12-17 so privateemail-launch for ffilt.us can auto-renew; Reed must do this in Namecheap account — no Rook action).
+
 ## 2026-11-20 — Verify contact information for domain(s) — arewefucked.xyz (UID 1266, re-send of UID 1265)
 
 - Date: 2026-11-20 23:17 UTC
