@@ -150,3 +150,16 @@ Recruiter/connection-request mail that carries a real hiring conversation (Rober
 - **Summary:** InMail reply (X-LinkedIn-Class: INMAIL, template email_hire_inmail_reply_to_member_01) from Debbie Reger, Sr. Technical Recruiter at The Judge Group, Columbus, Ohio, in the ".NET" thread (follow-up to UID 2202 earlier today in the same thread). Reply text: "No worries! Is now an okay time?" She is asking to connect now for a phone call. Person-to-person recruiter outreach tied to Reed's active job search, not a bulk digest. Auth clean (DKIM pass mailb.linkedin.com + linkedin.com, SPF pass, DMARC pass p=reject). Reply via LinkedIn (Reply-To is a LinkedIn proxy at reply.linkedin.com); tokenized thread/profile/reply URLs intentionally not copied.
 - **Action required:** yes — reply to Debbie Reger about whether now is an okay time for the call, or propose a time.
 - **Notes:** Live triage 2026-12-11. Follow-up in the same ".NET" InMail thread as UID 2202 ("Message replied: .NET", Debbie Reger, The Judge Group); dedupe by exact UID + message-id, not by the generic subject form. No calendar note — "Is now an okay time?" names no fixed time (contrast UID 1409's "3:30pm today"). No unsubscribe performed (relevant person-to-person recruiter outreach, not marketing — the RFC 8058 one-click header only unsubscribes LinkedIn notification email; the Reed-mailbox auto-unsubscribe gate does not apply to relevant mail).
+
+## 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET voicemail / callback time, action YES (UID 2227)
+
+- **UID:** 2227 (INBOX)
+- **Message-ID:** `<1222087535.12671388.1797023429947@lva2-app66596.prod.linkedin.com>`
+- **From:** Debbie Reger <hit-reply@linkedin.com>
+- **To:** Reed Sutliff <reedsut@gmail.com> (Delivered-To reed@ffilt.us)
+- **Date:** 2026-12-11 21:10:29 UTC
+- **Subject:** Message replied: .NET
+- **Classification:** relevant (person-to-person recruiter InMail reply)
+- **Summary:** InMail reply (X-LinkedIn-Class: INMAIL, template email_hire_inmail_reply_to_member_01) from Debbie Reger, Sr. Technical Recruiter at The Judge Group, Columbus, Ohio, in the ".NET" thread (third follow-up today, after UIDs 2202 and 2223). Reply text: "Just left a VM :) Let me know when a good time would be to call back. Thanks, Reed!" — i.e. she just left a voicemail and is asking Reed to propose a good callback time. Person-to-person recruiter outreach tied to Reed's active job search, not a bulk digest. Auth clean (DKIM pass mailb.linkedin.com + linkedin.com, SPF pass, DMARC pass p=reject). Reply via LinkedIn (Reply-To is a LinkedIn proxy at reply.linkedin.com); tokenized thread/profile/reply URLs intentionally not copied.
+- **Action required:** yes — reply to Debbie Reger with a good time to call back.
+- **Notes:** Live triage 2026-12-11. Follow-up in the same ".NET" InMail thread as UIDs 2202 and 2223; dedupe by exact UID + message-id, not by the generic subject form. No calendar note — "a good time to call back" names no fixed time (contrast UID 1409's "3:30pm today"). No unsubscribe performed (relevant person-to-person recruiter outreach, not marketing — the RFC 8058 one-click header only unsubscribes LinkedIn notification email; the Reed-mailbox auto-unsubscribe gate does not apply to relevant mail).
