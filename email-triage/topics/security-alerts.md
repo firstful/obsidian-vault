@@ -525,3 +525,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes (conditional) — if any Microsoft Entra ID tenant Reed administers/uses relies on Microsoft-provided SMS or voice MFA, migrate affected users to passkeys or another supported method, or configure CYOT/BYOT, before 2027-02-01 to avoid sign-in disruption. If no such tenant/use, no action.
 - **Unsubscribe:** none — transactional/platform security notice; no List-Unsubscribe header; no auto-unsubscribe (not promo).
 - **Related notes:** [[calendar/2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline|Calendar: 2027-02-01 Microsoft Entra SMS/voice auth retirement deadline]] · [[security-alerts|Security alerts]]
+
+## 2026-12-11 — DoorDash new login from Android device (UID 2233)
+
+- **Date:** 2026-12-11T22:12:23Z (Fri, 11 Dec 2026 17:12:23 EST)
+- **UID:** 2233 (INBOX, message-id `<W1YrCBGnSxyEzn_NCV3MlQ@geopod-ismtpd-7>`, 88,201 B, no attachments)
+- **Sender:** DoorDash <no-reply@doordash.com> (SendGrid relay; DKIM pass d=doordash.com s=s3 + d=sendgrid.info s=smtpapi; SPF pass; DMARC pass p=REJECT header.from=doordash.com; ARC pass google.com i=2)
+- **To (per headers/forwarding):** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** New login to your DoorDash account
+- **Classification:** relevant — transactional account-security new-login alert (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers; HTML-only body with no plain part. Even though To contains "reed", no auto-unsubscribe (transactional, never promo-class).
+- **Summary:** DoorDash reports the DoorDash account was logged into from a different device. When: 12/11/26 at 5:12:23 PM EST. Device Type: Android. Body states: \"If this was you, please safely disregard this email\"; \"If you did not log in from this new device, please update your password as soon as possible from your DoorDash account page.\" No location/city and no login IP are stated in the body (the only client IP in the auth headers, 50.31.52.210, is the relay/forwarding hop, not the DoorDash login). No code, amount, or order is involved. New sibling family for this ledger (no prior DoorDash account-security entry; distinct from DoorDash-logistics Wendy's/PetSmart receipts and the KPOT DoorDash promo UID 828).
+- **Action required:** conditional — no if Reed signed into DoorDash on an Android device at 5:12 PM EST today; yes if unrecognized (update the DoorDash password as soon as possible from the account page, review DoorDash account activity/devices and sign out unrecognized sessions, and check the reedsut@gmail.com account if the same attacker may have reused credentials).
+- **Unsubscribe:** none — transactional security alert; no List-Unsubscribe header; no auto-unsubscribe attempted despite the Reed To address.
+- **Related notes:** [[security-alerts|Security alerts]]
