@@ -482,6 +482,8 @@ tags: [email-triage, index]
   - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET voicemail / callback time, action YES (UID 2227) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET voicemail / callback time, action YES (UID 2227)]]
   - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET contact email, action YES (UID 2229) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET contact email, action YES (UID 2229)]]
 - [replit](topics/replit.md) — Replit account/retention notices (personal projects deletion deadlines, subscription/billing actions)
+- [quikly](topics/quikly.md) — Quikly (Freedom Mortgage via Quikly) contest enrollment/opt-in promo mail
+  - 2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236), action no → [[quikly#2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236)]]
   - 2026-12-11 — Action needed: keep your Replit personal projects (UID 2181), action yes → [[replit#2026-12-11 — Action needed: keep your Replit personal projects (UID 2181)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
