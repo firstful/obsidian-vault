@@ -1712,3 +1712,47 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a25da68457-b41d74a3-0db2-4cfa-99e6-a29c35576cc1-000000@email.amazonses.com>
 - **UID:** 2119 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-10 — Amazon order confirmation: 1 item (Kitchen & Dining) (UID 2126)
+
+- **Date:** 2026-12-10T05:47:37Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Kitchen & Dining
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-2046212-2890658, 1 item (Kitchen and Dining category; item-level product name not extractable from body text/alt attrs), Grand Total $26.68 USD, ship to Emilee - PICKERINGTON, OH, expected delivery "Arriving December 17" (delivery ETA for order confirmation; no calendar/purchase note). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.169 designated permitted sender; SES client-ip 54.240.13.65), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Delivery ETA noted; no calendar/purchase note.
+- **Message-ID:** <010001a25e7e2f68-4c7d78ae-830b-4fea-ae97-cb8c60a7b149-000000@email.amazonses.com>
+- **UID:** 2126 (INBOX)
+- **Related notes:** [[amazon-orders]]
+
+## 2026-12-11 — Amazon Kids+ subscription expiring 2026-12-16 (UID 2217)
+
+- **Date:** 2026-12-11T18:35:06Z
+- **Sender:** "Amazon Kids" <amazonkids@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Your Amazon Kids+ Subscription is Expiring Soon
+- **Summary:** Amazon Kids+ account notice (X-AMAZON-MAIL-RELAY-TYPE: notification): subscription will expire in 5 days, scheduled to expire December 16, 2026; after that kids lose access to Kids+ content (books/games/videos/apps, including unfinished items). Body states NO renewal amount and NO auto-renew — expiry is scheduled, continuation requires the "Continue Kids+" manage-subscription action. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (SES client-ip 54.240.13.45; Gmail forwarder designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; account notice).
+- **Action required:** yes — decide before 2026-12-16: renew via Continue Kids+ / subscription management, or let Kids+ lapse on 2026-12-16. No amount stated in body, so no charge figure recorded.
+- **Message-ID:** <010001a266633143-8c2ca880-bf19-45b0-87f7-744434d77223-000000@email.amazonses.com>
+- **UID:** 2217 (INBOX)
+- **Related notes:** [[calendar/2026-12-16 - Amazon Kids+ subscription expires]] (expiry deadline)
+
+## 2026-12-11 — Amazon order confirmation: 1 item (Toys & Games) (UID 2228)
+
+- **Date:** 2026-12-11T21:37:23Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Toys & Games
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-5898223-2760252, 1 item (Toys & Games category; item-level product name not extractable from body text), Grand Total $9.79 USD, ship to Emilee - PICKERINGTON, OH, expected delivery "Arriving Sunday" (soft bare weekday ⇒ no calendar/purchase note). Order-number grep found no prior ledger entry for this order — standalone order confirmation. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.42 designated permitted sender; SES client-ip 54.240.13.23), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Soft "Arriving Sunday" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2670a1253-1a5b8c8e-2696-4874-acbf-15bfbe736b84-000000@email.amazonses.com>
+- **UID:** 2228 (INBOX)
+- **Related notes:** [[amazon-orders]]
+
+## 2026-12-11 — Amazon delivery confirmation: 1 item (Photo Printer Cartridges) (UID 2231)
+
+- **Date:** 2026-12-11T22:00:52Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Photo Printer Cartridges
+- **Summary:** Amazon delivery confirmation (`order-update@amazon.com`): "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." Recipient Emilee - PICKERINGTON, OH. Body exposed Order #112-7552321-0840251; Track package link carries the same orderId with shipmentId=NvXN7z5TX. The Delivered body carried no Total/Grand Total line; the $34.15 Grand Total is recovered from the earlier order confirmation for this same order (UID 1693, $34.15, Printer Supplies category). No Shipped/Out-for-delivery sibling found by order-number grep in topics/amazon-orders.md, so the chain is confirmation UID 1693 → Delivered UID 2231. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder 209.85.128.177 designated permitted sender; SES client-ip 54.240.13.93), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; promo-class delivery notice paper-trail entry per household convention).
+- **Action required:** no — delivery confirmation, informational; no Rook action. Soft "Delivered today" ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2671f9575-e6ba4cbc-111b-4af4-a9d5-e12ddf80d1a7-000000@email.amazonses.com>
+- **UID:** 2231 (INBOX)
+- **Related notes:** [[amazon-orders]] (final Delivered step for order #112-7552321-0840251; see UID 1693 — order confirmation for the same order, $34.15 Printer Supplies; no Shipped sibling found)

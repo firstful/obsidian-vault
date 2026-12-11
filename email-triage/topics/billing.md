@@ -240,3 +240,14 @@ tags: [email-triage, billing]
 - action-required: yes (Emilee: update the payment method or cancel — the premium subscription lapses otherwise. Do not click links unless the Slowdive subscription is actually wanted.)
 - ledger-note: backfill run — no unsubscribe performed (none offered; transactional billing notice)
 - message-id: <6af142cb754b_124b87848474da@emaily-consumer-c67596-5jptf.mail>
+## 2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026) (UID 2127)
+
+- **Date:** 2026-12-10T06:32:55Z
+- **UID:** 2127 (INBOX, message-id <nam-cu11_4d462388-fe5d-4fbb-b185-5d881b1735ac@meo-prod.az.eastus2.microsoft.com>, size 192760, attachments 1: G204578440.pdf application/pdf 98852B)
+- **Sender:** Microsoft <microsoft-noreply@microsoft.com> (Azure/Microsoft billing notice)
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us; To contains "reed")
+- **Subject:** Your Microsoft invoice G204578440 is ready
+- **Classification:** relevant (transactional billing/invoice notice; not marketing). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** Microsoft Azure invoice G204578440 for Reed Sutliff is ready. Amount: $0.00 USD. Billing period: 2026-11-01 to 2026-11-30. Billing date: 2026-12-09. Due date: 2026-12-09. If paying by credit card, Microsoft charges card on file within two days of billing date (N/A at $0.00). "If you've already paid, disregard this email." PDF invoice attached (G204578440.pdf; not parsed). View link points to Azure portal InvoiceDetailsBlade for invoice G204578440 (tenant f6483ed3-4857-4155-953f-09cc83f7f550).
+- **Action required:** no ($0.00 invoice; review only if desired; disregard if already paid).
+

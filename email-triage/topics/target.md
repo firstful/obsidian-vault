@@ -54,3 +54,66 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (111,825 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
 - **Related notes:** [[purchases/Target 912003908636568]], [[calendar/2026-12-12 - Target order 912003908636568 delivery]]
 - **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+
+## 2026-12-10 — Target order confirmation: 4 toys (UID 2124)
+
+- **Date:** 2026-12-10T05:29:34Z
+- **UID:** 2124 (INBOX) · message-id: `<e212d857-2c7e-4a05-b8bc-6318c8f5458f@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud stack 10; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Thanks for shopping with us! Here's your order #:912004057941356.
+- **Classification:** relevant (transactional order confirmation / purchase)
+- **Summary:** Order #912004057941356 (placed 2026-12-09). 4 items: Pets Alive Squirrel Acorn Animal Figure ($9.99, arrives Sun Dec 13), B. toys Make a Melody Tambourine ($4.99, arrives Sun Dec 13), Dr. Seuss Plush Grinch: Christmas ($4.99, arrives Sat Dec 12), Dyson Cord Free Toy Vacuum: Housekeeping Playset ($22.49, arrives Sat Dec 12). Subtotal $42.46, discount "Spend $100 Save $25 Select Toys & Craft Supplies" -$10.37, delivery Free, est. tax $2.17 (based on 43147), **total $34.26** charged to Mastercard *4780. Ships to Reed Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Two shipments: Sat Dec 12 and Sun Dec 13.
+- **Action required:** no — order placed; deliveries expected Sat Dec 12 and Sun Dec 13. Track via Target order details.
+- **Unsubscribe:** n/a — transactional order confirmation (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers. Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com). Feedback-ID 100019899:1274296:13.111.200.232:sfmktgcld. No List-Unsubscribe/List-Unsubscribe-Post.
+- **Attachments:** none (132,313 bytes; multipart/alternative).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+## 2026-12-10 — Target order confirmation: Costway kids drum set (UID 2123)
+
+- **Date:** 2026-12-10T05:29:34Z (Wed, 09 Dec 2026 23:29:34 -0600)
+- **UID:** 2123 (INBOX) · message-id: `<f04f0a8f-629b-4ac3-8401-ac414666b5aa@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud stack 10; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Thanks for shopping with us! Here's your order #:912004057941357.
+- **Classification:** relevant (transactional order confirmation / purchase)
+- **Summary:** Order #912004057941357 placed December 9, 2026. Item: Costway Kids Drum Set Educational Percussion Musical Instrument Toy with Bass Drum (sold and shipped by Target + Partner Costway), Qty 1, $45.99/ea. Subtotal $45.99 (1 item), delivery Free, estimated taxes $3.10 (based on 43147), **total $49.09**. Charged to Mastercard *4780 ($49.09). Ships to Reed Reed, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Arrives Mon, Dec 14. Target+ Partner note: item may arrive in partner packaging; Target return policy still applies. Transactional (X-Delivery: Transactional); marketing cross-sell footer (SMS signup, recommended products) incidental.
+- **Action required:** no — order placed; delivery expected Mon Dec 14. Track via Target order details.
+- **Unsubscribe:** n/a — transactional order confirmation (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers (List-Help present). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass (bounce.oe1.target.com / 13.111.200.234), DMARC pass (p=REJECT, header.from=oe1.target.com), ARC pass (google.com i=2). Feedback-ID 100019899:1274296:13.111.200.234:sfmktgcld.
+- **Attachments:** none (116,357 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
+- **Related notes:** [[purchases/Target 912004057941357]], [[calendar/2026-12-14 - Target order 912004057941357 delivery]]
+- **ledger-note:** no unsubscribe (transactional). Auto-unsubscribe gate does not apply.
+
+## 2026-12-10 — Target Same Day Delivery order confirmed (UID 2125)
+
+- **Date:** 2026-12-10T05:29:34Z
+- **UID:** 2125 (INBOX) · message-id: `<e22d7af3-d2ac-42b9-a600-256908a36918@dfw1s10mta1859.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** All set! Your Same Day Delivery order ending in 1355 is confirmed.
+- **Classification:** relevant (transactional Same Day Delivery order confirmation)
+- **Summary:** Same Day Delivery order confirmation (order ending 1355). **Order #912004057941355** (2026-12-09 context). Item: furReal Gabby the Grow and Roar Tiger Interactive Growing Plush Tiger, **$79.99 x 1**. Target Circle 360 membership noted (“Delivered free with your membership”). No itemized subtotal/tax/delivery breakdown shown in this email; **temporary card authorization** noted as **$60.53** (stated as order total + 25% to cover special requests/substitutions); final charge reflects items received after delivery and bank authorization may linger 3–5 business days. Shopper will contact once shopping begins; edits allowed until shopper starts.
+- **Action required:** no — order placed; track/manage via Target order details. Expect shopper contact and final receipt after delivery.
+- **Unsubscribe:** n/a — transactional confirmation (no List-Unsubscribe/List-Unsubscribe-Post; Feedback-ID present). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains “reed”.
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass (asp-relay via 209.85.167.47 context per envelope), DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com i=2). Present: Feedback-ID 100019899:1274296:13.111.200.233:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (81,614 bytes; multipart/alternative text/plain + text/html; tracking pixel present).
+- **Related notes:** (none yet; consider adding a purchase note/calendar if delivery date finalized)
+- **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
+
+## 2026-12-10 — Target shipping notice: order #912004057941356 about to ship (UID 2164)
+
+- **Date:** 2026-12-10T21:02:21Z (Thu, 10 Dec 2026 15:02:21 -0600)
+- **UID:** 2164 (INBOX) · message-id: `<f8311de2-8580-4b57-a76d-835cbe518a1f@atl1s07mta1127.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Get ready for something special! Items from order #912004057941356 are about to ship.
+- **Classification:** relevant (transactional shipping notice / payment processed) — the prompt's shipping-notification promo bucket does not override the Target transactional family (X-Delivery: Transactional, order-specific tracking/payment facts); same paper-trail treatment as the Amazon/Walmart shipping conventions.
+- **Summary:** Shipping notice for order #912004057941356 (fulfills the UID 2124 order confirmation, $34.26). Body: "we're getting ready to ship your order — Your shipping label has been created and we processed a payment of $34.26 for your items." Single UPS tracking # 1ZV984250300855093 covers both shipment groups: group 1 (Pets Alive Squirrel Acorn Animal Figure, B. toys Make a Melody Tambourine) and group 2 (Dr. Seuss Plush Grinch: Christmas, Dyson Cord Free Toy Vacuum: Housekeeping Playset). This shipping email states NO arrival dates — "Please allow 24 hours for tracking info to become available" — so the Sat Dec 12 / Sun Dec 13 ETAs from the UID 2124 confirmation stand unchanged; no new calendar notes. Ships to Reed Reed, 12703 Stonecreek Dr, Pickerington, OH 43147-8917. Processed payment $34.26 matches the confirmation total exactly (not a re-charge).
+- **Action required:** no — label created, payment processed; track via UPS #1ZV984250300855093 / Target order details. Deliveries expected Sat Dec 12 and Sun Dec 13 per UID 2124.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers (scanned both MIME parts). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass (google.com). Feedback-ID 7284873:250042:136.147.131.4:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (136,130 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** shipping notice for order already ledgered under UID 2124; no unsubscribe (transactional).

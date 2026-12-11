@@ -461,3 +461,93 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — if any TeamViewer installation is in use on household devices (sutliffserver, desktops, laptops, phones), update to the fixed version listed in TV-2026-1017 ASAP and review managed devices for outdated installs. If TeamViewer is not used, no action needed.
 - **Unsubscribe:** none — transactional security notice; no List-Unsubscribe header; To contains "reed" but message is not promo so no auto-unsubscribe.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Meta login verification code (UID 2178)
+
+- **Date:** 2026-12-11T01:34:09Z (Thu, 10 Dec 2026 17:34:09 -0800)
+- **UID:** 2178 (INBOX, message-id `<ec12fc32-6672-47de-953a-cafefd875c35@email.meta.com>`, 16,206 B, no attachments)
+- **Sender:** Meta <notification@email.meta.com> (mail-mail.facebook.com; X-Facebook-Notify frl_feta_email_otp_login_secure_cp; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass p=REJECT header.from=email.meta.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Dùng mã 573927 để đăng nhập (Vietnamese: "Use code 573927 to log in")
+- **Classification:** relevant — transactional Meta account-security login one-time verification code (not marketing). Code is present in the subject (Meta subject-code OTP family); body fetch confirmed HTML OTP template. No List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta sent a one-time login code for the Meta account associated with emileesutliff@gmail.com. Login code: 573927. If the login was not initiated by Emilee/Reed household, do not use the code and secure the Meta account (review recent logins/devices, change password, enable 2FA). Code is time-sensitive/single-use.
+- **Action required:** yes — time-sensitive. Use code 573927 only if Emilee is actively attempting this Meta login now; if the login was not requested, ignore the code and secure the Meta account immediately (review sessions/devices, change password, enable 2FA).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Facebook ID verification request submitted (UID 2179)
+
+- **Date:** 2026-12-11T01:47:59Z (Thu, 10 Dec 2026 17:47:59 -0800)
+- **UID:** 2179 (INBOX, message-id `<ece42037-219f-4187-b3de-aa6ce3ea1041@facebookmail.com>`, 19,144 B, no attachments)
+- **Sender:** Facebook <notification@facebookmail.com> (mail-mail.facebook.com; X-Facebook-Notify authenticity_flow_update; DKIM pass d=facebookmail.com s=s1024-2013-q3; SPF pass; DMARC pass p=REJECT header.from=facebookmail.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** ID verification request submitted for your account
+- **Classification:** relevant — transactional Meta/Facebook account-security notice (ID verification request submitted). Not marketing; List-Unsubscribe/List-Unsubscribe-Post headers present but this is an account-security notice, not promo. To is emilee.sutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Facebook notified Emilee that a request for ID verification was received for her Facebook account (ID verification = request to send a copy of something with her name on it to confirm identity). Facebook guidance: if Emilee submitted this request, no action is required; if she does not recognize the request, log into Facebook and complete two-factor authentication when prompted, and do not send another ID verification request.
+- **Action required:** conditional — no if Emilee submitted the ID verification request; yes if unrecognized (log into Facebook directly via official app/site, complete 2FA when prompted, review account security/sessions/devices, and do not submit another ID verification request).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed"; not promo despite List-Unsubscribe header).
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Meta account recovery code (UID 2180)
+
+- **Date:** 2026-12-11T02:00:14Z (Thu, 10 Dec 2026 18:00:14 -0800)
+- **UID:** 2180 (INBOX, message-id `<ef248706-5390-4cd1-9d0f-f7ffed679bc0@account.meta.com>`, 27,229 B, no attachments)
+- **Sender:** Meta Account Security <security@account.meta.com> (Facebook/ZuckMail; X-Facebook-Notify password_reset:first_send; Feedback-ID password_reset:Facebook; DKIM pass d=account.meta.com s=s2048-2024-q3; SPF pass; DMARC pass p=REJECT header.from=account.meta.com; ARC pass google.com i=1/i=2)
+- **To:** Emilee Sutliff <emilee.sutliff@gmail.com> (forwarded via Gmail to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Use 946190 to get back into your account
+- **Classification:** relevant — transactional Meta account security / password-reset recovery code (not marketing). No List-Unsubscribe header observed; To is emilee.sutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta sent a one-time recovery code (946190) for Emilee's Meta/Facebook account to get back into the account (password reset / account recovery flow). Use the code only if Emilee initiated this recovery now.
+- **Action required:** yes (conditional, time-sensitive) — if Emilee requested this account recovery, enter code 946190 promptly via the official Meta/Facebook recovery flow. If Emilee did NOT request it, do not use/share the code; secure the account immediately (change password, review active sessions/devices, enable 2FA/passkey) as someone may be attempting account access.
+- **Unsubscribe:** none — transactional security message; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Steak 'n Shake verification code (UID 2183)
+
+- **Date:** 2026-12-11T03:15:07Z (Fri, 11 Dec 2026 03:15:07 +0000)
+- **UID:** 2183 (INBOX, message-id `<011101a26318eb40-a31aa8d9-eb9d-46d3-8de3-31198cb71c99-000000@us-west-1.amazonses.com>`, 10,281 B, no attachments)
+- **Sender:** Steak 'n Shake <no-reply@steaknshakeorders.com> (Amazon SES us-west-1; DKIM pass d=steaknshakeorders.com and d=amazonses.com; SPF pass; DMARC pass p=QUARANTINE header.from=steaknshakeorders.com; ARC pass via Gmail)
+- **To (per headers/forwarding):** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Steak 'N Shake - Verification Code
+- **Classification:** relevant — transactional account/login one-time verification code (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id headers in the fetched body; content is a verification code. To is not a Reed mailbox literal in the envelope but this was routed into the Reed ingest pipeline; no auto-unsubscribe attempted (transactional, not promo).
+- **Summary:** Steak 'n Shake sent a one-time verification code to reedsut@gmail.com via the ingest pipeline. Verification code: 5771. Use only if Reed initiated this Steak 'n Shake sign-in/verification now; if not requested, ignore the code and consider whether the Steak 'n Shake account/email was targeted.
+- **Action required:** yes — time-sensitive. Use code 5771 only if initiating Steak 'n Shake verification now; if not requested, do not use it and review Steak 'n Shake account security (change password if concerned).
+- **Unsubscribe:** none — transactional verification mail; no List-Unsubscribe header; no auto-unsubscribe (not promo).
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-11 — Microsoft Entra ID: SMS/voice auth retirement reminder (UID 2190)
+
+- **Date:** 2026-12-11T06:43:02Z (Fri, 11 Dec 2026 06:43:02 +0000)
+- **UID:** 2190 (INBOX, message-id `<nam-cu03_492c9401-eade-43ac-b024-99ac9a3f735e@meo-prod.az.southcentralus.microsoft.com>`, 46,807 B, no attachments)
+- **Sender:** Microsoft <microsoft-noreply@microsoft.com> (DKIM pass d=microsoft.com s=s1024-meo; SPF pass; DMARC pass p=REJECT header.from=microsoft.com; ARC pass google.com i=1/i=2/i=3)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Reminder: Microsoft-provided SMS and voice authentication retire February 1, 2027
+- **Classification:** relevant — Microsoft platform/security authentication retirement notice (Entra ID). Not marketing/promo; no List-Unsubscribe header observed. Actionable deadline.
+- **Summary:** Microsoft reminder (originally announced 2026-07-13) that Microsoft-provided SMS and voice authentication in Microsoft Entra ID will retire starting 2027-02-01. Customer-managed telecom providers configured through Microsoft Security Store are not affected. Recommended migration is to passkeys/other supported methods (SMS/voice vulnerable to phishing/SIM-swap). At rollout, users with another registered method will use it; users whose only method is SMS/voice will be forced to verify via SMS/voice then register a passkey before completing sign-in. Required actions before 2027-02-01 (if tenant uses Microsoft-provided SMS/voice): identify affected users, migrate them to passkeys/other supported methods, or configure CYOT (or BYOT only if CYOT doesn't meet needs), and notify users. Links: migration guidance https://aka.ms/passkeybydefault ; retirement behavior https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience .
+- **Action required:** yes (conditional) — if any Microsoft Entra ID tenant Reed administers/uses relies on Microsoft-provided SMS or voice MFA, migrate affected users to passkeys or another supported method, or configure CYOT/BYOT, before 2027-02-01 to avoid sign-in disruption. If no such tenant/use, no action.
+- **Unsubscribe:** none — transactional/platform security notice; no List-Unsubscribe header; no auto-unsubscribe (not promo).
+- **Related notes:** [[calendar/2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline|Calendar: 2027-02-01 Microsoft Entra SMS/voice auth retirement deadline]] · [[security-alerts|Security alerts]]
+
+## 2026-12-11 — DoorDash new login from Android device (UID 2233)
+
+- **Date:** 2026-12-11T22:12:23Z (Fri, 11 Dec 2026 17:12:23 EST)
+- **UID:** 2233 (INBOX, message-id `<W1YrCBGnSxyEzn_NCV3MlQ@geopod-ismtpd-7>`, 88,201 B, no attachments)
+- **Sender:** DoorDash <no-reply@doordash.com> (SendGrid relay; DKIM pass d=doordash.com s=s3 + d=sendgrid.info s=smtpapi; SPF pass; DMARC pass p=REJECT header.from=doordash.com; ARC pass google.com i=2)
+- **To (per headers/forwarding):** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** New login to your DoorDash account
+- **Classification:** relevant — transactional account-security new-login alert (not marketing). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers; HTML-only body with no plain part. Even though To contains "reed", no auto-unsubscribe (transactional, never promo-class).
+- **Summary:** DoorDash reports the DoorDash account was logged into from a different device. When: 12/11/26 at 5:12:23 PM EST. Device Type: Android. Body states: \"If this was you, please safely disregard this email\"; \"If you did not log in from this new device, please update your password as soon as possible from your DoorDash account page.\" No location/city and no login IP are stated in the body (the only client IP in the auth headers, 50.31.52.210, is the relay/forwarding hop, not the DoorDash login). No code, amount, or order is involved. New sibling family for this ledger (no prior DoorDash account-security entry; distinct from DoorDash-logistics Wendy's/PetSmart receipts and the KPOT DoorDash promo UID 828).
+- **Action required:** conditional — no if Reed signed into DoorDash on an Android device at 5:12 PM EST today; yes if unrecognized (update the DoorDash password as soon as possible from the account page, review DoorDash account activity/devices and sign out unrecognized sessions, and check the reedsut@gmail.com account if the same attacker may have reused credentials).
+- **Unsubscribe:** none — transactional security alert; no List-Unsubscribe header; no auto-unsubscribe attempted despite the Reed To address.
+- **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Freedom Mortgage one-time verification code (UID 2235) — Okta
+
+- **Date:** 2026-12-11T23:53:07Z (email Date 2026-12-11T23:53:07Z per email_message_meta envelope)
+- **UID:** 2235 (INBOX, message-id <42378901.21762.1797033187078@okta.com>, 79,860 B, no attachments)
+- **Sender:** Freedom Mortgage <authentication@otp.freedommortgage.com> (Message-ID domain okta.com — Okta-fronted one-time verification mail)
+- **To:** reedsut+fmort@gmail.com (envelope to_addr via email_message_meta; +fmort alias so household mortgage-adjacent mail)
+- **Subject:** One-time verification code
+- **Classification:** relevant — transactional account-security one-time verification code (not marketing). No code in subject (body-only). No List-Unsubscribe evidence in envelope; body not fetched per no-precedent sub-family rule (see Summary). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** Freedom Mortgage (via Okta, message-id at okta.com) sent a one-time verification code to reedsut+fmort@gmail.com for Freedom Mortgage account sign-in/verification. The code is in the message body (not the subject); the short-lived bearer code was deliberately not fetched and is not recorded here — this is the first Freedom Mortgage OTP in the ledger (no sibling OTP entry in topics/freedom-mortgage.md, whose servicing entries cover ACH confirmation UID 997 and statement-available UID 1240 only), so the no-precedent rule in references/login-code-otp-triage.md applies rather than the sub-family A/C record-the-code convention. Distinct from the SFMC marketing stream (marketing.department@email-freedommortgage.com, UIDs 2199 escrow-reminder promo / 2234 Quikly contest promo): otp.freedommortgage.com + Okta message-id is the transactional authentication path.
+- **Action required:** yes (time-sensitive) — enter the code at Freedom Mortgage only if Reed initiated this sign-in/verification now; if not requested, do not use it and treat as a possible account-takeover attempt (secure the Freedom Mortgage account: change password, review account activity/sessions, enable 2FA if available).
+- **Unsubscribe:** none — transactional verification mail; no auto-unsubscribe attempted (not promo).
+- **Related notes:** [[freedom-mortgage]] · [[security-alerts|Security alerts]]

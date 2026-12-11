@@ -411,3 +411,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound email event id 1993). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (no 2026-12-07 Reed section in topic/index). Body fetched via email.ffilt.us /mail/1993/body (raw RFC822); counts parsed from QP-decoded/HTML text. Triage summary posted to #email-triage (Discord message 1579490436261609606).
+
+## 2026-12-11 13:23 — USPS Informed Delivery: "Your Daily Digest for Fri, 12/11 is ready to view" (Reed copy)
+
+- **UID:** 2197 (INBOX) · message-id: <20261211132327.b28d17d50625d30b@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-11T13:23:27Z
+- **Summary:** Daily Informed Delivery digest for Friday 11 December 2026 — 2 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 2 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 2 item(s)" (mail), sender ARMY NAVY GAME; "No packages are available to display." 3 mailpiece/scan JPEG attachments (mailer-64364.jpg, 204892 bytes; content-64364.jpg, 81940 bytes; 2883074681-010.jpg, 60934 bytes; message 452971 bytes, body truncated at 200000 chars). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2197). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Emilee copy observed at triage time (no 2026-12-11 Emilee section in topic/index; recent INBOX search showed no second 12/11 USPS digest); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.

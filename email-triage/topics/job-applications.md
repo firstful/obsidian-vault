@@ -5,6 +5,80 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-11 — 
+
+## 2026-12-11 — CoreWeave hiring decision (not moving forward): Senior Data Platform Engineer - Weights & Biases (UID 2226)
+
+- **Date:** 2026-12-11T21:07:06Z
+- **Sender:** CoreWeave Recruiting <no-reply@appreview.gem.com> (Gem.com ATS via Amazon SES — NOT Greenhouse/Mailgun; `Feedback-ID: ::1.us-west-2.Y+gfrb11/yrXCG9mSLTgAWnv9afJlO/iL+CT+8TuzIo=:AmazonSES`, `X-SES-Outgoing: 2026.12.11-54.240.27.63`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2226; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Important information about your application to CoreWeave
+- **Message-Id:** <010101a266ee5920-d712da36-3dd9-4402-9bc6-01433b5a9fa9-000000@us-west-2.amazonses.com>
+- **UID:** 2226 (INBOX)
+- **Summary:** Hiring DECISION/rejection notice for Reed's **Senior Data Platform Engineer - Weights & Biases** application at **CoreWeave**. Body: "Unfortunately, we are not moving forward with your application for the Senior Data Platform Engineer - Weights & Biases role at this time, but keep an eye on our careers page, as we add roles often" + "due to our volume of applications, we are not able to provide feedback on your candidacy." Gem.com ATS via **Amazon SES** (established sender family — cf. Affirm UID 1410), distinct from the earlier CoreWeave Greenhouse application mail (security codes UIDs 1378/1379/1380 + submission ACK UID 1381, 2026-11-23) — this is a NEW sub-type (Gem decision) for CoreWeave, not a resend. No `X-Mailgun-Tag`, no `X-Gh-*` headers. Authentic: DKIM pass (gem.com s=fbbqcx6v53dn24fpz2lfr6uqluddjcj7 + amazonses.com s=hsbnp7p3ensaochzwyq5wwmceodymuwv), SPF pass, DMARC pass (policy=none), ARC pass; no attachments (10,702 B, multipart/mixed → multipart/alternative → multipart/related, HTML-only body). No `List-Unsubscribe` header → no unsubscribe (transactional decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: Message-Id SES token (prefix `010101a266ee5920`) and UID 2226 not previously in topic/index (repo-wide grep for UID 2226 (topic + index) and the SES prefix = 0 pre-write; Discord content scan hits=0 for 2226/CoreWeave) → distinct event, own section (dedupe by Message-Id, never subject — the vague subject "Important information about your application" is a new Gem decision template). Closes the CoreWeave Senior Data Platform Engineer - Weights & Biases track opened by the Greenhouse security-code cluster [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1378)]], [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1379)]], [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1380)]] and the submission ACK [[job-applications#2026-11-23 — Application submission acknowledgement: Senior Data Platform Engineer - Weights & Biases at CoreWeave (UID 1381)]]. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-23 — Application submission acknowledgement: Senior Data Platform Engineer - Weights & Biases at CoreWeave (UID 1381)]]
+- [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1380)]]
+
+## 2026-12-11 — Hello from Temporal! We have your application. (UID 2222)
+
+- **Date:** 2026-12-11T19:59:38Z
+- **Sender:** Temporal's Hiring Team <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: 5b5c0df3-2c25-4daa-8d99-780bbf7fa352`; `X-Jellyfish-No-Auto-Response: 1`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.11-54.240.78.44`)
+- **To:** sutliff.reed@gmail.com (INBOX/2222; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Hello from Temporal! We have your application.
+- **Message-Id:** <010001a266b09600-a67e146c-2188-46c6-a51e-97e16bf3d3ad-000000@email.amazonses.com>
+- **UID:** 2222 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's application to **Staff Software Engineer, CDS role** at **Temporal**. Body: "Hi Reed, We've received your application for the Staff Software Engineer, CDS role at Temporal! ... we'll be digging into your application alongside our other candidates and will be in touch soon" + product link (temporal.io/product). Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,362 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=quarantine), ARC pass i=1/i=2. No `List-Unsubscribe` header at all → no auto-unsubscribe (transactional submission ack; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: stage UUID, Message-Id, and UID 2222 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2222/Temporal) → distinct event, own section (dedupe by Message-Id/stage UUID, never subject — this is a new Ashby subject template variant). First Temporal entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("in touch soon" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+Thank you for your application to Figma (UID 2221)
+
+- **Date:** 2026-12-11T19:45:12Z
+- **Sender:** no-reply@figma.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@figma.com:CandidateAutoReply:61280fca6b169fb220614f5f:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2221; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your application to Figma
+- **Message-Id:** <20261211194512.3eff0cc16882177f@figma.com>
+- **UID:** 2221 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Software Engineer - Application Platform** at **Figma**. Body: "Hi Reed, Thank you for your interest in Figma! We wanted to let you know we received your application for Software Engineer - Application Platform..." + recruiting team will contact if strong match. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,103 B, multipart/alternative). Authentic: DKIM pass (figma.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (policy=quarantine), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4001745004", "person_id": "174837167004", "silo_id": "4", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `3eff0cc16882177f`, 14-digit Mailgun timestamp prefix `20261211194512`, and UID 2221 not previously in topic (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2221/Figma) → distinct event, own section (dedupe by Message-Id, never subject). First Figma entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("will contact you" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-12-11 — DataAnnotation Coder Starter Assessment to complete (UID 2218)
+
+- **Date:** 2026-12-11T18:48:17Z
+- **Sender:** DataAnnotation <noreply@mail.dataannotation.tech> (DataAnnotation direct via Iterable; `Feedback-ID: 22957827:17634604:94079:iterable`)
+- **To:** reedsut@gmail.com (INBOX/2218; routed via Gmail forward -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** You're almost there! Complete your Coder Starter Assessment.
+- **Message-Id:** <20261211184817.d72bf7cfa5249fc0@mail.dataannotation.tech>
+- **UID:** 2218 (INBOX)
+- **Summary:** Direct DataAnnotation application-process mail (NOT a ZipRecruiter job-alert digest — prior DataAnnotation entries in [[job-alerts]] were ZipRecruiter-sourced promos). Body (plain text): "Hello Reed, To finish applying to DataAnnotation, please complete your Coder Starter Assessment. The Starter Assessment evaluates your proficiency with coding concepts, AI training, and data annotation. If you pass, you'll gain access to paid work on the platform. Sign in today to complete your Starter Assessment and continue your application." + Log back in link (app.dataannotation.tech sign-in). No deadline/date stated; no attachments (31,395 B). Authentic: DKIM pass (mail.dataannotation.tech s=k1 + mailgun.org s=mg), SPF pass, DMARC pass (policy=none, header.from=dataannotation.tech), ARC pass. `List-Unsubscribe` (314 chars) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present via Iterable, but no auto-unsubscribe — this is relevant application mail with an action, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail even though To contains "reed"; no unsubscribes.md row. Dedupe: Message-Id full value above and UID 2218 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2218) -> distinct event, own section (dedupe by Message-Id, never subject). First direct DataAnnotation application entry in this topic. No calendar/bills/purchases/money note — no concrete date or deadline ("sign in today" is urgency copy, not a date). Do not reply (unattended mailbox).
+- **Action required:** yes — sign in to DataAnnotation and complete the Coder Starter Assessment to continue the application; passing grants access to paid platform work. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+- [[job-alerts]] (prior DataAnnotation mentions there are ZipRecruiter promo alerts, a different sender family)
+
+## 2026-12-10 — Thank you for applying to Customer.io (UID 2133)
+
+- **Date:** 2026-12-10T10:25:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2133; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Customer.io
+- **Message-Id:** <20261210102502.945928fdba685535@us.greenhouse-mail.io>
+- **UID:** 2133 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Customer.io**, role **Staff Software Engineer, Product/AI**. Body: "Thanks for applying to our Staff Software Engineer, Product/AI position and expressing interest in Customer.io! We've received your application..." + promise to carefully review and update on match + Careers Page link. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,332 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "1527", "person_id": "517559362", "silo_id": "1", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `945928fdba685535`, 14-digit Mailgun timestamp prefix `20261010102502`, and UID 2133 not previously in topic (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). First Customer.io entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("promise to give you an update" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118)
 
 - **Date:** 2026-12-10T01:47:58Z
