@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-11 — CoreWeave hiring decision (not moving forward): Senior Data Platform Engineer - Weights & Biases (UID 2226)
+
+- **Date:** 2026-12-11T21:07:06Z
+- **Sender:** CoreWeave Recruiting <no-reply@appreview.gem.com> (Gem.com ATS via Amazon SES — NOT Greenhouse/Mailgun; `Feedback-ID: ::1.us-west-2.Y+gfrb11/yrXCG9mSLTgAWnv9afJlO/iL+CT+8TuzIo=:AmazonSES`, `X-SES-Outgoing: 2026.12.11-54.240.27.63`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2226; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Important information about your application to CoreWeave
+- **Message-Id:** <010101a266ee5920-d712da36-3dd9-4402-9bc6-01433b5a9fa9-000000@us-west-2.amazonses.com>
+- **UID:** 2226 (INBOX)
+- **Summary:** Hiring DECISION/rejection notice for Reed's **Senior Data Platform Engineer - Weights & Biases** application at **CoreWeave**. Body: "Unfortunately, we are not moving forward with your application for the Senior Data Platform Engineer - Weights & Biases role at this time, but keep an eye on our careers page, as we add roles often" + "due to our volume of applications, we are not able to provide feedback on your candidacy." Gem.com ATS via **Amazon SES** (established sender family — cf. Affirm UID 1410), distinct from the earlier CoreWeave Greenhouse application mail (security codes UIDs 1378/1379/1380 + submission ACK UID 1381, 2026-11-23) — this is a NEW sub-type (Gem decision) for CoreWeave, not a resend. No `X-Mailgun-Tag`, no `X-Gh-*` headers. Authentic: DKIM pass (gem.com s=fbbqcx6v53dn24fpz2lfr6uqluddjcj7 + amazonses.com s=hsbnp7p3ensaochzwyq5wwmceodymuwv), SPF pass, DMARC pass (policy=none), ARC pass; no attachments (10,702 B, multipart/mixed → multipart/alternative → multipart/related, HTML-only body). No `List-Unsubscribe` header → no unsubscribe (transactional decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: Message-Id SES token (prefix `010101a266ee5920`) and UID 2226 not previously in topic/index (repo-wide grep for UID 2226 (topic + index) and the SES prefix = 0 pre-write; Discord content scan hits=0 for 2226/CoreWeave) → distinct event, own section (dedupe by Message-Id, never subject — the vague subject "Important information about your application" is a new Gem decision template). Closes the CoreWeave Senior Data Platform Engineer - Weights & Biases track opened by the Greenhouse security-code cluster [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1378)]], [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1379)]], [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1380)]] and the submission ACK [[job-applications#2026-11-23 — Application submission acknowledgement: Senior Data Platform Engineer - Weights & Biases at CoreWeave (UID 1381)]]. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-23 — Application submission acknowledgement: Senior Data Platform Engineer - Weights & Biases at CoreWeave (UID 1381)]]
+- [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1380)]]
+
 ## 2026-12-11 — Hello from Temporal! We have your application. (UID 2222)
 
 - **Date:** 2026-12-11T19:59:38Z
