@@ -1734,3 +1734,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a266633143-8c2ca880-bf19-45b0-87f7-744434d77223-000000@email.amazonses.com>
 - **UID:** 2217 (INBOX)
 - **Related notes:** [[calendar/2026-12-16 - Amazon Kids+ subscription expires]] (expiry deadline)
+
+## 2026-12-11 — Amazon order confirmation: 1 item (Toys & Games) (UID 2228)
+
+- **Date:** 2026-12-11T21:37:23Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Toys & Games
+- **Summary:** Amazon order confirmation (`auto-confirm@amazon.com`): "Emilee, thanks for your order!" / status step Ordered. Order #112-5898223-2760252, 1 item (Toys & Games category; item-level product name not extractable from body text), Grand Total $9.79 USD, ship to Emilee - PICKERINGTON, OH, expected delivery "Arriving Sunday" (soft bare weekday ⇒ no calendar/purchase note). Order-number grep found no prior ledger entry for this order — standalone order confirmation. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.42 designated permitted sender; SES client-ip 54.240.13.23), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe (recipient gate off; transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Soft "Arriving Sunday" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2670a1253-1a5b8c8e-2696-4874-acbf-15bfbe736b84-000000@email.amazonses.com>
+- **UID:** 2228 (INBOX)
+- **Related notes:** [[amazon-orders]]
