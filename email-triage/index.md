@@ -472,6 +472,7 @@ tags: [email-triage, index]
   - 2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.), Review Editor, action YES (UID 1476) → [[recruiter-outreach#2026-11-25 — LinkedIn connection invite REMINDER: Aleksandra Šaler (Manning Publications Co.)]]
   - 2026-12-01 — Stafford Technology (Wesley King): Principal AI Software Architect (Cass Information Systems), Westerville hybrid, action YES (UID 1723) → [[recruiter-outreach#2026-12-01 — Stafford Technology (Wesley King): Principal AI Software Architect (Cass Information Systems), Columbus/Westerville hybrid]]
   - 2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive), action YES (UID 1908) → [[recruiter-outreach#2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive)]]
+  - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET call timing, action YES (UID 2223) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET call timing, action YES (UID 2223)]]
 - [replit](topics/replit.md) — Replit account/retention notices (personal projects deletion deadlines, subscription/billing actions)
   - 2026-12-11 — Action needed: keep your Replit personal projects (UID 2181), action yes → [[replit#2026-12-11 — Action needed: keep your Replit personal projects (UID 2181)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
