@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-10
+created: 2026-12-11
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 13 | High: 25 | Medium: 47 | Low: 39
-- Retired as complete: 1
-- Generated: 2026-12-10T06:30:12Z
+- Critical: 15 | High: 25 | Medium: 49 | Low: 44
+- Retired as complete: 0
+- Generated: 2026-12-11T06:42:07Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -27,18 +27,22 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] South Central Power electric bill due $331.00 (due 2026-12-04, now overdue) — utility bill past due — [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Chuck E. Cheese FUN PASS $7.99 PAST DUE (invoice 9094356, billed 2026-12-03, Dec 3–Jan 3; membership paused) — 4th notice (UID 2003, 2026-12-07); update card via Recurly to reactivate and avoid $10 late-payment deactivation fee — [[2026-12-03 - Chuck E. Cheese membership renewal charge]], [[chuck-e-cheese]]
 - [ ] Airbnb free cancellation deadline PASSED (Logan OH stay HM3C83929K, was 2026-12-09) — free-cancel window closed; decide if you still want the stay or accept paid terms / cancel with penalty — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
+- [ ] T-Mobile bill due $22.60 (due 2026-12-10, now overdue) — verify replacement card 4772 stays on file before AutoPay and confirm whether payment posted — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
+- [ ] Google Store Financing payment due $22.21 (due 2026-12-05, acct 2023, now overdue) — due date passed; verify payment posted or pay now to avoid late fees — [[2026-12-05 - Google Store Financing payment due]]
 
 ## High
-- [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if Emilee did not make this change, use the "This wasn't me" disavow flow in the email immediately, review Meta Account Center linked profiles/devices, and secure the account; if Emilee made it, no action needed — [[security-alerts]]
+- [ ] Namecheap: update expired credit card before ffilt.us Private Email auto-renewal window opens 2026-12-17 ($14.88, renews 2027-01-16; UID 2182) — expired default card will block auto-renewal; update card in Namecheap billing — [[2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]], [[email-triage/topics/namecheap]]
+- [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if not Emilee, use "This wasn't me" flow immediately, review linked profiles/devices, and secure account — [[security-alerts]]
+- [ ] Meta: Emilee account recovery code received (UID 2180, 2026-12-11) — if Emilee requested it, enter promptly via official Meta flow; if not, do not share code and secure account (password, sessions, 2FA/passkey) — [[security-alerts]]
+- [ ] Facebook: confirm ID verification request for Emilee is legitimate (UID 2179, 2026-12-11) — if unexpected, do not submit ID and secure the account; if expected, complete via official Facebook flow only — [[security-alerts]]
+- [ ] Meta: login verification code received for Emilee (UID 2178, 2026-12-11) — if not Emilee-initiated, treat as possible account-access attempt and secure account — [[security-alerts]]
 - [ ] Upwork: confirm two unknown device/browser logins (2026-12-07 ~10:56 AM Detroit + 11:21 AM Reynoldsburg, OH; UIDs 1996/1997) — if either not Reed, reset password and enable 2FA; two alerts in 25 min warrants password change regardless — [[security-alerts]]
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
-- [ ] Google Store Financing payment due $22.21 (2026-12-05, acct 2023) — due date passed; verify payment posted (autopay?) — [[2026-12-05 - Google Store Financing payment due]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] T-Mobile bill due $22.60 (2026-12-10, due today) — verify replacement card 4772 stays on file before AutoPay and confirm payment posts — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
 - [ ] Manning book review questionnaire deadline (2026-12-13) — deadline approaching; respond or skip — [[2026-12-13 - Manning book review questionnaire deadline]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
-- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01; family may be traveling) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
+- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
 - [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438) and #114-3102547-5883406 (UID 1750, 2026-12-01) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
 - [ ] Resolve Amazon held/declined orders — update payment method on #112-7026691-5399453; Emilee to repair TeleCheck/Synchrony method on held orders — held orders need payment-method repair — [[amazon-orders]]
@@ -48,36 +52,39 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Read/respond to new OSU Wexner MyChart message (Emilee, UID 1839) — log in to OSU MyChart to read the new message — [[medical-appointments]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — date passed; confirm visit occurred and complete any follow-up/e-check-in items — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
-- [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window) — [[consulting-guidepoint]]
+- [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window, likely stale) — [[consulting-guidepoint]]
 - [ ] Chase credit card payment due $402.00 (2026-12-28, ...8471) — upcoming credit card payment due — [[2026-12-28 - Chase credit card payment due]]
 - [ ] Enter security code 66675783 in Twilio Greenhouse application and resubmit (UID 1547) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter Ping Identity security code 71815945 in application and resubmit (UID 1599; earlier codes 73615411 UID 1598 and 60718812 UID 1597 superseded if pending) — application blocked pending code entry (may be stale) — [[job-applications]]
-- [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry (may be stale) — [[job-applications]]
-- [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry (may be stale) — [[job-applications]]
 
 ## Medium
+- [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry (may be stale) — [[job-applications]]
+- [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter ngrok Inc. Greenhouse security codes and resubmit if pending (UID 1735 code 39733897, UID 1736 code 14171582) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter Freenome Greenhouse security code (UID 1955, 2026-12-06) in application and resubmit if pending — application blocked pending code entry — [[job-applications]]
 - [ ] Accept or decline ESPN Fantasy Football trade proposal (CeeDee Lamb for Bijan Robinson) before Fri Nov 27 7:39 PM EST (deadline passed; trade likely expired — confirm) — stale action; confirm whether trade expired or needs response — [[espn-fantasy-football]]
+- [ ] Huntington statement available (account ...4710, UID 2131, 2026-12-10) — log in to Huntington (app or huntington.com) and review the new statement — [[huntington-bank]]
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — account agreement changed; review when convenient — [[2026-11-20 - Huntington Online Services Agreement update effective]]
 - [ ] Cash App Terms of Service and Cardholder Agreements effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Cash App Terms of Service and Cardholder Agreements effective]], [[cash-app]]
 - [ ] Discord Terms of Service and policies effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Discord Terms of Service and policies effective]], [[discord]]
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
-- [ ] Sam's Club order 8000-0011-8924-681 $220.23 (9 items, card 4780) — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
+- [ ] Sam's Club order 8000-0011-8924-681 $220.23 (9 items, card 4780) — delivery delayed (UID 2129: now expected 1-4 days from 2026-12-10); confirm delivered/received or cancel via order details if unacceptable — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
 - [ ] Amazon order 112-5896464-8862651 $8.53 — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
 - [ ] Walmart order 2000155-96395644 — expected 2026-12-08/2026-12-09, dates passed; confirm delivered/received — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
 - [ ] Walmart order 2000155-48635248 — delivery window 2026-12-07 passed and additional shipment expected 2026-12-12; confirm what arrived and track remaining shipment — [[2026-12-07 - Walmart order 2000155-48635248 delivery window]], [[2026-12-12 - Walmart order 2000155-48635248 expected delivery]]
 - [ ] eBay order 23-15488-54747 expected delivery 2026-12-07 $35.22 — date passed; confirm received — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
 - [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — date passed; confirm delivered/charged — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] Target order 912003908636568 (Sony WH-CH530 headphones) $42.69 — expected delivery 2026-12-12; track delivery/receipt — [[2026-12-12 - Target order 912003908636568 delivery]]
-- [ ] Target order 912004057941356 (2 items) $27.48 — expected delivery 2026-12-12; track delivery/receipt — [[2026-12-12 - Target order 912004057941356 delivery (2 items)]]
-- [ ] Target order 912004057941356 (2 items) $14.98 — expected delivery 2026-12-13; track delivery/receipt — [[2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- [ ] Target order 912004057941356 (2 items) $27.48 — expected delivery 2026-12-12; track delivery/receipt (shipping notice UID 2164, UPS 1ZV984250300855093) — [[2026-12-12 - Target order 912004057941356 delivery (2 items)]]
+- [ ] Target order 912004057941356 (2 items) $14.98 — expected delivery 2026-12-13; track delivery/receipt (shipping notice UID 2164) — [[2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - [ ] Target order 912004057941357 (Costway Kids Drum Set) $49.09 — expected delivery 2026-12-14; track delivery/receipt — [[2026-12-14 - Target order 912004057941357 delivery]]
+- [ ] Amazon order 112-2046212-2890658 $26.68 — expected delivery 2026-12-17; track delivery/receipt — [[2026-12-17 - Amazon order 112-2046212-2890658 expected delivery]]
 - [ ] Sandy Beach Resort stay Dec 17-20 2026 (conf 416767) — balance due $218.12; review reservation details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
-- [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (note: free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
+- [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
 - [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free-cancel window passed 2026-12-09; confirm plan and payment method — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
+- [ ] Replit personal projects deletion deadline (2027-01-11 00:00:00 UTC, UID 2181) — decide before deadline whether to upgrade to keep personal projects or let them be deleted; account/team projects unaffected — [[2027-01-11 - Replit personal projects deletion deadline]], [[replit]]
 - [ ] Water/Sewage next expected issue $349.99 (2027-01-15, Fairfield County Utilities) — future utility bill to budget for — [[2027-01-15 - Water Sewage next expected issue]]
 - [ ] Auto insurance installment $119.98 (2027-01-19, Branch Insurance) — future scheduled installment — [[2027-01-19 - Auto insurance installment]]
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) (2027-01-19) — future medical appointment to keep on radar — [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
@@ -100,18 +107,19 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Update Google Play payment method — Spotify charged to backup card (UID 1434) — prevent future payment issues — [[google-play]]
 - [ ] Review Best Egg monthly statement (account 46417580) — log in and check upcoming payment, balance, and any account changes — [[best-egg]]
 - [ ] Reed telehealth visit (Jeffrey Schord, MD) (2026-11-25) — date passed; confirm visit occurred / review any follow-up — [[2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]]
+
+## Low
 - [ ] Review Google Drive folder "MIMI AND POPPO TONIE PROJECT" (shared by Peggy Sutliff) — pick which MP3s/stories to put on a Tonie for the kids; confirm Editor access on subfolders; watch for storytelling recordings ~next week — [[google-drive-shares]]
 - [ ] Check pantry for recalled Post/Malt-O-Meal/Great Value berry crunch cereals (potential choking hazard) — do not consume; discard/return to Walmart for full refund if possessed; contact Post Consumer Brands 1-800-431-7678 — [[walmart-recalls]]
 - [ ] Target Circle 360 membership — 3-month free trial started 2026-12-05 ($0.00 charged); $10.99/mo after ~2027-03-05; cancel before first charge if unwanted — [[Target Circle 360]], [[target]]
 - [ ] Complete ElevenLabs optional AI pre-screen for Forward Deployed Engineer - Software Engineer - USA (UID 1971, 2026-12-06) if interested — optional/no stated deadline; opting out does not affect application — [[elevenlabs]], [[job-applications]]
-
-## Low
 - [ ] Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118, 2026-12-10) — no action now; follow up if no recruiting response in ~2 weeks — [[job-applications]]
 - [ ] Bambu Lab verification code (UID 1998, 2026-12-07) — confirm request was self-initiated; if not, secure account (code likely expired) — [[bambu-lab]], [[security-alerts]]
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
 - [ ] Temu Terms of Use and Privacy Policy effective (2026-12-07) — informational policy update, review if desired — [[2026-12-07 - Temu Terms of Use and Privacy Policy effective]]
 - [ ] OpenRouter DPA update effective (2027-01-10) — informational policy update; review sensitive-data routing if desired — [[2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
 - [ ] Foxen 2027 benefits plan year begins (2027-01-01) — future benefits milestone, review when closer — [[2027-01-01 - Foxen 2027 benefits plan year begins]]
+- [ ] Facebook message requests and Marketplace chats may start auto-deleting (2027-04-05) — informational; download a copy before then if you want to preserve inactive threads — [[2027-04-05 - Facebook message requests and Marketplace chats may start auto-deleting]], [[meta-platform-notices]]
 - [ ] Auto insurance installment $119.98 (2027-02-19, Branch Insurance) — future scheduled installment — [[2027-02-19 - Auto insurance installment]]
 - [ ] Auto insurance installment $119.98 (2027-03-19, Branch Insurance) — future scheduled installment — [[2027-03-19 - Auto insurance installment]]
 - [ ] Pet insurance renewal review (Maxine) $353.40 (2027-05-07, Figo) — future renewal review — [[2027-05-07 - Pet insurance renewal review (Maxine)]]
@@ -147,4 +155,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- [x] Order headphones — retired as complete (Target order 912003908636568 placed 2026-12-09 for Sony WH-CH530 headphones, delivery 2026-12-12; [[2026-12-12 - Target order 912003908636568 delivery]])
+- (none)
