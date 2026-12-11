@@ -461,3 +461,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — if any TeamViewer installation is in use on household devices (sutliffserver, desktops, laptops, phones), update to the fixed version listed in TV-2026-1017 ASAP and review managed devices for outdated installs. If TeamViewer is not used, no action needed.
 - **Unsubscribe:** none — transactional security notice; no List-Unsubscribe header; To contains "reed" but message is not promo so no auto-unsubscribe.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Meta login verification code (UID 2178)
+
+- **Date:** 2026-12-11T01:34:09Z (Thu, 10 Dec 2026 17:34:09 -0800)
+- **UID:** 2178 (INBOX, message-id `<ec12fc32-6672-47de-953a-cafefd875c35@email.meta.com>`, 16,206 B, no attachments)
+- **Sender:** Meta <notification@email.meta.com> (mail-mail.facebook.com; X-Facebook-Notify frl_feta_email_otp_login_secure_cp; DKIM pass d=email.meta.com s=s2048-2022-q3; SPF pass; DMARC pass p=REJECT header.from=email.meta.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Dùng mã 573927 để đăng nhập (Vietnamese: "Use code 573927 to log in")
+- **Classification:** relevant — transactional Meta account-security login one-time verification code (not marketing). Code is present in the subject (Meta subject-code OTP family); body fetch confirmed HTML OTP template. No List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta sent a one-time login code for the Meta account associated with emileesutliff@gmail.com. Login code: 573927. If the login was not initiated by Emilee/Reed household, do not use the code and secure the Meta account (review recent logins/devices, change password, enable 2FA). Code is time-sensitive/single-use.
+- **Action required:** yes — time-sensitive. Use code 573927 only if Emilee is actively attempting this Meta login now; if the login was not requested, ignore the code and secure the Meta account immediately (review sessions/devices, change password, enable 2FA).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
