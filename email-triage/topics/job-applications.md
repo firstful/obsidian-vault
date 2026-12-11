@@ -5,7 +5,23 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
-## 2026-12-11 — Thank you for your application to Figma (UID 2221)
+## 2026-12-11 — 
+
+## 2026-12-11 — Hello from Temporal! We have your application. (UID 2222)
+
+- **Date:** 2026-12-11T19:59:38Z
+- **Sender:** Temporal's Hiring Team <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: 5b5c0df3-2c25-4daa-8d99-780bbf7fa352`; `X-Jellyfish-No-Auto-Response: 1`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.11-54.240.78.44`)
+- **To:** sutliff.reed@gmail.com (INBOX/2222; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Hello from Temporal! We have your application.
+- **Message-Id:** <010001a266b09600-a67e146c-2188-46c6-a51e-97e16bf3d3ad-000000@email.amazonses.com>
+- **UID:** 2222 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's application to **Staff Software Engineer, CDS role** at **Temporal**. Body: "Hi Reed, We've received your application for the Staff Software Engineer, CDS role at Temporal! ... we'll be digging into your application alongside our other candidates and will be in touch soon" + product link (temporal.io/product). Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,362 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=quarantine), ARC pass i=1/i=2. No `List-Unsubscribe` header at all → no auto-unsubscribe (transactional submission ack; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: stage UUID, Message-Id, and UID 2222 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2222/Temporal) → distinct event, own section (dedupe by Message-Id/stage UUID, never subject — this is a new Ashby subject template variant). First Temporal entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("in touch soon" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+Thank you for your application to Figma (UID 2221)
 
 - **Date:** 2026-12-11T19:45:12Z
 - **Sender:** no-reply@figma.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@figma.com:CandidateAutoReply:61280fca6b169fb220614f5f:mailgun`)
