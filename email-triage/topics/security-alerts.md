@@ -538,3 +538,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Reed signed into DoorDash on an Android device at 5:12 PM EST today; yes if unrecognized (update the DoorDash password as soon as possible from the account page, review DoorDash account activity/devices and sign out unrecognized sessions, and check the reedsut@gmail.com account if the same attacker may have reused credentials).
 - **Unsubscribe:** none — transactional security alert; no List-Unsubscribe header; no auto-unsubscribe attempted despite the Reed To address.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Freedom Mortgage one-time verification code (UID 2235) — Okta
+
+- **Date:** 2026-12-11T23:53:07Z (email Date 2026-12-11T23:53:07Z per email_message_meta envelope)
+- **UID:** 2235 (INBOX, message-id <42378901.21762.1797033187078@okta.com>, 79,860 B, no attachments)
+- **Sender:** Freedom Mortgage <authentication@otp.freedommortgage.com> (Message-ID domain okta.com — Okta-fronted one-time verification mail)
+- **To:** reedsut+fmort@gmail.com (envelope to_addr via email_message_meta; +fmort alias so household mortgage-adjacent mail)
+- **Subject:** One-time verification code
+- **Classification:** relevant — transactional account-security one-time verification code (not marketing). No code in subject (body-only). No List-Unsubscribe evidence in envelope; body not fetched per no-precedent sub-family rule (see Summary). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** Freedom Mortgage (via Okta, message-id at okta.com) sent a one-time verification code to reedsut+fmort@gmail.com for Freedom Mortgage account sign-in/verification. The code is in the message body (not the subject); the short-lived bearer code was deliberately not fetched and is not recorded here — this is the first Freedom Mortgage OTP in the ledger (no sibling OTP entry in topics/freedom-mortgage.md, whose servicing entries cover ACH confirmation UID 997 and statement-available UID 1240 only), so the no-precedent rule in references/login-code-otp-triage.md applies rather than the sub-family A/C record-the-code convention. Distinct from the SFMC marketing stream (marketing.department@email-freedommortgage.com, UIDs 2199 escrow-reminder promo / 2234 Quikly contest promo): otp.freedommortgage.com + Okta message-id is the transactional authentication path.
+- **Action required:** yes (time-sensitive) — enter the code at Freedom Mortgage only if Reed initiated this sign-in/verification now; if not requested, do not use it and treat as a possible account-takeover attempt (secure the Freedom Mortgage account: change password, review account activity/sessions, enable 2FA if available).
+- **Unsubscribe:** none — transactional verification mail; no auto-unsubscribe attempted (not promo).
+- **Related notes:** [[freedom-mortgage]] · [[security-alerts|Security alerts]]
