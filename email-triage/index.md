@@ -549,6 +549,7 @@ tags: [email-triage, index]
   - 2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118) → [[job-applications#2026-12-10 — Thank you for applying to Linear (UID 2118)]]
   - 2026-12-10 — Customer.io Greenhouse CandidateAutoReply submission ack (Staff Software Engineer, Product/AI; UID 2133) → [[job-applications#2026-12-10 — Thank you for applying to Customer.io (UID 2133)]]
   - 2026-12-11 — DataAnnotation Coder Starter Assessment to complete (UID 2218, action yes) → [[job-applications#2026-12-11 — DataAnnotation Coder Starter Assessment to complete (UID 2218)]]
+  - 2026-12-11 — Figma Greenhouse CandidateAutoReply submission ack (Software Engineer - Application Platform; UID 2221) → [[job-applications#2026-12-11 — Thank you for your application to Figma (UID 2221)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
