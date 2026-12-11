@@ -231,3 +231,14 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...9145. The message says the statement contains important information, which may include changes to the account. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (Feedback-ID/X-SFMC-Stack/List-Help, second DKIM s1.y.mc.salesforce.com) but content is a transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce fbldkim1), SPF pass, DMARC pass (p=REJECT), ARC pass. No balance, statement period, or due date disclosed. HTML-only body.
 - **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...9145.
 - **Related:** [[Huntington Bank]] (money/institutions); similar prior statement notices for this account include UID 814 and UID 813 (2026-11-13, account ...9145).
+
+## 2026-12-11 — Statement Available (account ...5864, REEDSUT@gmail.com)
+
+- **Date:** 2026-12-11T15:57:12Z (email dated 2026-12-11 09:57:12 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@gmail.com (delivered to reed@ffilt.us via forwarding)
+- **Subject:** Statement Available
+- **UID:** 2206 (INBOX, message-id `<8289cf97-865a-4ece-a16e-9cfd38bca5b1@ind1s01mta0114.xt.local>`)
+- **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...5864. The message says the statement contains important information, which may include changes to the account. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (Feedback-ID/X-SFMC-Stack/List-Help, second DKIM s1.y.mc.salesforce.com) but content is a transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce fbldkim1), SPF pass, DMARC pass (p=REJECT), ARC pass (google.com). No balance, statement period, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...5864.
+- **Related:** [[Huntington Bank]] (money/institutions); similar prior statement notices for this account include UID 833 and UID 832 (2026-11-13, account ...5864).
