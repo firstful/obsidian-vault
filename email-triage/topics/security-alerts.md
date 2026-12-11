@@ -487,3 +487,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee submitted the ID verification request; yes if unrecognized (log into Facebook directly via official app/site, complete 2FA when prompted, review account security/sessions/devices, and do not submit another ID verification request).
 - **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed"; not promo despite List-Unsubscribe header).
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Meta account recovery code (UID 2180)
+
+- **Date:** 2026-12-11T02:00:14Z (Thu, 10 Dec 2026 18:00:14 -0800)
+- **UID:** 2180 (INBOX, message-id `<ef248706-5390-4cd1-9d0f-f7ffed679bc0@account.meta.com>`, 27,229 B, no attachments)
+- **Sender:** Meta Account Security <security@account.meta.com> (Facebook/ZuckMail; X-Facebook-Notify password_reset:first_send; Feedback-ID password_reset:Facebook; DKIM pass d=account.meta.com s=s2048-2024-q3; SPF pass; DMARC pass p=REJECT header.from=account.meta.com; ARC pass google.com i=1/i=2)
+- **To:** Emilee Sutliff <emilee.sutliff@gmail.com> (forwarded via Gmail to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Use 946190 to get back into your account
+- **Classification:** relevant — transactional Meta account security / password-reset recovery code (not marketing). No List-Unsubscribe header observed; To is emilee.sutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Meta sent a one-time recovery code (946190) for Emilee's Meta/Facebook account to get back into the account (password reset / account recovery flow). Use the code only if Emilee initiated this recovery now.
+- **Action required:** yes (conditional, time-sensitive) — if Emilee requested this account recovery, enter code 946190 promptly via the official Meta/Facebook recovery flow. If Emilee did NOT request it, do not use/share the code; secure the account immediately (change password, review active sessions/devices, enable 2FA/passkey) as someone may be attempting account access.
+- **Unsubscribe:** none — transactional security message; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
