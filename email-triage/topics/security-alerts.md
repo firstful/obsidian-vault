@@ -474,3 +474,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes — time-sensitive. Use code 573927 only if Emilee is actively attempting this Meta login now; if the login was not requested, ignore the code and secure the Meta account immediately (review sessions/devices, change password, enable 2FA).
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-11 — Facebook ID verification request submitted (UID 2179)
+
+- **Date:** 2026-12-11T01:47:59Z (Thu, 10 Dec 2026 17:47:59 -0800)
+- **UID:** 2179 (INBOX, message-id `<ece42037-219f-4187-b3de-aa6ce3ea1041@facebookmail.com>`, 19,144 B, no attachments)
+- **Sender:** Facebook <notification@facebookmail.com> (mail-mail.facebook.com; X-Facebook-Notify authenticity_flow_update; DKIM pass d=facebookmail.com s=s1024-2013-q3; SPF pass; DMARC pass p=REJECT header.from=facebookmail.com; ARC pass google.com i=1/i=2)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** ID verification request submitted for your account
+- **Classification:** relevant — transactional Meta/Facebook account-security notice (ID verification request submitted). Not marketing; List-Unsubscribe/List-Unsubscribe-Post headers present but this is an account-security notice, not promo. To is emilee.sutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Facebook notified Emilee that a request for ID verification was received for her Facebook account (ID verification = request to send a copy of something with her name on it to confirm identity). Facebook guidance: if Emilee submitted this request, no action is required; if she does not recognize the request, log into Facebook and complete two-factor authentication when prompted, and do not send another ID verification request.
+- **Action required:** conditional — no if Emilee submitted the ID verification request; yes if unrecognized (log into Facebook directly via official app/site, complete 2FA when prompted, review account security/sessions/devices, and do not submit another ID verification request).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed"; not promo despite List-Unsubscribe header).
+- **Related notes:** [[security-alerts|Security alerts]]
