@@ -276,6 +276,8 @@ tags: [email-triage, index]
   - 2026-11-24 — Black Friday 30% off first year, offer ends 2026-12-04, action no (UID 1407) → [[teamviewer#2026-11-24 — "Black Friday is here. 30% off your real work setup" (UID 1407)]]
   - 2026-12-01 — "Last chance: 30% off ends December 4", offer ends 2026-12-04, action no (UID 1720) → [[teamviewer#2026-12-01 — "Last chance: 30% off ends December 4" (UID 1720)]]
 - [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (Salesforce Marketing Cloud; always advertising, never action-required)
+- [tonies](topics/tonies.md) — tonies® direct shop.tonies.com holiday/sale promos (SparkPost; marketing; to Emilee, no unsubscribe)
+  - 2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216), action no → [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]]
   - 2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456) → [[ticketmaster#2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456)]]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
   - 2026-11-20 — New buyer offer $200.00 for Narwal Freo Z Ultra (item 267822716429) from chubs230, expires Sat Nov 21 10:55 AM, action YES (UID 1245) → [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)]]
