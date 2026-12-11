@@ -476,6 +476,7 @@ tags: [email-triage, index]
   - 2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive), action YES (UID 1908) → [[recruiter-outreach#2026-12-04 — LinkedIn connection invite: Benjamin Young (Datadog, Commercial Account Executive)]]
   - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET call timing, action YES (UID 2223) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET call timing, action YES (UID 2223)]]
   - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET voicemail / callback time, action YES (UID 2227) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET voicemail / callback time, action YES (UID 2227)]]
+  - 2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group), .NET contact email, action YES (UID 2229) → [[recruiter-outreach#2026-12-11 — LinkedIn InMail reply: Debbie Reger (The Judge Group) — .NET contact email, action YES (UID 2229)]]
 - [replit](topics/replit.md) — Replit account/retention notices (personal projects deletion deadlines, subscription/billing actions)
   - 2026-12-11 — Action needed: keep your Replit personal projects (UID 2181), action yes → [[replit#2026-12-11 — Action needed: keep your Replit personal projects (UID 2181)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
