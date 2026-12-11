@@ -1723,3 +1723,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a25e7e2f68-4c7d78ae-830b-4fea-ae97-cb8c60a7b149-000000@email.amazonses.com>
 - **UID:** 2126 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-11 — Amazon Kids+ subscription expiring 2026-12-16 (UID 2217)
+
+- **Date:** 2026-12-11T18:35:06Z
+- **Sender:** "Amazon Kids" <amazonkids@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Your Amazon Kids+ Subscription is Expiring Soon
+- **Summary:** Amazon Kids+ account notice (X-AMAZON-MAIL-RELAY-TYPE: notification): subscription will expire in 5 days, scheduled to expire December 16, 2026; after that kids lose access to Kids+ content (books/games/videos/apps, including unfinished items). Body states NO renewal amount and NO auto-renew — expiry is scheduled, continuation requires the "Continue Kids+" manage-subscription action. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (SES client-ip 54.240.13.45; Gmail forwarder designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; account notice).
+- **Action required:** yes — decide before 2026-12-16: renew via Continue Kids+ / subscription management, or let Kids+ lapse on 2026-12-16. No amount stated in body, so no charge figure recorded.
+- **Message-ID:** <010001a266633143-8c2ca880-bf19-45b0-87f7-744434d77223-000000@email.amazonses.com>
+- **UID:** 2217 (INBOX)
+- **Related notes:** [[calendar/2026-12-16 - Amazon Kids+ subscription expires]] (expiry deadline)
