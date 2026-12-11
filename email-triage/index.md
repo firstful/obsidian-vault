@@ -181,6 +181,10 @@ tags: [email-triage, index]
 
 - [bambu-lab](topics/bambu-lab.md) — Bambu Lab account-verification codes (transactional; notify.bambulab.com)
   - 2026-12-03 — Your Bambu Lab verification code (account verification code 182189, 10-min validity), action YES (UID 1803) → [[bambu-lab#2026-12-03 — Your Bambu Lab verification code (UID 1803)]]
+  - 2026-12-07 — Your Bambu Lab verification code (account verification code 075496, 10-min validity), action YES (UID 1998) → [[bambu-lab#2026-12-07 — Your Bambu Lab verification code (UID 1998)]]
+  - 2026-12-09 — Your Bambu Lab verification code (account verification code 317711, 10-min validity), action YES (UID 2068) → [[bambu-lab#2026-12-09 — Your Bambu Lab verification code (UID 2068)]]
+  - 2026-12-09 — Your Bambu Lab verification code (account verification code 683231, 10-min validity), action YES (UID 2069) → [[bambu-lab#2026-12-09 — Your Bambu Lab verification code (UID 2069)]]
+  - 2026-12-11 — Your Bambu Lab verification code (account verification code 762949, 10-min validity), action YES (UID 2186) → [[bambu-lab#2026-12-11 — Your Bambu Lab verification code (UID 2186)]]
 
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
   - 2026-12-02 — Monthly statement activity update available, account 46417580, action yes (UID 1777) → [[best-egg#2026-12-02 — Monthly statement activity update available (UID 1777)]]
