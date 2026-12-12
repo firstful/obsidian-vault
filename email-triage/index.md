@@ -429,6 +429,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Purchase verification changing to biometrics by default (upcoming), action no (UID 1932) → [[google-play#2026-12-05 — Google Play purchase verification changing to biometrics by default (UID 1932)]]
   - 2026-12-11 — Starter Pack (Solitaire Associations Journey) $5.39 to Visa-5030, action no (UID 2189, emileesutliff) → [[google-play#2026-12-11 — Google Play order receipt: Starter Pack (Solitaire Associations Journey) $5.39 (UID 2189)]]
   - 2026-12-11 — No Ads (Solitaire Associations Journey) backup Visa-5030 charged $10.78 (primary Mastercard-4780 failed), action no (UID 2188, Emilee) → [[google-play#2026-12-11 — Backup payment method charged for No Ads (Solitaire Associations Journey) (UID 2188)]]
+  - 2026-12-12 — Purchase verification changing to biometrics by default (upcoming, emileesutliff), action no (UID 2246) → [[google-play#2026-12-12 — Google Play purchase verification changing to biometrics by default (UID 2246)]]
 - [google-store](topics/google-store.md) — Google Store order/receipt/subscription notices (transactional)
   - 2026-12-02 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2026-12-27, action no (UID 1759) → [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]]
   - 2026-12-03 — Backup payment methods update for Google Store subscriptions, action no (UID 1834) → [[google-store#2026-12-03 — Google Store backup payment methods update (UID 1834)]]
