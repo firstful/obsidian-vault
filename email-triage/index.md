@@ -510,6 +510,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236), action no → [[quikly#2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236)]]
   - 2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2237), action no → [[quikly#2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2237)]]
   - 2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2267), action no → [[quikly#2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2267)]]
+  - 2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2268), action no → [[quikly#2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2268)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
