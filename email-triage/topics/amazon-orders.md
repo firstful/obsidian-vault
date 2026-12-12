@@ -1778,3 +1778,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a269e7e6ad-a8c9ca72-0e74-4f7a-be2a-cf690159a8a4-000000@email.amazonses.com>
 - **UID:** 2244 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step for order #112-4748303-8797849; see UID 2119 order confirmation for the same order, $177.95, 6 items)
+
+## 2026-12-12 — Amazon shipping notification: 3 items (Headphones, Toys & Games, and more) — Shipped (UID 2245)
+
+- **Date:** 2026-12-12T11:03:27Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 3 items: Headphones, Toys & Games, and more
+- **Summary:** Amazon shipping notification (Shipped step; promo/marketing class per household convention, paper-trail entry): "Emilee, your package was shipped!", 3 items (1 Headphones, 1 Toys & Games, and 1 other), ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative ⇒ no calendar/purchase note), Total $43.76 USD for this shipment. Body-exposed Order #112-5898223-2760252 does NOT match the links: the Track package link (orderId) and the invoice link both name order #112-4748303-8797849 (discrepant-link case, cf. UID 1657) — record the body's order # for now and flag the mismatch; do not merge the two orders. Against body order #112-5898223-2760252, the only ledger entry is confirmation UID 2228 ("Ordered 1 item: Toys & Games", Grand Total $9.79 USD). This 3-item / $43.76 notice therefore exceeds that single-item confirmation by count and total — standalone/combined shape (do NOT inherit the $9.79 confirmation total, and do NOT claim this is a partial shipment of UID 2228). Item-level product detail not extractable from the body (alt attrs are decorative only). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.50 designated permitted sender; SES client-ip 54.240.13.108), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe, no unsubscribes row.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA ⇒ no calendar/purchase note. Note the body-vs-link order discrepancy above for any follow-up Delivered notice.
+- **Message-ID:** <010001a269ec0d85-d7c1216f-db69-4535-a295-300c38b3e5ff-000000@email.amazonses.com>
+- **UID:** 2245 (INBOX)
+- **Related notes:** [[amazon-orders]] (Shipped step; body Order #112-5898223-2760252 — see UID 2228 confirmation for that order, $9.79, 1 item (Toys & Games); Track/invoice links name #112-4748303-8797849 — see UID 2119 confirmation ($177.95, 6 items) and UID 2244 partial Shipped ($102.33, 3 items))
