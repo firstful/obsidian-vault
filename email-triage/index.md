@@ -486,6 +486,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Action needed: keep your Replit personal projects (UID 2181), action yes → [[replit#2026-12-11 — Action needed: keep your Replit personal projects (UID 2181)]]
 - [quikly](topics/quikly.md) — Quikly (Freedom Mortgage via Quikly) contest enrollment/opt-in promo mail
   - 2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236), action no → [[quikly#2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2236)]]
+  - 2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2237), action no → [[quikly#2026-12-11 — Quikly: "You're in! What's next?" Freedom Mortgage contest enrollment (UID 2237)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
