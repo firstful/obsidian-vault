@@ -34,6 +34,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Airbnb: "Personalized picks for your next trip" (UID 1862), action no → [[airbnb#2026-12-04 — Airbnb: "Personalized picks for your next trip" (UID 1862)]]
   - 2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (HM3C83929K, $1107.70, UID 1892), action no → [[airbnb#2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (UID 1892)]]
 - [amazon-orders](topics/amazon-orders.md)
+  - 2026-12-12 — Amazon promo: Apple News+ trial with recent purchase (UID 2239), action no → [[amazon-orders#2026-12-12 — Amazon promo: Apple News+ trial with recent purchase (UID 2239)]]
   - 2026-11-20 — Amazon order confirmation: 1 item (Soldering Equipment), $10.66, order #112-0810705-5611445, action no (UID 1237) → [[amazon-orders#2026-11-20 — Amazon order confirmation: 1 item (Soldering Equipment) (UID 1237)]]
   - 2026-11-20 — Amazon payment declined (repeat), order #112-9187917-4535404, $17.07, action YES (Emilee, no Rook action) (UID 1241) → [[amazon-orders#2026-11-20 — Amazon payment declined (repeat) / payment revision needed (UID 1241)]]
   - 2026-11-20 — Amazon cancellation failed (Soldering Iron Kits), order #112-0810705-5611445, action YES (Emilee retry cancel, no Rook action) (UID 1250) → [[amazon-orders#2026-11-20 — Amazon cancellation failed: item could not be cancelled (Soldering Iron Kits) (UID 1250)]]
