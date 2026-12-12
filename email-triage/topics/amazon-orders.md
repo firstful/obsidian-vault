@@ -1800,3 +1800,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a26baad6f1-72c7b030-aaed-4e99-8cf5-97d9c302b187-000000@email.amazonses.com>
 - **UID:** 2258 (INBOX)
 - **Related notes:** [[amazon-orders]] (review solicitation for order #112-5825406-8859457 — see UID 1347 confirmation $16.57, UID 1462 shipped $28.53, UID 1499 delivered)
+## 2026-12-12 — Amazon shipping notification: 3 items (Snacks, Kitchen & Dining, and more) — Shipped (UID 2262)
+
+- **Date:** 2026-12-12T22:50:50Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 3 items: Snacks, Kitchen & Dining, and more
+- **Summary:** Amazon shipping notification (Shipped step; promo/marketing class per household convention, paper-trail entry): "Emilee, your package was shipped!", 3 items (1 Snacks, 1 Kitchen & Dining, and 1 other), ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative ⇒ no calendar/purchase note), Total $68.33 USD for this shipment (body renders the float artifact 68.33000000000001 USD). Body Order #112-4748303-8797849; Track package and invoice links both name the same order (matching-link case, shipmentId=NqvsKfqJg). This is the second partial shipment of the 6-item order confirmed in UID 2119 (Grand Total $177.95) — UID 2244 already shipped 3 items / $102.33 of that order; $102.33 + $68.33 = $170.66 of $177.95, remainder not yet shipped in any ledgered notice. Record this notice's own $68.33; do not inherit $177.95. Item-level product names not extractable (alt attrs decorative only). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.179 designated permitted sender; SES client-ip 54.240.13.49), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe, no unsubscribes row.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a26c73b031-60edf44a-9d17-4b36-b137-f0a943f53e53-000000@email.amazonses.com>
+- **UID:** 2262 (INBOX)
+- **Related notes:** [[amazon-orders]] (Shipped step #2 for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items and UID 2244 partial Shipped $102.33 3 items)
