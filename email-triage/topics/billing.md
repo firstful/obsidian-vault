@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-12 — Reliant Capital Solutions: Radiology, Inc payment received $9.94 (UID 2259)
+
+- **Date:** 2026-12-12T19:13:01Z
+- **UID:** 2259 (INBOX) · message-id: <63.A7.43606.DBC9D1B6@i-0c27a6214e482d9f4.mta1vrest.sd.prd.sparkpost>
+- **Sender:** Reliant Capital Solutions <support@m.pay-reliant-cap.com> (SparkPost; Reply-To payments@reliant-cap.com)
+- **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** Radiology, Inc payment received
+- **Classification:** relevant (transactional payment confirmation; debt-collector servicing notice on behalf of Radiology, Inc — not marketing/promo). No List-Unsubscribe/List-Unsubscribe-Post/Precedence: bulk/List-Id; Feedback-ID present (SparkPost). DKIM/SPF/DMARC/ARC all pass (m.pay-reliant-cap.com / pay-reliant-cap.com, policy=reject). Footer carries the FDCPA debt-collector disclosure. No unsubscribe.
+- **Summary:** Reliant Capital Solutions confirmed receipt of Emilee's payment for her Radiology, Inc balance on **December 12, 2026**: **Amount paid: $9.94**, **Convenience fee: $3.95** (listed separately in the email), **Payment method: Mastercard ending in 4780**. "View Account" link to pay-reliant-cap.com for payment history; questions via reply or (888) 397 0473. Signed "Reliant Capital Solutions on behalf of Radiology, Inc", 670 Cross Pointe Road, Gahanna, OH 43230. No remaining balance or next due date stated.
+- **Action required:** no (payment already received; verify the posting on the Mastercard ending 4780 if desired)
+- **Related notes:** [[bills/paid/2026-12-12 - Radiology, Inc (Reliant Capital Solutions) - 9.94]], [[billing]]
+- **ledger-note:** no unsubscribe performed (relevant transactional payment confirmation; To is emileesutliff@gmail.com with no "reed", and no List-Unsubscribe header was offered).
+
 ## 2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (UID 2254)
 
 - **Date:** 2026-12-12T14:07:41Z
