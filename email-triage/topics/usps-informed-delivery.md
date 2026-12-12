@@ -421,3 +421,13 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (inbound trigger event id 2197). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Emilee copy observed at triage time (no 2026-12-11 Emilee section in topic/index; recent INBOX search showed no second 12/11 USPS digest); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-12 13:00 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/12 is ready to view" (Emilee copy)
+
+- **UID:** 2249 (INBOX) · message-id: <20261212130010.6fb19577f5043a51@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , EMILEE !"
+- **Date:** 2026-12-12T13:00:10Z
+- **Summary:** Daily Informed Delivery digest for Saturday 12 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mail), sender ARMY NAVY GAME. 2 mailpiece/scan JPEG attachments (mailer-64368.jpg, 193382 bytes; content-64368.jpg, 76464 bytes; message 371278 bytes). No package exceptions, bills, deadlines, or account actions referenced. DKIM/SPF/DMARC/ARC pass.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2249). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; plain-text part unsubscribe URL left untouched, recipient does not contain "reed"). No sibling Reed copy observed at triage time (no 2026-12-12 Reed section in topic/index; INBOX search showed only UID 2249 for this subject); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched via LAN ingress raw RFC822 /mail/2249/body (371278 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
