@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-12 — Thank you for applying to Healthie (UID 2264)
+
+- **Date:** 2026-12-12T23:00:10Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2264; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Healthie!
+- **Message-Id:** <20261212230010.cb6a8cae86d9d566@us.greenhouse-mail.io>
+- **UID:** 2264 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Data Engineer** at **Healthie**. Body: "Hi Reed, Thank you for applying to Senior Data Engineer. We've received your application for the position and will be reviewing it carefully... While we aim to respond quickly (often within 24 hours), it may take up to two weeks to hear back depending on volume. We hire on a rolling basis..." + interview/video-on note + BuiltIn/Great Place to Work mentions. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (13,536 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none, header.from=us.greenhouse-mail.io), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4003348009", "person_id": "57532345009", "silo_id": "9", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id/UID 2264 not previously in topic/index (repo-wide grep for UID 2264 and Healthie = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). First Healthie entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("often within 24 hours... up to two weeks" is a window, not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)
 
 - **Date:** 2026-12-12T22:51:03Z
