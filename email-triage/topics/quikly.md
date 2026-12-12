@@ -42,3 +42,15 @@ Promo/contest enrollment mail from `hello@quikly.com` (Freedom Mortgage via Quik
 - **UID:** 2267 (INBOX, message-id <6b1dde456b422_2867a42658227@47f1e4f7-7161-4fe0-94d9-4fcf6833e8c1.mail>, size 45844, attachments none)
 - **Classification:** promo/marketing (contest earn-a-heads-up reminder; footer self-labels as promotion signup)
 - **Auth:** DKIM pass header.d=quikly.com header.s=s1, DMARC pass (policy=none) header.from=quikly.com, SPF pass (bounces+875296-773b-rook=ffilt.us@em1.quikly.com). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer unsubscribe link only, both MIME parts scanned); envelope To rook@ffilt.us contains no "reed" (body Delivered-To reed@ffilt.us is the forwarding trap — gate on envelope only) → no auto-unsubscribe; logged to topics/unsubscribes.md INBOX/2267 method none.
+
+## 2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2268)
+
+- **Date:** 2026-12-12T23:54:29Z
+- **Sender:** Freedom Mortgage via Quikly <hello@quikly.com>
+- **To:** reedsut+fmort@gmail.com
+- **Subject:** Don't forget: Improve your chances at $3,000!
+- **Summary:** Quikly earn-a-heads-up drip reminder for the Freedom Mortgage "Fall Into Freedom" cash giveaway (siblings UID 2236/2237 contest-enrollment confirmations, UID 2267 same-subject rook@ffilt.us twin 2 min earlier; SFMC promo UID 2234). Body: "We're getting close! Thanks for signing up to participate in the Freedom Mortgage "Fall Into Freedom" cash giveaway! To win one of the cash prizes, you'll need to act fast! Take the earn time prompts and we'll give you an important heads-up notice before the cash prizes go up for grabs. The more time you earn, the better your chance at scoring up to $3,000 CASH!" CTA "Earn A Heads-Up!". Footer: "You are receiving this email because you signed up for a promotion on Quikly.com" + "1 NO PURCHASE NECESSARY. Ends no later than 12/23/2026." Promo/contest drip, not a servicing notice — no amount due, no account fact, no servicing action; the Dec 23 bound is contest copy, not a calendar obligation. No calendar/bills/purchases/money note.
+- **Action required:** no
+- **UID:** 2268 (INBOX, message-id <6b1ddeb544ac6_2865c426642d9@47f1e4f7-7161-4fe0-94d9-4fcf6833e8c1.mail>, size 52499, attachments none)
+- **Classification:** promo/marketing (contest earn-a-heads-up reminder; footer self-labels as promotion signup)
+- **Auth:** DKIM pass header.d=quikly.com s=s1 + sendgrid.info, DMARC pass (policy=none) header.from=quikly.com, SPF pass (forwarded). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer unsubscribe link only, both MIME parts scanned); envelope To reedsut+fmort@gmail.com contains "reed" → footer unsubscribe attempted (GET confirm page + POST confirm form) = HTTP 200 "You have unsubscribed." (confirmed). Logged to topics/unsubscribes.md INBOX/2268.
