@@ -168,3 +168,14 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest promoting a DataAnnotation opening (AI-training/annotation work, Santa Monica CA / On-site, $40-$125/hr) via the standard "Here are today's jobs recommended for you" card deck (145,550 B HTML, 0 attachments). List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alert_candidate_ziprecruiter:mg.ziprecruiter.com. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named role and rate are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936). No action required.
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-06, see [[unsubscribes]]); result 403 (Cloudflare challenge, 403) — POST and GET fallback both 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+
+## 2026-12-12 — Reed, DataAnnotation may want to hire you (UID 2257)
+
+- **Date:** 2026-12-12T18:53:37Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** Reed, DataAnnotation may want to hire you
+- **Message-ID:** `<20261212185337.7fb13b2cc3a1b6e3@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest promoting a DataAnnotation opening (AI-training/annotation work, Santa Monica CA / On-site, $40-$125/hr) via the standard "Here are today's jobs recommended for you" card deck (138,843 B raw, 0 attachments). List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named role and rate are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995). No action required.
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-12, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,689-byte body) — POST and GET fallback both 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.

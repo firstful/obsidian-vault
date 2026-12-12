@@ -2,7 +2,7 @@
 title: "Walmart order 2000155-48635248 expected delivery (Sat Dec 12)"
 date: 2026-12-12
 type: reminder
-status: upcoming
+status: done
 payee: Walmart
 source: "[[walmart-orders]]"
 confirmation: "2000155-48635248"
@@ -22,3 +22,7 @@ tags: [calendar, purchases, walmart]
 - Action: none — informational; verify the item on arrival.
 
 Source: [[walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)]]
+
+## Completed
+
+- Arrived Sat, Dec 12, 2026 (UID 2255): Mixed Up Chameleon Board Book (qty 1), left at front door. Payment ending 4780 charged final total (no explicit dollar amount in email). See [[calendar/2026-12-12 - Walmart order 2000155-48635248 package arrived]] and [[email-triage/topics/walmart-orders#2026-12-12 — Walmart package arrived (UID 2255, Order 2000155-48635248)]].

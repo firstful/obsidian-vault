@@ -64,3 +64,13 @@ tags: [email-triage, google-play]
 - Subject: Your Google Play Order Receipt from Dec 11, 2026
 - Summary: Transactional Google Play order receipt for emileesutliff@gmail.com — purchase from HITAPPS GAMES LTD on Google Play: "Starter Pack (Solitaire Associations Journey)" $4.99 + state sales tax $0.29 + local sales tax $0.11 = total $5.39. Order number GPA.3394-7137-1922-85441; order date Dec 11, 2026 1:35:14 AM EST. Charged to Visa-5030. Genuine Google mail (googleplay-noreply@google.com, Message-ID <01e4fe728397726ae84904ea9783236eca13a31b-10044049-100240651@google.com>, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional receipt, NOT marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed"). Related purchase note: [[purchases/Google Play GPA.3394-7137-1922-85441]].
 - Action required: no (informational receipt; review if unexpected)
+
+## 2026-12-12 — Google Play purchase verification changing to biometrics by default (UID 2246)
+
+- Date: 2026-12-12T12:15:37Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Upcoming changes to Google Play purchase verification
+- Message-ID: <5e56f085bd37797e49133a873260af7d0de029f8-20421356-111932044@google.com>
+- Summary: Transactional Google Play mandatory service announcement for emileesutliff@gmail.com stating that in the coming weeks biometrics (face or fingerprint) will become the default purchase verification method on Google Play instead of the Google Account password. Exceptions: no change if the user already explicitly set a different verification preference, or if the device has no biometrics set up / does not support biometrics. Notes: purchase verification method can be changed anytime in Google Play Settings; all biometrics stored on the device can verify purchases for this Google Account (emileesutliff@gmail.com) — relevant if the device is shared (especially with children); stored face/fingerprint models can be removed in device settings anytime. Genuine Google mail (googleplay-noreply@google.com, DKIM/SPF/DMARC/ARC pass, policy=reject); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional, not marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed"). Household sibling of the identical Dec 5 notice for reedsut@gmail.com (UID 1932) in this same topic, and of the earlier purchase-verification settings change notice UID 587.
+- Action required: no (informational; review/change verification method in Google Play Settings if desired, especially if device is shared)

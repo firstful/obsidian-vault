@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-11
+created: 2026-12-12
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 15 | High: 25 | Medium: 49 | Low: 44
+- Critical: 15 | High: 29 | Medium: 51 | Low: 46
 - Retired as complete: 0
-- Generated: 2026-12-11T06:42:07Z
+- Generated: 2026-12-12T06:36:13Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -31,6 +31,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Google Store Financing payment due $22.21 (due 2026-12-05, acct 2023, now overdue) — due date passed; verify payment posted or pay now to avoid late fees — [[2026-12-05 - Google Store Financing payment due]]
 
 ## High
+- [ ] DoorDash: confirm new login from Android device (2026-12-11 5:12 PM EST, UID 2233) — if not Reed, update DoorDash password immediately, review sessions/devices, and secure linked Gmail (reedsut@gmail.com) — [[security-alerts]]
+- [ ] Freedom Mortgage: one-time verification code received (UID 2235, Okta, 2026-12-11) — enter only if Reed initiated sign-in now; if not requested, do not use code and secure Freedom Mortgage account (password/sessions/2FA) — [[security-alerts]], [[freedom-mortgage]]
+- [ ] Reply to Debbie Reger (The Judge Group) re .NET opportunity — direct email now provided (dreger@judge.com; UID 2229, 2026-12-11; follow-up to UIDs 2202/2223/2227) — action requested, reply to continue conversation — [[recruiter-outreach]]
+- [ ] Complete DataAnnotation Coder Starter Assessment (UID 2218, 2026-12-11) — sign in to app.dataannotation.tech and finish assessment to continue application; passing grants access to paid platform work — [[job-applications]]
 - [ ] Namecheap: update expired credit card before ffilt.us Private Email auto-renewal window opens 2026-12-17 ($14.88, renews 2027-01-16; UID 2182) — expired default card will block auto-renewal; update card in Namecheap billing — [[2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]], [[email-triage/topics/namecheap]]
 - [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if not Emilee, use "This wasn't me" flow immediately, review linked profiles/devices, and secure account — [[security-alerts]]
 - [ ] Meta: Emilee account recovery code received (UID 2180, 2026-12-11) — if Emilee requested it, enter promptly via official Meta flow; if not, do not share code and secure account (password, sessions, 2FA/passkey) — [[security-alerts]]
@@ -58,6 +62,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Enter Ping Identity security code 71815945 in application and resubmit (UID 1599; earlier codes 73615411 UID 1598 and 60718812 UID 1597 superseded if pending) — application blocked pending code entry (may be stale) — [[job-applications]]
 
 ## Medium
+- [ ] Amazon Kids+ subscription expires 2026-12-16 (UID 2217) — decide before expiry: renew via Continue Kids+ / subscription management or let lapse (kids lose Kids+ access; no renewal amount stated) — [[2026-12-16 - Amazon Kids+ subscription expires]], [[amazon-orders]]
+- [ ] Pickerington Schools "Communication During Crisis" safety notice (UIDs 2224/2225, 2026-12-11) — read update (Pickerington Central threat rumors determined unfounded); ensure Infinite Campus/TalkingPoints contact info current; reinforce See Something, Say Something (844-SAFER-OH); do not attempt pickup during lockdown — [[pickerington-schools]]
 - [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter ngrok Inc. Greenhouse security codes and resubmit if pending (UID 1735 code 39733897, UID 1736 code 14171582) — application blocked pending code entry (may be stale) — [[job-applications]]
@@ -109,6 +115,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Reed telehealth visit (Jeffrey Schord, MD) (2026-11-25) — date passed; confirm visit occurred / review any follow-up — [[2026-11-25 - Reed telehealth visit (Jeffrey Schord, MD)]]
 
 ## Low
+- [ ] Review Google linked apps; revoke Citizen access if the sign-in was not expected (UID 2230, 2026-12-11) — Google Account data shared via Sign in with Google (reedsut@gmail.com) — [[google-account]], [[security-alerts]]
+- [ ] Microsoft Entra SMS/voice auth retirement deadline 2027-02-01 (UID 2190) — only if a Reed-administered/used Entra tenant relies on Microsoft-provided SMS/voice MFA; migrate to passkeys/supported method or configure CYOT/BYOT before rollout — [[2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline]], [[security-alerts]]
 - [ ] Review Google Drive folder "MIMI AND POPPO TONIE PROJECT" (shared by Peggy Sutliff) — pick which MP3s/stories to put on a Tonie for the kids; confirm Editor access on subfolders; watch for storytelling recordings ~next week — [[google-drive-shares]]
 - [ ] Check pantry for recalled Post/Malt-O-Meal/Great Value berry crunch cereals (potential choking hazard) — do not consume; discard/return to Walmart for full refund if possessed; contact Post Consumer Brands 1-800-431-7678 — [[walmart-recalls]]
 - [ ] Target Circle 360 membership — 3-month free trial started 2026-12-05 ($0.00 charged); $10.99/mo after ~2027-03-05; cancel before first charge if unwanted — [[Target Circle 360]], [[target]]
