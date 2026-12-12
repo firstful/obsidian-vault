@@ -117,3 +117,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (136,130 bytes; multipart/alternative text/plain + text/html; HTML tracking pixel present).
 - **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - **ledger-note:** shipping notice for order already ledgered under UID 2124; no unsubscribe (transactional).
+
+## 2026-12-12 — Target: order #912004057941356 arrives today (UID 2241)
+
+- **Date:** 2026-12-12T08:24:45Z
+- **UID:** 2241 (INBOX) · message-id: `<ea3d7faa-6929-4862-a570-738658021537@atl1s07mta1122.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; reply via Target order details)
+- **To:** reedsut@gmail.com (forwarded via Gmail → reed@ffilt.us)
+- **Subject:** Your order arrives today! Order #912004057941356
+- **Classification:** relevant (transactional shipping/delivery notification — out for delivery today)
+- **Summary:** Target delivery-day notice for order #912004057941356 (same order as UID 2124 confirmation / UID 2164 shipping notice, $34.26). Body: "Good news — your order is out for delivery and will arrive today!" (Dec 12). Items arriving today (4): Dr. Seuss Plush Grinch: Christmas (Qty 1); Pets Alive Squirrel Acorn Animal Figure (Qty 1); Dyson Cord Free Toy Vacuum: Housekeeping Playset with Pretend Accessories for Creative Thinking (Qty 1); B. toys Make a Melody Tambourine - Wooden Musical Instruments for Kids (Qty 1). No order total, payment amount, or tracking number stated in this notice (tracking/payment already captured on UID 2164, UPS 1ZV984250300855093). Arrives-today timing matches the existing Dec 12 delivery expectation for this order; no new calendar note needed.
+- **Action required:** no — out for delivery today; track via Target order details / UPS 1ZV984250300855093 (per UID 2164).
+- **Unsubscribe:** n/a — transactional (no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id headers; scanned both MIME parts). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass (google.com). Feedback-ID 7284873:248787:13.111.21.218:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (104,248 bytes; multipart/alternative text/plain + text/html).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** delivery-day notice for order already ledgered under UID 2124/2164; no unsubscribe (transactional).
