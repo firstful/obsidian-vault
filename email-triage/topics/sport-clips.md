@@ -36,3 +36,18 @@ Transactional email receipts from Sport Clips (salonultimate.email / Sparkpost).
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint returned HTTP 200 (0-byte body) — accepted. Logged in [[unsubscribes]].
 - **Related notes:** none
+
+## 2026-12-12 — ✂️ More than a haircut. We speak your language (UID 2248)
+
+- **Date:** 2026-12-12T13:01:32Z
+- **UID:** 2248 (INBOX)
+- **From:** "Sport Clips Haircuts" <no-reply@mkt.sportclips.com>
+- **To:** reedsut@gmail.com
+- **Subject:** ✂️ More than a haircut. We speak your language
+- **Message-ID:** `<010001a26a5828b1-2df5ddc0-6115-4420-966e-599066045cd9-000000@email.amazonses.com>`
+- **Summary:** Marketing/advertisement email from Sport Clips (mkt.sportclips.com / Amazon SES): stylist-picked products/beard care/app check-in pitch, location The Shoppers at Parkway, 172 Clint Drive, Pickerington, Ohio 43147, (614) 575-1090. Footer self-labels "This email is an advertisement sent by Sport Clips, Inc." No bill, appointment, receipt, or actionable request.
+- **Classification:** promo/marketing
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com) returned HTTP 200 with 0-byte body — accepted per empty-ack shape (same as UID 1925; classifier landing_not_unsub label not recorded as failure). Logged in [[unsubscribes]].
+- **Auth:** DKIM pass (mkt.sportclips.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine, header.from=mkt.sportclips.com), ARC pass. List-Unsubscribe + List-Unsubscribe-Post: One-Click present; Feedback-ID AmazonSES present.
+- **Related notes:** none
