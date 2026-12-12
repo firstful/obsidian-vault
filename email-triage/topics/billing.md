@@ -5,6 +5,20 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (UID 2254)
+
+- **Date:** 2026-12-12T14:07:41Z
+- **UID:** 2254 (INBOX) · message-id: <99b4b8f8-faae-478c-bc0a-4c5e432a5d5e@H1PWEXCHSVR01.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail → ingest@ffilt.us → reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** Your payment method will be processed on Dec 15
+- **Classification:** relevant (transactional medical billing autopay notice; not marketing). No List-Unsubscribe/List-Unsubscribe-Post/Precedence: bulk → never unsubscribe. DKIM/SPF/DMARC/ARC all pass (Proofpoint/Google) — genuine NCH mail.
+- **Summary:** "Upcoming Payment" notice from Nationwide Children's, account ending **5519**, greeted "Hi Reed": **$225.00** will be processed **Dec 15** from **Checking x9145** (day of month: 15th). This is the recurring $225/month payment-plan autopay — follow-up to UID 745 (Nov 12 upcoming-autopay notice) and confirms the Dec 15 autopay flagged in the UID 1544 past-due statement. HTML-only, no attachments; "View Details" / "Send us a message" / call **614-722-2055**.
+- **Account:** patient account ending 5519; autopay from checking x9145; ongoing plan tracked in [[Nationwide Children's Hospital]]
+- **Action required:** no (autopay scheduled; verify funds in Checking x9145). Note: this $225 autopay covers the on-plan balance only — the separate **$75.00 past-due / not-on-plan** balance from UID 1544 (2026-11-26) is still outstanding and needs its own resolution via MyChart.
+- **Related notes:** [[Nationwide Children's Hospital]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice, no List-Unsubscribe offered; To is Emilee's mailbox, no "reed").
+
 ## 2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage) (UID 2116)
 
 - **Date:** 2026-12-10T00:32:17Z
