@@ -588,6 +588,7 @@ tags: [email-triage, index]
   - 2026-12-11 — CoreWeave hiring decision, not moving forward (Senior Data Platform Engineer - Weights & Biases; UID 2226) → [[job-applications#2026-12-11 — CoreWeave hiring decision (not moving forward): Senior Data Platform Engineer - Weights & Biases (UID 2226)]]
   - 2026-12-12 — PatientPoint Greenhouse CandidateAutoReply submission ack (Senior Staff Software Engineer, Android & IoT; UID 2261) → [[job-applications#2026-12-12 — Thank you for applying to PatientPoint (UID 2261)]]
   - 2026-12-12 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Senior Software Engineer - Platform InfraSec | US | Remote; UID 2263) → [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
+  - 2026-12-12 — Healthie Greenhouse CandidateAutoReply submission ack (Senior Data Engineer; UID 2264) → [[job-applications#2026-12-12 — Thank you for applying to Healthie (UID 2264)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
