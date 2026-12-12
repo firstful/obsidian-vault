@@ -431,3 +431,13 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (inbound trigger event id 2249). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; plain-text part unsubscribe URL left untouched, recipient does not contain "reed"). No sibling Reed copy observed at triage time (no 2026-12-12 Reed section in topic/index; INBOX search showed only UID 2249 for this subject); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched via LAN ingress raw RFC822 /mail/2249/body (371278 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-12 13:19 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/12 is ready to view" (Reed copy)
+
+- **UID:** 2251 (INBOX) · message-id: <20261212131934.1963a1f94a9d0b4a@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-12T13:19:34Z
+- **Summary:** Daily Informed Delivery digest for Saturday 12 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mail), sender ARMY NAVY GAME; "No packages are available to display." 2 mailpiece/scan JPEG attachments (mailer-64368.jpg, 193382 bytes; content-64368.jpg, 76464 bytes; message 371168 bytes). No package exceptions, bills, deadlines, or account actions referenced. DKIM/SPF/DMARC/ARC pass.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2251). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; footer unsubscribe link left untouched). Sibling Emilee copy: UID 2249 (2026-12-12T13:00:10Z, emileesutliff@gmail.com, msg-id tail 6fb19577f5043a51) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched via LAN ingress raw RFC822 /mail/2251/body (371168 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
