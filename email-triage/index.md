@@ -320,6 +320,8 @@ tags: [email-triage, index]
   - 2026-12-01 — CreditView Report Alert for Emilee (score increased), action no (UID 1753) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (score increased)]]
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
+- [ferrari-home-group](topics/ferrari-home-group.md) — Ferrari Home Group (eXp Realty) home-valuation lead-gen marketing via SparkPost (promo)
+  - 2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243), action no → [[ferrari-home-group#2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243)]]
 - [five-guys](topics/five-guys.md) — Five Guys (Olo) online pickup order confirmations/receipts (transactional)
   - 2026-12-01 — Five Guys Order (UID 1706) → [[five-guys#2026-12-01 — Five Guys Order (UID 1706)]]
 - [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations, statement-available notices (transactional) + home-financing/refi marketing (promo)
