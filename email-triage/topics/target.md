@@ -133,3 +133,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (104,248 bytes; multipart/alternative text/plain + text/html).
 - **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - **ledger-note:** delivery-day notice for order already ledgered under UID 2124/2164; no unsubscribe (transactional).
+
+## 2026-12-12 — Target: items have arrived, order #912004057941356 delivered (UID 2265)
+
+- **Date:** 2026-12-12T23:21:30Z (Sat, 12 Dec 2026 17:21:30 -0600)
+- **UID:** 2265 (INBOX) · message-id: `<95fc7783-63ad-4967-85c9-e2c142d1d011@atl1s07mta1177.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Items have arrived from order #912004057941356!
+- **Classification:** relevant (transactional delivery-confirmation notice — items delivered)
+- **Summary:** Target delivery confirmation for order #912004057941356 (same order as UID 2124 confirmation / UID 2164 shipping notice / UID 2241 arrives-today notice, $34.26). Body: "Reed, items from your order have arrived" — "Delivered December 12, 2026". Items delivered (4, each Qty 1, "Delivered on Sat, Dec 12, 2026"): B. toys Make a Melody Tambourine - Wooden Musical Instruments for Kids; Pets Alive Squirrel Acorn Animal Figure; Dyson Cord Free Toy Vacuum: Housekeeping Playset with Pretend Accessories for Creative Thinking; Dr. Seuss Plush Grinch: Christmas. Note: the Pets Alive + B. toys pair carried a Sun Dec 13 ETA on the UID 2124 confirmation, but this notice records all 4 items delivered Dec 12 — delivered early, all on the Dec 12 calendar date; no separate Dec 13 delivery occurred (the UID 2241 arrives-today notice already listed all 4 items out for delivery Dec 12). No order total, payment amount, or tracking number stated in this notice (payment/total on UID 2124/2164; UPS 1ZV984250300855093). Incidental rate/review + perfect-pairings promo footer is not the message class.
+- **Action required:** no — order delivered; no payment or pickup outstanding. Returns/issues (if any) via Target order details.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id headers (scanned both MIME parts). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass (google.com). Feedback-ID 7284873:250034:136.147.131.5:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (120,234 bytes; multipart/alternative text/plain + text/html).
+- **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
+- **ledger-note:** delivered confirmation for order already ledgered under UID 2124/2164/2241; no unsubscribe (transactional).
