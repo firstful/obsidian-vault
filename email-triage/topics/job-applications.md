@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-12 — Thank you for applying to PatientPoint (UID 2261)
+
+- **Date:** 2026-12-12T22:45:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2261; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to PatientPoint
+- **Message-Id:** <20261212224504.e3027249dc9f59f9@us.greenhouse-mail.io>
+- **UID:** 2261 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Staff Software Engineer, Android & IoT** at **PatientPoint**. Body: "Thanks for applying Reed! We are absolutely thrilled about your interest in joining PatientPoint and for submitting your application for the Senior Staff Software Engineer, Android & IoT opening! ... Please bear with us as we navigate through the high volume of resumes we receive. On average, it takes a few days to review each application thoroughly." + team video/LinkedIn invites. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (13,547 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4001797005", "person_id": "90491763005", "silo_id": "5", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id/UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for UID/PatientPoint) → distinct event, own section (dedupe by Message-Id, never subject). First PatientPoint entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("a few days to review" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-11 — CoreWeave hiring decision (not moving forward): Senior Data Platform Engineer - Weights & Biases (UID 2226)
 
 - **Date:** 2026-12-11T21:07:06Z
