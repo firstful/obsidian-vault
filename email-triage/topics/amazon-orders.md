@@ -1767,3 +1767,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2679bcc24-a662efec-4df3-42fc-91cb-8be9250b5447-000000@email.amazonses.com>
 - **UID:** 2239 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-12 — Amazon shipping notification: 3 items (Tea, Oral Care, and more) — Shipped (UID 2244)
+
+- **Date:** 2026-12-12T10:58:55Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 3 items: Tea, Oral Care, and more
+- **Summary:** Amazon shipping notification (Shipped step) for 3 items (Tea, Oral Care, and more). Order #112-4748303-8797849, Total $102.33 USD, ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative ⇒ no calendar/purchase note). This is a partial shipment of the 6-item order confirmed in UID 2119 (Grand Total $177.95); the $102.33 shipped total is this shipment's portion, not the full order total — do not inherit $177.95 as this notice's figure. Track package and invoice links both name the body's order (matching-link case). Item-level detail not extractable from the body. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.48 designated permitted sender; SES client-ip 54.240.13.45), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a269e7e6ad-a8c9ca72-0e74-4f7a-be2a-cf690159a8a4-000000@email.amazonses.com>
+- **UID:** 2244 (INBOX)
+- **Related notes:** [[amazon-orders]] (Shipped step for order #112-4748303-8797849; see UID 2119 order confirmation for the same order, $177.95, 6 items)
