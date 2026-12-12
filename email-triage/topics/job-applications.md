@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)
+
+- **Date:** 2026-12-12T22:51:03Z
+- **Sender:** no-reply@grafana.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:CandidateAutoReply:61c011c84b9889d0f87e625b:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2263; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Grafana Labs
+- **Message-Id:** <20261212225103.51e7d82507084d2f@gh-mail.grafana.com>
+- **UID:** 2263 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Software Engineer - Platform InfraSec | US | Remote** at **Grafana Labs**. Body: "Reed, Thank you for your interest in Grafana Labs! We wanted to let you know we received your application for Senior Software Engineer - Platform InfraSec | US | Remote, and are delighted that you would consider joining our team. We will do our best to respond to your application as quickly as possible" + 7 Cultural Values link. Plain submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (11,916 B, multipart/alternative). Authentic: DKIM pass (gh-mail.grafana.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=quarantine), ARC pass; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4003392004", "person_id": "174916951004", "silo_id": "4", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id/UID 2263 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). First Grafana Labs entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("as quickly as possible" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-12 — Thank you for applying to PatientPoint (UID 2261)
 
 - **Date:** 2026-12-12T22:45:04Z
