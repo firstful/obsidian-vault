@@ -1756,3 +1756,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2671f9575-e6ba4cbc-111b-4af4-a9d5-e12ddf80d1a7-000000@email.amazonses.com>
 - **UID:** 2231 (INBOX)
 - **Related notes:** [[amazon-orders]] (final Delivered step for order #112-7552321-0840251; see UID 1693 — order confirmation for the same order, $34.15 Printer Supplies; no Shipped sibling found)
+
+## 2026-12-12 — Amazon promo: Apple News+ trial with recent purchase (UID 2239)
+
+- **Date:** 2026-12-12T00:16:33Z
+- **Sender:** "amazon.com" <digitalorder-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Your recent Amazon purchase includes an Apple News+ trial
+- **Summary:** Amazon marketing/promo notice (`digitalorder-update@amazon.com`) informing the recipient that a recent Amazon purchase includes an Apple News+ trial offer. Upsell/promotional content; no order total, shipment, or bill due surfaced in metadata/headers. Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, SPF pass (Gmail forwarder designated permitted sender). Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT → no auto-unsubscribe attempt (recipient gate off; no one-click header).
+- **Action required:** no — promo/marketing trial offer, informational; no Rook action.
+- **Message-ID:** <010001a2679bcc24-a662efec-4df3-42fc-91cb-8be9250b5447-000000@email.amazonses.com>
+- **UID:** 2239 (INBOX)
+- **Related notes:** [[amazon-orders]]
