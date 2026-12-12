@@ -1789,3 +1789,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a269ec0d85-d7c1216f-db69-4535-a295-300c38b3e5ff-000000@email.amazonses.com>
 - **UID:** 2245 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step; body Order #112-5898223-2760252 — see UID 2228 confirmation for that order, $9.79, 1 item (Toys & Games); Track/invoice links name #112-4748303-8797849 — see UID 2119 confirmation ($177.95, 6 items) and UID 2244 partial Shipped ($102.33, 3 items))
+
+## 2026-12-12 — Amazon review solicitation: order #112-5825406-8859457, seller FOREST LEAF (UID 2258)
+
+- **Date:** 2026-12-12T19:11:27Z
+- **Sender:** "Amazon.com" <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **Summary:** Amazon seller review solicitation (promo/marketing class, paper-trail entry; cf. UID 619 mirror case): "Your opinion matters! Seller FOREST LEAF requests you to share your experience for your recent order with other Amazon shoppers. Please take a moment to review your recent Amazon purchase." Body exposes order #112-5825406-8859457 and ASIN B0DQLNLC7L with review/preferences/unsubscribe links only — no status, payment, delivery, refund or account text, and no order total. The order number traces to the existing chain: confirmation UID 1347 ($16.57, 1 item Supplements, 2026-11-23), shipped UID 1462 ($28.53, 2 items), delivered UID 1499 (2026-11-25). Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 209.85.128.182 designated permitted sender; SES client-ip 54.240.15.63), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe (296 chars) + List-Unsubscribe-Post One-Click PRESENT, Precedence/List-Id ABSENT → auto-unsubscribe gate does not fire (recipient is not a Reed mailbox), no POST attempted, no unsubscribes row.
+- **Action required:** no — optional product review is not a household task (review-window copy is not a deadline); no calendar/bills/purchases/money note.
+- **Message-ID:** <010001a26baad6f1-72c7b030-aaed-4e99-8cf5-97d9c302b187-000000@email.amazonses.com>
+- **UID:** 2258 (INBOX)
+- **Related notes:** [[amazon-orders]] (review solicitation for order #112-5825406-8859457 — see UID 1347 confirmation $16.57, UID 1462 shipped $28.53, UID 1499 delivered)
