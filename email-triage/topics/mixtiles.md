@@ -89,3 +89,15 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 2260 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` likely present per family, but envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+
+## 2026-12-13 — Mixtiles: "One More Day: 6 Tiles for $30" (UID 2278)
+
+- **Date:** 2026-12-13T13:11:34Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** One More Day: 6 Tiles for $30
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, clicks.mixtiles.com tracking). Subject advertises "One More Day: 6 Tiles for $30" (photo-tile sale). Promotional sale only — optional shopping, no bill/event/important fact. Classified from envelope/metadata + body headers (known Mixtiles promo family).
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <97.89.19374.7899E1B6@i-06a8a270adaf89466.mta1vrest.sd.prd.sparkpost>
+- **UID:** 2278 (INBOX)
+- **Related notes:** none
+- **Auth:** SPF pass (google forwarding chain, team.mixtiles.com sender), DKIM pass d=team.mixtiles.com s=scph0625, DMARC pass, ARC pass. `List-Unsubscribe` present (HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
