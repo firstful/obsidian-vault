@@ -1854,3 +1854,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a270d6284b-2a85beae-a7c4-4d5e-ae09-cccc48fad941-000000@email.amazonses.com>
 - **UID:** 2290 (INBOX)
 - **Related notes:** [[amazon-orders]] (Delivered for order #112-2046212-2890658; see UID 2126 confirmation $26.68 1 item Kitchen & Dining, ETA Dec 17; subject/item-count differs from confirmation — noted)
+
+## 2026-12-13 — Amazon delivered: 3 items (Headphones, Toys & Games, and more) (UID 2292)
+
+- **Date:** 2026-12-13T19:16:53Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 3 items: Headphones, Toys & Games, and more
+- **Summary:** Amazon delivery confirmation (Delivered; transactional/order-update). "Emilee, your package was delivered!" Delivered today; package left near the front door or porch. 3 items (Headphones, Toys & Games, and more) — item-level product names not extractable from body text. Ship to Emilee - PICKERINGTON, OH. Visible Order #112-4748303-8797849. Track-package link carries orderId=112-5898223-2760252 / shipmentId=NWlTPzyW8 (orderId differs from visible Order #; reverse of UID 2245 discrepancy where body order was 112-5898223-2760252 and links named 112-4748303-8797849 — same package/order linkage, do not merge totals). No dollar total stated in delivered body. Corresponds to shipped notice UID 2245 (3 items, $43.76, body order #112-5898223-2760252) and confirmation UID 2228 ($9.79, 1 item Toys & Games) per existing ledger notes; counts/totals remain discrepant as noted on UID 2245. Genuine Amazon mail: Message-ID @email.amazonses.com. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — delivery confirmation, informational; no Rook action.
+- **Message-ID:** <010001a270d62a92-5225b3e2-afc9-490e-a388-652c1e34d225-000000@email.amazonses.com>
+- **UID:** 2292 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered; visible order #112-4748303-8797849, track link orderId #112-5898223-2760252; see UID 2245 shipped $43.76 3 items and UID 2228 confirmation $9.79 1 item)
