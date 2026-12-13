@@ -231,6 +231,9 @@ tags: [email-triage, index]
 - [chuck-e-cheese](topics/chuck-e-cheese.md) — Chuck E. Cheese membership account notices — automatic monthly charge reminders (transactional, not marketing)
   - 2026-11-28 — Upcoming Membership Charge Reminder: $7.99 monthly fee charged Dec 3, action no (UID 1623) → [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
   - 2026-12-04 — Payment declined: FUN PASS paused, $7.99 charge issue, action YES (Emilee update payment via Recurly, UID 1894) → [[chuck-e-cheese#2026-12-04 — Your Payment Was Declined! (UID 1894)]]
+  - 2026-12-05 — Let's Fix This Together!: FUN PASS still paused, $7.99 unpaid, action YES (Emilee update payment via Recurly, UID 1938) → [[chuck-e-cheese#2026-12-05 — Let’s Fix This Together! (UID 1938)]]
+  - 2026-12-07 — Don't Miss Out on the Fun!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99 (Dec 3-Jan 3), action YES (Emilee update payment via Recurly, UID 2003) → [[chuck-e-cheese#2026-12-07 — Don’t Miss Out on the Fun! (UID 2003)]]
+  - 2026-12-13 — Avoid Additional Fees—Act Now!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99, 5th notice, action YES (Emilee update payment via Recurly, UID 2289) → [[chuck-e-cheese#2026-12-13 — Avoid Additional Fees—Act Now! (UID 2289)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
