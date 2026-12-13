@@ -286,6 +286,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Mixtiles: "Sale Ends Today—Bring Your Camera Roll to Life!" (UID 2250), action no → [[mixtiles#2026-12-12 — Mixtiles: "Sale Ends Today—Bring Your Camera Roll to Life!" (UID 2250)]]
   - 2026-12-12 — Mixtiles: "Last Hours: 6 Tiles for Just $30" (UID 2260), action no → [[mixtiles#2026-12-12 — Mixtiles: "Last Hours: 6 Tiles for Just $30" (UID 2260)]]
   - 2026-12-13 — Mixtiles: "One More Day: 6 Tiles for $30" (UID 2278), action no → [[mixtiles#2026-12-13 — Mixtiles: "One More Day: 6 Tiles for $30" (UID 2278)]]
+  - 2026-12-13 — Mixtiles: "Final Call ⏳" (UID 2297), action no → [[mixtiles#2026-12-13 — Mixtiles: "Final Call ⏳" (UID 2297)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
