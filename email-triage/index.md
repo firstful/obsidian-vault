@@ -343,6 +343,8 @@ tags: [email-triage, index]
   - 2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243), action no → [[ferrari-home-group#2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243)]]
 - [fedex](topics/fedex.md) — FedEx marketing/promotional mail via Salesforce Marketing Cloud (fedex@message.fedex.com) (marketing; RFC 8058 one-click unsubscribed)
   - 2026-12-13 — FedEx: "Sleigh the holidays with a sidekick 🎁" (UID 2269), promo/marketing, action no, one-click unsub 202 → [[fedex#2026-12-13 — FedEx: "Sleigh the holidays with a sidekick 🎁" (UID 2269)]]
+- [hims](topics/hims.md) — Hims marketing/promos (health/wellness offers, TRT etc.)
+  - 2026-12-13 — Hims: "Introducing TRT through Hims" (UID 2279), action no → [[hims#2026-12-13 — "Introducing TRT through Hims" (UID 2279)]]
 - [five-guys](topics/five-guys.md) — Five Guys (Olo) online pickup order confirmations/receipts (transactional)
   - 2026-12-01 — Five Guys Order (UID 1706) → [[five-guys#2026-12-01 — Five Guys Order (UID 1706)]]
 - [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations, statement-available notices (transactional) + home-financing/refi marketing (promo)
