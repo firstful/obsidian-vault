@@ -564,3 +564,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Reed recognized this Notion for Android login from Columbus OH at that time; yes if unrecognized (reset Notion password immediately, enroll/verify MFA, review active sessions/devices, and check reedsut@gmail.com account security if compromise suspected).
 - **Unsubscribe:** none — transactional security alert; no List-Unsubscribe header; no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-13 — Notion "A new device logged into your account" (UID 2280)
+
+- **From:** Notion Team <notify@updates.notion.com>
+- **To:** reedsut@gmail.com
+- **Subject:** A new device logged into your account
+- **Date:** 2026-12-13 16:48:30 UTC (header Date / body time: 12/13/2026, 04:48:30 PM GMT+0)
+- **Message-ID:** <20261213164830.c2457a6d14bfce0b@updates.notion.com>
+- **Classification:** relevant — transactional account-security new-device login alert (Notion). Not marketing. No List-Unsubscribe observed in fetched headers/body; no auto-unsubscribe (transactional security mail).
+- **Summary:** Notion reported a new login to the account associated with reedsut@gmail.com. Details from body: Login method = Login with Google; IP and approximate location = 76.73.229.106 - Columbus, US-049, US-OH, United States; Device type = Android; Time = 12/13/2026, 04:48:30 PM GMT+0; Application = Notion for web. Mail advises "If this was not you, reset your password now..." and mentions MFA in Settings > My Account.
+- **Action required:** yes (conditional) — if Reed recognizes this Android/Columbus/Google-login Notion session, no action needed. If not recognized, reset Notion password immediately, review active sessions, and enable MFA in Notion Settings > My Account; also review the linked Google account security since login method was "Login with Google".
+- **Unsubscribe:** none — transactional security alert; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
