@@ -182,6 +182,7 @@ tags: [email-triage, index]
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
   - 2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026; UID 2127, action NO) → [[billing#2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026) (UID 2127)]]
   - 2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (Emilee; UID 2254, action NO) → [[billing#2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (UID 2254)]]
+  - 2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due 2026-12-13 (UID 2276, action NO) → [[billing#2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due Dec 13 (UID 2276)]]
   - 2026-12-12 — Reliant Capital Solutions: Radiology, Inc payment received $9.94 (Emilee; UID 2259, action NO) → [[billing#2026-12-12 — Reliant Capital Solutions: Radiology, Inc payment received $9.94 (UID 2259)]]
   - 2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage, paid Dec 12; UID 2116, action NO) → [[billing#2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage) (UID 2116)]]
   - 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay, acct 1707, Emilee; UID 1729, action NO) → [[billing#2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)]]

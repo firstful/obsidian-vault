@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+
+## 2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due Dec 13 (UID 2276)
+
+- **Date:** 2026-12-13T12:58:04Z
+- **UID:** 2276 (INBOX) · message-id: <wDqJf27FP3hgFTmY97dJwSXrT2TXXjmzBcXL@notify.cloudflare.com>
+- **Sender:** Cloudflare <noreply@notify.cloudflare.com> (notify.cloudflare.com)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Your invoice is available (Reedsut@gmail[.]com's Account)
+- **Classification:** relevant (transactional billing/invoice notice; not marketing). No List-Unsubscribe/Precedence: bulk; Feedback-ID present but not a marketing signal for Cloudflare transactional mail (per cloudflare sender-family ref). DKIM/SPF/DMARC pass per headers. No unsubscribe.
+- **Summary:** Cloudflare notified that invoice **IN-94360387** for account **Reedsut@gmail[.]com's Account** (224469ecf8e8a619106fe8ffa19c7a43) is ready for review. **Amount: $0.00**, **Due: 2026-12-13**. View in Cloudflare dashboard billing/invoices. "Why am I receiving this email?" states billing contact settings send invoice notifications to this address.
+- **Action required:** no ($0.00 invoice; informational/billing record only).
+- **Related notes:** [[cloudflare]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
 ## 2026-12-12 — Reliant Capital Solutions: Radiology, Inc payment received $9.94 (UID 2259)
 
 - **Date:** 2026-12-12T19:13:01Z
