@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-12
+created: 2026-12-13
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 15 | High: 29 | Medium: 51 | Low: 46
-- Retired as complete: 0
-- Generated: 2026-12-12T06:36:13Z
+- Critical: 15 | High: 30 | Medium: 50 | Low: 47
+- Retired as complete: 1
+- Generated: 2026-12-13T07:43:45Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -44,6 +44,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
 - [ ] Manning book review questionnaire deadline (2026-12-13) — deadline approaching; respond or skip — [[2026-12-13 - Manning book review questionnaire deadline]]
+- [ ] Nationwide Children's autopay $225.00 scheduled 2026-12-15 (on-plan, account 5519) — ensure funds available; autopay does NOT cover the $75.00 past-due off-plan balance — [[bills/Nationwide Children's Hospital]]
 - [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
 - [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
@@ -79,11 +80,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Sam's Club order 8000-0011-8924-681 $220.23 (9 items, card 4780) — delivery delayed (UID 2129: now expected 1-4 days from 2026-12-10); confirm delivered/received or cancel via order details if unacceptable — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
 - [ ] Amazon order 112-5896464-8862651 $8.53 — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
 - [ ] Walmart order 2000155-96395644 — expected 2026-12-08/2026-12-09, dates passed; confirm delivered/received — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
-- [ ] Walmart order 2000155-48635248 — delivery window 2026-12-07 passed and additional shipment expected 2026-12-12; confirm what arrived and track remaining shipment — [[2026-12-07 - Walmart order 2000155-48635248 delivery window]], [[2026-12-12 - Walmart order 2000155-48635248 expected delivery]]
+- [ ] Walmart order 2000155-48635248 — Dec 7 delivery window passed; Dec 12 additional shipment arrived (Mixed Up Chameleon Board Book, left at front door, UID 2255) but Toymendous Rainbow 3D Pin Art remains unavailable/unresolved — confirm final status/refund/replacement as needed — [[2026-12-07 - Walmart order 2000155-48635248 delivery window]], [[2026-12-12 - Walmart order 2000155-48635248 package arrived]]
 - [ ] eBay order 23-15488-54747 expected delivery 2026-12-07 $35.22 — date passed; confirm received — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
 - [ ] Amazon Subscribe & Save delivery (Vitamin B Complex) $21.20 expected 2026-12-04 (skip/edit window closed 11-28) — date passed; confirm delivered/charged — [[2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
-- [ ] Target order 912003908636568 (Sony WH-CH530 headphones) $42.69 — expected delivery 2026-12-12; track delivery/receipt — [[2026-12-12 - Target order 912003908636568 delivery]]
-- [ ] Target order 912004057941356 (2 items) $27.48 — expected delivery 2026-12-12; track delivery/receipt (shipping notice UID 2164, UPS 1ZV984250300855093) — [[2026-12-12 - Target order 912004057941356 delivery (2 items)]]
+- [ ] Target order 912003908636568 (Sony WH-CH530 headphones) $42.69 — expected delivery 2026-12-12 passed; confirm delivered/received or track shipment — [[2026-12-12 - Target order 912003908636568 delivery]]
 - [ ] Target order 912004057941356 (2 items) $14.98 — expected delivery 2026-12-13; track delivery/receipt (shipping notice UID 2164) — [[2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - [ ] Target order 912004057941357 (Costway Kids Drum Set) $49.09 — expected delivery 2026-12-14; track delivery/receipt — [[2026-12-14 - Target order 912004057941357 delivery]]
 - [ ] Amazon order 112-2046212-2890658 $26.68 — expected delivery 2026-12-17; track delivery/receipt — [[2026-12-17 - Amazon order 112-2046212-2890658 expected delivery]]
@@ -148,6 +148,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Fix bonus room — home improvement errand — [[Todos]]
 - [ ] Clean microwave — small household chore — [[Todos]]
 - [ ] Dumpster for basement? — home cleanup planning decision — [[Todos]]
+- [ ] Order headphones — small household purchase errand (duplicate in Todos.md; confirm which pair/need) — [[Todos]]
 - [ ] Verify Meta passkey creation was Reed's; secure account if unrecognized (UID 1361) — account security check — [[security-alerts]]
 - [ ] Confirm ESPN/MyDisney sign-in OTP (UID 1647, 2026-11-29) was Reed's; secure account if unrecognized (code body-only/expired) — account security check — [[security-alerts]]
 - [ ] Manual unsubscribe from Credit Karma cash-flow promo emails (UID 1653 one-click returned maintenance page, not confirmed; use Credit Karma notification prefs) — inbox hygiene — [[unsubscribes]]
@@ -163,4 +164,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- (none)
+- [x] Target order 912004057941356 (2 items) $27.48 expected 2026-12-12 — delivered (UID 2265, 2026-12-12 "items have arrived") — [[2026-12-12 - Target order 912004057941356 delivery (2 items)]]

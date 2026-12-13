@@ -165,3 +165,15 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no (informational third-party access grant; review Google linked apps and revoke Citizen access at myaccount.google.com/linkedapps if this sign-in was not expected)
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.
+
+## 2026-12-13 — Google Account data shared with Notion (UID 2282)
+
+- **Date:** 2026-12-13T16:48:36Z (Sun, 13 Dec 2026 08:48:36 -0800); body clock "December 13 at 11:48 AM" is Eastern (header PST +3h)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** reedsut@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`, Delivered-To reed@ffilt.us)
+- **Subject:** You shared some Google Account data with Notion
+- **UID / Message-ID:** 2282 (INBOX) / <d1223b33d40047a8d97ad5f64c6cefb5a46f0d09-20376977-337030291@google.com> · 83029 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to Notion on 2026-12-13 16:48:36Z (body clock 11:48 AM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Notion). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To address contains "reed" but ignored per policy). Body fetched for triage; List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy. Same family as Umami/Blizzard/Seamless/Spotify/Pirate Ship/Whatnot/drawnames.com/Airbnb/petco.com/BrightBuddies/Citizen (UIDs 561/728/921/1018/1258/1413/1695/1859/1885/1912/2230).
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review Google linked apps and revoke Notion access at myaccount.google.com/linkedapps if this sign-in was not expected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional security/privacy notice); no auto-unsubscribe.

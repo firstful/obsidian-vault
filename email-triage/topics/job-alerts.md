@@ -179,3 +179,14 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest promoting a DataAnnotation opening (AI-training/annotation work, Santa Monica CA / On-site, $40-$125/hr) via the standard "Here are today's jobs recommended for you" card deck (138,843 B raw, 0 attachments). List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named role and rate are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995). No action required.
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-12, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,689-byte body) — POST and GET fallback both 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+
+## 2026-12-13 — DataAnnotation may want to hire you (UID 2296)
+
+- **Date:** 2026-12-13T21:56:10Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** DataAnnotation may want to hire you
+- **Message-ID:** `<20261213215610.83dfa7202615de5d@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest promoting DataAnnotation openings (Mobile Software Engineer (part time work from home) - AI Trainer, La Jolla CA, $40-$125/hr; Data Software Engineer (part-time work from home) - AI Trainer, Santa Monica CA, $40-$125/hr) via the standard "Here are today's jobs recommended for you" card deck (139,833 B raw, 0 attachments). List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. DKIM/SPF/DMARC/ARC pass. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech). No action required.
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-13, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,855-byte body) — POST and GET fallback both 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
