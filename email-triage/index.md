@@ -639,6 +639,7 @@ tags: [email-triage, index]
   - 2026-12-02 — Important security update: Fraudulent identity verification alerts (UID 1797, action no) → [[nextdoor#2026-12-02 - Important security update: Fraudulent identity verification alerts (UID 1797) <no-reply@ms.email.nextdoor.com>]]
 - [notion](topics/notion.md) — Notion account/export notices (transactional)
   - 2026-12-13 — Your Notion export is ready (download link expires ~7 days; UID 2283), action YES → [[notion#2026-12-13 - Your Notion export is ready <export-noreply@mail.notion.com>]]
+  - 2026-11-15 — Action needed: Log in to keep your Notion account (dormant-account deletion 2027-02-13; UID 918), action YES → [[notion#2026-11-15 - Action needed: Log in to keep your Notion account <notify@updates.notion.com>]]
 - [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices and subscription renewals (sales tax/VAT/GST on invoices, Go plan renewals)
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
