@@ -334,6 +334,8 @@ tags: [email-triage, index]
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
 - [ferrari-home-group](topics/ferrari-home-group.md) — Ferrari Home Group (eXp Realty) home-valuation lead-gen marketing via SparkPost (promo)
   - 2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243), action no → [[ferrari-home-group#2026-12-12 — Ferrari Home Group: "What's 12703 Stonecreek Dr worth today?" (UID 2243)]]
+- [fedex](topics/fedex.md) — FedEx marketing/promotional mail via Salesforce Marketing Cloud (fedex@message.fedex.com) (marketing; RFC 8058 one-click unsubscribed)
+  - 2026-12-13 — FedEx: "Sleigh the holidays with a sidekick 🎁" (UID 2269), promo/marketing, action no, one-click unsub 202 → [[fedex#2026-12-13 — FedEx: "Sleigh the holidays with a sidekick 🎁" (UID 2269)]]
 - [five-guys](topics/five-guys.md) — Five Guys (Olo) online pickup order confirmations/receipts (transactional)
   - 2026-12-01 — Five Guys Order (UID 1706) → [[five-guys#2026-12-01 — Five Guys Order (UID 1706)]]
 - [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations, statement-available notices (transactional) + home-financing/refi marketing (promo)
