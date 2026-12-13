@@ -9,6 +9,8 @@ tags: [email-triage, index]
 - [ionos](topics/ionos.md) — IONOS marketing/promotional deal emails (marketing; no List-Unsubscribe header)
   - 2026-12-04 — IONOS: "A deal every day – but only for 24 hours 🎁" (UID 1875), action no → [[ionos#2026-12-04 — "A deal every day – but only for 24 hours 🎁" (UID 1875)]]
 - [daybetter](topics/daybetter.md) — DayBetter transactional account verification codes/security notices
+- [lyft](topics/lyft.md) — Lyft account/legal notices (Terms of Service / Privacy Policy updates; transactional)
+  - 2026-12-13 — Lyft: "We're updating our user agreements" (US/CA ToS + Privacy Policy; effective 2026-12-15) (UID 2273), action no → [[lyft#2026-12-13 — "We're updating our user agreements" (UID 2273)]]
 - [taco-bell](topics/taco-bell.md) — Taco Bell delivery order confirmations (transactional)
   - 2026-12-13 — Taco Bell: "Success, we got your delivery order." Order #931244 (UID 2270), action no → [[taco-bell#2026-12-13 — Delivery order confirmation (Order #931244) (UID 2270)]]
 - [aerozone](topics/aerozone.md)
