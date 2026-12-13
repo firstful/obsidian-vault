@@ -32,3 +32,15 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]] (prior direct tonies promo, same sender family)
 - **Classification:** promo/marketing.
 - **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
+## 2026-12-13 — tonies: "Big savings, bigger stories" (UID 2284)
+
+- **Date:** 2026-12-13T17:13:16Z
+- **Sender:** tonies® <hello@shop.tonies.com> (to emileesutliff@gmail.com)
+- **Subject:** Big savings, bigger stories
+- **Summary:** Direct tonies promo (SparkPost `mta3vrest.sd.prd.sparkpost`, sender `hello@shop.tonies.com`, same direct-marketing family as prior tonies entries). Envelope: 56,455 bytes, no attachments, INBOX UID 2284. Subject/sender pattern indicates holiday/sale marketing; body not fetched (envelope sufficient to classify). No order/bill/due date/important household fact indicated.
+- **Action required:** no — promotional marketing, optional purchase only.
+- **Message-ID:** <A3.AA.60187.C22DE1B6@i-0df64d7ecc49a4b19.mta3vrest.sd.prd.sparkpost>
+- **UID:** 2284 (INBOX)
+- **Related notes:** [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]] (same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
+- **Classification:** promo/marketing.
+- **Auth/Unsub:** Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF per policy; no unsubscribe attempted and no unsubscribes.md row added.
