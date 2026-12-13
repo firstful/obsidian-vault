@@ -1810,3 +1810,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a26c73b031-60edf44a-9d17-4b36-b137-f0a943f53e53-000000@email.amazonses.com>
 - **UID:** 2262 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step #2 for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items and UID 2244 partial Shipped $102.33 3 items)
+
+## 2026-12-13 — Amazon order confirmation: 1 item (Automotive) (UID 2287)
+
+- **Date:** 2026-12-13T17:37:27Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Automotive
+- **Summary:** Transactional Amazon order confirmation (auto-confirm). Order #112-7208890-5768253. Grand Total $24.44 USD. Ship to Emilee - PICKERINGTON, OH. ETA shown as "Arriving Tuesday" (soft relative; no hard calendar date stated). Item-level product name not extractable from parsed body (decorative/marketing links only); category indicated as Automotive. Genuine Amazon confirmation class (auto-confirm@amazon.com, Message-ID @email.amazonses.com). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — informational order confirmation; monitor delivery/contents in Amazon if needed. Soft ETA => no calendar/purchase note.
+- **Message-ID:** <010001a2707b21c2-39d79f5e-98c9-491f-af8a-422bb07df23c-000000@email.amazonses.com>
+- **UID:** 2287 (INBOX)
+- **Related notes:** [[amazon-orders]]
