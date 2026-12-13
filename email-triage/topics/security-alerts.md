@@ -551,3 +551,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes (time-sensitive) — enter the code at Freedom Mortgage only if Reed initiated this sign-in/verification now; if not requested, do not use it and treat as a possible account-takeover attempt (secure the Freedom Mortgage account: change password, review account activity/sessions, enable 2FA if available).
 - **Unsubscribe:** none — transactional verification mail; no auto-unsubscribe attempted (not promo).
 - **Related notes:** [[freedom-mortgage]] · [[security-alerts|Security alerts]]
+
+## 2026-12-13 — Notion new device login (UID 2281)
+
+- **Date:** 2026-12-13T16:48:33Z (Sun, 13 Dec 2026 16:48:33 +0000)
+- **UID:** 2281 (INBOX, message-id `<20261213164833.e5ca7578bf944a9c@updates.notion.com>`, 19,387 B, no attachments)
+- **Sender:** Notion Team <notify@updates.notion.com> (Mailgun; DKIM pass d=updates.notion.com s=smtp + d=mailgun.org s=mg; SPF pass; DMARC pass p=REJECT header.from=updates.notion.com; ARC pass google.com i=1/i=2)
+- **To:** reedsut@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** A new device logged into your account
+- **Classification:** relevant — transactional account-security new-device login alert (not marketing). No List-Unsubscribe header observed. Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** Notion reports a recent login to the Notion account reedsut@gmail.com from a new device. Details: login method Unknown; IP/approx location 76.73.229.106 (Columbus, US-OH, United States, per email); device type Android; application Notion for Android; time 2026-12-13 16:48:33Z (04:48:33 PM GMT+0). Notion advises: if not you, reset password now and enroll in MFA in Settings > My Account; contact team@makenotion.com with questions.
+- **Action required:** conditional — no if Reed recognized this Notion for Android login from Columbus OH at that time; yes if unrecognized (reset Notion password immediately, enroll/verify MFA, review active sessions/devices, and check reedsut@gmail.com account security if compromise suspected).
+- **Unsubscribe:** none — transactional security alert; no List-Unsubscribe header; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
