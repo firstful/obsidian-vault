@@ -1832,3 +1832,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27081d15b-788b22bb-6d5b-46f9-85a0-3060964c97f1-000000@email.amazonses.com>
 - **UID:** 2288 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-13 — Amazon delivered: 3 items (Tea, Oral Care, and more) (UID 2291)
+
+- **Date:** 2026-12-13T19:16:53Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 3 items: Tea, Oral Care, and more
+- **Summary:** Amazon delivery confirmation (Delivered; transactional/order-update). "Emilee, your package was delivered!" Package left near the front door or porch. 3 items (Tea, Oral Care, and more) — item-level product names not fully extractable from body text. Visible Order #112-4748303-8797849. Track-package link carries orderId=113-0676794-1924249 / shipmentId=N4v0LVFs8 (orderId differs from visible Order #; anchor on visible Order #112-4748303-8797849). No dollar total stated in delivered body. This delivered notice corresponds to the 6-item order confirmed UID 2119 (Grand Total $177.95, 2026-12-09) with partial shipped notices UID 2244 (3 items, $102.33, 2026-12-12) and UID 2262 (3 items, $68.33, 2026-12-12) — same visible order #112-4748303-8797849. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — delivery confirmation, informational; no Rook action.
+- **Message-ID:** <010001a270d62a3c-0ecb250c-a960-4de8-b7e8-76661a2b546f-000000@email.amazonses.com>
+- **UID:** 2291 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items, UID 2244 shipped $102.33, UID 2262 shipped $68.33)
