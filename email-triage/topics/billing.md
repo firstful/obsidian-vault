@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-13 — OSU Wexner MyChart payment plan canceled, full balance $1,334.89 due (acct 1929) (UID 2277)
+
+- **Date:** 2026-12-13T13:04:08Z
+- **UID:** 2277 (INBOX) · message-id: <150613bb-84a7-4bd3-ad4f-0040f7aab3fe@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** OSUMyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Your payment plan has been canceled.
+- **Classification:** relevant (transactional medical billing/payment-plan notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** OSU Wexner MyChart (account ending **1929**, greeted "Hi Reed") notified that the payment plan has been canceled. "You are now responsible for your full balance." **Full balance due: $1,334.89**. No due date, payment method, or reason for cancellation stated in the body. Links to make a payment / view balance details in MyChart. Questions: 614-293-2100.
+- **Action required:** yes (payment plan canceled; full balance $1,334.89 is now due for acct ending 1929 — review in MyChart, confirm why plan was canceled, and pay/reinstate plan/make arrangements as needed).
+- **Related notes:** [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
 
 ## 2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due Dec 13 (UID 2276)
 
