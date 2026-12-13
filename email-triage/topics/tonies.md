@@ -19,3 +19,16 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[shop-app#2026-11-25 — Shop: "Your tonies® cart? It's saved on Shop ☃️"]] (Shop-app cart promo mentioning tonies, different sender family); census row INBOX/465 in [[unsubscribes]] (prior direct tonies promo to a Reed mailbox, one-click POST 200)
 - **Classification:** promo/marketing.
 - **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (807 chars, HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
+
+## 2026-12-13 — tonies: "Our sale ends tomorrow!" (UID 2285)
+
+- **Date:** 2026-12-13T17:14:41Z
+- **Sender:** tonies® <hello@shop.tonies.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Our sale ends tomorrow!
+- **Summary:** Direct tonies holiday sale promo (SparkPost `mta3vrest.sd.prd.sparkpost`, `clicks.tonies.com` tracking). Body: "Last call for holiday delivery!" / "2 days left to order for delivery by Dec 24". Category CTAs (Classic Tonies, Pocket Tonies, Book Tonies, Tonieplay, Cuddle Tonies, Sleep Tonies, Explore all Tonies) plus retailer links (Amazon, Target, Walmart). Marketing only — optional shopping, no order/bill due/important fact. The Dec 24 / 2-days-left line is a promo delivery deadline, not a household obligation — no calendar note.
+- **Action required:** no — promotional sale, optional purchase only.
+- **Message-ID:** <5C.B2.55283.182DE1B6@i-08714c81a94a014bb.mta3vrest.sd.prd.sparkpost>
+- **UID:** 2285 (INBOX)
+- **Related notes:** [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]] (prior direct tonies promo, same sender family)
+- **Classification:** promo/marketing.
+- **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
