@@ -165,3 +165,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (117,051 bytes; multipart/alternative).
 - **Related notes:** [[purchases/Target 912004057941357]]
 - **ledger-note:** delivered confirmation for order already ledgered under UID 2123; no unsubscribe (transactional).
+
+## 2026-12-14 — Target Same Day Delivery order confirmed (UID 2339)
+
+- **Date:** 2026-12-14T21:09:23Z (Mon, 14 Dec 2026 15:09:23 -0600)
+- **UID:** 2339 (INBOX) · message-id: `<eb74568c-80ec-47d7-a491-3ce700cc8ed0@dfw1s10mta1862.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** All set! Your Same Day Delivery order ending in 4869 is confirmed.
+- **Classification:** relevant (transactional Same Day Delivery order confirmation)
+- **Summary:** Same Day Delivery order confirmation (order ending 4869). **Order #912004075644869**. Item: Pokémon Hardside Carry-On Spinner Wheels Suitcase - Blue, **$69.99 x 1**. Target Circle 360 membership noted ("Delivered free with your membership"). No itemized subtotal/tax/delivery breakdown and no concrete delivery ETA in this email; **temporary card authorization $93.39** (stated as order total + 25% to cover special requests/substitutions; NOT the final total — card charged only for items received, bank authorization may linger 3–5 business days). Shopper will contact once shopping begins; edits allowed until shopper starts. Final receipt expected after delivery.
+- **Action required:** no — order placed; track/manage via Target order details. Expect shopper contact and final receipt after delivery.
+- **Unsubscribe:** n/a — transactional confirmation (no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id; Feedback-ID present). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass (asp-relay via Gmail-forward context per envelope), DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com). Present: Feedback-ID 100019899:1274296:13.111.200.234:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (81,576 bytes; multipart/alternative text/plain + text/html).
+- **Related notes:** (none yet; purchase/calendar note deferred until a concrete delivery date or final total arrives — per UID 2125 confirmation pattern. A later final receipt for this order should wikilink this entry.)
+- **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
