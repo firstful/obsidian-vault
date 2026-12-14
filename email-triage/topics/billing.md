@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-14 — Google Store Financing monthly statement ready ($677.45 balance, $66.63 min due 2027-01-05, acct 2023) (UID 2328)
+
+- **Date:** 2026-12-14T15:26:25Z
+- **UID:** 2328 (INBOX) · message-id: <0.0.4.13D.1DD8BDF7B6B867A.0@omptrans.mail.synchronybank.com>
+- **Sender:** Synchrony for your Google Store Financing Account credit card <statements@mail.synchronybank.com> (reply-to donotreply@synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your Google Store Financing Account credit card monthly statement is ready to view online
+- **Classification:** relevant (transactional account-servicing / monthly statement notice; not marketing). Footer states "important account servicing information" sent even after marketing opt-out; unmonitored mailbox. No List-Unsubscribe header observed; no unsubscribe.
+- **Summary:** Synchrony/Google Store Financing (account ending **2023**) monthly statement is available to view online. Balance: **$677.45**. Minimum payment due: **$66.63**. Payment due date: **01/05/2027**. Log in at google.syf.com/login to view/print statement, see payment options, and review recent transactions. No PDF attachment.
+- **Action required:** yes (review statement and pay at least $66.63 minimum by 2027-01-05 for Google Store Financing acct ending 2023; confirm in Synchrony portal whether AutoPay is scheduled/covers minimum).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[synchrony]]
+- **ledger-note:** no unsubscribe (transactional servicing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo.
+
 ## 2026-12-13 — OSU Wexner MyChart payment plan canceled, full balance $1,334.89 due (acct 1929) (UID 2277)
 
 - **Date:** 2026-12-13T13:04:08Z
