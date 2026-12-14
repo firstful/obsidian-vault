@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-14 — Thank you for applying to ClickHouse! (UID 2333)
+
+- **Date:** 2026-12-14T19:17:51Z
+- **Sender:** ClickHouse Hiring Team <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: bbfd4115-c00e-4dae-bc5e-d39c02aedd6f`; `X-Jellyfish-No-Auto-Response: 1`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.14-54.240.78.44`)
+- **To:** sutliff.reed@gmail.com (INBOX/2333; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to ClickHouse!
+- **Message-Id:** <010001a275fd69ff-69d718ff-3fa2-4db3-b160-c1303deb9886-000000@email.amazonses.com>
+- **UID:** 2333 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's application to **ClickHouse** (role not named in body — generic "Thank you for applying to ClickHouse!"; do not invent one). Body: "Hi Reed, Thank you for applying to ClickHouse! Your application has been received, and it will be reviewed by the hiring team. If your application seems like a good fit for the position, we will reach out to set up a discussion with you." + LinkedIn follow link (linkedin.com/company/clickhouseinc/) + unattended-mailbox note. Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,377 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=quarantine), ARC pass i=1/i=2. No `List-Unsubscribe` header at all → no auto-unsubscribe (transactional submission ack; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: stage UUID, Message-Id, and UID 2333 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id/stage UUID, never subject). First ClickHouse entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("we will reach out" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-12 — Thank you for applying to Healthie (UID 2264)
 
 - **Date:** 2026-12-12T23:00:10Z
