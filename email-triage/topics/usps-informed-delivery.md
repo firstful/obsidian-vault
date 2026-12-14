@@ -441,3 +441,13 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (inbound trigger event id 2251). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; footer unsubscribe link left untouched). Sibling Emilee copy: UID 2249 (2026-12-12T13:00:10Z, emileesutliff@gmail.com, msg-id tail 6fb19577f5043a51) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched via LAN ingress raw RFC822 /mail/2251/body (371168 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-14 12:51 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/14 is ready to view" (Emilee copy)
+
+- **UID:** 2316 (INBOX) · message-id: <20261214125155.ee47c1929b9e12a5@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com — greeting "Hi , EMILEE !"
+- **Date:** 2026-12-14T12:51:55Z
+- **Summary:** Daily Informed Delivery digest for Monday 14 December 2026 — 4 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 4 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 4 item(s)" (mail). No sender names parsed from dashboard (no `campaign-from-span-id` spans found in decoded body). No packages (0 inbound; no shipper/tracking spans). 4 mailpiece/scan JPEG attachments (2883733931-010.jpg, 35636 bytes; 2883733768-010.jpg, 38178 bytes; 2883659770-010.jpg, 31126 bytes; 2883696691-010.jpg, 54348 bytes; message 255605 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2316). To is Emilee's mailbox (no "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (INBOX search returned only UID 2316); a later Reed copy, if any, will be a distinct entry keyed on its own message-id. Discord triage summary posted to #email-triage per trigger.
