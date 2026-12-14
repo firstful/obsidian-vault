@@ -265,6 +265,7 @@ tags: [email-triage, index]
   - 2026-12-13 — CVS Pharmacy (Medallia) post-visit survey invitation for Emilee (1100 Hill Rd N Pickerington; expires 2026-12-20 2:42 PM), action no (UID 2303) → [[cvs-pharmacy#2026-12-13 — CVS Medallia post-visit survey invitation (UID 2303)]]
 - [longhorn](topics/longhorn.md) — LongHorn Steakhouse To Go order confirmations (transactional)
   - 2026-12-13 — LongHorn To Go order #2634705121634695, $45.42, pickup 06:15 PM Pickerington, action no (UID 2301) → [[longhorn#2026-12-13 — LongHorn To Go order #2634705121634695, $45.42 (UID 2301)]]
+  - 2026-12-14 — LongHorn "Tell Us How We Did" feedback survey (post-order), action no, promo/marketing (UID 2304) → [[longhorn#2026-12-14 — LongHorn feedback survey request (UID 2304)]]
 - [harbor-freight](topics/harbor-freight.md) — Harbor Freight in-store e-receipts (transactional; eml.harborfreight.com via SparkPost)
   - 2026-12-13 — Harbor Freight store receipt: $209.23, Reynoldsburg OH #423, Transaction #011213260423101835507, action no (UID 2300) → [[harbor-freight#2026-12-13 — Harbor Freight store receipt: $209.23 (Reynoldsburg, OH #423) (UID 2300)]]
 - [lowes](topics/lowes.md) — Lowe's Credit Services (Synchrony) credit-card promos (marketing)
