@@ -17,3 +17,14 @@ Transactional To Go order confirmations from LongHorn Steakhouse (LongHorn@e.lon
 - **Message-ID:** `<MWBWXTRU2VU4.VS4B6EVQ2ZRD2@bouncing.nam.e.longhornsteakhouse.com>`
 - **Auth:** DKIM pass (header.d=e.longhornsteakhouse.com s=namkey1; header.d=nam.pb-dynmktg.com s=key1), SPF pass, DMARC pass (policy=reject) header.from=e.longhornsteakhouse.com, ARC pass (i=2, google.com).
 - **Related notes:** none (same-day food pickup receipt tracked here only; no calendar note for a completed pickup)
+
+## 2026-12-14 — LongHorn feedback survey request (UID 2304)
+
+- **Date:** 2026-12-14T00:28:03Z
+- **Sender:** LongHorn Steakhouse <LongHorn@e.longhornsteakhouse.com> (To: reedsut@gmail.com; forwarded via Cloudflare Email Routing → ingest@ffilt.us)
+- **Subject:** 💭 Tell Us How We Did 💭
+- **Summary:** Post-visit/order feedback survey solicitation ("Tell Us How We Did") from LongHorn Steakhouse, likely tied to recent To Go order #2634705121634695 (UID 2301, 2026-12-13). No order details/bill amounts in headers/metadata beyond survey prompt; no attachments. No List-Unsubscribe or List-Unsubscribe-Post headers found; no unsubscribe/preference links found in body. Marketing/engagement survey, not a transactional receipt or bill.
+- **Action required:** no
+- **Message-ID:** `<5LFZG0NV2VU4.JMU9TTDGSOR52@bouncing.nam.e.longhornsteakhouse.com>`
+- **Auth:** DKIM pass (header.d=e.longhornsteakhouse.com s=namkey1; header.d=nam.pb-dynmktg.com s=key1), SPF pass (asp-relay-pe.jellyfish.systems for gmail forwarder), DMARC/ARC present in headers (per envelope).
+- **Related notes:** [[longhorn#2026-12-13 — LongHorn To Go order #2634705121634695, $45.42 (UID 2301)]]
