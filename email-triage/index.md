@@ -829,6 +829,9 @@ tags: [email-triage, index]
 - [cults3d](topics/cults3d.md) — Cults3D account verification/transactional emails
   - 2026-12-14 — Confirm your email (UID 2318), action yes → [[cults3d#2026-12-14 — Confirm your email (UID 2318)]]
 
+- [westerville-library](topics/westerville-library.md) — Westerville Public Library BiblioCommons newsletter (marketing; open library events, never action-required for this household)
+  - 2026-12-14 — Westerville Public Library: "Preserve your memories this holiday season. 📽️" (UID 2336), action no → [[westerville-library#2026-12-14 — Westerville Public Library: "Preserve your memories this holiday season. 📽️" (UID 2336)]]
+
 - [target](topics/target.md) — Target receipts/memberships (transactional) + marketing/promo blasts (Target Circle 360)
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
