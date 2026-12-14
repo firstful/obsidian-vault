@@ -1942,3 +1942,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2769297d5-306b9286-028c-4983-8455-646ca8e6210f-000000@email.amazonses.com>
 - **UID:** 2341 (INBOX)
 - **Related notes:** [[amazon-orders]] (payment declined for order #112-2132506-1391409; see UID 2342 order confirmation 2026-12-14 $67.24 1 item Luggage — payment revision needed)
+
+## 2026-12-14 — Amazon order confirmation: 1 item (Luggage) (UID 2345)
+
+- **Date:** 2026-12-14T22:10:33Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Luggage
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledger per household convention; Feedback-ID SES header only, no List-Unsubscribe). "Emilee, thanks for your order!" 1 item (Luggage; body gives category only, no fuller item name in alt text), ship to Emilee - PICKERINGTON, OH, Order #112-8986844-2863405, Grand Total $74.71 USD, Arriving Wednesday (weekday only — no calendar date stated in body, none invented). No payment-revision/decline language in body. Distinct from sibling UID 2342 Luggage order #112-2132506-1391409 $67.24 (payment revision needed).
+- **Action required:** no — order confirmation, informational; no Rook action. No unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present).
+- **Message-ID:** <010001a2769b85fb-29d73ac0-db72-4725-a305-4b1ac8b6a1b4-000000@email.amazonses.com>
+- **UID:** 2345 (INBOX)
+- **Related notes:** [[amazon-orders]] (order confirmation #112-8986844-2863405; distinct from UID 2342 Luggage payment-revision order #112-2132506-1391409)
