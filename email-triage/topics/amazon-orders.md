@@ -1920,3 +1920,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a274fd6681-2962c182-77b2-4196-ac1a-72945e445912-000000@email.amazonses.com>
 - **UID:** 2324 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped notice; body order #112-7208890-5768253 see UID 2287 confirmation $24.44; track/invoice link order #112-7394584-9615428 see UID 2288 confirmation $55.04 and UID 2310 partial Shipped $22.82; discrepant links)
+
+## 2026-12-14 — Amazon payment declined / order on hold: Luggage (UID 2341)
+
+- **Date:** 2026-12-14T22:00:48Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Transactional Amazon payment-declined notice (payments-update@amazon.com). "Your order is on hold because your payment was declined" / "Payment revision needed — Please update your payment method". Order #112-2132506-1391409, Total 67.24 USD ($67.24), ship to Emilee - PICKERINGTON, OH. Authenticity: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass header.from=amazon.com; all body link hosts www.amazon.com / m.media-amazon.com; footer ©2026 Amazon.com, Inc. 410 Terry Avenue N., Seattle, WA 98109. No List-Unsubscribe header.
+- **Action required:** yes — Emilee must update/repair the payment method in Amazon ("View or edit order" for #112-2132506-1391409, $67.24) to release the held order; no Rook action. Transactional/payment mail — no unsubscribe (envelope To emilee.sutliff@gmail.com, no "reed").
+- **Message-ID:** <010001a2769297d5-306b9286-028c-4983-8455-646ca8e6210f-000000@email.amazonses.com>
+- **UID:** 2341 (INBOX)
+- **Related notes:** [[amazon-orders]] (payment declined for order #112-2132506-1391409; see UID 2342 order confirmation 2026-12-14 $67.24 1 item Luggage — payment revision needed)
