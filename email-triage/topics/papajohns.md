@@ -17,3 +17,14 @@ Transactional delivery-order confirmations from `service@email.papajohns.com` (P
 - **Message-ID:** `<83.2F.13488.EE3150B6@i-05873d11668935755.mta1vrest.sd.prd.sparkpost>`
 - **Auth:** DKIM pass (header.d=email.papajohns.com, s=scph0823), SPF pass, DMARC pass (policy=none) header.from=papajohns.com, ARC pass (i=1/i=2, google.com).
 - **Related notes:** none (food delivery receipt tracked here only)
+
+## 2026-12-14 — Papa John's password reset requested (UID 2307)
+
+- **Date:** 2026-12-14T03:57:44Z
+- **Sender:** Papa Johns <service@email.papajohns.com> (To: emileesutliff@gmail.com; forwarded ingest@ffilt.us)
+- **Subject:** Your Papa Johns Online Password Reset
+- **Summary:** Transactional account-security email. A password reset was requested for the Papa John's online account associated with Emilee Sutliff (emileesutliff@gmail.com). Message includes a change-password link that expires in 24 hours and states "If you did not issue this change you can disregard this email." No attachments. No List-Unsubscribe header; transactional (not marketing). To address does not contain "reed", so no auto-unsubscribe action.
+- **Action required:** yes (if Emilee requested the reset, use the link in the email; if not requested, treat as potential unauthorized account access attempt and secure the Papa John's account)
+- **Message-ID:** `<AD.EB.12109.8396F1B6@i-0caf141b90c26113f.mta1vrest.sd.prd.sparkpost>`
+- **Auth:** DKIM pass (header.d=email.papajohns.com, s=scph0823), SPF pass, DMARC pass (policy=none) header.from=papajohns.com, ARC pass (i=1/i=2 google.com).
+- **Related notes:** none
