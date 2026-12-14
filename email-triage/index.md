@@ -812,6 +812,9 @@ tags: [email-triage, index]
 - [couchsurfing](topics/couchsurfing.md) — Couchsurfing traveler digests for Columbus (marketing; unsubscribed)
   - 2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526), action no → [[couchsurfing#2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526)]]
 
+- [cults3d](topics/cults3d.md) — Cults3D account verification/transactional emails
+  - 2026-12-14 — Confirm your email (UID 2318), action yes → [[cults3d#2026-12-14 — Confirm your email (UID 2318)]]
+
 - [target](topics/target.md) — Target receipts/memberships (transactional) + marketing/promo blasts (Target Circle 360)
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
   - 2026-12-05 — Target: "Welcome to Target Circle 360 🎉" (UID 1916), promo/marketing, action no → [[target#2026-12-05 — "Welcome to Target Circle 360 🎉" (UID 1916)]]
