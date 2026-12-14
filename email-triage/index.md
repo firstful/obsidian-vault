@@ -835,6 +835,8 @@ tags: [email-triage, index]
 
 - [westerville-library](topics/westerville-library.md) — Westerville Public Library BiblioCommons newsletter (marketing; open library events, never action-required for this household)
   - 2026-12-14 — Westerville Public Library: "Preserve your memories this holiday season. 📽️" (UID 2336), action no → [[westerville-library#2026-12-14 — Westerville Public Library: "Preserve your memories this holiday season. 📽️" (UID 2336)]]
+- [osu-wexner-newsletter](topics/osu-wexner-newsletter.md) — OSU Wexner Medical Center monthly health newsletter (w.osu.edu, Salesforce Marketing Cloud; marketing, action no)
+  - 2026-12-14 — OSU Wexner: "A test to know if you really need antibiotics, and OTC meds that work for colds" (UID 2343), action no → [[osu-wexner-newsletter#OSU Wexner: "A test to know if you really need antibiotics, and OTC meds that work for colds" (UID 2343)]]
 
 - [target](topics/target.md) — Target receipts/memberships (transactional) + marketing/promo blasts (Target Circle 360)
   - 2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915), $0.00 (3-month free trial), action no → [[target#2026-12-05 — Target Circle 360 monthly membership receipt (UID 1915)]]
