@@ -577,3 +577,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes (conditional) — if Reed recognizes this Android/Columbus/Google-login Notion session, no action needed. If not recognized, reset Notion password immediately, review active sessions, and enable MFA in Notion Settings > My Account; also review the linked Google account security since login method was "Login with Google".
 - **Unsubscribe:** none — transactional security alert; no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-14 — Facebook ID verification request submitted (UID 2306)
+
+- **Date:** 2026-12-14T03:33:17Z (Sun, 13 Dec 2026 19:33:17 -0800)
+- **UID:** 2306 (INBOX, message-id `<98bd526e-c5f3-4d1a-84ec-5d2e8d0c8c03@facebookmail.com>`, 19,152 B, no attachments)
+- **Sender:** Facebook <notification@facebookmail.com> (mail-mail.facebook.com; X-Facebook-Notify authenticity_flow_update; DKIM pass d=facebookmail.com s=s1024-2013-q3; SPF pass; DMARC pass p=REJECT header.from=facebookmail.com; ARC pass google.com i=1/i=2)
+- **To:** Emilee Sutliff <emilee.sutliff@gmail.com> (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** ID verification request submitted for your account
+- **Classification:** relevant — transactional Meta/Facebook account-security notice (ID verification request submitted). Not marketing; List-Unsubscribe/List-Unsubscribe-Post headers present but this is an account-security notice, not promo. To is emilee.sutliff@gmail.com (no "reed") so no auto-unsubscribe.
+- **Summary:** Facebook notified Emilee that a request for ID verification was received for her Facebook account (ID verification = request to send a copy of something with her name on it to confirm identity). Facebook guidance: if Emilee submitted this request, no action is required; if she does not recognize the request, log into Facebook and complete two-factor authentication when prompted, and do not send another ID verification request.
+- **Action required:** conditional — no if Emilee submitted the ID verification request; yes if unrecognized (log into Facebook directly via official app/site, complete 2FA when prompted, review account security/sessions/devices, and do not submit another ID verification request).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed"; not promo despite List-Unsubscribe header).
+- **Related notes:** [[security-alerts|Security alerts]]

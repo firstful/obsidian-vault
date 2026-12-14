@@ -410,6 +410,7 @@ tags: [email-triage, index]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
   - 2026-12-13 — Notion: "A new device logged into your account" (Android/Columbus OH, Google login, Notion for web) (UID 2280), action conditional → [[security-alerts#2026-12-13 — Notion "A new device logged into your account" (UID 2280)]]
+  - 2026-12-14 — Facebook ID verification request submitted (Emilee; action conditional) (UID 2306) → [[security-alerts#2026-12-14 — Facebook ID verification request submitted (UID 2306)]]
   - 2026-11-22 — Sam's Club sign-in from new device (Android 17 / Pixel 8a, Detroit MI — out-of-state; action conditional) → [[security-alerts#2026-11-22 — Sam's Club sign-in from new device (UID 1321)]]
   - 2026-11-19 — Sam's Club sign-in from new device (Firefox/Linux, Columbus OH; action conditional) → [[security-alerts#2026-11-19 — Sam's Club sign-in from new device (UID 1204)]]
   - 2026-11-20 — Instagram login verification code 8764024907 (UID 1218, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1218)]]
