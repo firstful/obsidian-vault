@@ -590,3 +590,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee submitted the ID verification request; yes if unrecognized (log into Facebook directly via official app/site, complete 2FA when prompted, review account security/sessions/devices, and do not submit another ID verification request).
 - **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted (To has no "reed"; not promo despite List-Unsubscribe header).
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-14 — Meta/Facebook account recovery code (UID 2305)
+
+- **Date:** 2026-12-14T03:30:32Z
+- **UID:** 2305 (INBOX, message-id `<93d6e151-e302-4118-9b61-8329f2585569@account.meta.com>`, 27,201 B, no attachments)
+- **Sender:** Meta Account Security <security@account.meta.com>
+- **To:** emilee.sutliff@gmail.com (no "reed" in To; forwarded to ingest/ffilt.us, Delivered-To reed@ffilt.us)
+- **Subject:** Use 946190 to get back into your account
+- **Classification:** relevant — transactional Meta/Facebook account-security recovery/one-time code notice (not marketing). No auto-unsubscribe (transactional; To is not a Reed mailbox).
+- **Summary:** Meta Account Security sent an account recovery one-time code email to Emilee's Facebook/Meta account mailbox (code present in subject; not repeated here). This is a "get back into your account" recovery flow, distinct from ID-verification notices (UIDs 2179/2306) and platform/policy notices.
+- **Action required:** conditional — yes if Emilee initiated Facebook/Meta account recovery now (use the code promptly via official Facebook/Meta flow only). If not initiated by Emilee, treat as a possible account-takeover attempt: do not share the code, review Facebook account security/sessions/devices, change password, and enable/confirm 2FA.
+- **Unsubscribe:** none — transactional security mail; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
