@@ -233,6 +233,7 @@ tags: [email-triage, index]
   - 2026-12-01 — CreditWise score improved +12 points (window Nov 26–30, FICO 8/TransUnion, no absolute score in mail); action no (UID 1751) → [[capital-one#2026-12-01 — Reed, your credit score has improved (UID 1751) — +12 points]]
   - 2026-12-12 — Capital One balance-transfer promo: 0% APR 12 months, 4% fee, use by 2027-01-25 8pm ET, on account ending 6099; action no (UID 2240) → [[capital-one#2026-12-12 — We're excited for you to get 0% APR for 12 months, Emilee (UID 2240)]]
   - 2026-12-13 — Capital One Travel $25 promo offer for Emilee (valid until 2027-02-28), action no (UID 2294) → [[capital-one#2026-12-13 — Congrats, Emilee: Your $25 travel offer is officially here (UID 2294)]]
+  - 2026-12-14 — Quicksilver statement ready for Emilee: balance -$17.69 (credit balance), no payment due, action no (UID 2329) → [[capital-one#2026-12-14 — Your Quicksilver Credit Card statement is ready (UID 2329)]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
