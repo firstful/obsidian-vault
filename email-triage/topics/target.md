@@ -149,3 +149,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (120,234 bytes; multipart/alternative text/plain + text/html).
 - **Related notes:** [[purchases/Target 912004057941356]], [[calendar/2026-12-12 - Target order 912004057941356 delivery (2 items)]], [[calendar/2026-12-13 - Target order 912004057941356 delivery (2 items)]]
 - **ledger-note:** delivered confirmation for order already ledgered under UID 2124/2164/2241; no unsubscribe (transactional).
+
+## 2026-12-14 — Target: item arrived, order #912004057941357 delivered (UID 2311)
+
+- **Date:** 2026-12-14T08:20:21Z (Mon, 14 Dec 2026 02:20:21 -0600)
+- **UID:** 2311 (INBOX) · message-id: `<9a3c1e15-c23b-4c9d-8e95-882f2dbb2cfb@atl1s07mta1181.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → reed@ffilt.us)
+- **Subject:** An item has arrived from order #912004057941357!
+- **Classification:** relevant (transactional delivery-confirmation notice — item delivered)
+- **Summary:** Target delivery confirmation for order #912004057941357 (same order as UID 2123 confirmation, Costway Kids Drum Set Educational Percussion Musical Instrument Toy with Bass Drum, $49.09 per UID 2123). Body: "Reed, items from your order have arrived" — "Delivered December 13, 2026" / "Delivered on Sun, Dec 13, 2026". Item: Costway Kids Drum Set Educational Percussion Musical Instrument Toy with Bass Drum (Qty 1). Delivered a day early vs the Mon Dec 14 ETA stated on UID 2123. No order total/payment amount/tracking number stated in this notice (total on UID 2123). Incidental promo/footer content not the message class.
+- **Action required:** no — delivered; no payment or pickup outstanding. Returns/issues (if any) via Target order details.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id headers observed. Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass (google.com). Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (117,051 bytes; multipart/alternative).
+- **Related notes:** [[purchases/Target 912004057941357]]
+- **ledger-note:** delivered confirmation for order already ledgered under UID 2123; no unsubscribe (transactional).
