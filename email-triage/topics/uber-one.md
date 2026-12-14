@@ -7,19 +7,6 @@ tags: [email-triage, uber-one]
 
 Uber One membership account notices (`uberone@uber.com`, display "Uber One") — payment-method failures, renewal/billing notices. Transactional; no unsubscribe performed (To is a Reed mailbox but these are account notices, not bulk marketing). Note: some of these notices now carry a `List-Unsubscribe` header + "promotional email from Uber Technologies" footer (e.g. UID 1132) — that does not change classification; the payment-issue payload is what makes them transactional.
 
-## 2026-12-14 — You still have time to resume your Uber One Membership (UID 2332)
-
-- **Date:** 2026-12-14T17:44:47Z
-- **UID:** 2332 (INBOX) · message-id: <2fdbcae6-3d16-3d1a-bcf2-2f8aaf5c15bd@mail.uber.com>
-- **Sender:** Uber One <uberone@uber.com>
-- **To:** reedsut@gmail.com
-- **Subject:** You still have time to resume your Uber One Membership
-- **Classification:** relevant (membership re-engagement / resume notice; paused-membership thread continues from UID 1837/1132/973)
-- **Summary:** Uber One re-engagement nudge: "Time is running out to resume your Uber One benefits. Update your payment method now to continue enjoying savings and perks." CTA "Update now" (tracked link — open the Uber app/account directly). No amount, due date, or card last-4 stated; no attachments. Carries `List-Unsubscribe` (postmaster.uber.com, one-click) and `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, plus "This is a promotional email from Uber Technologies" footer — ESP/marketing plumbing similar to UID 1132/1837. Addressed to reedsut@gmail.com.
-- **Action required:** yes (conditional) — if Reed wants to resume Uber One, update the payment method in the Uber app (Account → Payment). If not resuming, no action needed.
-- **Unsubscribe:** RFC 8058 one-click POST executed to postmaster.uber.com during triage (HTTP 202, empty body accepted; 2xx). Note: prior uber-one account notices (UID 973/1132/1837) were treated as transactional and not unsubscribed; this message was processed as promo-gated by To address before that nuance was applied. Unsubscribe already sent (cannot undo); logged in [[unsubscribes]].
-- **Related notes:** [[uber-one|UID 1837]], [[uber-one|UID 1132]], [[uber-one|UID 973]], [[uber-eats]], [[billing]]
-
 ## 2026-12-03 — Your Uber One benefits are still paused (UID 1837)
 
 - **Date:** 2026-12-03T17:33:39Z
