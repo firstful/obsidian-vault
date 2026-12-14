@@ -28,3 +28,13 @@ Transactional delivery-order confirmations from `service@email.papajohns.com` (P
 - **Message-ID:** `<AD.EB.12109.8396F1B6@i-0caf141b90c26113f.mta1vrest.sd.prd.sparkpost>`
 - **Auth:** DKIM pass (header.d=email.papajohns.com, s=scph0823), SPF pass, DMARC pass (policy=none) header.from=papajohns.com, ARC pass (i=1/i=2 google.com).
 - **Related notes:** none
+## 2026-12-14 — Papa John's order confirmed #1343358567, $33.69 delivery (UID 2308)
+
+- **Date:** 2026-12-14T04:05:29Z
+- **Sender:** Papa Johns <service@email.papajohns.com> (To: emileesutliff@gmail.com; forwarded ingest@ffilt.us)
+- **Subject:** Order confirmed! 🍕 1343358567
+- **Summary:** Transactional delivery order confirmation. Order #1343358567 (Emilee Sutliff), Order Type DELIVERY, payment CREDIT CARD, Papa John's Store #4031, 1201 Hill Road North, Pickerington, OH 43147. Estimated ready "TODAY BETWEEN 11:46 PM - 11:56 PM" (per email). Items (as parsed from plain text): Delivery Special ($15.99 listed); Large Original Crust Cheese Pizza (Original Sauce); New York Style Pizza / 14 Inch New York Style Create Your Own (Pepperoni, Original Sauce, $15.99 listed); Free Garlic Parmesan Breadsticks (Orders $20+). Totals: Papa Dough -$0.00, Offer Discount -$7.49, Total Discounts -$22.98, Subtotal $23.98, Tip $4.72, Delivery Fee $4.99, Tax $0.00, **Total $33.69**. No attachments, no List-Unsubscribe header. Transactional receipt, not marketing; To does not contain "reed", so no auto-unsubscribe action.
+- **Action required:** no (receipt only; no order issue/refund requested)
+- **Message-ID:** `<6E.BB.14661.90B6F1B6@i-0914a544ad84ef962.mta1vrest.sd.prd.sparkpost>`
+- **Auth:** DKIM pass (header.d=email.papajohns.com, s=scph0823), SPF pass, DMARC pass (policy=none) header.from=papajohns.com, ARC pass (i=1/i=2, google.com).
+- **Related notes:** none (food delivery receipt tracked here only)
