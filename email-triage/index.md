@@ -166,7 +166,6 @@ tags: [email-triage, index]
   - 2026-12-14 — Amazon shipping delay: Children's Reference Books, order #112-9272216-7410661 (see UID 1810), action no (UID 2309) → [[amazon-orders#2026-12-14 — Amazon shipping delay: Children's Reference Books (UID 2309)]]
   - 2026-12-14 — Amazon shipping notification: 1 item (Electronics), order #112-7394584-9615428, Total $22.82 (partial of UID 2288 $55.04), action no (UID 2310) → [[amazon-orders#2026-12-14 — Amazon shipping notification: 1 item (Electronics) — Shipped (UID 2310)]]
   - 2026-12-14 — Amazon shipping notification: 1 item (Children's Reference Books), order #112-9272216-7410661, Total $18.14 (matches UID 1810), action no (UID 2315) → [[amazon-orders#2026-12-14 — Amazon shipping notification: 1 item (Children's Reference Books) — Shipped (UID 2315)]]
-  - 2026-12-14 — Amazon shipping notification: 3 items (Automotive, Industrial & Scientific, and more), body order #112-7208890-5768253 (see UID 2287) but track/invoice links #112-7394584-9615428 (see UID 2288/2310), discrepant links, Total $56.66, action no (UID 2324) → [[amazon-orders#2026-12-14 — Amazon shipping notification: 3 items (Automotive, Industrial & Scientific, and more) — Shipped (UID 2324)]]
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
   - 2026-11-25 — Walmart delivery order confirmed: 7 items (Equate Children's Melatonin + 6), $56.51, order #2000155-34096682, action no (UID 1479) → [[walmart-orders#2026-11-25 — Walmart delivery order confirmed (UID 1479, Order 2000155-34096682)]]
@@ -413,7 +412,6 @@ tags: [email-triage, index]
   - 2026-12-12 — Run failed: Gitea mirror - main (9d37763) (UID 2242, run 48959447675) → [[gitea-mirror#2026-12-12 — Run failed: Gitea mirror - main (9d37763) (UID 2242)]]
   - 2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2272, run 49067779628) → [[gitea-mirror#2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2272)]]
   - 2026-12-13 — Run failed: Gitea mirror - main (9d37763), 57th stuck-sha failure (UID 2299, run 49169203591) → [[gitea-mirror#2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2299)]]
-  - 2026-12-14 — Run failed: Gitea mirror - main (9d37763), stuck-sha recurring (UID 2326, run 49309873958) → [[gitea-mirror#2026-12-14 — Run failed: Gitea mirror - main (9d37763) (UID 2326)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
@@ -704,7 +702,6 @@ tags: [email-triage, index]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
   - 2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (159eb94) (UID 2271, run 49068325700) → [[personal-blog#2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (159eb94)]]
   - 2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (61fde68) (UID 2298, run 49169780347) → [[personal-blog#2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (61fde68)]]
-  - 2026-12-14 — Run failed: Deploy to Azure Static Web Apps - main (af6653a) (UID 2325, run 49311247912) → [[personal-blog#2026-12-14 — Run failed: Deploy to Azure Static Web Apps - main (af6653a)]]
   - 2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5) (UID 1635) → [[personal-blog#2026-11-29 — Run failed: Deploy to Azure Static Web Apps - main (5b1e0f5)]]
   - 2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69) (UID 1765, run 46805136310) → [[personal-blog#2026-12-02 — Run failed: Deploy to Azure Static Web Apps - main (7fcdb69)]]
   - 2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e) (UID 1603) → [[personal-blog#2026-11-28 — Run failed: Deploy to Azure Static Web Apps - main (149832e)]]
@@ -744,6 +741,8 @@ tags: [email-triage, index]
   - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash, action no (UID 1903) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1903)]]
   - 2026-12-04 — PetSmart: "Thanks for shopping with PetSmart!" order delivered by DoorDash (2nd notice), action no (UID 1905) → [[petsmart#2026-12-04 — Thanks for shopping with PetSmart! (order delivered, UID 1905)]]
 
+- [printables](topics/printables.md) — Printables (Prusa) model purchase confirmations (transactional; 3D-print models)
+  - 2026-12-14 — Printables: "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) model purchase confirmation (UID 2322), action no → [[printables#2026-12-14 — Model purchase confirmation "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) (UID 2322)]]
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
 
@@ -834,5 +833,3 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
 - 2026-12-13 19:16:53Z — **Delivered (Amazon, order-update, UID 2291, emilee)** — Delivered 3 items (Tea, Oral Care, and more). Visible Order #112-4748303-8797849 (track link orderId 113-0676794-1924249 differs; anchor on visible order). Left near front door/porch. No total in body. Matches 6-item order UID 2119 ($177.95) / shipped UID 2244+2262. Action: no. Topic: `email-triage/topics/amazon-orders.md`.
-- [allpa](topics/allpa.md) — ALLPA (Stripe) digital Toniebox purchase receipts
-  - 2026-12-14 — Receipt #1278-7460 "Paw-Tower" Tonie-Shelf, $5.00, action no (UID 2323) → [[allpa#2026-12-14 — Receipt #1278-7460 "Paw-Tower" Tonie-Shelf (UID 2323)]]
