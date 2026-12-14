@@ -411,6 +411,7 @@ tags: [email-triage, index]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
   - 2026-12-13 — Notion: "A new device logged into your account" (Android/Columbus OH, Google login, Notion for web) (UID 2280), action conditional → [[security-alerts#2026-12-13 — Notion "A new device logged into your account" (UID 2280)]]
   - 2026-12-14 — Facebook ID verification request submitted (Emilee; action conditional) (UID 2306) → [[security-alerts#2026-12-14 — Facebook ID verification request submitted (UID 2306)]]
+  - 2026-12-14 — Meta/Facebook account recovery code (Emilee; action conditional, time-sensitive if requested) (UID 2305) → [[security-alerts#2026-12-14 — Meta/Facebook account recovery code (UID 2305)]]
   - 2026-11-22 — Sam's Club sign-in from new device (Android 17 / Pixel 8a, Detroit MI — out-of-state; action conditional) → [[security-alerts#2026-11-22 — Sam's Club sign-in from new device (UID 1321)]]
   - 2026-11-19 — Sam's Club sign-in from new device (Firefox/Linux, Columbus OH; action conditional) → [[security-alerts#2026-11-19 — Sam's Club sign-in from new device (UID 1204)]]
   - 2026-11-20 — Instagram login verification code 8764024907 (UID 1218, action YES) → [[security-alerts#2026-11-20 — Instagram login verification code (UID 1218)]]
