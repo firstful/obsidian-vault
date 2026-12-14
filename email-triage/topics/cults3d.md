@@ -9,6 +9,18 @@ Account and service emails from Cults (support@cults3d.com, SparkPost).
 
 ## Entries
 
+## 2026-12-14 — Confirm your email (UID 2318)
+
+- date: 2026-12-14
+- sender: "Cults." <support@cults3d.com>
+- subject: "Confirm your email"
+- message_id: <6b1ff617be173_1b403034811a@cultsprod-sidekiq-597689f985-ggmvs.mail>
+- to: reedsut@gmail.com
+- summary: Cults3D account email confirmation request for reedsut@gmail.com. Asks to confirm email address via confirmation link (link not recorded). No List-Unsubscribe header; transactional account verification.
+- action-required: yes (confirm email if signup intended)
+- classification: relevant (account verification/transactional; not promo)
+- unsubscribe: n/a (not promo; no List-Unsubscribe header)
+
 ## 2026-12-14 — "👍 Welcome to Cults" (UID 2319)
 
 - date: 2026-12-14
