@@ -357,3 +357,14 @@ tags: [email-triage, capital-one]
 - **Summary:** Capital One Quicksilver credit card statement-ready notice for Emilee. Statement balance **-$17.69** (credit balance) and the message states **no payment is due at this time**. No minimum payment amount or due date stated in the extracted body text. Review full statement in Capital One app/online for account-specific details and confirm any AutoPay/payment status. Transactional account notice — no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers observed in the fetched envelope/body context; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
 - **Action required:** no (informational statement notice; credit balance/no payment due stated)
 - **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and statement notices)
+
+## 2026-12-14 — See your latest review from CreditWise (UID 2337)
+
+- **Date:** 2026-12-14T20:40:31Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** See your latest review from CreditWise
+- **UID:** 2337 (INBOX, message-id `<15.86.48248.F34502B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`, 58477 bytes, no attachments)
+- **Summary:** Capital One CreditWise monthly review for Emilee — highlights of changes from November 15, 2026 to December 13, 2026: Payment history 10/11 account payments made on time; New accounts 0; Credit usage 3% → 4% of total credit used. No absolute score and no point delta stated in the mail (FICO® Score 8 on TransUnion® data per footer; sign-in required to view score). Transactional CreditWise stream (`capitalone@notification.capitalone.com`, SparkPost relay) — no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` / `List-Id` headers; footer states the mail must be stopped by unenrolling from CreditWise (mechanism-less footer), so no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass. Distinct variant from the score-change alerts (e.g. [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]]) — this is the periodic review summary template, not a delta alert.
+- **Action required:** no (informational review; optional sign-in to CreditWise to view the actual score and the 10/11 payment-history detail)
+- **Related notes:** [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]] (Emilee prior CreditWise score-change alert); [[capital-one]] (all Capital One / CreditWise entries)
