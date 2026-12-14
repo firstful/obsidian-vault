@@ -347,3 +347,13 @@ tags: [email-triage, capital-one]
 - **Summary:** Promo/marketing Capital One Travel offer for Emilee — $25 travel offer usable on Capital One Travel; offer valid until 2027-02-28 (per message body "Enjoy your offer until February 28, 2027, on Capital One Travel"). Marketing stream (List-ID "Rewards and benefits" <rewards-and-benefits.capitalone.com>, List-Unsubscribe HTTPS + mailto present, List-Unsubscribe-Post: List-Unsubscribe=One-Click). Authentic: DKIM pass (message.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. To is Emilee's mailbox (no "reed"), so auto-unsubscribe gate did not fire and no POST attempted — logged to [[unsubscribes]] (INBOX/2294 row, method none).
 - **Action required:** no (optional travel promo; act only if Emilee wants to redeem before 2027-02-28)
 - **Related notes:** [[capital-one]] (other Capital One promos/alerts for Emilee); [[unsubscribes]] (INBOX/2294 row)
+## 2026-12-14 — Your Quicksilver Credit Card statement is ready (UID 2329)
+
+- **Date:** 2026-12-14T15:42:56Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Your Quicksilver Credit Card statement is ready
+- **UID:** 2329 (INBOX, message-id `<4C.89.33722.08E002B6@i-078252ac8972a6001.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** Capital One Quicksilver credit card statement-ready notice for Emilee. Statement balance **-$17.69** (credit balance) and the message states **no payment is due at this time**. No minimum payment amount or due date stated in the extracted body text. Review full statement in Capital One app/online for account-specific details and confirm any AutoPay/payment status. Transactional account notice — no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers observed in the fetched envelope/body context; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
+- **Action required:** no (informational statement notice; credit balance/no payment due stated)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and statement notices)
