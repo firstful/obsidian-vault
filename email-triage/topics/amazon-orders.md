@@ -1865,3 +1865,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a270d62a92-5225b3e2-afc9-490e-a388-652c1e34d225-000000@email.amazonses.com>
 - **UID:** 2292 (INBOX)
 - **Related notes:** [[amazon-orders]] (Delivered; visible order #112-4748303-8797849, track link orderId #112-5898223-2760252; see UID 2245 shipped $43.76 3 items and UID 2228 confirmation $9.79 1 item)
+
+## 2026-12-14 — Amazon shipping delay: Children's Reference Books (UID 2309)
+
+- **Date:** 2026-12-14T04:05:33Z
+- **Sender:** "Amazon.com" <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delay in shipping: Children's Reference Books
+- **Summary:** Amazon shipment delay notice (transactional, no-reply@amazon.com). "Your Shipment is Delayed" — Amazon reports a delay delivering the order and will send confirmation when it ships with expected delivery date. Order #112-9272216-7410661 (1 item, Children's Books / Children's Reference Books). Same order as confirmation UID 1810 (2026-12-03, Grand Total $18.14 USD, delivery window Dec 23-Jan 4). No new delivery date/amount stated in delay notice body. Auth signals present: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder designated 209.85.128.179), DMARC/ARC headers present; Feedback-ID present. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers.
+- **Action required:** no — informational shipping delay; monitor for follow-up ship/delivery notice. No unsubscribe (transactional; envelope To emilee.sutliff@gmail.com, no "reed").
+- **Message-ID:** <010001a272ba2aea-f710cdc9-9cd6-4bdc-81cd-38862eaa3b0d-000000@email.amazonses.com>
+- **UID:** 2309 (INBOX)
+- **Related notes:** [[amazon-orders]] (delay for order #112-9272216-7410661; see UID 1810 confirmation $18.14, 1 item Children's Books)
