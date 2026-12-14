@@ -213,6 +213,9 @@ tags: [email-triage, index]
   - 2026-12-09 — Your Bambu Lab verification code (account verification code 683231, 10-min validity), action YES (UID 2069) → [[bambu-lab#2026-12-09 — Your Bambu Lab verification code (UID 2069)]]
   - 2026-12-11 — Your Bambu Lab verification code (account verification code 762949, 10-min validity), action YES (UID 2186) → [[bambu-lab#2026-12-11 — Your Bambu Lab verification code (UID 2186)]]
 
+- [narwal](topics/narwal.md) — Narwal robot/IoT account-verification codes (transactional; iot@narwal.com)
+  - 2026-12-14 — Narwal verification code (code 792264, 5-min validity), action YES (UID 2327) → [[narwal#2026-12-14 — Narwal verification code (UID 2327)]]
+
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
   - 2026-12-02 — Monthly statement activity update available, account 46417580, action yes (UID 1777) → [[best-egg#2026-12-02 — Monthly statement activity update available (UID 1777)]]
 - [rocket-loans](topics/rocket-loans.md) — Rocket Loans personal loan servicing: upcoming-payment reminders, payment-processed confirmations, and forwarded hardship/modification threads (transactional)
