@@ -261,6 +261,8 @@ tags: [email-triage, index]
   - 2026-11-23 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973), action YES (Reed accept/decline) (UID 1374) → [[consulting-guidepoint#2026-11-23 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973)]]
   - 2026-11-09 — Guidepoint consultation request: Property Technology Market (#1831985), action YES (UID 577) → [[consulting-guidepoint#2026-11-09 — Guidepoint consultation request: Property Technology Market (#1831985)]]
 - [cord-blood-registry](topics/cord-blood-registry.md) — Cord Blood Registry (CBR) newborn stem-cell lead-gen follow-ups (marketing)
+- [cults3d](topics/cults3d.md) — Cults (cults3d.com) account/service emails (welcome/onboarding, transactional)
+  - 2026-12-14 — Cults: "👍 Welcome to Cults" (UID 2319), action no → [[cults3d#2026-12-14 — "👍 Welcome to Cults" (UID 2319)]]
 - [credit-karma](topics/credit-karma.md) — Credit Karma credit-monitoring alerts (credit-limit changes, score/usage notices) and banking notices (checking account)
   - 2026-11-26 — Debit card deactivated (Credit Karma Checking), action YES (order replacement card) (UID 1521) → [[credit-karma#2026-11-26 — Debit card deactivated - Credit Karma Checking (UID 1521)]]
   - 2026-11-26 — Credit Karma Checking account closed (not funded within first 180 days), action no (UID 1520) → [[credit-karma#2026-11-26 — Important Information Regarding your Account. (UID 1520)]]
