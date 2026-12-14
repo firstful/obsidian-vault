@@ -1887,3 +1887,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2733f7fc6-b3b98c8d-bf9e-4fa8-944e-de25de87fba1-000000@email.amazonses.com>
 - **UID:** 2310 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped partial for order #112-7394584-9615428; see UID 2288 confirmation $55.04, 3 items)
+
+## 2026-12-14 — Amazon shipping notification: 1 item (Children's Reference Books) — Shipped (UID 2315)
+
+- **Date:** 2026-12-14T11:53:23Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Children's Reference Books
+- **Summary:** Amazon shipping notification (Shipped step; promo-class per household convention, paper-trail entry). "Your package was shipped!" 1 item (Children's Reference Books), ship to Emilee - PICKERINGTON, OH, ETA "Arriving tomorrow" (soft relative => no calendar/purchase note), Total $18.14 USD. Body/links expose Order #112-9272216-7410661 (matching-link case). Matches confirmation UID 1810 (2026-12-03, Grand Total $18.14, 1 item Children's Books, delivery window Dec 23-Jan 4) and delay notice UID 2309 (2026-12-14, no new ETA). Item-level product name beyond category not extractable from body. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass/quarantine, ARC pass google.com; Message-ID <010001a274667d53-96d44aa5-74ab-4758-966d-22760866ad5d-000000@email.amazonses.com>, Feedback-ID present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe, no unsubscribes row.
+- **Action required:** no — shipping notification, informational; no Rook action. Soft "Arriving tomorrow" ETA => no calendar/purchase note.
+- **Message-ID:** <010001a274667d53-96d44aa5-74ab-4758-966d-22760866ad5d-000000@email.amazonses.com>
+- **UID:** 2315 (INBOX)
+- **Related notes:** [[amazon-orders]] (Shipped for order #112-9272216-7410661; see UID 1810 confirmation $18.14 1 item Children's Books, UID 2309 delay notice)
