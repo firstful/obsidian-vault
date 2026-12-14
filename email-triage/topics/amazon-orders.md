@@ -1811,6 +1811,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2262 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step #2 for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items and UID 2244 partial Shipped $102.33 3 items)
 
+## 2026-12-14 — Amazon order confirmation: 1 item (Luggage) — payment revision needed (UID 2342)
+
+- **Date:** 2026-12-14T22:01:50Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Luggage
+- **Summary:** Transactional Amazon order confirmation (auto-confirm): "Emilee, thanks for your order!" / status step Ordered, with an in-body "Payment revision needed — Please update your payment method" banner. Order #112-2132506-1391409, 1 item (Luggage), Grand Total $67.24 USD, ship to Emilee - PICKERINGTON, OH. No arrival/ETA text in the parsed body (payment-revision variant, not a shipped notice); item-level product name not extractable from body (decorative/marketing links only). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass (Gmail forwarder designated permitted sender), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present, client-ip 54.240.13.14. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe (recipient gate off; transactional confirmation). No calendar/purchase note (payment-revision hold, no hard date or shipping event).
+- **Action required:** yes — Emilee must update/repair the payment method in Amazon ("View or edit order") to release order #112-2132506-1391409 ($67.24, Luggage); no Rook action.
+- **Message-ID:** <010001a2769388fa-ccb3e48f-5848-40e5-a8a8-3cdabe2c7547-000000@email.amazonses.com>
+- **UID:** 2342 (INBOX)
+- **Related notes:** [[amazon-orders]] (payment-revision-needed confirmation; see UID 2288 for the prior-day routine confirmation shape)
+
 ## 2026-12-13 — Amazon order confirmation: 1 item (Automotive) (UID 2287)
 
 - **Date:** 2026-12-13T17:37:27Z
