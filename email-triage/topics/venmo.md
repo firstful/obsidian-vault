@@ -42,3 +42,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
 - related: [[Venmo - Personal]]
 - message-id: <010001a251c1e8d0-257e5b0c-9a27-407d-a025-e837085c4fb7-000000@email.amazonses.com>
+
+## 2026-12-15 - Abigail Zafris paid you $100.00 - UID 2409
+- date: 2026-12-15T21:53:56Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: Abigail Zafris paid you $100.00
+- summary: Venmo payment received: Abigail Zafris paid $100.00 to @Reed-Sutliff, note "Tonie", transaction ID 4753015788201681636, dated Dec 15 2026. Money credited to Venmo account. Auth DKIM/SPF/DMARC pass for venmo.com via Amazon SES (dmarc policy=reject). Venmo is a PayPal service. Transactional payment email; no List-Unsubscribe header (Venmo states "For security reasons, you cannot unsubscribe from payment emails"). To contains "reed" but no unsubscribe permitted -> no auto-unsubscribe.
+- action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
+- related: [[Venmo - Personal]]
+- message-id: <010001a27bb2aaff-b31068a6-cbb3-40a8-b702-6ef279f87f23-000000@email.amazonses.com>
