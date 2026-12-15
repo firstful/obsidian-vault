@@ -51,3 +51,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
 - related: [[Venmo - Personal]]
 - message-id: <010001a27bb2aaff-b31068a6-cbb3-40a8-b702-6ef279f87f23-000000@email.amazonses.com>
+
+## 2026-12-15 - You paid Zoe Harmon $300.00 - UID 2410
+- date: 2026-12-15T22:11:20Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: You paid Zoe Harmon $300.00
+- summary: Venmo payment sent: Reed (@Reed-Sutliff) paid Zoe Harmon $300.00, note "Wonderfold", transaction ID 40T23847C46367418, dated Dec 15 2026, status Completed, payment method Venmo balance. Money debited from Venmo account. Venmo is a PayPal service. Transactional payment email; no List-Unsubscribe header (Venmo states "For security reasons, you cannot unsubscribe from payment emails"). To contains "reed" but no unsubscribe permitted -> no auto-unsubscribe.
+- action-required: no (payment completed; no action needed)
+- related: [[Venmo - Personal]]
+- message-id: <010001a27bc2979b-3653225d-3f69-421e-bf5d-063de5b2887c-000000@email.amazonses.com>
