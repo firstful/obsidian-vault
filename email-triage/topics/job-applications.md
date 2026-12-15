@@ -1876,3 +1876,17 @@ Thank you for your application to Figma (UID 2221)
 
 ### Related notes
 - [[job-applications]]
+
+## 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — complete Starter Assessment (UID 2365)
+
+- **Date:** 2026-12-15T05:33:22Z
+- **Sender:** DataAnnotation <noreply@mail.dataannotation.tech> (DataAnnotation direct via Iterable; `Feedback-ID: 18848862:14446334:94079:iterable`)
+- **To:** reedsut@gmail.com (INBOX/2365)
+- **Subject:** Jobs available at DataAnnotation
+- **Message-Id:** <20261215053322.7bf468c1417aed62@mail.dataannotation.tech>
+- **UID:** 2365 (INBOX)
+- **Summary:** Direct DataAnnotation application-process nudge (NOT a ZipRecruiter job-alert digest — classify on sender domain `mail.dataannotation.tech`/Iterable payload, not the "DataAnnotation" brand name). Body: "Hello Reed, You're just a few steps away from completing your DataAnnotation application. Step 1: Sign in to your DataAnnotation account. Step 2: Complete the \"Starter Assessment\". Step 3: Once accepted, you will have access to unlimited, hourly paid work." + "Sign In" link to `app.dataannotation.tech/users/sign_in`. No role named beyond general "jobs available" / Starter Assessment; no deadline/date stated. No attachments (31,343 B). `List-Unsubscribe` (HTTPS + mailto) and `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present, but this is relevant/actionable application mail (not promo) — no auto-unsubscribe attempted; recipient-based promo gate does not apply. No unsubscribe row added.
+- **Action required:** yes — sign in to DataAnnotation and complete the Starter Assessment to finish the application (if still interested/pending). No concrete deadline stated.
+
+### Related notes
+- [[job-applications]]
