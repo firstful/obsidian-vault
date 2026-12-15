@@ -1862,3 +1862,17 @@ Thank you for your application to Figma (UID 2221)
 
 ### Related notes
 - [[job-applications]]
+
+## 2026-12-15 — Thank you for applying to 6sense (UID 2363)
+
+- **Date:** 2026-12-15T04:07:05Z
+- **Sender:** no-reply@6sense.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.6sense.com:CandidateAutoReply:6384e3ccae8cbf41e06c4a3f:mailgun`; `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2363; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to 6sense
+- **Message-Id:** <20261215040705.3c156a60127a312b@gh-mail.6sense.com>
+- **UID:** 2363 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **6sense**. Body: "Dear Reed, Thanks for applying to 6sense. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date, no role named in body (do not invent one). No attachments (11,071 B, multipart/alternative). Authentic: DKIM pass (gh-mail.6sense.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=reject), ARC pass. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; not promo; recipient-based auto-unsubscribe gate does not apply). No unsubscribes.md row. Dedupe: Message-Id and UID 2363 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Second 6sense entry in this topic (prior UID 1358, 2026-11-23); different Message-Id/UID/date — new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
