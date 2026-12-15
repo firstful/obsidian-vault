@@ -668,6 +668,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Senior Software Engineer - Platform InfraSec | US | Remote; UID 2263) → [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
   - 2026-12-12 — Healthie Greenhouse CandidateAutoReply submission ack (Senior Data Engineer; UID 2264) → [[job-applications#2026-12-12 — Thank you for applying to Healthie (UID 2264)]]
   - 2026-12-14 — ClickHouse Ashby application received (role not named; UID 2333) → [[job-applications#2026-12-14 — Thank you for applying to ClickHouse! (UID 2333)]]
+  - 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — sign in and complete Starter Assessment (UID 2365), action yes → [[job-applications#2026-12-15 — Jobs available at DataAnnotation (UID 2365)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
