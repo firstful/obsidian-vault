@@ -884,6 +884,7 @@ tags: [email-triage, index]
   - 2026-12-14 — Target Same Day Delivery order confirmed: Pokémon Hardside Carry-On Spinner Suitcase (UID 2339, order #912004075644869, $69.99, temp auth $93.39), action no → [[target#2026-12-14 — Target Same Day Delivery order confirmed (UID 2339)]]
   - 2026-12-15 — Target: item cancelled from order #912004075644869 (UID 2349, Pokémon Hardside Carry-On Spinner Suitcase, $69.99, not charged, tech issue), action no → [[target#2026-12-15 — Target: item cancelled from order #912004075644869 (UID 2349)]]
   - 2026-12-15 — Target Same Day Delivery order confirmed: Pokémon Hardside Carry-On Spinner Suitcase (UID 2350, order #902004076812834, $69.99, temp auth $93.39), action no → [[target#2026-12-15 — Target Same Day Delivery order confirmed (UID 2350)]]
+  - 2026-12-15 — Target Same Day Delivery final receipt: order #902004076812834 (UID 2378, Pokémon Hardside Carry-On Spinner Suitcase, $74.71 charged to MC *4780), action no → [[target#2026-12-15 — Target Same Day Delivery final receipt: order #902004076812834 (UID 2378)]]
 
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
