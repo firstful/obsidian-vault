@@ -555,3 +555,14 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain-text body: "Elijah has a new appointment to schedule in MyChart. We can see you as soon as 2/16/2027. Schedule online:" with a ticket link (token W264LMV56OYBEBXJEZWFJ62QSQ /ticket). HTML greeting "Hello Emilee Sutliff" and "We can see them as soon as 2/16/2027." No provider, specialty, or booked date/time stated — 2027-02-16 is the earliest available slot, not a scheduled appointment, so no calendar note created. Questions: 614-938-3000. Size 19397, 0 attachments.
 - **Action required:** yes (log in to Nationwide Children's MyChart to schedule Elijah's appointment; earliest available 2027-02-16)
 - **Related:** [[medical-appointments]]
+## 2026-12-15 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 2394)
+
+- **Date:** 2026-12-15T18:23:58Z (Tue 13:23:58 -0500)
+- **UID:** 2394 (INBOX) · message-id: <1a98e02c-2138-4743-a00d-759bbb691c39@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** New Message
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC/ARC pass)
+- **Summary:** Plain-text body (202 bytes): "Hello Emilee Sutliff, There is a new message for Elijah in MyChart. View the message:" with a MyChart login link (postloginurl to /Messaging; token not recorded). HTML greeting "Hello Emilee Sutliff" / "There is a new message for Elijah in MyChart. View message" + "Please call 614-938-3000 if you have any questions." No verification code, appointment, billing detail, or concrete dated event. Patient named in body is Elijah (recipient is Emilee, proxy access). Same plain-notice family as prior NCH "New Message" entries (UIDs 768/847/1142/1239/1560); distinct UID + Message-Id = distinct delivery owing its own entry. Size 19472, 0 attachments.
+- **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to the new message for Elijah)
+- **Related:** [[medical-appointments]]
