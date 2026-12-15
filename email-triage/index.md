@@ -850,6 +850,7 @@ tags: [email-triage, index]
   - 2026-12-05 — YouTube Kids: "Unwrap your holiday toolkit" (UID 1909, reedsut@gmail.com), action no → [[youtube#2026-12-05 — YouTube Kids: "Unwrap your holiday toolkit" (UID 1909)]]
 - [couchsurfing](topics/couchsurfing.md) — Couchsurfing traveler digests for Columbus (marketing; unsubscribed)
   - 2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526), action no → [[couchsurfing#2026-11-26 — Couchsurfing: "Travelers are coming to Columbus" (UID 1526)]]
+  - 2026-12-15 — Couchsurfing: "Travelers are coming to Columbus" (UID 2366), action no → [[couchsurfing#2026-12-15 — Couchsurfing: "Travelers are coming to Columbus" (UID 2366)]]
 
 - [cults3d](topics/cults3d.md) — Cults3D account verification/transactional emails
   - 2026-12-14 — Confirm your email (UID 2318), action yes → [[cults3d#2026-12-14 — Confirm your email (UID 2318)]]
