@@ -15,4 +15,4 @@ tags: [purchase, 3d-printing, printables, tonies]
 - **Attachment:** Printables_Club_and_Store_Terms_of_Purchase_EN.pdf (152,868 bytes)
 - **Amount:** not visible in envelope metadata (body not extractable)
 - **Action required:** no
-- **Source:** [[email-triage/topics/printables]]
+- **Source:** [[printables]]
