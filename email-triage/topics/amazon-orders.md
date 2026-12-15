@@ -2054,7 +2054,20 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2367 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-8986844-2863405; matches confirmation UID 2345)
 
-## 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (UID 2397)
+## 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (
+
+## 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)
+
+- **Date:** 2026-12-15T18:50:15Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 3 items: Baby Products, Shoes
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledger per household convention). One email covering TWO distinct orders (dedupe by order number + Message-ID, never subject): Order #112-0207350-3323445, 1 item (Baby Products), Grand Total $11.99 USD; and Order #112-4935355-6814619, 2 items (1 Shoes, 1 Baby Products), Grand Total $20.62 USD. Combined 3 items / $32.61 USD. Ship to Emilee - PICKERINGTON, OH. Both orders "Arriving overnight 7 AM – 10 AM" (relative window as stated in body, no calendar date). No item-level product names beyond category counts in body text; no payment-revision/decline banner (footer-only Amazon Payments boilerplate). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass for the Gmail forwarder, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a27b0a7f67-d7aca597-175c-4ebb-86ef-b99a1ef109f4-000000@email.amazonses.com>, Feedback-ID :AmazonSES present (SES transport artifact, not promo on auto-confirm@). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — routine order confirmations; no payment revision, no Rook action. Watch for shipping/delivery follow-ups for orders #112-0207350-3323445 and #112-4935355-6814619.
+- **Message-ID:** <010001a27b0a7f67-d7aca597-175c-4ebb-86ef-b99a1ef109f4-000000@email.amazonses.com>
+- **UID:** 2398 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmations #112-0207350-3323445 and #112-4935355-6814619)
+
+UID 2397)
 
 - **Date:** 2026-12-15T18:46:15Z
 - **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
