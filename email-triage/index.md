@@ -181,6 +181,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed, order #112-9385949-5012235, $83.93, action YES (UID 2397) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (UID 2397)]]
   - 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders #112-0207350-3323445 ($11.99) + #112-4935355-6814619 ($20.62), action no (UID 2398) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)]]
   - 2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies), order #112-4617281-8862668, $15.36, action no (UID 2399) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies) — order #112-4617281-8862668 (UID 2399)]]
+  - 2026-12-15 — Amazon payment declined / order on hold: Health Care, order #112-9385949-5012235, $83.93, action YES (Emilee, no Rook action) (UID 2396) → [[amazon-orders#2026-12-15 — Amazon payment declined / order on hold: Health Care (UID 2396)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
