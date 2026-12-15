@@ -182,6 +182,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders #112-0207350-3323445 ($11.99) + #112-4935355-6814619 ($20.62), action no (UID 2398) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)]]
   - 2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies), order #112-4617281-8862668, $15.36, action no (UID 2399) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies) — order #112-4617281-8862668 (UID 2399)]]
   - 2026-12-15 — Amazon payment declined / order on hold: Health Care, order #112-9385949-5012235, $83.93, action YES (Emilee, no Rook action) (UID 2396) → [[amazon-orders#2026-12-15 — Amazon payment declined / order on hold: Health Care (UID 2396)]]
+  - 2026-12-15 — Amazon delivered: 1 item (Electronics), order #112-7394584-9615428 (partial of UID 2288 $55.04; shipped UID 2310 $22.82), action no (UID 2413) → [[amazon-orders#2026-12-15 — Amazon delivered: 1 item (Electronics) — order #112-7394584-9615428 (UID 2413)]]
   - 2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more), order #112-7394584-9615428, action no (UID 2412) → [[amazon-orders#2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more) (UID 2412)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
