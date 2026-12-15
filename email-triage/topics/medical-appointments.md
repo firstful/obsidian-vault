@@ -532,3 +532,14 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Courtney followed up (after speaking with Reed) with Christmas-week schedule: Bright Echoes will be off 2026-12-25 and 2027-01-01. A make-up spot is available 2026-12-22 08:30 (ET); Reed indicated the family might be traveling. Asks Emilee to confirm whether she wants the 2026-12-22 08:30 make-up slot.
 - **Action required:** yes (reply to Courtney to accept or decline the 2026-12-22 08:30 make-up slot)
 - **Related:** [[calendar/2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
+
+## 2026-12-15 — Nationwide Children's automatic payment processed (UID 2373)
+
+- **Date:** 2026-12-15T14:00:52Z
+- **UID:** 2373 (INBOX) · message-id: <2288becf-2de4-40c0-8078-6d6efe256c82@H1PWEXCHSVR01.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Your automatic payment has been processed
+- **To:** emilee.sutliff@gmail.com
+- **Classification:** relevant (medical payment-plan autopay confirmation)
+- **Summary:** Nationwide Children's MyChart automatic payment processed for payment plan (greeting to Reed, sent to Emilee's mailbox): **$225.00** charged **2026-12-15 (Dec 15)** to **Checking x9145** (authorization code **007738**, account ****5519). Remaining balance **$3,201.11**, of which **$75.00 is not on your payment plan**. MyChart links provided to view payment/balance details.
+- **Action required:** no (autopay succeeded; review remaining balance / $75.00 not on plan in MyChart if needed)
