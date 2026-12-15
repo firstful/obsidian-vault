@@ -2130,3 +2130,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27bf4c227-bc7d6c3a-bd1d-4185-b65c-30aeee8bfdf1-000000@email.amazonses.com>
 - **UID:** 2414 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-3999647-1789010; matches confirmation UID 2358)
+
+## 2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts) — Shipped (UID 2416)
+
+- **Date:** 2026-12-15T23:19:38Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 3 items: Baby Products, Arts & Crafts
+- **Classification:** shipment-tracking promo/paper-trail — action no. Ledgered per Amazon shipment-tracking family rule (paper-trail entry, not promo-only/Discord-only).
+- **Summary:** Amazon shipping notification (shipment-tracking@amazon.com). "Emilee, your package was shipped!" 3 items (Baby Products, Arts & Crafts; categories only — no fuller item names in body text; HTML alt attrs decorative only: Amazon logo / Header for shipment tracker / Completed / Pending / info icon). Ship to Emilee - PICKERINGTON, OH. Body Order #112-9909875-4116220 (visible in plain text). Total 29.85 USD. ETA "Arriving tomorrow" (soft relative, no hard date in body). Discrepant-link case: Track package link orderId=112-3005786-5265831 (shipmentId=Nh3QygBQ5 / Nh3QygBQ5 prefix in raw) and invoice link orderID=112-3005786-5265831 both name a different order than the visible body order — do not merge. Body order matches confirmation UID 2355 (2026-12-15, 1 item Baby Products, Grand Total $10.66 USD, Order #112-9909875-4116220) — 3 items / $29.85 exceeds that 1-item/$10.66 confirmation by count and total, so this is NOT a partial shipment of UID 2355 and the $10.66 is not inherited. Link order #112-3005786-5265831 has no prior ledger entry (vault grep 0 hits) — treated as standalone/unconfirmed chain for this notice; record this notice's own 3 items / $29.85 only. Genuine Amazon mail: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, SPF pass (Gmail forwarder 74.125.224.41 designated); Message-ID @email.amazonses.com, Feedback-ID :AmazonSES present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence all ABSENT => no auto-unsubscribe, no unsubscribes.md row (transactional shipping notice, not promo).
+- **Action required:** no — shipping notification/informational; no Rook action. Soft "Arriving tomorrow" => no calendar/purchase note.
+- **Message-ID:** <010001a27c011f5e-656d0c60-2321-43e1-ae6b-3112052ae988-000000@email.amazonses.com>
+- **UID:** 2416 (INBOX)
+- **Related notes:** [[amazon-orders]] (body-order confirmation UID 2355, #112-9909875-4116220, $10.66, 1 item Baby Products; discrepant-link order #112-3005786-5265831 unledgered — standalone for this notice)
