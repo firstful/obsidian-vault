@@ -1987,3 +1987,14 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2345 (INBOX)
 - **Related notes:** [[amazon-orders]] (order confirmation #112-8986844-2863405; distinct from UID 2342 Luggage payment-revision order #112-2132506-1391409)
 
+
+## 2026-12-15 — Amazon order confirmation: 1 item (Baby Products) (UID 2355)
+
+- **Date:** 2026-12-15T02:11:41Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Baby Products
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com). "Emilee, thanks for your order!" / Ordered. 1 item (Baby Products; item-level product name not extractable from body text). Ship to Emilee - PICKERINGTON, OH. Order #112-9909875-4116220. Grand Total $10.66 USD. ETA "Arriving Wednesday" (soft relative weekday only; no hard calendar date stated). Genuine Amazon mail (Message-ID @email.amazonses.com). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); no List-Unsubscribe / List-Unsubscribe-Post headers present => no auto-unsubscribe (transactional confirmation).
+- **Action required:** no — informational order confirmation; no Rook action. Soft ETA => no calendar/purchase note.
+- **Message-ID:** <010001a2777848fc-2ef1c831-f4aa-4b85-b0df-a8fd1ac236e9-000000@email.amazonses.com>
+- **UID:** 2355 (INBOX)
+- **Related notes:** [[amazon-orders]]
