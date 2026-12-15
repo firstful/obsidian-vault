@@ -2054,8 +2054,6 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2367 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-8986844-2863405; matches confirmation UID 2345)
 
-## 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (
-
 ## 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)
 
 - **Date:** 2026-12-15T18:50:15Z
@@ -2067,7 +2065,7 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2398 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmations #112-0207350-3323445 and #112-4935355-6814619)
 
-UID 2397)
+## 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (UID 2397)
 
 - **Date:** 2026-12-15T18:46:15Z
 - **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
