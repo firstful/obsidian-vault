@@ -182,13 +182,6 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders #112-0207350-3323445 ($11.99) + #112-4935355-6814619 ($20.62), action no (UID 2398) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)]]
   - 2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies), order #112-4617281-8862668, $15.36, action no (UID 2399) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies) — order #112-4617281-8862668 (UID 2399)]]
   - 2026-12-15 — Amazon payment declined / order on hold: Health Care, order #112-9385949-5012235, $83.93, action YES (Emilee, no Rook action) (UID 2396) → [[amazon-orders#2026-12-15 — Amazon payment declined / order on hold: Health Care (UID 2396)]]
-  - 2026-12-15 — Amazon delivered: 1 item (Electronics), order #112-7394584-9615428 (partial of UID 2288 $55.04; shipped UID 2310 $22.82), action no (UID 2413) → [[amazon-orders#2026-12-15 — Amazon delivered: 1 item (Electronics) — order #112-7394584-9615428 (UID 2413)]]
-  - 2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more), order #112-7394584-9615428, action no (UID 2412) → [[amazon-orders#2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more) (UID 2412)]]
-  - 2026-12-15 — Amazon shipped: 1 item (Travel Accessories), order #112-3999647-1789010, Total $8.00 (matches confirmation UID 2358), action no (UID 2414) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Travel Accessories) — order #112-3999647-1789010 (UID 2414)]]
-  - 2026-12-15 — Amazon shipped: 1 item (Automotive), order #112-7196056-6609055, Total $22.41 (matches confirmation UID 2347), action no (UID 2415) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Automotive) — order #112-7196056-6609055 (UID 2415)]]
-  - 2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts), body order #112-9909875-4116220 (links name #112-3005786-5265831), Total $29.85, action no (UID 2416) → [[amazon-orders#2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts) — Shipped (UID 2416)]]
-  - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $27.94 (partial of UID 2397/2396 $83.93), action no (UID 2417) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2417)]]
-  - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $55.99 (2nd partial; UID 2417 $27.94 + this = $83.93 confirmation UID 2397), action no (UID 2418) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2418)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
@@ -696,7 +689,6 @@ tags: [email-triage, index]
   - 2026-12-15 — Cresta application received: Senior Software Engineer, Backend (AI Agent) (UID 2369), action no → [[job-applications#2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)]]
   - 2026-12-15 — Affirm hiring decision, not moving forward (Senior Software Engineer; UID 2386), action no → [[job-applications#2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)]]
   - 2026-12-15 — Tebra Greenhouse CandidateAutoReply submission ack: AI Senior Forward Deployed Engineer (UID 2407), action no → [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
-  - 2026-12-15 — Thank you for applying to 6sense (UID 2408), action no → [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2408)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -762,7 +754,6 @@ tags: [email-triage, index]
   - 2026-12-03 — MRS BPO, LLC debt-collection notice for PayPal $522.00, dispute/validate by 2027-01-11, action YES (UID 1850) → [[paypal#2026-12-03 - MRS BPO, LLC debt-collection notice for PayPal, Inc $522.00 - UID 1850]]
   - 2026-12-04 — PayPal autopay to Patreon failed ($5.35), action YES (UID 1857) → [[paypal#2026-12-04 - PayPal autopay to Patreon failed ($5.35) - UID 1857]]
   - 2026-12-15 — PayPal autopay to Patreon failed ($5.35), action YES (UID 2361) → [[paypal#2026-12-15 - PayPal autopay to Patreon failed ($5.35) - UID 2361]]
-  - 2026-12-15 — PayPal November account statement available, action no (UID 2411) → [[paypal#2026-12-15 - PayPal November account statement available - UID 2411]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117) (UID 1863, run 47295016350) → [[personal-blog#2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117)]]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
@@ -873,8 +864,6 @@ tags: [email-triage, index]
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
-  - 2026-12-15 — Abigail Zafris paid you $100.00 (note "Tonie"), action no (UID 2409) → [[venmo#2026-12-15 - Abigail Zafris paid you $100.00 - UID 2409]]
-  - 2026-12-15 — You paid Zoe Harmon $300.00 (note "Wonderfold"), action no (UID 2410) → [[venmo#2026-12-15 - You paid Zoe Harmon $300.00 - UID 2410]]
 
 - [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
   - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
