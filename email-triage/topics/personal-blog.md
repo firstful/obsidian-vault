@@ -372,3 +372,16 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/49311247912
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 29th recorded failure section in this topic; same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit sha is a red herring. No unsubscribe (GitHub CI notification, To is noreply address).
+
+## 2026-12-15 — Run failed: Deploy to Azure Static Web Apps - main (6266679)
+
+- **Date:** 2026-12-15T14:18:28Z (message date 2026-12-15 14:18:28 UTC; uid 2374, INBOX)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (Cc ci_activity@noreply.github.com; routed via sutliff.reed@gmail.com -> ingest@ffilt.us)
+- **Subject:** [firstful/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (6266679)
+- **Message-ID:** <firstful/personal-blog/check-suites/CS_kwDOUWGd288AAAAfMWGPCw/1797344288@github.com>
+- **UID:** 2374
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in firstful/personal-blog failed on main (commit 6266679, run 49560945433). Job "Build & Deploy" failed (2 annotations) in 42.0s; "PR Test" skipped (0 annotations). Finished 2026-12-15 14:18:08 UTC. SPF/DKIM/DMARC pass for github.com. Raw job logs/annotations require repo admin rights; annotation is best-available detail from notification.
+- **Run:** https://github.com/firstful/personal-blog/actions/runs/49560945433
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). Latest recorded failure in the ongoing "Build & Deploy" failure streak for firstful/personal-blog (same job pattern as prior days); broken deploy pipeline, not a flake. Changing commit sha is a red herring. No unsubscribe (GitHub CI notification, To is noreply address).
