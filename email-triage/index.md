@@ -438,6 +438,8 @@ tags: [email-triage, index]
   - 2026-12-12 — Run failed: Gitea mirror - main (9d37763) (UID 2242, run 48959447675) → [[gitea-mirror#2026-12-12 — Run failed: Gitea mirror - main (9d37763) (UID 2242)]]
   - 2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2272, run 49067779628) → [[gitea-mirror#2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2272)]]
   - 2026-12-13 — Run failed: Gitea mirror - main (9d37763), 57th stuck-sha failure (UID 2299, run 49169203591) → [[gitea-mirror#2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2299)]]
+  - 2026-12-14 — Run failed: Gitea mirror - main (9d37763) (UID 2326, run 49309873958) → [[gitea-mirror#2026-12-14 — Run failed: Gitea mirror - main (9d37763) (UID 2326)]]
+  - 2026-12-15 — Run failed: Gitea mirror - main (9d37763) (UID 2375, run 49559391252) → [[gitea-mirror#2026-12-15 — Run failed: Gitea mirror - main (9d37763) (UID 2375)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
