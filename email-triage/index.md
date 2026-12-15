@@ -295,6 +295,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Credit Karma Checking account closed (not funded within first 180 days), action no (UID 1520) → [[credit-karma#2026-11-26 — Important Information Regarding your Account. (UID 1520)]]
 - [cvs-pharmacy](topics/cvs-pharmacy.md) — CVS Pharmacy prescription order confirmations (pickup/payment)
   - 2026-12-13 — CVS Pharmacy (Medallia) post-visit survey invitation for Emilee (1100 Hill Rd N Pickerington; expires 2026-12-20 2:42 PM), action no (UID 2303) → [[cvs-pharmacy#2026-12-13 — CVS Medallia post-visit survey invitation (UID 2303)]]
+  - 2026-12-15 — CVS Pharmacy prescription order confirmation for Emilee, Rx#***2407 (Store #6185 Pickerington; payment due at checkout), action no (UID 2400) → [[cvs-pharmacy#2026-12-15 — Prescription order confirmation (CVS Pharmacy) (UID 2400)]]
 - [longhorn](topics/longhorn.md) — LongHorn Steakhouse To Go order confirmations (transactional)
   - 2026-12-13 — LongHorn To Go order #2634705121634695, $45.42, pickup 06:15 PM Pickerington, action no (UID 2301) → [[longhorn#2026-12-13 — LongHorn To Go order #2634705121634695, $45.42 (UID 2301)]]
   - 2026-12-14 — LongHorn "Tell Us How We Did" feedback survey (post-order), action no, promo/marketing (UID 2304) → [[longhorn#2026-12-14 — LongHorn feedback survey request (UID 2304)]]
