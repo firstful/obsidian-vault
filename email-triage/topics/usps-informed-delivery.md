@@ -461,3 +461,13 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (inbound trigger event id 2317). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). Sibling Emilee copy: UID 2316 (2026-12-14T12:51:55Z, emileesutliff@gmail.com, msg-id tail ee47c1929b9e12a5) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Reed copy arrived later (13:00:39Z). Body fetched via email-sync MCP email_fetch_body (uid 2317, reason triageclassification-unsubscribe-headers); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-15 12:56 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/15 is ready to view"
+
+- UID: 2372 (INBOX) · message-id: <20261215125648.4481474ff06455e8@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com (Reed mailbox)
+- Date: 2026-12-15T12:56:48Z
+- Summary: Daily Informed Delivery digest for Tuesday 2026-12-15 (Tue 12/15). 3 mailpiece(s), 0 inbound package(s) arriving soon (Expected Today 3 item(s)). Dashboard senders visible: USPS Holiday Shipping Dates, Humana. No packages (0 inbound; no shipper/tracking spans). 5 mailpiece/scan JPEG attachments (mailer-72774.jpg 258560 bytes; content-72774.jpg 75264 bytes; mailer-1202048677.jpg 53204 bytes; content-1202048677.jpg 53204 bytes; 2883957081-010.jpg 38280 bytes; message 603528 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2372). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header expected; USPS digests never unsubscribed). No Emilee sibling copy observed at triage time (INBOX search for "Daily Digest for Tue, 12/15" returned only UID 2372); a later sibling, if any, will be a distinct entry keyed on its own message-id. Body fetched via email-sync MCP email_fetch_body (uid 2372, reason triage-usps-digest-parse-counts-uid2372); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
