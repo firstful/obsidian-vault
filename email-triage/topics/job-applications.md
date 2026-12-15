@@ -7,6 +7,64 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-15 — Thank you for applying to 6sense (UID 2408)
+
+- **Date:** 2026-12-15T21:31:03Z
+- **Sender:** no-reply@6sense.com (Greenhouse via Mailgun; Message-Id domain `gh-mail.6sense.com`)
+- **To:** sutliff.reed@gmail.com (INBOX/2408; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to 6sense
+- **Message-Id:** <20261215213103.31cbce1837a73670@gh-mail.6sense.com>
+- **UID:** 2408 (INBOX)
+- **Summary:** Greenhouse (Mailgun) application-submission acknowledgement for Reed's application to **6sense**. Body: "Dear Reed, Thanks for applying to 6sense. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards, 6sense. ** Please note: Do not reply to this email. This email is sent from an unattended mailbox." Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date, no role named in body (do not invent one). No attachments (11,106 B, multipart/alternative). Authentic: DKIM pass (gh-mail.6sense.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=reject), ARC pass. No `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` / `List-Id` headers → no auto-unsubscribe (transactional submission ack; not promo; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"). No unsubscribes.md row. Dedupe: Message-Id hex tail `31cbce1837a73670`, 14-digit Mailgun timestamp prefix `20261215213103`, and UID 2408 not previously in topic/index (repo-wide grep = 0 pre-write; Discord scan hits=0 for `2408`/`INBOX/2408`) → distinct event, own section (dedupe by Message-Id, never subject). Third 6sense entry in this topic (prior UID 1358, 2026-11-23; prior UID 2363, 2026-12-15T04:07:05Z, Message-Id `3c156a60127a312b`); different Message-Id/UID/date — new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2363)]]
+
+## 2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)
+
+- **Date:** 2026-12-15T21:25:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`, `X-Mailgun-Variables: {"org_id":"4001147005","person_id":"90628332005","silo_id":"5","user_id":""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2407; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Reed, Thank you for applying to Tebra
+- **Message-Id:** <20261215212505.e6b44b9a93c20d3e@us.greenhouse-mail.io>
+- **UID:** 2407 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to the **AI Senior Forward Deployed Engineer** role at **Tebra** (PatientPop and Kareo merged to form Tebra). Body: "Thank you for your interest in the AI Senior Forward Deployed Engineer position at Tebra. We appreciate you taking the time to apply!" "Here's what to expect next": Talent Acquisition outreach — goal to reach out in 1-3 weeks if qualified (may be sooner or later given volume), then a comprehensive interview process (phone calls, case studies or challenges, video interviews). Pure submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (14,319 B, multipart/alternative). `List-Unsubscribe` header present but empty → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — "1-3 weeks" is not a concrete date or due date. Dedupe: Message-Id hex tail `e6b44b9a93c20d3e`, 14-digit Mailgun timestamp prefix `20261215212505`, and UID 2407 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject — the identical "Reed, Thank you for applying to Tebra" subject was previously the UID 1254 ack for a different role). New Tebra track for a different role than the closed one: Staff Software Engineer, AI Engineering (ack UID 1254, 2026-11-20 → decision UID 1310, 2026-11-22). This application is a separate submission (AI Senior Forward Deployed Engineer) with a fresh Message-Id, not a duplicate of UID 1254.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-20 — Application submission acknowledgement: Staff Software Engineer, AI Engineering at Tebra (uid 1254)]]
+- [[job-applications#2026-11-22 — Tebra hiring decision (not moving forward): Staff Software Engineer, AI Engineering (uid 1310)]]
+
+## 2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)
+
+- **Date:** 2026-12-15T16:03:06Z
+- **Sender:** Affirm Talent Team <no-reply@affirm.com> (Affirm; Mailgun transport via `gh-mail.affirm.com`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Native-Send: true`, `X-Mailgun-Tag: ScheduledCandidateEmail`; `X-Feedback-Id: postmaster@gh-mail.affirm.com:ScheduledCandidateEmail:6a4da276add230dd004dcf59:mailgun`; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2386; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your Application to Affirm
+- **Message-Id:** <20261215160306.afb6e58069509aa1@gh-mail.affirm.com>
+- **UID:** 2386 (INBOX)
+- **Summary:** Affirm (Mailgun) hiring-decision / rejection notice for Reed's **Senior Software Engineer** application. Body (text/plain authoritative): "Thank you for your interest in Affirm and giving us the opportunity to consider you for the Senior Software Engineer role. Unfortunately, we are not moving forward with your application at this time... Wishing you the best of luck on your job search. Sincerely, Affirm Talent Team. If you've applied for more than one position at Affirm, please note that this update applies only to the Senior Software Engineer role." Pure decision notice — no security code, no deadline, no concrete next step. No attachments (13,703 B, multipart/alternative). Authentic: DKIM pass (gh-mail.affirm.com s=krs, mailgun.org s=mg), SPF pass, DMARC pass (p=quarantine), ARC pass (i=1/i=2). Empty `List-Unsubscribe` header and no `List-Unsubscribe-Post` → no unsubscribe (transactional hiring decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id `<20261215160306.afb6e58069509aa1@gh-mail.affirm.com>` and UID 2386 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject — Affirm rejections share subject template). Sibling-in-family to prior Affirm rejections (UIDs 1410/1145/1913) but different role/Message-Id → separate track, not a duplicate. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-05 — Affirm hiring decision (not moving forward): Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences) (UID 1913)]]
+- [[job-applications#2026-11-24 — Affirm hiring decision (not moving forward): Staff Software Engineer, Backend (Search) (uid 1410)]]
+
+## 2026-12-14 — Thank you for applying to ClickHouse! (UID 2333)
+
+- **Date:** 2026-12-14T19:17:51Z
+- **Sender:** ClickHouse Hiring Team <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: bbfd4115-c00e-4dae-bc5e-d39c02aedd6f`; `X-Jellyfish-No-Auto-Response: 1`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.14-54.240.78.44`)
+- **To:** sutliff.reed@gmail.com (INBOX/2333; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to ClickHouse!
+- **Message-Id:** <010001a275fd69ff-69d718ff-3fa2-4db3-b160-c1303deb9886-000000@email.amazonses.com>
+- **UID:** 2333 (INBOX)
+- **Summary:** Ashby application-submission ACK for Reed's application to **ClickHouse** (role not named in body — generic "Thank you for applying to ClickHouse!"; do not invent one). Body: "Hi Reed, Thank you for applying to ClickHouse! Your application has been received, and it will be reviewed by the hiring team. If your application seems like a good fit for the position, we will reach out to set up a discussion with you." + LinkedIn follow link (linkedin.com/company/clickhouseinc/) + unattended-mailbox note. Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,377 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, DMARC pass (p=quarantine), ARC pass i=1/i=2. No `List-Unsubscribe` header at all → no auto-unsubscribe (transactional submission ack; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: stage UUID, Message-Id, and UID 2333 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id/stage UUID, never subject). First ClickHouse entry in this topic. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("we will reach out" is not a date). Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-12 — Thank you for applying to Healthie (UID 2264)
 
 - **Date:** 2026-12-12T23:00:10Z
@@ -1845,6 +1903,47 @@ Thank you for your application to Figma (UID 2221)
 - **UID:** 1827 (INBOX)
 - **Summary:** ZoomInfo Talent Acquisition hiring decision / rejection notice for Reed's **Principal Data Engineer** application at **ZoomInfo**. Body: "After careful review of your application, we have decided to move forward with other candidates whose qualifications more closely align with the current requirements of this role." Encourages exploring other ZoomInfo openings and signing up for job alerts on the careers page. No attachments (11,142 B, multipart/alternative text/plain + text/html). Authentic: DKIM pass (gh-mail.zoominfo.com s=k1, mailgun.org s=mg), SPF pass, DMARC pass (p=REJECT sp=REJECT), ARC pass (i=1,i=2). `List-Unsubscribe` header present but empty — no auto-unsubscribe (transactional/relevant application decision, not promo/marketing; recipient-based auto-unsubscribe gate does not apply to relevant mail). Dedupe: Message-Id hex tail `0d3923758b3a76cc`, 14-digit Mailgun timestamp prefix `20261203155844`, and UID 1827 not previously in topic → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior ZoomInfo rejection UID 706 (2026-11-11, Principal Applied AI Engineer - Entity Agents) — different role, different Message-Id, different UID. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
 - **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-12-15 — Thank you for applying to 6sense (UID 2363)
+
+- **Date:** 2026-12-15T04:07:05Z
+- **Sender:** no-reply@6sense.com (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.6sense.com:CandidateAutoReply:6384e3ccae8cbf41e06c4a3f:mailgun`; `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2363; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to 6sense
+- **Message-Id:** <20261215040705.3c156a60127a312b@gh-mail.6sense.com>
+- **UID:** 2363 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **6sense**. Body: "Dear Reed, Thanks for applying to 6sense. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon." Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date, no role named in body (do not invent one). No attachments (11,071 B, multipart/alternative). Authentic: DKIM pass (gh-mail.6sense.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=reject), ARC pass. `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional submission ack; not promo; recipient-based auto-unsubscribe gate does not apply). No unsubscribes.md row. Dedupe: Message-Id and UID 2363 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Second 6sense entry in this topic (prior UID 1358, 2026-11-23); different Message-Id/UID/date — new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
+## 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — complete Starter Assessment (UID 2365)
+
+- **Date:** 2026-12-15T05:33:22Z
+- **Sender:** DataAnnotation <noreply@mail.dataannotation.tech> (DataAnnotation direct via Iterable; `Feedback-ID: 18848862:14446334:94079:iterable`)
+- **To:** reedsut@gmail.com (INBOX/2365)
+- **Subject:** Jobs available at DataAnnotation
+- **Message-Id:** <20261215053322.7bf468c1417aed62@mail.dataannotation.tech>
+- **UID:** 2365 (INBOX)
+- **Summary:** Direct DataAnnotation application-process nudge (NOT a ZipRecruiter job-alert digest — classify on sender domain `mail.dataannotation.tech`/Iterable payload, not the "DataAnnotation" brand name). Body: "Hello Reed, You're just a few steps away from completing your DataAnnotation application. Step 1: Sign in to your DataAnnotation account. Step 2: Complete the \"Starter Assessment\". Step 3: Once accepted, you will have access to unlimited, hourly paid work." + "Sign In" link to `app.dataannotation.tech/users/sign_in`. No role named beyond general "jobs available" / Starter Assessment; no deadline/date stated. No attachments (31,343 B). `List-Unsubscribe` (HTTPS + mailto) and `List-Unsubscribe-Post: List-Unsubscribe=One-Click` present, but this is relevant/actionable application mail (not promo) — no auto-unsubscribe attempted; recipient-based promo gate does not apply. No unsubscribe row added.
+- **Action required:** yes — sign in to DataAnnotation and complete the Starter Assessment to finish the application (if still interested/pending). No concrete deadline stated.
+
+### Related notes
+- [[job-applications]]
+## 2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)
+
+- **Date:** 2026-12-15T12:41:05Z
+- **Sender:** recruiting@cresta.ai (Cresta Recruiting; Mailgun; `gh-mail.cresta.ai`; Message-Id domain gh-mail.cresta.ai)
+- **To:** sutliff.reed@gmail.com (INBOX/2369; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Cresta
+- **Message-Id:** <20261215124105.44feec40e0ddbb1d@gh-mail.cresta.ai>
+- **UID:** 2369 (INBOX)
+- **Summary:** Mailgun/GH-mail application-submission acknowledgement for Reed's application to **Senior Software Engineer, Backend (AI Agent)** at **Cresta**. Body: "Thank you for applying for the Senior Software Engineer, Backend (AI Agent) position at Cresta... Our hiring team is currently reviewing all applications, and we will be reaching out to candidates whose qualifications best match the requirements of the position." Includes recruiting-impersonation warning (legit comms from @cresta.ai; verify via recruiting@cresta.com if unsure). Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,891 B). No `List-Unsubscribe` / `List-Unsubscribe-Post` headers and no marketing footer → no auto-unsubscribe (transactional application ACK; recipient-based promo gate does not apply). No unsubscribes.md row. Dedupe: Message-Id and UID 2369 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior Cresta entries (UID 636 2026-11-04 AI Growth Engineer; UID 1711 2026-12-01 Forward Deployed Engineer) — different role/UID/Message-ID/date.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
 
 ### Related notes
 - [[job-applications]]

@@ -40,3 +40,15 @@ tags: [email-triage, playful-pathways, therapy, occupational-therapy]
 - **Action required:** yes (review/pay Playful Pathways invoice TMC569 for 45 Min OT Session; amount in attached PDF)
 - **Classification:** relevant (transactional invoice/billing notice; not marketing)
 - **Related notes:** [[playful-pathways#2026-11-18 — Reminder: Elijah's 45 Min OT Session on Nov 18 (Playful Pathways)|2026-11-18 OT reminder context]]
+
+## 2026-12-16 — Reminder: Elijah's 45 Min OT Session on Dec 16 (Playful Pathways)
+
+- **Date:** 2026-12-15T19:30:07Z (received 14:30 EST)
+- **UID:** 2402 (INBOX) · message-id: <260-knJRfTijf92U319@therabyte.com>
+- **Sender:** "Playful Pathways Therapy, LLC" <donotreply@mail.therabyte.com> (Reply-To: tonia@ohioplayfulpathways.com)
+- **Subject:** Appointment Reminder: Playful Pathways Therapy, LLC Dec 16, 2026 02:30pm
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (transactional appointment reminder with a concrete dated session; not marketing)
+- **Summary:** Therabyte appointment reminder for Emilee S. — Elijah S.'s 45 Min OT Session with Tonia Messmer and Lindsey Ross is scheduled **Wed Dec 16, 2026 2:30pm (America/New_York)**, location Home (telehealth via Client Portal). Client Portal login + password-reset link provided; "Reschedule" link to contact clinic. No `List-Unsubscribe` header; To is Emilee's mailbox (non-Reed) → no unsubscribe action.
+- **Action required:** yes (attend/join the telehealth OT session at the scheduled time; use Client Portal)
+- **Related notes:** [[calendar/2026-12-16 - Elijah OT session (Playful Pathways, Tonia Messmer).md|2026-12-16 Elijah OT session]] · [[medical-appointments]]

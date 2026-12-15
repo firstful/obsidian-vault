@@ -5,6 +5,19 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-14 — Google Store Financing monthly statement ready ($677.45 balance, $66.63 min due 2027-01-05, acct 2023) (UID 2328)
+
+- **Date:** 2026-12-14T15:26:25Z
+- **UID:** 2328 (INBOX) · message-id: <0.0.4.13D.1DD8BDF7B6B867A.0@omptrans.mail.synchronybank.com>
+- **Sender:** Synchrony for your Google Store Financing Account credit card <statements@mail.synchronybank.com> (reply-to donotreply@synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your Google Store Financing Account credit card monthly statement is ready to view online
+- **Classification:** relevant (transactional account-servicing / monthly statement notice; not marketing). Footer states "important account servicing information" sent even after marketing opt-out; unmonitored mailbox. No List-Unsubscribe header observed; no unsubscribe.
+- **Summary:** Synchrony/Google Store Financing (account ending **2023**) monthly statement is available to view online. Balance: **$677.45**. Minimum payment due: **$66.63**. Payment due date: **01/05/2027**. Log in at google.syf.com/login to view/print statement, see payment options, and review recent transactions. No PDF attachment.
+- **Action required:** yes (review statement and pay at least $66.63 minimum by 2027-01-05 for Google Store Financing acct ending 2023; confirm in Synchrony portal whether AutoPay is scheduled/covers minimum).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[synchrony]]
+- **ledger-note:** no unsubscribe (transactional servicing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo.
+
 ## 2026-12-13 — OSU Wexner MyChart payment plan canceled, full balance $1,334.89 due (acct 1929) (UID 2277)
 
 - **Date:** 2026-12-13T13:04:08Z
@@ -303,4 +316,15 @@ tags: [email-triage, billing]
 - **Classification:** relevant (transactional billing/invoice notice; not marketing). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
 - **Summary:** Microsoft Azure invoice G204578440 for Reed Sutliff is ready. Amount: $0.00 USD. Billing period: 2026-11-01 to 2026-11-30. Billing date: 2026-12-09. Due date: 2026-12-09. If paying by credit card, Microsoft charges card on file within two days of billing date (N/A at $0.00). "If you've already paid, disregard this email." PDF invoice attached (G204578440.pdf; not parsed). View link points to Azure portal InvoiceDetailsBlade for invoice G204578440 (tenant f6483ed3-4857-4155-953f-09cc83f7f550).
 - **Action required:** no ($0.00 invoice; review only if desired; disregard if already paid).
+## 2026-12-15 — OSU Wexner MyChart automatic payment processed $81.00 (payment plan) (UID 2370)
 
+- **Date:** 2026-12-15T13:02:22Z
+- **UID:** 2370 (INBOX) · message-id: <1c9df10c-bb59-4112-ac80-330f865d1a60@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your automatic payment has been processed
+- **Classification:** relevant (transactional medical billing/payment confirmation; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** OSU Wexner MyChart automatic payment processed for a payment plan. Amount: **$81.00**. Payment method/date/account number fields were present in the notice but not legible in the text extract (not stated here). Remaining balance: **$3,598.21**. Note: **$770.47 is not on your payment plan**. View/payment details link points to MyChart.
+- **Action required:** no (payment confirmation/informational). Review in MyChart if desired to confirm which plan/account was charged and the $770.47 amount not on the payment plan.
+- **Related notes:** [[medical-appointments]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo.
