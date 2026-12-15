@@ -601,6 +601,7 @@ tags: [email-triage, index]
   - 2026-11-22 — Databricks Greenhouse CandidateAutoReply submission ack (AI Engineer – Forward Deployed Engineering; uid 1325) → [[job-applications#2026-11-22 — Application submission acknowledgement: AI Engineer – Forward Deployed Engineering at Databricks (uid 1325)]]
   - 2026-11-23 — Natera Greenhouse CandidateAutoReply submission ack (uid 1356) → [[job-applications#2026-11-23 — Application received: Natera (uid 1356)]]
   - 2026-11-23 — Thank you for applying to 6sense (UID 1358)
+  - 2026-12-15 — Thank you for applying to 6sense (UID 2363), action no → [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2363)]]
   - 2026-11-23 — CoreWeave Greenhouse security code (09740291, action YES; uid 1378) → [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1378)]]
   - 2026-11-23 — CoreWeave Greenhouse security code (60362757, action YES; uid 1379) → [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1379)]]
   - 2026-11-23 — CoreWeave Greenhouse security code (52903236, action YES; uid 1380) → [[job-applications#2026-11-23 — Security code for CoreWeave application (uid 1380)]]
