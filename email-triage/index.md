@@ -726,6 +726,9 @@ tags: [email-triage, index]
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
+- [oracle](topics/oracle.md) — Oracle security notices: Critical Patch Updates (CPU) / Critical Security Patch Updates (CSPU) advisories via oracle-mail.com (transactional/security; designated support contacts cannot unsubscribe)
+  - 2026-11-17 — Oracle Critical Security Patch Update for November 2026 (UID 1091), action no → [[oracle#2026-11-17 | replies@oracle-mail.com | Oracle Critical Security Patch Update for November 2026]]
+  - 2026-12-15 — Oracle Critical Security Patch Update for December 2026 (UID 2404), action no → [[oracle#2026-12-15 | replies@oracle-mail.com | Oracle Critical Security Patch Update for December 2026]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
