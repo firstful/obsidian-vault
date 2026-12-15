@@ -2086,3 +2086,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27b0cb28d-555d109a-ccba-48d7-87cd-8fd6bbd9450f-000000@email.amazonses.com>
 - **UID:** 2399 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmation #112-4617281-8862668)
+
+## 2026-12-15 — Amazon payment declined / order on hold: Health Care (UID 2396)
+
+- **Date:** 2026-12-15T18:45:18Z
+- **Sender:** "Amazon.com" <payments-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Payment declined: Update your information so we can ship your order.
+- **Summary:** Transactional Amazon payment-declined notice (payments-update@amazon.com). "Your order is on hold because your payment was declined" / "Payment revision needed — Please update your payment method". Order #112-9385949-5012235, Total 83.93 USD ($83.93), 2 Health Care items per this body's wording, ship to Emilee - PICKERINGTON, OH. Authenticity: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com (spf=pass covers the Gmail forwarder, not Amazon); all body link hosts www.amazon.com / m.media-amazon.com (lone www.w3.org is the XHTML xmlns, ignored); footer ©2026 Amazon.com, Inc. 410 Terry Avenue N., Seattle, WA 98109. Message-ID <010001a27b05f7e9-708520ff-3a18-48c0-8cd3-a7fb3e62829e-000000@email.amazonses.com>, Feedback-ID :AmazonSES present. List-Unsubscribe / List-Unsubscribe-Post / Precedence all ABSENT. Category note: this decline body labels the 2 items "Health Care"; the sibling confirmation UID 2397 (2026-12-15T18:46:15Z, auto-confirm@, payment-revision banner) for the same order #112-9385949-5012235 / $83.93 labels them "Baby Products" — recorded as stated in each body, not merged.
+- **Action required:** yes — Emilee must update/repair the payment method in Amazon ("View or edit order" for #112-9385949-5012235, $83.93) to release the held order; no Rook action. Transactional/payment mail — no unsubscribe, no unsubscribes row (envelope To emilee.sutliff@gmail.com, no "reed"). No hard due date or ship date stated in body (not stated, none invented) => no calendar note.
+- **Message-ID:** <010001a27b05f7e9-708520ff-3a18-48c0-8cd3-a7fb3e62829e-000000@email.amazonses.com>
+- **UID:** 2396 (INBOX)
+- **Related notes:** [[amazon-orders]] (payment declined for order #112-9385949-5012235; see UID 2397 order confirmation 2026-12-15 payment revision needed, same order/$83.93)
