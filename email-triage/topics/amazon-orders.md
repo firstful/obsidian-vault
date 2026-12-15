@@ -2097,3 +2097,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27b05f7e9-708520ff-3a18-48c0-8cd3-a7fb3e62829e-000000@email.amazonses.com>
 - **UID:** 2396 (INBOX)
 - **Related notes:** [[amazon-orders]] (payment declined for order #112-9385949-5012235; see UID 2397 order confirmation 2026-12-15 payment revision needed, same order/$83.93)
+
+## 2026-12-15 — Amazon delivered: 1 item (Electronics) — order #112-7394584-9615428 (UID 2413)
+
+- **Date:** 2026-12-15T22:35:51Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Electronics
+- **Summary:** Amazon delivery notice (Delivered step; order-update@amazon.com). "Emilee, your package was delivered!" / "Delivered today — Your package was left near the front door or porch." Ship to Emilee - PICKERINGTON, OH. Order #112-7394584-9615428, 1 item (Electronics). Item-level product name and total not extractable from body text. This delivery completes the 1-item Electronics partial shipment noted in UID 2310 (2026-12-14, Shipped $22.82 portion of the 3-item order confirmed in UID 2288, 2026-12-13, Grand Total $55.04); the remaining item(s) of UID 2288 have no delivery notice in this email. Authenticity: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com (spf=pass covers the Gmail forwarder, not Amazon); Message-ID <010001a27bd90b0f-4271f868-55c9-4c92-a8df-fcadaa06223e-000000@email.amazonses.com>, Feedback-ID :AmazonSES present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => transactional delivery notice, no auto-unsubscribe, no unsubscribes row (envelope To emilee.sutliff@gmail.com, no "reed").
+- **Action required:** no — delivery confirmation only; no Rook action. No dated event/bill/workflow => no calendar/purchase note (soft delivery already occurred).
+- **Message-ID:** <010001a27bd90b0f-4271f868-55c9-4c92-a8df-fcadaa06223e-000000@email.amazonses.com>
+- **UID:** 2413 (INBOX)
+- **Related notes:** [[amazon-orders]] (Delivered for order #112-7394584-9615428; see UID 2288 confirmation $55.04 3 items and UID 2310 partial Shipped $22.82)
