@@ -44,3 +44,16 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]] (same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
 - **Classification:** promo/marketing.
 - **Auth/Unsub:** Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF per policy; no unsubscribe attempted and no unsubscribes.md row added.
+
+## 2026-12-15 — tonies: "Toniebox Lite is 40% off 😍" (UID 2393)
+
+- **Date:** 2026-12-15T18:04:25Z
+- **Sender:** tonies® <hello@shop.tonies.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Toniebox Lite is 40% off 😍
+- **Summary:** Direct tonies holiday promo (SparkPost `mta3vrest.sd.prd.sparkpost`, `clicks.tonies.com` tracking, Reply-To hello@tonies.com). Body: "Small in size, big on listening. Lite up their holidays with Toniebox Lite, now just $47.99. This little screen-free toy works with every Tonie, opening up a big world of stories, songs, and adventures." plus Target retailer CTA. 57,810 bytes, plain ~6,395 chars, HTML ~34,316 chars, no attachments. Marketing only — optional shopping, no order/bill due/important fact; no calendar/bills/purchase note.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <C9.DF.36365.921812B6@i-0c350fcbf5af2e519.mta3vrest.sd.prd.sparkpost>
+- **UID:** 2393 (INBOX)
+- **Related notes:** [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]] (prior direct tonies promo, same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
+- **Classification:** promo/marketing.
+- **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (803 chars, HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
