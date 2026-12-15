@@ -2042,3 +2042,14 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2362 (INBOX)
 - **List-Unsubscribe:** present (RFC 8058 One-Click, HTTPS amazon.com gp/gss/o/...) — no POST (envelope to_addr is emilee.sutliff@gmail.com, no "reed"; gate not satisfied). URL not recorded.
 - **Related notes:** [[amazon-orders]]
+
+## 2026-12-15 — Amazon shipped: 1 item (Luggage) — order #112-8986844-2863405 (UID 2367)
+
+- **Date:** 2026-12-15T11:58:07Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Luggage
+- **Summary:** Amazon shipping notification (shipment-tracking@amazon.com, paper-trail; no List-Unsubscribe headers). "Emilee, your package was shipped!" 1 item (Luggage; category only, no fuller item name in body text), ship to Emilee - PICKERINGTON, OH, Order #112-8986844-2863405, Total $74.71 USD, ETA "Arriving tomorrow" (soft/relative, no calendar date stated in body). Matches confirmation UID 2345 (2026-12-14, same order #112-8986844-2863405, 1 item Luggage, Grand Total $74.71 USD, "Arriving Wednesday") — full shipment (count/total match). No payment/decline language.
+- **Action required:** no — shipping notification/informational; no Rook action. No unsubscribe (no List-Unsubscribe header; envelope To emilee.sutliff@gmail.com has no "reed").
+- **Message-ID:** <010001a279912f8a-19c99ba3-2614-47a2-997a-f86f00fe1f46-000000@email.amazonses.com>
+- **UID:** 2367 (INBOX)
+- **Related notes:** [[amazon-orders]] (shipped notice for order #112-8986844-2863405; matches confirmation UID 2345)
