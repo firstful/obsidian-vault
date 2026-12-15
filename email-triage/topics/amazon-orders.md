@@ -2077,3 +2077,14 @@ UID 2397)
 - **Message-ID:** <010001a27b06d6e9-f981287e-e5ce-416c-8670-c9695508dee7-000000@email.amazonses.com>
 - **UID:** 2397 (INBOX)
 - **Related notes:** [[amazon-orders]] (payment-revision-needed confirmation #112-9385949-5012235)
+
+## 2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies) — order #112-4617281-8862668 (UID 2399)
+
+- **Date:** 2026-12-15T18:52:39Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Pet Supplies
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledgered per household convention). Single order #112-4617281-8862668, 1 item (Pet Supplies category; no item-level product name in body text), Grand Total 15.36 USD, ship to Emilee - PICKERINGTON, OH, "Arriving Thursday" (relative window as stated in body, no calendar date given). No payment-revision/decline banner in body (footer-only Amazon Payments boilerplate). Genuine Amazon mail: Message-ID <010001a27b0cb28d-555d109a-ccba-48d7-87cd-8fd6bbd9450f-000000@email.amazonses.com>, Feedback-ID :AmazonSES present (SES transport artifact, not promo on auto-confirm@). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); --show-unsub scan shows no List-Unsubscribe => no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — routine order confirmation; no payment revision, no Rook action. Watch for shipping/delivery follow-up for order #112-4617281-8862668.
+- **Message-ID:** <010001a27b0cb28d-555d109a-ccba-48d7-87cd-8fd6bbd9450f-000000@email.amazonses.com>
+- **UID:** 2399 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation #112-4617281-8862668)
