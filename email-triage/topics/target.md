@@ -244,3 +244,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (92,499 bytes; multipart/alternative).
 - **Related notes:** [[purchases/Target 902004076812834]], [[target#2026-12-15 — Target Same Day Delivery order confirmed (UID 2350)]]
 - **ledger-note:** final receipt for order already ledgered under UID 2350 confirmation (same order #902004076812834). No unsubscribe (transactional). No calendar note (no future date; delivered). Purchase note created/updated with final total.
+
+## 2026-12-15 — Target: shopper tip receipt, order #902004079622917 (UID 2395)
+
+- **Date:** 2026-12-15T18:34:20Z (Tue, 15 Dec 2026 12:34:20 -0600)
+- **UID:** 2395 (INBOX) · message-id: `<22b1fba4-5e3a-4c23-a40e-183cfea6b131@atl1s07mta1179.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Salesforce Marketing Cloud, oe.target.com)
+- **To:** reedsut@gmail.com (forwarded via Gmail → reed@ffilt.us)
+- **Subject:** On behalf of your shopper, thanks for the tip! 🙌 Here's your receipt (order ending in 2917).
+- **Classification:** relevant (transactional shopper tip receipt)
+- **Summary:** Tip receipt for Same Day Delivery order #902004079622917 (ending 2917). Body: "Hi, Reed! Here's your tip receipt." Shopper Ari received 100% of the tip. **Tip total $7.47**, charged $7.47 to Mastercard *4780. No item list, order subtotal, or order total stated in this tip-receipt body (tip-only receipt; items/total not stated). Delivery/pickup details not stated.
+- **Action required:** no — tip posted/charged; no action needed.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id headers (scanned). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com), ARC pass. Feedback-ID 7284873:247702:136.147.131.4:sfmktgcld.
+- **Attachments:** none (72,584 bytes; multipart/alternative text/plain + text/html).
+- **Related notes:** none — no purchases/Target 902004079622917.md exists in vault and this tip-only body states no items/total; no purchase note created. Order confirmation/final receipt for #902004079622917 not found in target topic (context-only).
+- **ledger-note:** tip receipt sibling for order ending 2917; distinct UID/Message-Id = distinct event. No unsubscribe (transactional).
