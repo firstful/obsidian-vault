@@ -181,3 +181,18 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (81,576 bytes; multipart/alternative text/plain + text/html).
 - **Related notes:** (none yet; purchase/calendar note deferred until a concrete delivery date or final total arrives — per UID 2125 confirmation pattern. A later final receipt for this order should wikilink this entry.)
 - **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
+## 2026-12-15 — Target: item cancelled from order #912004075644869 (UID 2349)
+
+- **Date:** 2026-12-15T00:43:47Z (Mon, 14 Dec 2026 18:43:47 -0600)
+- **UID:** 2349 (INBOX) · message-id: `<4e4b7434-6bac-4861-8eef-5a1359a983b2@dfw1s10mta1861.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Sorry, we had to cancel an item from your order ending in 4869.
+- **Classification:** relevant (transactional order cancellation notice — important fact)
+- **Summary:** Target cancelled an item from Same Day Delivery order #912004075644869 (same order as UID 2339 confirmation, 2026-12-14). Reason stated: "technical issue that prevented us from fulfilling your item." Canceled item: Pokémon Hardside Carry-On Spinner Wheels Suitcase - Blue (Qty 1, $69.99 per UID 2339). "You have not been charged for the canceled item." No refund amount stated beyond not-charged; no replacement/ETA offered.
+- **Action required:** no — not charged; reorder manually if still wanted.
+- **Unsubscribe:** n/a — transactional (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id headers (scanned header/body). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com). Feedback-ID 100019899:1273664:13.111.200.234:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (59,230 bytes; multipart/alternative text/plain + text/html).
+- **Related notes:** [[target#2026-12-14 — Target Same Day Delivery order confirmed (UID 2339)]] (same order #912004075644869)
+- **ledger-note:** cancellation for order already ledgered under UID 2339; no unsubscribe (transactional).
