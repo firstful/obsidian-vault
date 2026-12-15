@@ -1811,6 +1811,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2262 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step #2 for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items and UID 2244 partial Shipped $102.33 3 items)
 
+## 2026-12-15 — Amazon order confirmation: 1 item (Automotive) (UID 2347)
+
+- **Date:** 2026-12-15T00:00:27Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Automotive
+- **Summary:** Transactional Amazon order confirmation (auto-confirm). "Emilee, thanks for your order!" Order #112-7196056-6609055, 1 item (Automotive), Grand Total $22.41 USD, ship to Emilee - PICKERINGTON, OH. ETA shown as "Arriving Wednesday" (weekday only — no calendar date stated in body, none invented; no calendar/purchase note). No payment-revision banner in parsed body. Item-level product name not extractable from body (category only, as in subject). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (SES transport artifact, not promo on auto-confirm@). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id ABSENT => no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — informational order confirmation; monitor delivery in Amazon if needed. Weekday-only ETA => no calendar/purchase note.
+- **Message-ID:** <010001a27700229a-4142ebfb-8a28-47b5-b85e-39df6b6ebc32-000000@email.amazonses.com>
+- **UID:** 2347 (INBOX)
+- **Related notes:** [[amazon-orders]] (order confirmation #112-7196056-6609055)
+
 ## 2026-12-14 — Amazon order confirmation: 1 item (Bags) (UID 2344)
 
 - **Date:** 2026-12-14T22:03:25Z
