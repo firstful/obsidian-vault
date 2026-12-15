@@ -554,6 +554,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Run failed: Playwright Tests - main (4018ba5) (UID 2247, run 48975928421) → [[intel-web#2026-12-12 — Run failed: Playwright Tests - main (4018ba5) (UID 2247)]]
   - 2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275, run 49099109843) → [[intel-web#2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275)]]
   - 2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314, run 49274358417) → [[intel-web#2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314)]]
+  - 2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390, run 49601689334) → [[intel-web#2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
@@ -892,5 +893,3 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
 - 2026-12-13 19:16:53Z — **Delivered (Amazon, order-update, UID 2291, emilee)** — Delivered 3 items (Tea, Oral Care, and more). Visible Order #112-4748303-8797849 (track link orderId 113-0676794-1924249 differs; anchor on visible order). Left near front door/porch. No total in body. Matches 6-item order UID 2119 ($177.95) / shipped UID 2244+2262. Action: no. Topic: `email-triage/topics/amazon-orders.md`.
-
-  - 2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390, run 49601689334) → [[intel-web#2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390)]]
