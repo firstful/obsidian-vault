@@ -577,6 +577,7 @@ tags: [email-triage, index]
   - 2026-12-13 — DataAnnotation may want to hire you (UID 2296), action no → [[job-alerts#2026-12-13 — DataAnnotation may want to hire you (UID 2296)]]
   - 2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340), action no → [[job-alerts#2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340)]]
   - 2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391), action no → [[job-alerts#2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391)]]
+  - 2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401), action no → [[job-alerts#2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
