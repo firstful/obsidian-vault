@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-14
+created: 2026-12-15
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 15 | High: 32 | Medium: 51 | Low: 47
-- Retired as complete: 2
-- Generated: 2026-12-14T06:35:00Z
+- Critical: 15 | High: 33 | Medium: 52 | Low: 47
+- Retired as complete: 1
+- Generated: 2026-12-15T06:33:35Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -45,16 +45,17 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Upwork: confirm two unknown device/browser logins (2026-12-07 ~10:56 AM Detroit + 11:21 AM Reynoldsburg, OH; UIDs 1996/1997) — if either not Reed, reset password and enable 2FA; two alerts in 25 min warrants password change regardless — [[security-alerts]]
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] Manning book review questionnaire deadline (2026-12-13, today) — respond or skip if no longer interested — [[2026-12-13 - Manning book review questionnaire deadline]]
+- [ ] Manning book review questionnaire deadline (overdue, was 2026-12-13) — respond or skip if no longer interested — [[2026-12-13 - Manning book review questionnaire deadline]]
 - [ ] Nationwide Children's autopay $225.00 scheduled 2026-12-15 (on-plan, account 5519) — ensure funds available; autopay does NOT cover the $75.00 past-due off-plan balance — [[bills/Nationwide Children's Hospital]]
-- [ ] Quicksilver credit card statement payment due $79.38 (2026-12-16) — upcoming credit card payment due — [[2026-12-16 - Quicksilver payment 79.38 due]]
+- [ ] Chase Credit Journey: account closed alert — verify which account was closed and confirm it was expected (UID 2331, 2026-12-14); if unrecognized treat as potential fraud/identity issue and follow up with lender/bureau — [[chase-credit-journey]], [[security-alerts]]
+- [ ] Google Store Financing (acct 2023) minimum $66.63 due 2027-01-05 (statement balance $677.45; UID 2328, 2026-12-14) — pay at least minimum by due date via Synchrony portal; confirm AutoPay status (separate from overdue $22.21 due 2026-12-05 on same account) — [[2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
 - [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
-- [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438) and #114-3102547-5883406 (UID 1750, 2026-12-01) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
+- [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438), #114-3102547-5883406 (UID 1750, 2026-12-01), and #112-2132506-1391409 (Luggage $67.24, UIDs 2341/2342 2026-12-14, payment revision needed) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
 - [ ] Resolve Amazon held/declined orders — update payment method on #112-7026691-5399453; Emilee to repair TeleCheck/Synchrony method on held orders — held orders need payment-method repair — [[amazon-orders]]
 - [ ] Patreon payment to Not Another D&D Podcast failed (UID 1727, 2026-12-01) — update/repair payment method on Patreon; verify PayPal funding source / PayPal negative-balance status to keep membership active — [[paypal]]
-- [ ] Uber One membership paused (UID 1837) — update payment method on the Uber One account to unpause membership and resume benefits — [[uber-one]]
+- [ ] Uber One membership paused (UID 1837; resume-nudge UID 2332 2026-12-14) — update payment method on the Uber One account to unpause membership and resume benefits — [[uber-one]]
 - [ ] Citi missed payment notice (UID 1831) — Emilee review account and make at least min payment / confirm due date and autopay to avoid credit impact — [[citi]]
 - [ ] Read/respond to new OSU Wexner MyChart message (Emilee, UID 1839) — log in to OSU MyChart to read the new message — [[medical-appointments]]
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560) — unread medical portal message may contain care instructions — [[medical-appointments]]
@@ -78,6 +79,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Cash App Terms of Service and Cardholder Agreements effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Cash App Terms of Service and Cardholder Agreements effective]], [[cash-app]]
 - [ ] Lyft updated terms and privacy policy effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Lyft updated terms and privacy policy effective]], [[lyft]]
 - [ ] Discord Terms of Service and policies effective (2026-12-15) — policy update; review if desired before effective date — [[2026-12-15 - Discord Terms of Service and policies effective]], [[discord]]
+- [ ] Domino's Terms of Use / Arbitration Agreement update (UID 2348, 2026-12-15) — optional but time-sensitive: review updated terms and opt out within 30 days of first notice if you do not want to be bound by updated arbitration/mass-arbitration terms (opt-out per Terms of Use instructions) — [[dominos]]
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
@@ -167,5 +169,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Decide on LinkedIn connection invite from Benjamin Young (Datadog, Commercial Account Executive) (UID 1908) — accept or ignore — [[recruiter-outreach]]
 
 ## Retired this run
-- [x] OSU Wexner payment plan overdue $158.00 (acct 1929, 2026-11-16) — superseded by plan-canceled notice (UID 2277, 2026-12-13); full balance $1,334.89 now due (tracked as new Critical item) — [[2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
-- [x] Amazon order 112-2046212-2890658 $26.68 (expected 2026-12-17) — delivered 2026-12-13 (UID 2290) — [[2026-12-17 - Amazon order 112-2046212-2890658 expected delivery]]
+- [x] Quicksilver credit card statement payment due $79.38 (2026-12-16) — superseded by latest statement-ready notice (UID 2329, 2026-12-14) showing statement balance -$17.69 (credit balance) and "no payment is due at this time" — [[2026-12-16 - Quicksilver payment 79.38 due]], [[capital-one]]
