@@ -1822,6 +1822,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2357 (INBOX)
 - **Related notes:** [[amazon-orders]] (order confirmation #112-3434255-2150612, $16.00, 1 item Hats)
 
+## 2026-12-15 — Amazon order confirmation: 1 item (Hats) (UID 2354)
+
+- **Date:** 2026-12-15T02:11:17Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Hats
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledger per household convention). "Thanks for your order" (1 item, Hats; body gives category only, no fuller item name extractable from fetched body). Order #112-6395585-4197042, Grand Total $16.00 USD, Arriving Wednesday (weekday only — no concrete calendar date stated in body, none invented). No payment-revision/decline/on-hold language in body. Authenticity: DKIM pass (amazon.com + amazonses.com), DMARC pass header.from=amazon.com, ARC pass; Message-ID @email.amazonses.com; Feedback-ID SES header present. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers.
+- **Action required:** no — order confirmation, informational; no Rook action. No unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present).
+- **Message-ID:** <010001a27777eae9-b94f5618-73d2-4080-8849-85a10caa26cd-000000@email.amazonses.com>
+- **UID:** 2354 (INBOX)
+- **Related notes:** [[amazon-orders]] (order confirmation #112-6395585-4197042, $16.00, 1 item Hats)
+
 ## 2026-12-15 — Amazon order confirmation: 7 items (Baby Products) (UID 2352)
 
 - **Date:** 2026-12-15T02:06:16Z
