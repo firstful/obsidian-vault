@@ -2031,3 +2031,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2777848fc-2ef1c831-f4aa-4b85-b0df-a8fd1ac236e9-000000@email.amazonses.com>
 - **UID:** 2355 (INBOX)
 - **Related notes:** [[amazon-orders]]
+## 2026-12-15 — Amazon order confirmation: 1 item (Arts & Crafts) (UID 2353)
+
+- **Date:** 2026-12-15T02:10:32Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Arts & Crafts
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledger per household convention; Feedback-ID SES header only, no List-Unsubscribe). "Emilee, thanks for your order!" 1 item (Arts & Crafts; body gives category only, no fuller item name extractable from text body), ship to Emilee - PICKERINGTON, OH, Order #112-4935124-6385033, Grand Total $11.73 USD, Arriving Wednesday (weekday only — no calendar date stated in body, none invented). No payment-revision/decline language in body. Genuine Amazon mail: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a2777739fd-cbc229a6-a6a1-4d33-b148-f906a7578a4b-000000@email.amazonses.com>.
+- **Action required:** no — order confirmation, informational; no Rook action. No unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present).
+- **Message-ID:** <010001a2777739fd-cbc229a6-a6a1-4d33-b148-f906a7578a4b-000000@email.amazonses.com>
+- **UID:** 2353 (INBOX)
+- **Related notes:** [[amazon-orders]] (order confirmation #112-4935124-6385033, $11.73, 1 item Arts & Crafts)
