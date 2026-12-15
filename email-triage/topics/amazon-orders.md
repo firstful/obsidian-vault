@@ -2053,3 +2053,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a279912f8a-19c99ba3-2614-47a2-997a-f86f00fe1f46-000000@email.amazonses.com>
 - **UID:** 2367 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-8986844-2863405; matches confirmation UID 2345)
+
+## 2026-12-15 — Amazon order confirmation: 2 items (Baby Products) — payment revision needed (UID 2397)
+
+- **Date:** 2026-12-15T18:46:15Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 2 items: Baby Products
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com — ledger per household convention). Body shows all four status steps including "Payment revision needed — Please update your payment method". Order #112-9385949-5012235, 2 items (Baby Products), Grand Total $83.93 USD, ship to Emilee - PICKERINGTON, OH. No arrival/ETA text in the parsed body, and no item-level product names beyond the Baby Products category (not extractable from body text). Genuine Amazon mail: DKIM pass header.d=amazon.com + amazonses.com, SPF pass for the Gmail forwarder, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a27b06d6e9-f981287e-e5ce-416c-8670-c9695508dee7-000000@email.amazonses.com>, Feedback-ID :AmazonSES present (SES transport artifact, not promo on auto-confirm@). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe (transactional, not promo).
+- **Action required:** yes — Emilee must update/repair the payment method in Amazon ("View or edit order") to release order #112-9385949-5012235 ($83.93, 2 items Baby Products); no Rook action. Similar to the payment-revision confirmation at UID 2342 (Luggage).
+- **Message-ID:** <010001a27b06d6e9-f981287e-e5ce-416c-8670-c9695508dee7-000000@email.amazonses.com>
+- **UID:** 2397 (INBOX)
+- **Related notes:** [[amazon-orders]] (payment-revision-needed confirmation #112-9385949-5012235)
