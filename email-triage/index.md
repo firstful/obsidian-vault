@@ -268,8 +268,6 @@ tags: [email-triage, index]
   - 2026-12-13 — Avoid Additional Fees—Act Now!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99, 5th notice, action YES (Emilee update payment via Recurly, UID 2289) → [[chuck-e-cheese#2026-12-13 — Avoid Additional Fees—Act Now! (UID 2289)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
-- [chick-fil-a](topics/chick-fil-a.md) — Chick-fil-A mobile ordering/delivery receipts from one@email.chick-fil-a.com (transactional; no List-Unsubscribe)
-  - 2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15, order #5965541 (UID 2403), action no → [[chick-fil-a#2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15 (UID 2403)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
   - 2026-12-03 — Citi Simplicity Card: missed payment noticed (by 2026-11-28), no late fee/penalty rate charged; pay minimum due to avoid credit/card impact, action yes (UID 1831) → [[citi#2026-12-03 — You won’t be charged a late fee (UID 1831)]]
   - 2026-12-04 — Citi Simplicity Card: statement available (Dec 2), balance $346.89, minimum $40.00 due 2026-12-28, action yes (UID 1874) → [[citi#2026-12-04 — Your statement is now available online (UID 1874)]]
@@ -419,7 +417,6 @@ tags: [email-triage, index]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Emilee, action no (UID 1522) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing (drawnames.com)]]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing re-send to Emilee, action no (UID 1533) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing, re-send (drawnames.com)]]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Reed, action no, auto-unsubscribed (UID 1534) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing to Reed (drawnames.com)]]
-  - 2026-12-15 — Drawnames "your gift exchange is in 10 days" countdown, action yes (UID 2406) → [[gift-exchange#2026-12-15 — "Your gift exchange is in 10 days" countdown (drawnames.com)]]
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
@@ -580,7 +577,6 @@ tags: [email-triage, index]
   - 2026-12-13 — DataAnnotation may want to hire you (UID 2296), action no → [[job-alerts#2026-12-13 — DataAnnotation may want to hire you (UID 2296)]]
   - 2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340), action no → [[job-alerts#2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340)]]
   - 2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391), action no → [[job-alerts#2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391)]]
-  - 2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401), action no → [[job-alerts#2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
@@ -688,7 +684,6 @@ tags: [email-triage, index]
   - 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — sign in and complete Starter Assessment (UID 2365), action yes → [[job-applications#2026-12-15 — Jobs available at DataAnnotation (UID 2365)]]
   - 2026-12-15 — Cresta application received: Senior Software Engineer, Backend (AI Agent) (UID 2369), action no → [[job-applications#2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)]]
   - 2026-12-15 — Affirm hiring decision, not moving forward (Senior Software Engineer; UID 2386), action no → [[job-applications#2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)]]
-  - 2026-12-15 — Tebra Greenhouse CandidateAutoReply submission ack: AI Senior Forward Deployed Engineer (UID 2407), action no → [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -728,9 +723,6 @@ tags: [email-triage, index]
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
-- [oracle](topics/oracle.md) — Oracle security notices: Critical Patch Updates (CPU) / Critical Security Patch Updates (CSPU) advisories via oracle-mail.com (transactional/security; designated support contacts cannot unsubscribe)
-  - 2026-11-17 — Oracle Critical Security Patch Update for November 2026 (UID 1091), action no → [[oracle#2026-11-17 | replies@oracle-mail.com | Oracle Critical Security Patch Update for November 2026]]
-  - 2026-12-15 — Oracle Critical Security Patch Update for December 2026 (UID 2404), action no → [[oracle#2026-12-15 | replies@oracle-mail.com | Oracle Critical Security Patch Update for December 2026]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
@@ -803,7 +795,6 @@ tags: [email-triage, index]
   - 2026-12-14 — Printables: "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) model purchase confirmation (UID 2322), action no → [[printables#2026-12-14 — Model purchase confirmation "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) (UID 2322)]]
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
-  - 2026-12-16 — Playful Pathways: "Appointment Reminder: Playful Pathways Therapy, LLC Dec 16, 2026 02:30pm" — Elijah 45 Min OT Session Wed Dec 16 2:30pm ET at Home (action YES — attend/join via Client Portal) (UID 2402) → [[playful-pathways#2026-12-16 — Reminder: Elijah's 45 Min OT Session on Dec 16 (Playful Pathways)]]
 
 - [united-brick](topics/united-brick.md) — United Brick Co® marketing via Marsello (promo sales; unsub attempted via in-body link, not confirmed)
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)
