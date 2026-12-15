@@ -1890,3 +1890,16 @@ Thank you for your application to Figma (UID 2221)
 
 ### Related notes
 - [[job-applications]]
+## 2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)
+
+- **Date:** 2026-12-15T12:41:05Z
+- **Sender:** recruiting@cresta.ai (Cresta Recruiting; Mailgun; `gh-mail.cresta.ai`; Message-Id domain gh-mail.cresta.ai)
+- **To:** sutliff.reed@gmail.com (INBOX/2369; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Cresta
+- **Message-Id:** <20261215124105.44feec40e0ddbb1d@gh-mail.cresta.ai>
+- **UID:** 2369 (INBOX)
+- **Summary:** Mailgun/GH-mail application-submission acknowledgement for Reed's application to **Senior Software Engineer, Backend (AI Agent)** at **Cresta**. Body: "Thank you for applying for the Senior Software Engineer, Backend (AI Agent) position at Cresta... Our hiring team is currently reviewing all applications, and we will be reaching out to candidates whose qualifications best match the requirements of the position." Includes recruiting-impersonation warning (legit comms from @cresta.ai; verify via recruiting@cresta.com if unsure). Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (12,891 B). No `List-Unsubscribe` / `List-Unsubscribe-Post` headers and no marketing footer → no auto-unsubscribe (transactional application ACK; recipient-based promo gate does not apply). No unsubscribes.md row. Dedupe: Message-Id and UID 2369 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject). Distinct from prior Cresta entries (UID 636 2026-11-04 AI Growth Engineer; UID 1711 2026-12-01 Forward Deployed Engineer) — different role/UID/Message-ID/date.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
