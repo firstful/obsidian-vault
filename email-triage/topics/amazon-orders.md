@@ -1811,6 +1811,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2262 (INBOX)
 - **Related notes:** [[amazon-orders]] (Shipped step #2 for order #112-4748303-8797849; see UID 2119 confirmation $177.95 6 items and UID 2244 partial Shipped $102.33 3 items)
 
+## 2026-12-15 — Amazon order confirmation: 1 item (Hats) (UID 2357)
+
+- **Date:** 2026-12-15T02:16:55Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; envelope to_addr emilee.sutliff@gmail.com)
+- **Subject:** Ordered 1 item: Hats
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com; Feedback-ID SES header present, no List-Unsubscribe). "Emilee, thanks for your order!" 1 item (Hats; body gives category/name only, no fuller item detail extractable), ship to Emilee - PICKERINGTON, OH. Order #112-3434255-2150612. Grand Total $16.00. Arriving Wednesday (soft relative weekday from body; no calendar note).
+- **Action required:** no — order confirmation, informational; no Rook action. No unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present).
+- **Message-ID:** <010001a2777d13bf-aeb4163c-58cd-409d-9996-7fd1b37418bd-000000@email.amazonses.com>
+- **UID:** 2357 (INBOX)
+- **Related notes:** [[amazon-orders]] (order confirmation #112-3434255-2150612, $16.00, 1 item Hats)
+
 ## 2026-12-15 — Amazon order confirmation: 7 items (Baby Products) (UID 2352)
 
 - **Date:** 2026-12-15T02:06:16Z
