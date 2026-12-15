@@ -2119,3 +2119,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27bd90bef-c9f65195-8556-4960-8cd8-e11d01e00e1f-000000@email.amazonses.com>
 - **UID:** 2412 (INBOX)
 - **Related notes:** [[amazon-orders]] (Delivered for order #112-7394584-9615428 / shipment Ns5yd6g0g; see UID 2288 confirmation $55.04 3 items Electronics/Industrial & Scientific, UID 2310 partial shipped $22.82, UID 2324 shipped 3 items $56.66 with body order #112-7208890-5768253 and discrepant links naming this order)
+
+## 2026-12-15 — Amazon shipped: 1 item (Travel Accessories) — order #112-3999647-1789010 (UID 2414)
+
+- **Date:** 2026-12-15T23:06:07Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Travel Accessories
+- **Summary:** Amazon shipping notification (shipment-tracking@amazon.com, paper-trail; no List-Unsubscribe headers). "Emilee, your package was shipped!" 1 item (Travel Accessories; category only, no fuller item name in body text — alt attrs decorative only), ship to Emilee - PICKERINGTON, OH, Order #112-3999647-1789010, Total $8.00 USD, ETA "Arriving tomorrow" (soft/relative, no calendar date stated in body). Matches confirmation UID 2358 (2026-12-15, same order #112-3999647-1789010, 1 item Travel Accessories, Grand Total $8.00 USD, "Arriving Wednesday") — full shipment (count/total match). Body Order #, Track-package orderId, and invoice orderID all name #112-3999647-1789010 (shipmentId=N4KkB7Mb5) — no discrepant link. Genuine Amazon mail: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com (spf=pass covers the Gmail forwarder, not Amazon); Message-ID @email.amazonses.com, Feedback-ID :AmazonSES present. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT => no auto-unsubscribe, no unsubscribes row (transactional shipping notice, not promo).
+- **Action required:** no — shipping notification/informational; no Rook action. Soft "Arriving tomorrow" => no calendar/purchase note.
+- **Message-ID:** <010001a27bf4c227-bc7d6c3a-bd1d-4185-b65c-30aeee8bfdf1-000000@email.amazonses.com>
+- **UID:** 2414 (INBOX)
+- **Related notes:** [[amazon-orders]] (shipped notice for order #112-3999647-1789010; matches confirmation UID 2358)
