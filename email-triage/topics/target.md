@@ -212,3 +212,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (81,569 bytes; multipart/alternative text/plain + text/html).
 - **Related notes:** [[target#2026-12-14 — Target Same Day Delivery order confirmed (UID 2339)]] (same item, prior order cancelled per UID 2349; different order)
 - **ledger-note:** transactional order confirmation; no unsubscribe mechanism.
+
+## 2026-12-15 — Target: order #912003908636568 arrives today (UID 2368)
+
+- **Date:** 2026-12-15T12:19:24Z
+- **UID:** 2368 (INBOX) · message-id: `<80a58257-3f0f-46e4-9cfa-d035f7a528bf@atl1s07mta1124.xt.local>`
+- **Sender:** "Target" <orders@oe.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing → reed@ffilt.us)
+- **Subject:** Your order arrives today! Order #912003908636568
+- **Classification:** relevant (transactional delivery-day / out-for-delivery notice)
+- **Summary:** Delivery-day notice for order #912003908636568 (Sony WH-CH530 Bluetooth Wireless Headphones with Microphone - Black, Qty 1), already ledgered under UID 2120 confirmation. Body: "Good news — your order is out for delivery and will arrive today!" (December 15). No order total, payment amount, or tracking number stated in this notice (see UID 2120 confirmation for $42.69 total / order details). Original ETA was Sat Dec 12 per confirmation; this notice indicates arrival today (Dec 15).
+- **Action required:** no — out for delivery today; no action needed.
+- **Unsubscribe:** n/a — transactional order lifecycle notice (no List-Unsubscribe/List-Unsubscribe-Post headers, no unsubscribe link in body). Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe.target.com s=200608; s7.y.mc.salesforce.com s=fbldkim7), SPF pass, DMARC pass (policy=reject, header.from=oe.target.com) per oe.target.com family pattern; Feedback-ID 7284873:248787:136.147.131.4:sfmktgcld. No List-Unsubscribe/List-Unsubscribe-Post.
+- **Attachments:** none (90,030 bytes; multipart/alternative).
+- **Related notes:** [[purchases/Target 912003908636568]], [[calendar/2026-12-12 - Target order 912003908636568 delivery]]
+- **ledger-note:** delivery-day lifecycle sibling for order already ledgered under UID 2120; no unsubscribe (transactional). No new purchase/calendar note (no changed amount; arrival date stated as today in notice).
