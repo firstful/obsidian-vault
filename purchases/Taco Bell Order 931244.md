@@ -17,4 +17,4 @@ status: confirmed
 - **Items (partial, from email):** Discovery Luxe Box ($9.10), Large MTN DEW Baja Blast, Birria Dipping Quesadilla, Savory Beef Broth, Chalupa Supreme - Seasoned Beef (15 items total)
 - **Amounts (observed):** subtotal/items $18.32, delivery fee $5.99, tip $5.00 (full receipt in email)
 - **Source:** email UID 2270 (reedsut@gmail.com), subject "Success, we got your delivery order."
-- **Triage:** [[email-triage/topics/taco-bell#2026-12-13 — Delivery order confirmation (Order #931244) (UID 2270)]]
+- **Triage:** [[taco-bell#2026-12-13 — Delivery order confirmation (Order #931244) (UID 2270)]]
