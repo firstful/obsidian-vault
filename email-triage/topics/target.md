@@ -228,3 +228,19 @@ Transactional receipts and account notices from Target (orders@oe1.target.com / 
 - **Attachments:** none (90,030 bytes; multipart/alternative).
 - **Related notes:** [[purchases/Target 912003908636568]], [[calendar/2026-12-12 - Target order 912003908636568 delivery]]
 - **ledger-note:** delivery-day lifecycle sibling for order already ledgered under UID 2120; no unsubscribe (transactional). No new purchase/calendar note (no changed amount; arrival date stated as today in notice).
+
+## 2026-12-15 — Target Same Day Delivery final receipt: order #902004076812834 (UID 2378)
+
+- **Date:** 2026-12-15T14:56:48Z (Tue, 15 Dec 2026 09:56:48 -0500)
+- **UID:** 2378 (INBOX) · message-id: `<6c7bcaf8-bc6c-4a87-a067-6a6c97b4a980@dfw1s10mta1860.xt.local>`
+- **Sender:** "Target" <orders@oe1.target.com> (Target Brands, Inc.; Salesforce Marketing Cloud; X-Delivery: Transactional)
+- **To:** reedsut@gmail.com (forwarded via Gmail → reed@ffilt.us)
+- **Subject:** Here’s the receipt for your same-day delivery order ending in 2834.
+- **Classification:** relevant (transactional same-day delivery final receipt / purchase record)
+- **Summary:** Post-delivery final receipt for Same Day Delivery order #902004076812834 (ending 2834; fulfills UID 2350 confirmation for the same order). Item: Pokémon Hardside Carry-On Spinner Wheels Suitcase - Blue, $69.99 x 1. Order total shown $74.71 (subtotal $69.99, 1 item; delivery Free with Target Circle 360; tax $4.72 based on 43147; total $74.71). Charged $74.71 to Mastercard *4780. Email notes a 25% preauthorization may have been shown temporarily; account updated to the order total shown. No discount line shown. This is the final charged total (replaces the UID 2350 temporary $93.39 authorization, which was order total + 25% and not the final charge).
+- **Action required:** no — delivered and charged; no action needed. Track/issues via Target order details.
+- **Unsubscribe:** n/a — transactional receipt (X-Delivery: Transactional); no List-Unsubscribe/List-Unsubscribe-Post headers observed. Auto-unsubscribe gate does not apply to relevant/transactional mail even though To contains "reed".
+- **Auth:** DKIM pass (oe1.target.com s=10dkim1; s10.y.mc.salesforce.com s=fbldkim10), SPF pass, DMARC pass (policy=reject, header.from=oe1.target.com), ARC pass (google.com). Feedback-ID 100019899:1274296:13.111.200.233:sfmktgcld. Absent: List-Unsubscribe, List-Unsubscribe-Post, Precedence, List-Id.
+- **Attachments:** none (92,499 bytes; multipart/alternative).
+- **Related notes:** [[purchases/Target 902004076812834]], [[target#2026-12-15 — Target Same Day Delivery order confirmed (UID 2350)]]
+- **ledger-note:** final receipt for order already ledgered under UID 2350 confirmation (same order #902004076812834). No unsubscribe (transactional). No calendar note (no future date; delivered). Purchase note created/updated with final total.
