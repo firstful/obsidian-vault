@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)
+
+- **Date:** 2026-12-15T21:25:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`, `X-Mailgun-Variables: {"org_id":"4001147005","person_id":"90628332005","silo_id":"5","user_id":""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2407; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Reed, Thank you for applying to Tebra
+- **Message-Id:** <20261215212505.e6b44b9a93c20d3e@us.greenhouse-mail.io>
+- **UID:** 2407 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to the **AI Senior Forward Deployed Engineer** role at **Tebra** (PatientPop and Kareo merged to form Tebra). Body: "Thank you for your interest in the AI Senior Forward Deployed Engineer position at Tebra. We appreciate you taking the time to apply!" "Here's what to expect next": Talent Acquisition outreach — goal to reach out in 1-3 weeks if qualified (may be sooner or later given volume), then a comprehensive interview process (phone calls, case studies or challenges, video interviews). Pure submission ACK — NOT a security-code interstitial, NOT a hiring decision/rejection; no code, no deadline, no concrete date. No attachments (14,319 B, multipart/alternative). `List-Unsubscribe` header present but empty → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — "1-3 weeks" is not a concrete date or due date. Dedupe: Message-Id hex tail `e6b44b9a93c20d3e`, 14-digit Mailgun timestamp prefix `20261215212505`, and UID 2407 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject — the identical "Reed, Thank you for applying to Tebra" subject was previously the UID 1254 ack for a different role). New Tebra track for a different role than the closed one: Staff Software Engineer, AI Engineering (ack UID 1254, 2026-11-20 → decision UID 1310, 2026-11-22). This application is a separate submission (AI Senior Forward Deployed Engineer) with a fresh Message-Id, not a duplicate of UID 1254.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-20 — Application submission acknowledgement: Staff Software Engineer, AI Engineering at Tebra (uid 1254)]]
+- [[job-applications#2026-11-22 — Tebra hiring decision (not moving forward): Staff Software Engineer, AI Engineering (uid 1310)]]
+
 ## 2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)
 
 - **Date:** 2026-12-15T16:03:06Z
