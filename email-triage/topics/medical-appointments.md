@@ -543,3 +543,15 @@ tags: [email-triage, medical-appointments]
 - **Classification:** relevant (medical payment-plan autopay confirmation)
 - **Summary:** Nationwide Children's MyChart automatic payment processed for payment plan (greeting to Reed, sent to Emilee's mailbox): **$225.00** charged **2026-12-15 (Dec 15)** to **Checking x9145** (authorization code **007738**, account ****5519). Remaining balance **$3,201.11**, of which **$75.00 is not on your payment plan**. MyChart links provided to view payment/balance details.
 - **Action required:** no (autopay succeeded; review remaining balance / $75.00 not on plan in MyChart if needed)
+
+## 2026-12-15 — New appointment available to schedule in MyChart (Nationwide Children's, Elijah; UID 2392)
+
+- **Date:** 2026-12-15T17:55:27Z
+- **UID:** 2392 (INBOX) · message-id: <026cab10-b7e3-4bd6-9619-a7e11359a7ed@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** New appointment available to schedule in MyChart
+- **To:** emileesutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart appointment-scheduling notice; no List-Unsubscribe, no bulk marketing signals — DKIM/SPF/DMARC/ARC pass, Proofpoint bulkscore=0, classifier=typeunknown)
+- **Summary:** Plain-text body: "Elijah has a new appointment to schedule in MyChart. We can see you as soon as 2/16/2027. Schedule online:" with a ticket link (token W264LMV56OYBEBXJEZWFJ62QSQ /ticket). HTML greeting "Hello Emilee Sutliff" and "We can see them as soon as 2/16/2027." No provider, specialty, or booked date/time stated — 2027-02-16 is the earliest available slot, not a scheduled appointment, so no calendar note created. Questions: 614-938-3000. Size 19397, 0 attachments.
+- **Action required:** yes (log in to Nationwide Children's MyChart to schedule Elijah's appointment; earliest available 2027-02-16)
+- **Related:** [[medical-appointments]]
