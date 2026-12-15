@@ -212,3 +212,14 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest promoting DataAnnotation openings (Mobile Software Engineer (part time work from home) - AI Trainer, La Jolla CA, $40-$125/hr; Data Software Engineer (part-time work from home) - AI Trainer, Santa Monica CA, $40-$125/hr) via the standard "Here are today's jobs recommended for you" card deck (139,819 B raw, 0 attachments). List-Id job_alerts.ziprecruiter.com, Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. DKIM/SPF/DMARC/ARC pass. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257, 2296, 2340). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech). No action required.
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-15, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,846-byte body) — GET fallback also 403 (5,678-byte body); not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+
+## 2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401)
+
+- **Date:** 2026-12-15T19:30:08Z
+- **Sender:** newcomers@email.intch.org (Intch)
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15)
+- **Message-ID:** `<010701a27b2f02b1-10c08a94-c1c6-4177-a872-23cc353e1b05-000000@eu-central-1.amazonses.com>`
+- **Summary:** Intch (intch.org) remote-job marketing digest for Emilee — "Hey, Emilee! We have lots of new remote job posts targeted at your expertise in Education, Scientist, Call Center and more. Complete the onboarding process to get access to them." Single HTML part (26,904 B raw, 0 attachments), Amazon SES delivery. Job-board marketing mail, not an application confirmation, recruiter outreach, or an offer; the call to action is onboarding signup, so no action is required from the household. Repeat of the Intch sender family first seen at UID 660 (2026-11-10). Auth: dkim=pass (email.intch.org s=b66zdo2ts2dn4ormoe7efb3mkzvzh32t; amazonses.com s=qftdzk2dqsatjnlrq4r5brjbihpfcrsh), spf=pass, dmarc=pass p=none. No `List-Unsubscribe` header — opt-out is a footer link only; **no unsubscribe performed** (To is emileesutliff@gmail.com, not a Reed mailbox, so auto-unsubscribe is gated off; no unsubscribes.md row).
+- **Action required:** no
+
