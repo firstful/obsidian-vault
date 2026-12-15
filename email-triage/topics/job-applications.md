@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-15 — Thank you for applying to 6sense (UID 2408)
+
+- **Date:** 2026-12-15T21:31:03Z
+- **Sender:** no-reply@6sense.com (Greenhouse via Mailgun; Message-Id domain `gh-mail.6sense.com`)
+- **To:** sutliff.reed@gmail.com (INBOX/2408; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to 6sense
+- **Message-Id:** <20261215213103.31cbce1837a73670@gh-mail.6sense.com>
+- **UID:** 2408 (INBOX)
+- **Summary:** Greenhouse (Mailgun) application-submission acknowledgement for Reed's application to **6sense**. Body: "Dear Reed, Thanks for applying to 6sense. Your application has been received and we will review it right away. If your application seems like a good fit for the position we will contact you soon. Regards, 6sense. ** Please note: Do not reply to this email. This email is sent from an unattended mailbox." Plain submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date, no role named in body (do not invent one). No attachments (11,106 B, multipart/alternative). Authentic: DKIM pass (gh-mail.6sense.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=reject), ARC pass. No `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` / `List-Id` headers → no auto-unsubscribe (transactional submission ack; not promo; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"). No unsubscribes.md row. Dedupe: Message-Id hex tail `31cbce1837a73670`, 14-digit Mailgun timestamp prefix `20261215213103`, and UID 2408 not previously in topic/index (repo-wide grep = 0 pre-write; Discord scan hits=0 for `2408`/`INBOX/2408`) → distinct event, own section (dedupe by Message-Id, never subject). Third 6sense entry in this topic (prior UID 1358, 2026-11-23; prior UID 2363, 2026-12-15T04:07:05Z, Message-Id `3c156a60127a312b`); different Message-Id/UID/date — new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2363)]]
+
 ## 2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)
 
 - **Date:** 2026-12-15T21:25:05Z
