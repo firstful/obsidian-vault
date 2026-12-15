@@ -688,6 +688,7 @@ tags: [email-triage, index]
   - 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — sign in and complete Starter Assessment (UID 2365), action yes → [[job-applications#2026-12-15 — Jobs available at DataAnnotation (UID 2365)]]
   - 2026-12-15 — Cresta application received: Senior Software Engineer, Backend (AI Agent) (UID 2369), action no → [[job-applications#2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)]]
   - 2026-12-15 — Affirm hiring decision, not moving forward (Senior Software Engineer; UID 2386), action no → [[job-applications#2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)]]
+  - 2026-12-15 — Tebra Greenhouse CandidateAutoReply submission ack: AI Senior Forward Deployed Engineer (UID 2407), action no → [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
