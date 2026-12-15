@@ -2030,3 +2030,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2777739fd-cbc229a6-a6a1-4d33-b148-f906a7578a4b-000000@email.amazonses.com>
 - **UID:** 2353 (INBOX)
 - **Related notes:** [[amazon-orders]] (order confirmation #112-4935124-6385033, $11.73, 1 item Arts & Crafts)
+
+## 2026-12-15 — Amazon review solicitation: order #112-8734450-7333837, seller Aura Tools (UID 2362)
+
+- **Date:** 2026-12-15T03:15:48Z
+- **Sender:** no-reply@amazon.com (Amazon.com, to emilee.sutliff@gmail.com)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **Summary:** Seller-initiated review solicitation ("Your opinion matters! Seller Aura Tools requests you to share your experience..."). Order #112-8734450-7333837, ASIN B0CZ6J7HGJ. Review/preferences/unsubscribe links present; no order status, payment, delivery, refund, or account action. Promo/marketing (optional review request), not transactional.
+- **Action required:** no — optional product review; no deadline, no household action.
+- **Message-ID:** <010001a277b2fb86-3a1f36bc-796a-42bf-87bd-4d33ab25f671-000000@email.amazonses.com>
+- **UID:** 2362 (INBOX)
+- **List-Unsubscribe:** present (RFC 8058 One-Click, HTTPS amazon.com gp/gss/o/...) — no POST (envelope to_addr is emilee.sutliff@gmail.com, no "reed"; gate not satisfied). URL not recorded.
+- **Related notes:** [[amazon-orders]]
