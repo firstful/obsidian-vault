@@ -508,6 +508,7 @@ tags: [email-triage, index]
   - 2026-12-04 — Airbnb passkey added (UID 1860, action conditional) → [[security-alerts#2026-12-04 — Airbnb: passkey added (UID 1860)]]
   - 2026-12-04 — HealthSafe ID password changed (UID 1888, action conditional) → [[security-alerts#2026-12-04 — HealthSafe ID password changed (UID 1888)]]
   - 2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891, action conditional) → [[security-alerts#2026-12-04 — Airbnb new payment method added (Mastercard 4317) (UID 1891)]]
+  - 2026-12-16 — Wyze new login detected (Pixel 8a, Ohio US; action conditional) (UID 2465) → [[security-alerts#2026-12-16 — Wyze new login detected (UID 2465)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-12-10 — Order delivery delayed, order 8000-0011-8924-681 (next 1-4 days), action no (UID 2129) → [[samsclub#2026-12-10 — Sam's Club order delivery delayed (UID 2129)]]
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]
