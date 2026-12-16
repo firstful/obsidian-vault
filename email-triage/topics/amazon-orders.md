@@ -2176,3 +2176,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27c213c0e-71f09baa-cc1e-48a0-a542-ff69b7df56cd-000000@email.amazonses.com>
 - **UID:** 2418 (INBOX)
 - **Related notes:** [[amazon-orders]] (shipped notice for order #112-9385949-5012235; second partial completing confirmation UID 2397 / declined UID 2396 $83.93 together with UID 2417 $27.94)
+
+## 2026-12-16 — Amazon delivered: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2423)
+
+- **Date:** 2026-12-16T02:10:07Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered 1 item: Baby Products
+- **Classification:** delivery notification (order-update, transactional) — action no. Ledgered as order paper trail.
+- **Summary:** Amazon delivery notice (order-update@amazon.com, no List-Unsubscribe headers). "Emilee, your package was delivered!" / "Delivered today" / "Package was left in a secure location" (Emilee - PICKERINGTON, OH). Order #112-9385949-5012235, 1 item (Baby Products; category only, no item name/ASIN/total/tracking number extractable from fetched plain/HTML body). Same order # as confirmation UID 2397 (2026-12-15, 2 items, $83.93, payment revision needed) and payment-declined notice UID 2396 (2026-12-15, $83.93, on hold) and the two shipped partials UID 2417 (1 item, $27.94) + UID 2418 (1 item, $55.99) which together sum to the confirmation total ($83.93, 2 items). This email confirms delivery of 1 item only; it does not by itself prove the full order was delivered (cross-ref the two shipped partials / other delivery notices for the remaining item). Genuine Amazon mail indicators present in envelope context (Message-ID @email.amazonses.com). Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — delivery confirmation/informational; no Rook action. Verify package contents on arrival.
+- **Message-ID:** <010001a27c9d3653-7b9aa0b2-e25e-4fd8-9c82-079b82063980-000000@email.amazonses.com>
+- **UID:** 2423 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-9385949-5012235; 1-item delivery, see shipped partials UID 2417/2418 and confirmation/decline UID 2397/2396)
