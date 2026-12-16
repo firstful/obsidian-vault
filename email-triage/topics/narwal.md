@@ -7,6 +7,17 @@ tags: [email-triage, topic, narwal, account, verification]
 
 Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SES). Verification codes for Narwal robot vacuum / IoT account actions.
 
+## 2026-12-16 — Narwal verification code (UID 2432)
+
+- **UID / Message-ID:** 2432 / `<010f01a27ce176fa-71b3230f-a1aa-4ad5-9afa-2c848941f522-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:40Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `130659`, expires 5 minutes after send. No unsubscribe/footer links present; transactional account security/verification message. DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (p=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `130659` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
 ## 2026-12-16 — Narwal verification code (UID 2431)
 
 - **UID / Message-ID:** 2431 / `<010f01a27ce16fa9-cf51b61c-dc00-42bc-9069-2f1b9f84cc9a-000000@us-east-2.amazonses.com>`
@@ -17,6 +28,7 @@ Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SE
 - **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `571665`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. Amazon SES (Feedback-ID present), no List-Unsubscribe. Not promo/marketing - no unsubscribe attempted.
 - **Action required:** yes - time-sensitive: enter `571665` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
 - **Classification:** relevant - transactional account verification code.
+
 
 ## 2026-12-16 — Narwal verification code (UID 2424)
 
