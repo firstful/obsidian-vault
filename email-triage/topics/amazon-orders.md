@@ -2200,3 +2200,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27ce3624e-9df168b0-b528-4de8-b857-6691c5232d27-000000@email.amazonses.com>
 - **UID:** 2433 (INBOX)
 - **Related notes:** [[amazon-orders]] (delivered notice for order #112-9385949-5012235; 1-item delivery, 2nd delivered notice after UID 2423; see shipped partials UID 2417/2418 and confirmation/decline UID 2397/2396)
+
+## 2026-12-16 — Amazon shipping notification: 2 items (Luggage, Bags) — Shipped (UID 2435)
+
+- **Date:** 2026-12-16T04:43:10Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Shipped 2 items: Luggage, Bags
+- **Summary:** Amazon shipping notification (shipment-tracking) for Order #112-2132506-1391409 (2 items: Luggage, Bags). Grand Total $90.71. Arriving tomorrow (Emilee, PICKERINGTON, OH). Tracking link available. This is the same order that was on hold for payment revision earlier (UID 2341 declined / UID 2342 confirmation with payment revision needed) — shipment indicates payment was resolved.
+- **Action required:** no — informational shipping notification; monitor delivery and verify contents on arrival.
+- **Message-ID:** <010001a27d2953ba-8152881a-9f49-4e8b-b8d8-b1db4af293da-000000@email.amazonses.com>
+- **UID:** 2435
+- **Related notes:** [[amazon-orders]] (see UID 2341/2342 for earlier payment-hold on same order)
