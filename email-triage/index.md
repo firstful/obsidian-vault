@@ -240,6 +240,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Your Bambu Lab verification code (account verification code 762949, 10-min validity), action YES (UID 2186) → [[bambu-lab#2026-12-11 — Your Bambu Lab verification code (UID 2186)]]
 
 - [narwal](topics/narwal.md) — Narwal robot/IoT account-verification codes (transactional; iot@narwal.com)
+  - 2026-12-16 — Narwal verification code (code 130659, 5-min validity), action YES (UID 2432) → [[narwal#2026-12-16 — Narwal verification code (UID 2432)]]
   - 2026-12-16 — Narwal verification code (code 867036, 5-min validity), action YES (UID 2429) → [[narwal#2026-12-16 — Narwal verification code (UID 2429)]]
   - 2026-12-16 — Narwal verification code (code 842220, 5-min validity), action YES (UID 2428) → [[narwal#2026-12-16 — Narwal verification code (UID 2428)]]
   - 2026-12-16 — Narwal system verification code (code 105790, 5-min validity), action YES (UID 2430) → [[narwal#2026-12-16 — Narwal system verification code (UID 2430)]]
