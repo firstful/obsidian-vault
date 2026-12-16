@@ -411,3 +411,83 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound email event id 1993). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (no 2026-12-07 Reed section in topic/index). Body fetched via email.ffilt.us /mail/1993/body (raw RFC822); counts parsed from QP-decoded/HTML text. Triage summary posted to #email-triage (Discord message 1579490436261609606).
+
+## 2026-12-11 13:23 — USPS Informed Delivery: "Your Daily Digest for Fri, 12/11 is ready to view" (Reed copy)
+
+- **UID:** 2197 (INBOX) · message-id: <20261211132327.b28d17d50625d30b@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-11T13:23:27Z
+- **Summary:** Daily Informed Delivery digest for Friday 11 December 2026 — 2 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 2 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 2 item(s)" (mail), sender ARMY NAVY GAME; "No packages are available to display." 3 mailpiece/scan JPEG attachments (mailer-64364.jpg, 204892 bytes; content-64364.jpg, 81940 bytes; 2883074681-010.jpg, 60934 bytes; message 452971 bytes, body truncated at 200000 chars). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2197). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Emilee copy observed at triage time (no 2026-12-11 Emilee section in topic/index; recent INBOX search showed no second 12/11 USPS digest); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched once via email-sync MCP (email_fetch_body reason triage-usps-digest-parse-counts; counts from QP-decode of the whole raw message). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-12 13:00 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/12 is ready to view" (Emilee copy)
+
+- **UID:** 2249 (INBOX) · message-id: <20261212130010.6fb19577f5043a51@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , EMILEE !"
+- **Date:** 2026-12-12T13:00:10Z
+- **Summary:** Daily Informed Delivery digest for Saturday 12 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mail), sender ARMY NAVY GAME. 2 mailpiece/scan JPEG attachments (mailer-64368.jpg, 193382 bytes; content-64368.jpg, 76464 bytes; message 371278 bytes). No package exceptions, bills, deadlines, or account actions referenced. DKIM/SPF/DMARC/ARC pass.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2249). To is Emilee's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; plain-text part unsubscribe URL left untouched, recipient does not contain "reed"). No sibling Reed copy observed at triage time (no 2026-12-12 Reed section in topic/index; INBOX search showed only UID 2249 for this subject); if one arrives it will be a distinct entry keyed on its own message-id. Body fetched via LAN ingress raw RFC822 /mail/2249/body (371278 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-12 13:19 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/12 is ready to view" (Reed copy)
+
+- **UID:** 2251 (INBOX) · message-id: <20261212131934.1963a1f94a9d0b4a@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-12T13:19:34Z
+- **Summary:** Daily Informed Delivery digest for Saturday 12 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s)" (mail), sender ARMY NAVY GAME; "No packages are available to display." 2 mailpiece/scan JPEG attachments (mailer-64368.jpg, 193382 bytes; content-64368.jpg, 76464 bytes; message 371168 bytes). No package exceptions, bills, deadlines, or account actions referenced. DKIM/SPF/DMARC/ARC pass.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2251). To is Reed's mailbox and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present; footer unsubscribe link left untouched). Sibling Emilee copy: UID 2249 (2026-12-12T13:00:10Z, emileesutliff@gmail.com, msg-id tail 6fb19577f5043a51) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Body fetched via LAN ingress raw RFC822 /mail/2251/body (371168 bytes); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-14 12:51 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/14 is ready to view" (Emilee copy)
+
+- **UID:** 2316 (INBOX) · message-id: <20261214125155.ee47c1929b9e12a5@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com — greeting "Hi , EMILEE !"
+- **Date:** 2026-12-14T12:51:55Z
+- **Summary:** Daily Informed Delivery digest for Monday 14 December 2026 — 4 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 4 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 4 item(s)" (mail). No sender names parsed from dashboard (no `campaign-from-span-id` spans found in decoded body). No packages (0 inbound; no shipper/tracking spans). 4 mailpiece/scan JPEG attachments (2883733931-010.jpg, 35636 bytes; 2883733768-010.jpg, 38178 bytes; 2883659770-010.jpg, 31126 bytes; 2883696691-010.jpg, 54348 bytes; message 255605 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2316). To is Emilee's mailbox (no "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (INBOX search returned only UID 2316); a later Reed copy, if any, will be a distinct entry keyed on its own message-id. Discord triage summary posted to #email-triage per trigger.
+
+## 2026-12-14 13:00 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/14 is ready to view" (Reed copy)
+
+- **UID:** 2317 (INBOX) · message-id: <20261214130039.623a1d2e8d0dd8e2@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- **Date:** 2026-12-14T13:00:39Z
+- **Summary:** Daily Informed Delivery digest for Monday 14 December 2026 — 4 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 4 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 4 item(s)" (mail). No sender names parsed from dashboard (no `campaign-from-span-id` spans found in decoded body). No packages (0 inbound; no shipper/tracking spans). 4 mailpiece/scan JPEG attachments (2883733931-010.jpg, 35636 bytes; 2883733768-010.jpg, 38178 bytes; 2883659770-010.jpg, 31126 bytes; 2883696691-010.jpg, 54348 bytes; message 255516 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2317). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). Sibling Emilee copy: UID 2316 (2026-12-14T12:51:55Z, emileesutliff@gmail.com, msg-id tail ee47c1929b9e12a5) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry above. Reed copy arrived later (13:00:39Z). Body fetched via email-sync MCP email_fetch_body (uid 2317, reason triageclassification-unsubscribe-headers); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-15 12:56 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/15 is ready to view"
+
+- UID: 2372 (INBOX) · message-id: <20261215125648.4481474ff06455e8@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com (Reed mailbox)
+- Date: 2026-12-15T12:56:48Z
+- Summary: Daily Informed Delivery digest for Tuesday 2026-12-15 (Tue 12/15). 3 mailpiece(s), 0 inbound package(s) arriving soon (Expected Today 3 item(s)). Dashboard senders visible: USPS Holiday Shipping Dates, Humana. No packages (0 inbound; no shipper/tracking spans). 5 mailpiece/scan JPEG attachments (mailer-72774.jpg 258560 bytes; content-72774.jpg 75264 bytes; mailer-1202048677.jpg 53204 bytes; content-1202048677.jpg 53204 bytes; 2883957081-010.jpg 38280 bytes; message 603528 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2372). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header expected; USPS digests never unsubscribed). No Emilee sibling copy observed at triage time (INBOX search for "Daily Digest for Tue, 12/15" returned only UID 2372); a later sibling, if any, will be a distinct entry keyed on its own message-id. Body fetched via email-sync MCP email_fetch_body (uid 2372, reason triage-usps-digest-parse-counts-uid2372); counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-16 20:17 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/16 is ready to view" (Emilee copy)
+
+- UID: 2470 (INBOX) · message-id: <20261216201728.da31e5173b84a448@email.informeddelivery.usps.com>
+- To: emileesutliff@gmail.com (Emilee mailbox) — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , EMILEE !"
+- Date: 2026-12-16T20:17:28Z
+- Summary: Daily Informed Delivery digest for Wednesday 16 December 2026 — 1 mailpiece(s) and 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"; "Dec 16 1 Mailpiece(s) 0 Package(s)"). Dashboard: "Expected Today 1 item(s) FROM: USPS Click N Ship". No packages (0 inbound; no shipper/tracking spans). 2 attachments (mailer-45265.jpg 236310 bytes; content-45265.jpg 64846 bytes; message 406454 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2470). Sibling Reed copy: UID 2471 (2026-12-16T20:17:43Z, reedsut@gmail.com, msg-id tail d79bb58daf1be598) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry. No List-Unsubscribe/List-Id/Precedence headers present, and USPS digests are never unsubscribed regardless of recipient. Body fetched via email-sync MCP email_fetch_body (uid 2470, reason triage-usps-daily-digest); counts from QP-decode of the whole raw message (fetch truncated at 200000 chars). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-16 20:17 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/16 is ready to view" (Reed copy)
+
+- UID: 2471 (INBOX) · message-id: <20261216201743.d79bb58daf1be598@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- Date: 2026-12-16T20:17:43Z
+- Summary: Daily Informed Delivery digest for Wednesday 2026-12-16 (Wed 12/16) — 1 mailpiece(s), 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s) FROM: USPS Click N Ship". No packages (0 inbound; no shipper/tracking spans). 2 mailpiece/scan JPEG attachments (mailer-45265.jpg 236310 bytes; content-45265.jpg 64846 bytes; message 406358 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2471). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). Sibling Emilee copy: UID 2470 (2026-12-16T20:17:28Z, emileesutliff@gmail.com, msg-id tail da31e5173b84a448) — byte-identical subject, distinct mailbox/message-id; being triaged by a parallel worker (email_audit body_read reason triage-usps-daily-digest), so no sibling section was written here. Body fetched via email-sync MCP email_fetch_body (uid 2471, reason triage-usps-digest-parse-counts), truncated at 200000 chars; counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
