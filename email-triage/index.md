@@ -342,6 +342,8 @@ tags: [email-triage, index]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-11-27 — Halara: "Welcome Back! Free Shipping with No Minimum" (UID 1577), action no → [[halara#2026-11-27 — Halara: "Welcome Back! Free Shipping with No Minimum" (UID 1577)]]
+- [patreon](topics/patreon.md) — Patreon membership billing/payment-method notices (transactional)
+  - 2026-12-16 — Patreon: payment method failed (PayPal reedsut@gmail.com) for Not Another D&D Podcast membership, action YES (UID 2419) → [[patreon#2026-12-16 — Patreon payment method reminder: Not Another D&D Podcast membership (UID 2419)]]
 - [papajohns](topics/papajohns.md) — Papa John's pizza order confirmations and delivery receipts (transactional)
   - 2026-11-23 — Papa John's pizza order #1339290922: 2 pizzas, $47.90, action no (UID 1390) → [[papajohns#2026-11-23 — Papa John's pizza order #1339290922, $47.90 (UID 1390)]]
   - 2026-12-14 — Papa John's password reset requested (Emilee), action YES (UID 2307) → [[papajohns#2026-12-14 — Papa John's password reset requested (UID 2307)]]
