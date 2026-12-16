@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-16 — PatientPoint application update (not moving forward): Senior Staff Software Engineer, Android & IoT (UID 2436)
+
+- **Date:** 2026-12-16T04:59:22Z
+- **Sender:** no-reply@patientpoint.com (Greenhouse via Mailgun; Message-Id domain gh-mail.patientpoint.com)
+- **To:** sutliff.reed@gmail.com (INBOX/2436; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update on your Senior Staff Software Engineer, Android & IoT application at PatientPoint
+- **Message-Id:** <20261216045922.b42d2abe970a3278@gh-mail.patientpoint.com>
+- **UID:** 2436 (INBOX)
+- **Summary:** Greenhouse (Mailgun) application-status update from PatientPoint for Reed's application to Senior Staff Software Engineer, Android & IoT. Body: "After careful consideration, we've decided to move forward with other candidates for this role." Encourages exploring other PatientPoint openings, joining talent community, following on LinkedIn. No interview/offer/next-step request, no deadline, no concrete date. Not a submission ACK and not a security-code interstitial — this is a hiring decision (not moving forward). No attachments (13,129 B, multipart/alternative). Authentic: DKIM pass (gh-mail.patientpoint.com s=smtp, mailgun.org s=mg), SPF pass, DMARC pass (policy=quarantine), ARC pass; X-Mailgun-Tag ScheduledCandidateEmail, X-Gh-Email-Transport mailgun, X-Jellyfish-No-Auto-Response 1. List-Unsubscribe header present but empty → no unsubscribe (transactional application-status notice; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id/UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2436) → distinct event, own section (dedupe by Message-Id, never subject). Follow-up to prior PatientPoint submission ACK UID 2261 (2026-12-12, same role).
+- **Action required:** no — rejection/closure notice only; no response requested. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-12 — Thank you for applying to PatientPoint (UID 2261)]]
+
 ## 2026-12-15 — Thank you for applying to 6sense (UID 2408)
 
 - **Date:** 2026-12-15T21:31:03Z
