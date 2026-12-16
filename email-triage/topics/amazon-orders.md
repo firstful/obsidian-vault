@@ -2211,3 +2211,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27d2953ba-8152881a-9f49-4e8b-b8d8-b1db4af293da-000000@email.amazonses.com>
 - **UID:** 2435
 - **Related notes:** [[amazon-orders]] (see UID 2341/2342 for earlier payment-hold on same order)
+
+## 2026-12-16 — Amazon shipping notification: 7 items (Hats, Pet Supplies, and more) — Shipped (UID 2439)
+
+- **Date:** 2026-12-16T07:39:28Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Shipped 7 items: Hats, Pet Supplies, and more
+- **Summary:** Amazon shipping notification (shipment-tracking@amazon.com; transactional, Feedback-ID SES header present, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). Body: "Emilee, your package was shipped!" 7 items: 2 Hats, 1 Pet Supplies, and 4 others, ship to Emilee - PICKERINGTON, OH. Order #112-3434255-2150612. Total $91.70 USD (91.7 USD in plain part; marker context $91.70). Arriving today between 7 AM - 10 AM. Track package link orderId and invoice link orderID both name #112-3434255-2150612 (matching-link case; shipmentId=NsYq938k5). Prior confirmation on same order #: UID 2357 (1 item Hats, Grand Total $16.00, 2026-12-15). This 7-item/$91.70 notice exceeds that confirmation by count and total — standalone/combined shape vs the body order; do not treat as partial of UID 2357 and do not inherit $16.00. Auth standard clean (DKIM pass amazon.com + amazonses.com; SPF pass Gmail forwarder 74.125.224.54 designated, SES client-ip 54.240.13.59; DMARC pass quarantine header.from=amazon.com; ARC pass google.com). Message-ID @email.amazonses.com.
+- **Action required:** no — informational shipping notification; no unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present). Same-day ETA window in body, no calendar note.
+- **Message-ID:** <010001a27dcabd60-5c31bc77-98a6-4474-b97b-7fc65b19264d-000000@email.amazonses.com>
+- **UID:** 2439
+- **Related notes:** [[amazon-orders]] (see UID 2357 order confirmation #112-3434255-2150612 $16.00 1 item Hats — count/total mismatch flagged above)
