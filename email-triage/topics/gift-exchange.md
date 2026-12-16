@@ -78,3 +78,15 @@ tags: [email-triage, gift-exchange]
 - **Summary:** Third drawnames.com marketing blast on 2026-11-26 in the "new ways to draw names for the holidays" campaign, this one addressed to Reed (to a reedsut@gmail.com mailbox) rather than Emilee. Same pitch as siblings [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing (drawnames.com)|UID 1522]] and UID 1533 — "Pass the pie. Share the link." (set up Secret Santa via the free app), plus the new Drawnames ChatGPT plugin ("One chat. Secret Santa all set."). Distinct message-id and Amazon SES bulk send (`Feedback-ID: …:AmazonSES`, message-id `@eu-west-2.amazonses.com`), unlike the Postmark siblings — a separate message, not a re-send of the same transport. Carries RFC 8058 one-click `List-Unsubscribe` + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Promo/marketing, no actionable content.
 - **Action required:** no
 - **Unsubscribe:** performed — RFC 8058 one-click POST to the drawnames.com List-Unsubscribe URL returned HTTP 200 (empty-body ack = accepted). To contains "reed", so the auto-unsubscribe gate applied. Logged in [[unsubscribes]].
+
+## 2026-12-15 — "Your gift exchange is in 10 days" countdown (drawnames.com)
+
+- **Date:** 2026-12-15 21:21 UTC
+- **Sender:** service@drawnames.com (From-name "Drawnames")
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Emily, your gift exchange is in 10 days
+- **UID:** 2406 (INBOX, message-id <7610d8b5-b567-4430-a6e5-5214c5b72ff3@mtasv.net>, Postmark `Feedback-ID: s12018484-OA==:s12018484:a288687:postmark`, 21.4 KB)
+- **Summary:** Transactional countdown notice for the **Christmas 2026** group — "Your gift exchange Christmas 2026 is in 10 days, are you all set?" CTAs link to the drawn member's wish list (`/wishlist/draw/...`) and the group page (`/secret-santa-generator/overview/...`). No drawn member is named, no item list, and no payment/account content in the body; the drawn member is only identifiable by opening the link. Footer states the address "will not be used for any other purpose." DKIM/SPF/DMARC pass. A List-Unsubscribe one-click pair IS present (drawnames.com HTTPS), but this is a service countdown tied to a live exchange, not a marketing blast — classified relevant. Derived event date: 2026-12-15 + 10 days = **2026-12-25** (inferred from the subject/body count; the exchange date is not stated verbatim in the body).
+- **Action required:** yes (soft) — order/check gifts for the drawn member in time for the exchange (~2026-12-25); check off gifted items on the wish list to prevent double gifts. Follow-up to the 2026-11-08 draw/wish-list notices in this topic.
+- **Unsubscribe:** none performed (relevant transactional notice; also To address lacks "reed", so auto-unsubscribe gate does not fire).
+- **Related:** [[2026-12-25 - Christmas 2026 gift exchange]]

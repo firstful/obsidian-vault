@@ -128,3 +128,12 @@ tags: [email-triage, paypal]
 - action-required: yes (add/repair funding source in PayPal or Patreon auto-renew lapses)
 - ledger-note: no unsubscribe performed (transactional billing notice). Sixth notice for the same $5.35 Patreon autopay (UID 623, 798, 1021, 1726, 1857, 2361).
 - message-id: <3E.BF.09523.E0FA02B6@ccg14mail03>
+
+## 2026-12-15 - PayPal November account statement available - UID 2411
+- date: 2026-12-15T22:27:53Z
+- sender: noreply@service.paypal.com (PayPal; to reedsut@gmail.com)
+- subject: Reed, your November account statement is available.
+- summary: Genuine PayPal statement-availability notice (DKIM pass d=service.paypal.com, SPF pass, DMARC pass p=reject, ARC pass). Notifies that the November account statement for Reed Sutliff is available to view online via the PayPal account (statements/monthly). No attachments; no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (transactional account notice, do-not-reply). To address contains "reed" but message is transactional, so no unsubscribe performed. Not related to removing the outstanding $522.00 negative balance (UID 555/952/1318, MRS BPO UID 1850) - statement availability only, no balance or amount stated in this notice.
+- action-required: no (informational; view November statement online if desired)
+- ledger-note: no unsubscribe performed (transactional account statement notice). Follows October statement UID 967 (2026-11-16).
+- message-id: <577535e5-a5ed-3150-959e-5236fce0b294@service.paypal.com>

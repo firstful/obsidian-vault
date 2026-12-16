@@ -27,6 +27,7 @@ tags: [email-triage, index]
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
   - 2026-11-26 — AliExpress: "To pair with what you purchased" (UID 1527) → [[aliexpress#2026-11-26 — To pair with what you purchased (UID 1527)]]
   - 2026-12-12 — AliExpress: "To pair with what you purchased" (UID 2256) → [[aliexpress#2026-12-12 — To pair with what you purchased (UID 2256)]]
+  - 2026-12-16 — AliExpress: "To pair with what you purchased" (UID 2456) → [[aliexpress#2026-12-16 — To pair with what you purchased (UID 2456)]]
 - [anker](topics/anker.md) — Anker Soundcore community (Discourse) digest summaries (marketing; auto-unsubscribed via RFC 8058 one-click, UID 1532)
   - 2026-11-26 — Anker Soundcore community: "[Discourse] Summary" (UID 1532), action no → [[anker#2026-11-26 — [Discourse] Summary (UID 1532)]]
 - [adirondack](topics/adirondack.md) — Adirondack Juice & Co Black Friday / holiday vape-juice promos (marketing; unsubscribed via RFC 8058 one-click, UID 1545)
@@ -51,6 +52,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 1 item (Baby Products), order #112-9909875-4116220, $10.66, action no (UID 2355) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Baby Products) (UID 2355)]]
   - 2026-12-13 — Amazon order confirmation: 1 item (Automotive), $24.44, order #112-7208890-5768253, action no (UID 2287) → [[amazon-orders#2026-12-13 — Amazon order confirmation: 1 item (Automotive) (UID 2287)]]
   - 2026-12-15 — Amazon order confirmation: 1 item (Arts & Crafts), $11.73, order #112-4935124-6385033, action no (UID 2353) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Arts & Crafts) (UID 2353)]]
+  - 2026-12-16 — Amazon shipping notification: 2 items (Luggage, Bags), order #112-2132506-1391409, $90.71, arriving tomorrow (Pickerington OH), action no (UID 2435) → [[amazon-orders#2026-12-16 — Amazon shipping notification: 2 items (Luggage, Bags) — Shipped (UID 2435)]]
   - 2026-12-13 — Amazon delivered: 3 items (Snacks, Kitchen & Dining, and more), order #112-2046212-2890658, action no (UID 2290) → [[amazon-orders#2026-12-13 — Amazon delivered: 3 items (Snacks, Kitchen & Dining, and more) (UID 2290)]]
   - 2026-11-20 — Amazon order confirmation: 1 item (Soldering Equipment), $10.66, order #112-0810705-5611445, action no (UID 1237) → [[amazon-orders#2026-11-20 — Amazon order confirmation: 1 item (Soldering Equipment) (UID 1237)]]
   - 2026-11-20 — Amazon payment declined (repeat), order #112-9187917-4535404, $17.07, action YES (Emilee, no Rook action) (UID 1241) → [[amazon-orders#2026-11-20 — Amazon payment declined (repeat) / payment revision needed (UID 1241)]]
@@ -182,6 +184,13 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders #112-0207350-3323445 ($11.99) + #112-4935355-6814619 ($20.62), action no (UID 2398) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 3 items (Baby Products, Shoes) — 2 orders (UID 2398)]]
   - 2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies), order #112-4617281-8862668, $15.36, action no (UID 2399) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Pet Supplies) — order #112-4617281-8862668 (UID 2399)]]
   - 2026-12-15 — Amazon payment declined / order on hold: Health Care, order #112-9385949-5012235, $83.93, action YES (Emilee, no Rook action) (UID 2396) → [[amazon-orders#2026-12-15 — Amazon payment declined / order on hold: Health Care (UID 2396)]]
+  - 2026-12-15 — Amazon delivered: 1 item (Electronics), order #112-7394584-9615428 (partial of UID 2288 $55.04; shipped UID 2310 $22.82), action no (UID 2413) → [[amazon-orders#2026-12-15 — Amazon delivered: 1 item (Electronics) — order #112-7394584-9615428 (UID 2413)]]
+  - 2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more), order #112-7394584-9615428, action no (UID 2412) → [[amazon-orders#2026-12-15 — Amazon delivered: 3 items (Automotive, Industrial & Scientific, and more) (UID 2412)]]
+  - 2026-12-15 — Amazon shipped: 1 item (Travel Accessories), order #112-3999647-1789010, Total $8.00 (matches confirmation UID 2358), action no (UID 2414) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Travel Accessories) — order #112-3999647-1789010 (UID 2414)]]
+  - 2026-12-15 — Amazon shipped: 1 item (Automotive), order #112-7196056-6609055, Total $22.41 (matches confirmation UID 2347), action no (UID 2415) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Automotive) — order #112-7196056-6609055 (UID 2415)]]
+  - 2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts), body order #112-9909875-4116220 (links name #112-3005786-5265831), Total $29.85, action no (UID 2416) → [[amazon-orders#2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts) — Shipped (UID 2416)]]
+  - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $27.94 (partial of UID 2397/2396 $83.93), action no (UID 2417) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2417)]]
+  - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $55.99 (2nd partial; UID 2417 $27.94 + this = $83.93 confirmation UID 2397), action no (UID 2418) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2418)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
@@ -233,7 +242,15 @@ tags: [email-triage, index]
   - 2026-12-11 — Your Bambu Lab verification code (account verification code 762949, 10-min validity), action YES (UID 2186) → [[bambu-lab#2026-12-11 — Your Bambu Lab verification code (UID 2186)]]
 
 - [narwal](topics/narwal.md) — Narwal robot/IoT account-verification codes (transactional; iot@narwal.com)
+  - 2026-12-16 — Narwal verification code (code 130659, 5-min validity), action YES (UID 2432) → [[narwal#2026-12-16 — Narwal verification code (UID 2432)]]
+  - 2026-12-16 — Narwal verification code (code 867036, 5-min validity), action YES (UID 2429) → [[narwal#2026-12-16 — Narwal verification code (UID 2429)]]
+  - 2026-12-16 — Narwal verification code (code 842220, 5-min validity), action YES (UID 2428) → [[narwal#2026-12-16 — Narwal verification code (UID 2428)]]
+  - 2026-12-16 — Narwal system verification code (code 105790, 5-min validity), action YES (UID 2430) → [[narwal#2026-12-16 — Narwal system verification code (UID 2430)]]
+  - 2026-12-16 — Narwal system verification code (code 647891, 5-min validity), action YES (UID 2427) → [[narwal#2026-12-16 — Narwal system verification code (UID 2427)]]
+  - 2026-12-16 — Narwal verification code (code 799084, 5-min validity), action YES (UID 2424) → [[narwal#2026-12-16 — Narwal verification code (UID 2424)]]
   - 2026-12-14 — Narwal verification code (code 792264, 5-min validity), action YES (UID 2327) → [[narwal#2026-12-14 — Narwal verification code (UID 2327)]]
+  - 2026-12-16 — Narwal verification code (code 571665, 5-min validity), action YES (UID 2431) → [[narwal#2026-12-16 — Narwal verification code (UID 2431)]]
+  - 2026-12-16 — Narwal verification code (code 164365, 5-min validity), action YES (UID 2451) → [[narwal#2026-12-16 — Narwal verification code (UID 2451)]]
 
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
   - 2026-12-02 — Monthly statement activity update available, account 46417580, action yes (UID 1777) → [[best-egg#2026-12-02 — Monthly statement activity update available (UID 1777)]]
@@ -254,6 +271,7 @@ tags: [email-triage, index]
   - 2026-12-14 — Quicksilver statement ready for Emilee: balance -$17.69 (credit balance), no payment due, action no (UID 2329) → [[capital-one#2026-12-14 — Your Quicksilver Credit Card statement is ready (UID 2329)]]
   - 2026-12-14 — CreditWise monthly review for Emilee (window Nov 15–Dec 13: 10/11 payments on time, 0 new accounts, usage 3%→4%; no absolute score/delta in mail, FICO 8/TransUnion); action no (UID 2337) → [[capital-one#2026-12-14 — See your latest review from CreditWise (UID 2337)]]
   - 2026-12-15 — Quicksilver ...4809 payment due tomorrow Dec 16: minimum $74.00 not received as of Dec 14 (statement balance $79.38 per UID 1309), action YES (UID 2389) → [[capital-one#2026-12-15 — Your payment is due tomorrow, December 16, 2026 (UID 2389)]] · [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
+  - 2026-12-16 — Capital One security tips: never share credentials or let AI agents sign in to capitalone.com/app; you remain responsible for agent actions; action no (UID 2422) → [[capital-one#2026-12-16 — Important security tips when using AI agents and assistants (UID 2422)]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
@@ -268,6 +286,8 @@ tags: [email-triage, index]
   - 2026-12-13 — Avoid Additional Fees—Act Now!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99, 5th notice, action YES (Emilee update payment via Recurly, UID 2289) → [[chuck-e-cheese#2026-12-13 — Avoid Additional Fees—Act Now! (UID 2289)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
+- [chick-fil-a](topics/chick-fil-a.md) — Chick-fil-A mobile ordering/delivery receipts from one@email.chick-fil-a.com (transactional; no List-Unsubscribe)
+  - 2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15, order #5965541 (UID 2403), action no → [[chick-fil-a#2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15 (UID 2403)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
   - 2026-12-03 — Citi Simplicity Card: missed payment noticed (by 2026-11-28), no late fee/penalty rate charged; pay minimum due to avoid credit/card impact, action yes (UID 1831) → [[citi#2026-12-03 — You won’t be charged a late fee (UID 1831)]]
   - 2026-12-04 — Citi Simplicity Card: statement available (Dec 2), balance $346.89, minimum $40.00 due 2026-12-28, action yes (UID 1874) → [[citi#2026-12-04 — Your statement is now available online (UID 1874)]]
@@ -279,6 +299,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (2nd delivery, to emileesutliff@gmail.com), effective 2026-12-15, action no (UID 1496) → [[discord#2026-11-25 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (UID 1496)]]
   - 2026-11-26 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (3rd delivery, to reedsut+dc@gmail.com), effective 2026-12-15, action no (UID 1518) → [[discord#2026-11-26 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (UID 1518)]]
   - 2026-11-26 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (4th delivery, to reedsut@gmail.com), effective 2026-12-15, action no (UID 1531) → [[discord#2026-11-26 — Discord Terms of Service / Privacy Policy / Paid Services Terms update (UID 1531)]]
+  - 2026-12-16 — Discord account scheduled for deletion on Jan 15, 2027 (emileesutliff6644, to emileesutliff@gmail.com), action yes (UID 2437) → [[discord#2026-12-16 — Discord account scheduled for deletion on Jan 15, 2027 (UID 2437)]]
 - [consulting-guidepoint](topics/consulting-guidepoint.md) — Guidepoint expert-network consultation requests
   - 2026-12-04 — Guidepoint consultation request: Mayonnaise for Chain Restaurants [re-send/follow-up of UID 1781/1712], action YES (Reed accept/decline) (UID 1879) → [[consulting-guidepoint#2026-12-04T16:30:02Z — Guidepoint consultation request: Mayonnaise for Chain Restaurants [re-send/follow-up]]]
   - 2026-12-03 — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973) [re-send of UID 1437], action YES (Reed accept/decline) (UID 1832) → [[consulting-guidepoint#2026-12-03T16:11:42Z — Guidepoint consultation request: Renters Insurance Technology & Property Management Software (#1853973) [re-send]]]
@@ -333,6 +354,8 @@ tags: [email-triage, index]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
   - 2026-11-27 — Halara: "Welcome Back! Free Shipping with No Minimum" (UID 1577), action no → [[halara#2026-11-27 — Halara: "Welcome Back! Free Shipping with No Minimum" (UID 1577)]]
+- [patreon](topics/patreon.md) — Patreon membership billing/payment-method notices (transactional)
+  - 2026-12-16 — Patreon: payment method failed (PayPal reedsut@gmail.com) for Not Another D&D Podcast membership, action YES (UID 2419) → [[patreon#2026-12-16 — Patreon payment method reminder: Not Another D&D Podcast membership (UID 2419)]]
 - [papajohns](topics/papajohns.md) — Papa John's pizza order confirmations and delivery receipts (transactional)
   - 2026-11-23 — Papa John's pizza order #1339290922: 2 pizzas, $47.90, action no (UID 1390) → [[papajohns#2026-11-23 — Papa John's pizza order #1339290922, $47.90 (UID 1390)]]
   - 2026-12-14 — Papa John's password reset requested (Emilee), action YES (UID 2307) → [[papajohns#2026-12-14 — Papa John's password reset requested (UID 2307)]]
@@ -406,6 +429,7 @@ tags: [email-triage, index]
   - 2026-12-01 — Five Guys Order (UID 1706) → [[five-guys#2026-12-01 — Five Guys Order (UID 1706)]]
 - [freedom-mortgage](topics/freedom-mortgage.md) — Freedom Mortgage servicing notices: ACH/payment confirmations, statement-available notices (transactional) + home-financing/refi marketing (promo)
   - 2026-11-20 — Mortgage/billing statement now available (UID 1240) → [[freedom-mortgage#2026-11-20 — Freedom Mortgage: mortgage/billing statement now available (UID 1240)]]
+  - 2026-12-16 — ACH payment confirmation (loan ...0185, $3209.9, conf 01642501850021) (UID 2434) → [[freedom-mortgage#2026-12-16 — Freedom Mortgage: ACH payment confirmation (UID 2434)]]
 - [seamless](topics/seamless.md) — Seamless/Grubhub transactional delivery receipts and account/legal notices
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1778), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1778)]]
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1780, emileesutliff@gmail.com), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1780)]]
@@ -417,6 +441,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Emilee, action no (UID 1522) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing (drawnames.com)]]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing re-send to Emilee, action no (UID 1533) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing, re-send (drawnames.com)]]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Reed, action no, auto-unsubscribed (UID 1534) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing to Reed (drawnames.com)]]
+  - 2026-12-15 — Drawnames "your gift exchange is in 10 days" countdown, action yes (UID 2406) → [[gift-exchange#2026-12-15 — "Your gift exchange is in 10 days" countdown (drawnames.com)]]
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
@@ -447,7 +472,9 @@ tags: [email-triage, index]
   - 2026-12-13 — Run failed: Gitea mirror - main (9d37763), 57th stuck-sha failure (UID 2299, run 49169203591) → [[gitea-mirror#2026-12-13 — Run failed: Gitea mirror - main (9d37763) (UID 2299)]]
   - 2026-12-14 — Run failed: Gitea mirror - main (9d37763) (UID 2326, run 49309873958) → [[gitea-mirror#2026-12-14 — Run failed: Gitea mirror - main (9d37763) (UID 2326)]]
   - 2026-12-15 — Run failed: Gitea mirror - main (9d37763) (UID 2375, run 49559391252) → [[gitea-mirror#2026-12-15 — Run failed: Gitea mirror - main (9d37763) (UID 2375)]]
+  - 2026-12-16 — Run failed: Gitea mirror - main (9d37763) (UID 2442, run 49755933267) → [[gitea-mirror#2026-12-16 — Run failed: Gitea mirror - main (9d37763) (UID 2442)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
+  - 2026-12-15 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439/1722) (UID 2425, action YES) → [[github-security#2026-12-15 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 2425)]]
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
   - 2026-11-24 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044) (UID 1439, action YES) → [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)]]
 - [security-alerts](topics/security-alerts.md) — Cross-service account-security alerts & one-time verification codes (Google, Battle.net, eBay, Huntington, Walmart, etc.)
@@ -561,6 +588,7 @@ tags: [email-triage, index]
   - 2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275, run 49099109843) → [[intel-web#2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275)]]
   - 2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314, run 49274358417) → [[intel-web#2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314)]]
   - 2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390, run 49601689334) → [[intel-web#2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390)]]
+  - 2026-12-16 — Run failed: Playwright Tests - main (4018ba5) (UID 2443, run 49775161329) → [[intel-web#2026-12-16 — Run failed: Playwright Tests - main (4018ba5) (UID 2443)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
@@ -577,6 +605,8 @@ tags: [email-triage, index]
   - 2026-12-13 — DataAnnotation may want to hire you (UID 2296), action no → [[job-alerts#2026-12-13 — DataAnnotation may want to hire you (UID 2296)]]
   - 2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340), action no → [[job-alerts#2026-12-14 — $125/hr Mobile Software Engineer (part time work from home) - AI Trainer job in La Jolla, CA (UID 2340)]]
   - 2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391), action no → [[job-alerts#2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391)]]
+  - 2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401), action no → [[job-alerts#2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401)]]
+  - 2026-12-16 — Northrop Grumman may want to hire you (UID 2446), action no → [[job-alerts#2026-12-16 — Northrop Grumman may want to hire you (UID 2446)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
@@ -684,6 +714,11 @@ tags: [email-triage, index]
   - 2026-12-15 — DataAnnotation: "Jobs available at DataAnnotation" — sign in and complete Starter Assessment (UID 2365), action yes → [[job-applications#2026-12-15 — Jobs available at DataAnnotation (UID 2365)]]
   - 2026-12-15 — Cresta application received: Senior Software Engineer, Backend (AI Agent) (UID 2369), action no → [[job-applications#2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)]]
   - 2026-12-15 — Affirm hiring decision, not moving forward (Senior Software Engineer; UID 2386), action no → [[job-applications#2026-12-15 — Affirm hiring decision (not moving forward): Senior Software Engineer (UID 2386)]]
+  - 2026-12-15 — Tebra Greenhouse CandidateAutoReply submission ack: AI Senior Forward Deployed Engineer (UID 2407), action no → [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
+  - 2026-12-15 — Thank you for applying to 6sense (UID 2408), action no → [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2408)]]
+  - 2026-12-16 — PatientPoint application update, not moving forward (Senior Staff Software Engineer, Android & IoT; UID 2436) → [[job-applications#2026-12-16 — PatientPoint application update (not moving forward): Senior Staff Software Engineer, Android & IoT (UID 2436)]]
+  - 2026-12-16 — Clover Health Greenhouse CandidateAutoReply submission ack (Senior Software Engineer, Agentic AI; UID 2440), action no → [[job-applications#2026-12-16 — Thank you for applying to Clover Health! (UID 2440)]]
+  - 2026-12-16 — GitLab Greenhouse CandidateAutoReply submission ack (Senior Backend Engineer; UID 2441), action no → [[job-applications#2026-12-16 — Thank you for applying to GitLab (UID 2441)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -723,10 +758,14 @@ tags: [email-triage, index]
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-11-28 — Go in Default renews on Dec 1: $10.00 charge 2026-12-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 1621) → [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]]
   - 2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332) → [[opencode#2026-11-23 — Anomaly | Sales tax and VAT on your invoices (UID 1332)]]
+- [oracle](topics/oracle.md) — Oracle security notices: Critical Patch Updates (CPU) / Critical Security Patch Updates (CSPU) advisories via oracle-mail.com (transactional/security; designated support contacts cannot unsubscribe)
+  - 2026-11-17 — Oracle Critical Security Patch Update for November 2026 (UID 1091), action no → [[oracle#2026-11-17 | replies@oracle-mail.com | Oracle Critical Security Patch Update for November 2026]]
+  - 2026-12-15 — Oracle Critical Security Patch Update for December 2026 (UID 2404), action no → [[oracle#2026-12-15 | replies@oracle-mail.com | Oracle Critical Security Patch Update for December 2026]]
 - [optum-specialty-pharmacy](topics/optum-specialty-pharmacy.md) — Optum Specialty Pharmacy order-status and prescription-fulfillment notices (transactional)
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
   - 2026-11-28 — Order #950481204 delivered, no action (UID 1615) → [[optum-specialty-pharmacy#2026-11-28 — Optum Specialty Pharmacy order delivered (UID 1615)]]
+  - 2026-12-16 — Refill reminder via Express Checkout (Rx 509895737, DUP****), action if refill due, no unsub (UID 2438) → [[optum-specialty-pharmacy#2026-12-16 — Optum Specialty Pharmacy refill reminder / Express Checkout invite (UID 2438)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
   - 2026-12-11 — Communication During Crisis, PLSD safety letter: Pickerington Central threat rumors unfounded, action YES (UID 2224) → [[pickerington-schools#2026-12-11 — Communication During Crisis (UID 2224)]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 749) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
@@ -746,6 +785,7 @@ tags: [email-triage, index]
   - 2026-12-03 — MRS BPO, LLC debt-collection notice for PayPal $522.00, dispute/validate by 2027-01-11, action YES (UID 1850) → [[paypal#2026-12-03 - MRS BPO, LLC debt-collection notice for PayPal, Inc $522.00 - UID 1850]]
   - 2026-12-04 — PayPal autopay to Patreon failed ($5.35), action YES (UID 1857) → [[paypal#2026-12-04 - PayPal autopay to Patreon failed ($5.35) - UID 1857]]
   - 2026-12-15 — PayPal autopay to Patreon failed ($5.35), action YES (UID 2361) → [[paypal#2026-12-15 - PayPal autopay to Patreon failed ($5.35) - UID 2361]]
+  - 2026-12-15 — PayPal November account statement available, action no (UID 2411) → [[paypal#2026-12-15 - PayPal November account statement available - UID 2411]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
   - 2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117) (UID 1863, run 47295016350) → [[personal-blog#2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117)]]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
@@ -795,6 +835,7 @@ tags: [email-triage, index]
   - 2026-12-14 — Printables: "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) model purchase confirmation (UID 2322), action no → [[printables#2026-12-14 — Model purchase confirmation "Paw-Tower" - Tonie-Shelf / Tonie-Regal (Toniebox) (UID 2322)]]
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
+  - 2026-12-16 — Playful Pathways: "Appointment Reminder: Playful Pathways Therapy, LLC Dec 16, 2026 02:30pm" — Elijah 45 Min OT Session Wed Dec 16 2:30pm ET at Home (action YES — attend/join via Client Portal) (UID 2402) → [[playful-pathways#2026-12-16 — Reminder: Elijah's 45 Min OT Session on Dec 16 (Playful Pathways)]]
 
 - [united-brick](topics/united-brick.md) — United Brick Co® marketing via Marsello (promo sales; unsub attempted via in-body link, not confirmed)
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)
@@ -819,6 +860,12 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 1 item (Automotive), order #112-7196056-6609055, $22.41, action no (UID 2347) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Automotive) (UID 2347)]]
   - 2026-12-13 — Amazon delivered: 3 items (Headphones, Toys & Games, and more), visible order #112-4748303-8797849 (track link orderId #112-5898223-2760252), action no (UID 2292) → [[amazon-orders#2026-12-13 — Amazon delivered: 3 items (Headphones, Toys & Games, and more) (UID 2292)]]
   - 2026-12-15 — Amazon shipped: 1 item (Luggage), order #112-8986844-2863405, $74.71, arriving tomorrow, action no (UID 2367) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Luggage) — order #112-8986844-2863405 (UID 2367)]]
+  - 2026-12-16 — Amazon delivered: 1 item (Baby Products), order #112-9385949-5012235, left in secure location, action no (UID 2423) → [[amazon-orders#2026-12-16 — Amazon delivered: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2423)]]
+  - 2026-12-16 — Amazon delivered: 1 item (Baby Products), order #112-9385949-5012235, left near front door/porch (2nd delivered notice; w/ UID 2423 = 2 items), action no (UID 2433) → [[amazon-orders#2026-12-16 — Amazon delivered: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2433)]]
+  - 2026-12-16 — Amazon shipping notification: 7 items (Hats, Pet Supplies, and more), order #112-3434255-2150612, Total $91.70, arriving today 7-10 AM, action no (UID 2439) → [[amazon-orders#2026-12-16 — Amazon shipping notification: 7 items (Hats, Pet Supplies, and more) — Shipped (UID 2439)]]
+  - 2026-12-16 — Amazon delivered: 7 items (Hats, Pet Supplies, and more), visible order #112-4935355-6814619 (track link orderId #112-3434255-2150612), action no (UID 2445) → [[amazon-orders#2026-12-16 — Amazon delivered: 7 items (Hats, Pet Supplies, and more) — order #112-4935355-6814619, discrepant track link (UID 2445)]]
+  - 2026-12-16 — Amazon shipped: 6 items (Baby Products), order #112-0067662-0029024, $63.96, arriving tomorrow (partial of UID 2352 confirmation), action no (UID 2448) → [[amazon-orders#2026-12-16 — Amazon shipped: 6 items (Baby Products) — order #112-0067662-0029024 (UID 2448)]]
+  - 2026-12-16 — Amazon Kids+ subscription canceled (no charge, content removed from Kids profiles), action no (UID 2458) → [[amazon-orders#2026-12-16 — Amazon Kids+ subscription canceled (UID 2458)]]
   - 2026-11-24 — Tue 11/24 digest, Reed mailbox: 1 mailpiece, 0 packages, action no (UID 1405) → [[usps-informed-delivery#2026-11-24 13:07 — USPS Informed Delivery: "Your Daily Digest for Tue, 11/24 is ready to view"]]
   - 2026-11-25 — Wed 11/25 digest, Emilee mailbox: 1 mailpiece (US Bank), 1 inbound package (SHIPBOB, awaiting from sender), action no (UID 1474) → [[usps-informed-delivery#2026-11-25 12:51 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view" (Emilee copy)]]
 
@@ -855,6 +902,8 @@ tags: [email-triage, index]
 - [venmo](topics/venmo.md) — Venmo peer-to-peer payment receipts (money received/sent; transactional, no unsubscribe)
   - 2026-11-22 — Connor Monday paid you $185.00 (lifting equipment), action no (UID 1311) → [[venmo#2026-11-22 - Connor Monday paid you $185.00 - UID 1311]]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
+  - 2026-12-15 — Abigail Zafris paid you $100.00 (note "Tonie"), action no (UID 2409) → [[venmo#2026-12-15 - Abigail Zafris paid you $100.00 - UID 2409]]
+  - 2026-12-15 — You paid Zoe Harmon $300.00 (note "Wonderfold"), action no (UID 2410) → [[venmo#2026-12-15 - You paid Zoe Harmon $300.00 - UID 2410]]
 
 - [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
   - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
