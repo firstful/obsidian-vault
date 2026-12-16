@@ -29,6 +29,16 @@ Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SE
 - **Action required:** yes - time-sensitive: enter `571665` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
 - **Classification:** relevant - transactional account verification code.
 
+## 2026-12-16 — Narwal verification code (UID 2428)
+
+- **UID / Message-ID:** 2428 / `<010f01a27ce1689c-2c079822-e3dd-4983-8885-b79db61378dd-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:36Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered via Gmail forward path; see prior entries)
+- **Subject:** Narwal
+- **Summary:** Narwal account verification email (body: "Welcome to NARWAL System 842220... expires five minutes after this email was sent"). Verification code `842220`, valid 5 minutes. No List-Unsubscribe/footer links; transactional account security/verification message (Amazon SES). Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `842220` in Narwal only if self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify the account).
+- **Classification:** relevant — transactional account verification code (Narwal iot@narwal.com).
 
 ## 2026-12-16 — Narwal verification code (UID 2424)
 
