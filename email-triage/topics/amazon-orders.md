@@ -2266,3 +2266,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a280438382-dc7966bc-1ebd-4d8e-b0ad-0c33453544c6-000000@email.amazonses.com>
 - **UID:** 2459 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmation UID 2347, shipped UID 2415, order #112-7196056-6609055)
+
+## 2026-12-16 — Amazon delivered: 1 item (Travel Accessories) — order #112-3999647-1789010 (UID 2461)
+
+- **Date:** 2026-12-16T19:10:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Travel Accessories
+- **Summary:** Amazon delivery notice (order-update@amazon.com, transactional; Feedback-ID SES header present, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). Body: "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." (Emilee - PICKERINGTON, OH). 1 item: Travel Accessories (category only; item breakdown HTML-only, no item-level product name, no total stated). Order #112-3999647-1789010. Track link (plain part) names the same order # and shipmentId N4KkB7Mb5; HTML-side shipmentId 529064549451301 — same order # in both parts, no discrepant order link. This closes the delivery chain for the 1-item order ledgered as confirmation UID 2358 (2026-12-15, Travel Accessories, Grand Total $8.00, "Arriving Wednesday") and shipped notice UID 2414 (2026-12-15, 1 item, Total $8.00, shipmentId N4KkB7Mb5) — count and shipmentId match. Genuine Amazon mail: Message-ID @email.amazonses.com, Feedback-ID :AmazonSES.
+- **Action required:** no — informational delivery confirmation; no Rook action. Verify package contents on arrival.
+- **Message-ID:** <010001a280438450-ea3f24b5-91b0-4088-8080-9a76bc328ce1-000000@email.amazonses.com>
+- **UID:** 2461 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered counterpart of confirmation UID 2358 and shipped UID 2414, order #112-3999647-1789010)
