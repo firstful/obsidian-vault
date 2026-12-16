@@ -7,6 +7,17 @@ tags: [email-triage, topic, narwal, account, verification]
 
 Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SES). Verification codes for Narwal robot vacuum / IoT account actions.
 
+## 2026-12-16 — Narwal verification code (UID 2424)
+
+- **UID / Message-ID:** 2424 / `<010f01a27cb29826-ec5ae597-c789-48aa-bf4e-e84072c958d6-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T02:33:28Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal Verification Code
+- **Summary:** Narwal "Welcome to NARWAL!" account verification email. Verification code `799084`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (p=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `799084` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
 ## 2026-12-14 — Narwal verification code (UID 2327)
 
 - **UID / Message-ID:** 2327 / `<010f01a2751e2f43-431c9298-9c07-4950-bd96-95dab44f720c-000000@us-east-2.amazonses.com>`
