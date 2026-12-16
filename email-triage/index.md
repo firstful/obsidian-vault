@@ -842,6 +842,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon order confirmation: 1 item (Automotive), order #112-7196056-6609055, $22.41, action no (UID 2347) → [[amazon-orders#2026-12-15 — Amazon order confirmation: 1 item (Automotive) (UID 2347)]]
   - 2026-12-13 — Amazon delivered: 3 items (Headphones, Toys & Games, and more), visible order #112-4748303-8797849 (track link orderId #112-5898223-2760252), action no (UID 2292) → [[amazon-orders#2026-12-13 — Amazon delivered: 3 items (Headphones, Toys & Games, and more) (UID 2292)]]
   - 2026-12-15 — Amazon shipped: 1 item (Luggage), order #112-8986844-2863405, $74.71, arriving tomorrow, action no (UID 2367) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Luggage) — order #112-8986844-2863405 (UID 2367)]]
+  - 2026-12-16 — Amazon delivered: 1 item (Baby Products), order #112-9385949-5012235, left in secure location, action no (UID 2423) → [[amazon-orders#2026-12-16 — Amazon delivered: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2423)]]
   - 2026-11-24 — Tue 11/24 digest, Reed mailbox: 1 mailpiece, 0 packages, action no (UID 1405) → [[usps-informed-delivery#2026-11-24 13:07 — USPS Informed Delivery: "Your Daily Digest for Tue, 11/24 is ready to view"]]
   - 2026-11-25 — Wed 11/25 digest, Emilee mailbox: 1 mailpiece (US Bank), 1 inbound package (SHIPBOB, awaiting from sender), action no (UID 1474) → [[usps-informed-delivery#2026-11-25 12:51 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view" (Emilee copy)]]
 
