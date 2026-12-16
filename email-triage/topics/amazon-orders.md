@@ -2222,3 +2222,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27dcabd60-5c31bc77-98a6-4474-b97b-7fc65b19264d-000000@email.amazonses.com>
 - **UID:** 2439
 - **Related notes:** [[amazon-orders]] (see UID 2357 order confirmation #112-3434255-2150612 $16.00 1 item Hats — count/total mismatch flagged above)
+
+## 2026-12-16 — Amazon delivered: 7 items (Hats, Pet Supplies, and more) — order #112-4935355-6814619, discrepant track link (UID 2445)
+
+- **Date:** 2026-12-16T12:58:40Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered 7 items: Hats, Pet Supplies, and more
+- **Summary:** Amazon delivery notice (Delivered step; transactional, order-update@amazon.com; Feedback-ID SES header present, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). Body: "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." (Emilee - PICKERINGTON, OH). 7 items: 2 Hats, 1 Pet Supplies, and 4 others (HTML-only breakdown; no item-level product names, no total stated). Visible Order #112-4935355-6814619. Track package link (plain part) names orderId #112-3434255-2150612, shipmentId NsYq938k5; HTML feedback links and the "Return or replace items" flow name #112-4935355-6814619 (shipmentId 529123217731301) — discrepant linkage between visible order # and the track link. The track-link order #112-3434255-2150612 is UID 2439's shipped-7-items notice (same shipmentId NsYq938k5), while the visible order #112-4935355-6814619 is UID 2398's 2-item/$20.62 confirmation. Recorded for the visible order; do not merge the two orders or claim full coverage of either. Message-ID @email.amazonses.com.
+- **Action required:** no — informational delivery notice; no unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present). No dated event/bill in body, no calendar note.
+- **Message-ID:** <010001a27eeefb17-3c5f659c-6466-4695-936e-eb499c7bb0d0-000000@email.amazonses.com>
+- **UID:** 2445
+- **Related notes:** [[amazon-orders]] (cross-refs: UID 2439 shipped 7 items order #112-3434255-2150612 $91.70; UID 2357 confirmation same order # $16.00 1 item Hats; UID 2398 confirmation order #112-4935355-6814619 2 items $20.62)
