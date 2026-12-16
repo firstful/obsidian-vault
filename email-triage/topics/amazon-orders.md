@@ -2299,3 +2299,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a28043866c-38e7ec92-e1dc-433f-a7a0-6daf32edd08e-000000@email.amazonses.com>
 - **UID:** 2463 (INBOX)
 - **Related notes:** [[amazon-orders]] (cross-refs: UID 2416 shipped 3 items $29.85 with same Track link #112-3005786-5265831 / shipmentId Nh3QygBQ5; UID 2355 confirmation body order #112-9909875-4116220 $10.66 1 item)
+
+## 2026-12-16 — Amazon delivered: 1 item (Luggage) — order #112-8986844-2863405 (UID 2460)
+
+- **Date:** 2026-12-16T19:10:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Luggage
+- **Summary:** Amazon delivery notice (order-update@amazon.com; SES Feedback-ID transport header, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." (Emilee - PICKERINGTON, OH). Order #112-8986844-2863405, 1 item (Luggage; category only in body, no item-level product name, ASIN or total stated). Track link names the same order # (shipmentId NHyg9ksx5); the HTML feedback/return links name shipmentId 528609397431301. Paper trail for this order: confirmation UID 2345 (2026-12-14, 1 item Luggage, Grand Total $74.71 USD) and shipped notice UID 2367 (2026-12-15, 1 item Luggage, Total $74.71 USD, "Arriving tomorrow") — both match in count, so this delivered notice closes that single-item shipment. No payment-revision/decline language. Envelope to_addr is emilee.sutliff@gmail.com (no "reed"); no auto-unsubscribe (transactional, not promo).
+- **Action required:** no — delivery confirmation/informational; no Rook action. Verify package contents on arrival.
+- **Message-ID:** <010001a28043854a-091fe418-a353-4a7a-b151-9e58f3e6b20c-000000@email.amazonses.com>
+- **UID:** 2460 (INBOX)
+- **Related notes:** [[amazon-orders]] (delivered notice for order #112-8986844-2863405; confirmation UID 2345, shipped UID 2367)
