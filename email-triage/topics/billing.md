@@ -341,3 +341,16 @@ tags: [email-triage, billing]
 - **Action required:** yes (pay at least **$67.00** by **2027-01-05** on Google Store Financing acct ending 2023 via google.syf.com/login; the notice says a payment was missed, so check the portal for the past-due amount and whether AutoPay is active. Note the min due rose from $66.63 (statement UID 2328) to $67.00).
 - **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[synchrony]], [[money/Debt Catalog]]
 - **ledger-note:** no unsubscribe (transactional servicing/collection notice; not promo/marketing). To is Emilee (no "reed") so the auto-unsubscribe gate would not apply even if promo. Carries RFC 8058 one-click `List-Unsubscribe` + `mailto:` fallback but content is account servicing → never unsubscribe.
+
+## 2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929) (UID 2468)
+
+- **Date:** 2026-12-16T19:53:16Z
+- **UID:** 2468 (INBOX) · message-id: <fc7690a9-2ee9-492a-b60c-19dccf19e63d@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Action Needed: Your balance is now past due
+- **Classification:** relevant (transactional medical billing/past-due notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe. HTML-only body (no plain part).
+- **Summary:** OSU Wexner MyChart new-statement/past-due notice for account ending **1929**, greeted "Hi Reed": "You have an outstanding balance from your previous statement which is now past due." **Amount due: $485.08**. No due date, payment method, or itemization stated in the body; links to Make a payment / View balance details in MyChart, financial-assistance management, and communication preferences. Questions: 614-293-2100. Footer: OSU Wexner Medical Center, 410 W 10th Ave, Columbus, OH 43210.
+- **Action required:** yes (Reed: pay or arrange assistance for the $485.08 past-due amount on acct 1929 in MyChart). Context: this is the same acct 1929 whose payment plan was canceled on 2026-12-13 with $1,334.89 full balance due (UID 2277) and which had $770.47 not on plan (UID 1682, 2026-11-30) — the $485.08 figure is this statement's past-due amount only, not the full account balance.
+- **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
