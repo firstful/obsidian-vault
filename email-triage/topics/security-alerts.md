@@ -616,3 +616,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** yes, time-sensitive if Reed requested it (enter the code in the Wyze app/wyze.com within 15 minutes). If not requested, no action beyond ignoring it and optionally reviewing the Wyze account.
 - **Unsubscribe:** none — transactional; no List-Unsubscribe header present.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-16 — Wyze new login detected (UID 2465)
+
+- **Date:** 2026-12-16T19:18:18Z
+- **UID:** 2465 (INBOX, message-id `<_K4N3e0rT5m94CkKUNaTxw@geopod-ismtpd-3>`, 43,622 B, no attachments)
+- **Sender:** Wyze <no-reply@support.wyze.com> (SendGrid/geopod-ismtpd; DKIM pass d=support.wyze.com s=s1, DKIM pass d=sendgrid.info, ARC pass google.com, DMARC pass; forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us, Delivered-To reed@ffilt.us)
+- **To:** reedsut@gmail.com
+- **Subject:** New Login detected on your Wyze account
+- **Classification:** relevant — transactional account-security alert (new-device login). No List-Unsubscribe / List-Unsubscribe-Post headers in the body, so not promo; no auto-unsubscribe.
+- **Summary:** Wyze security notice of a new login to the Wyze account reedsut@gmail.com: login time 16 December 2026 14:17:49 (UTC), device type Google Pixel 8a, login method password, location Ohio, United States (IP 76.73.229.1xx, redacted in the message itself). Body offers "Yes, it was me" / "No, this wasn't me" paths; guidance if unrecognized is to change the password immediately, review account security settings, and enable 2FA. HTML-only body (no text/plain part). Pixel 8a + Ohio is the household device/region shape seen in prior alerts.
+- **Action required:** conditional — no if Reed recognizes the login (household Pixel 8a in Ohio); yes if unrecognized (change Wyze password, review account security, enable 2FA).
+- **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]]
