@@ -758,6 +758,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Order #950481204 received, scheduled delivery 2026-11-28, no action (UID 1504) → [[optum-specialty-pharmacy#2026-11-25 — Optum Specialty Pharmacy order received / scheduled delivery 2026-11-28 (UID 1504)]]
   - 2026-11-27 — Order #950481204 shipped, FedEx track 496532090760, no action (UID 1563) → [[optum-specialty-pharmacy#2026-11-27 — Optum Specialty Pharmacy order shipped / FedEx tracking (UID 1563)]]
   - 2026-11-28 — Order #950481204 delivered, no action (UID 1615) → [[optum-specialty-pharmacy#2026-11-28 — Optum Specialty Pharmacy order delivered (UID 1615)]]
+  - 2026-12-16 — Refill reminder via Express Checkout (Rx 509895737, DUP****), action if refill due, no unsub (UID 2438) → [[optum-specialty-pharmacy#2026-12-16 — Optum Specialty Pharmacy refill reminder / Express Checkout invite (UID 2438)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
   - 2026-12-11 — Communication During Crisis, PLSD safety letter: Pickerington Central threat rumors unfounded, action YES (UID 2224) → [[pickerington-schools#2026-12-11 — Communication During Crisis (UID 2224)]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 749) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
