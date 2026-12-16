@@ -481,3 +481,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2470). Sibling Reed copy: UID 2471 (2026-12-16T20:17:43Z, reedsut@gmail.com, msg-id tail d79bb58daf1be598) — byte-identical subject, distinct mailbox/message-id; distinct ledger entry. No List-Unsubscribe/List-Id/Precedence headers present, and USPS digests are never unsubscribed regardless of recipient. Body fetched via email-sync MCP email_fetch_body (uid 2470, reason triage-usps-daily-digest); counts from QP-decode of the whole raw message (fetch truncated at 200000 chars). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-16 20:17 — USPS Informed Delivery: "Your Daily Digest for Wed, 12/16 is ready to view" (Reed copy)
+
+- UID: 2471 (INBOX) · message-id: <20261216201743.d79bb58daf1be598@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us); greeting "Hi , Reed !"
+- Date: 2026-12-16T20:17:43Z
+- Summary: Daily Informed Delivery digest for Wednesday 2026-12-16 (Wed 12/16) — 1 mailpiece(s), 0 inbound package(s) arriving soon ("You have 1 mailpiece(s) and 0 inbound package(s) arriving soon"). Dashboard: "Expected Today 1 item(s) FROM: USPS Click N Ship". No packages (0 inbound; no shipper/tracking spans). 2 mailpiece/scan JPEG attachments (mailer-45265.jpg 236310 bytes; content-45265.jpg 64846 bytes; message 406358 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2471). To is Reed's mailbox (contains "reed") and USPS digests are informational, not marketing — no unsubscribe performed (no List-Unsubscribe header present). Sibling Emilee copy: UID 2470 (2026-12-16T20:17:28Z, emileesutliff@gmail.com, msg-id tail da31e5173b84a448) — byte-identical subject, distinct mailbox/message-id; being triaged by a parallel worker (email_audit body_read reason triage-usps-daily-digest), so no sibling section was written here. Body fetched via email-sync MCP email_fetch_body (uid 2471, reason triage-usps-digest-parse-counts), truncated at 200000 chars; counts from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
