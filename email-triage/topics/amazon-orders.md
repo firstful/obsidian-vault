@@ -2233,3 +2233,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27eeefb17-3c5f659c-6466-4695-936e-eb499c7bb0d0-000000@email.amazonses.com>
 - **UID:** 2445
 - **Related notes:** [[amazon-orders]] (cross-refs: UID 2439 shipped 7 items order #112-3434255-2150612 $91.70; UID 2357 confirmation same order # $16.00 1 item Hats; UID 2398 confirmation order #112-4935355-6814619 2 items $20.62)
+
+## 2026-12-16 — Amazon shipped: 6 items (Baby Products) — order #112-0067662-0029024 (UID 2448)
+
+- **Date:** 2026-12-16T14:24:08Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via ingest, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 6 items: Baby Products
+- **Summary:** Amazon shipment notification (shipment-tracking@amazon.com). "Emilee, your package was shipped!" Order #112-0067662-0029024, 6 items (Baby Products), Total $63.96 USD, ship to Emilee - PICKERINGTON, OH, "Arriving tomorrow" (relative ETA only — no calendar date in body, none invented). Track link names the same order # and shipmentId NqkTNmSY5 (no discrepant order link). Cross-ref: this order's confirmation is UID 2352 (2026-12-15, 7 items, Grand Total $74.62) — this notice is 6 items/$63.96, i.e. a partial shipment of that order (short by 1 item and $10.66); no other shipped notice for this order is ledgered, so the remainder has no notice in this email. Shipped ≠ delivered. Item-level product names not extractable from body (category only). Genuine Amazon mail via SES (@email.amazonses.com, amazonses.com); no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers; envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe.
+- **Action required:** no — informational shipment notice; no Rook action. Relative ETA ("Arriving tomorrow") => no calendar/purchase note.
+- **Message-ID:** <010001a27f3d37be-5d85e276-b880-4307-ade6-704baa2610a3-000000@email.amazonses.com>
+- **UID:** 2448 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation UID 2352, order #112-0067662-0029024)
