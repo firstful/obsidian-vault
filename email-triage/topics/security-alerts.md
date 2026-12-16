@@ -603,3 +603,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — yes if Emilee initiated Facebook/Meta account recovery now (use the code promptly via official Facebook/Meta flow only). If not initiated by Emilee, treat as a possible account-takeover attempt: do not share the code, review Facebook account security/sessions/devices, change password, and enable/confirm 2FA.
 - **Unsubscribe:** none — transactional security mail; no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-16 — Wyze email verification code (UID 2464)
+
+- **Date:** 2026-12-16T19:17:49Z
+- **UID:** 2464 (INBOX, message-id `<n1YM2EA4QUm7HiG9_Ckfow@geopod-ismtpd-canary-0>`, 37,492 B, no attachments)
+- **Sender:** Wyze <no-reply@support.wyze.com> (SendGrid relay: DKIM pass d=support.wyze.com s=s1 + d=sendgrid.info s=smtpapi; SPF pass via Google forwarding; DMARC pass p=quarantine header.from=support.wyze.com; ARC pass google.com i=2)
+- **To:** reedsut@gmail.com (Gmail forward → ingest@ffilt.us → Delivered-To reed@ffilt.us)
+- **Subject:** Wyze Email Verification Code
+- **Classification:** relevant — transactional account-security verification code. Not marketing; no List-Unsubscribe header, so no auto-unsubscribe.
+- **Summary:** Wyze email-verification message. HTML-only body (no plain part): "Please return to the Wyze app or wyze.com and enter the following code to verify your email address." Code is body-only and deliberately not recorded here; it expires 15 minutes after sending. Footer is Contact Us / Support / Ask the Community only.
+- **Action required:** yes, time-sensitive if Reed requested it (enter the code in the Wyze app/wyze.com within 15 minutes). If not requested, no action beyond ignoring it and optionally reviewing the Wyze account.
+- **Unsubscribe:** none — transactional; no List-Unsubscribe header present.
+- **Related notes:** [[security-alerts|Security alerts]]
