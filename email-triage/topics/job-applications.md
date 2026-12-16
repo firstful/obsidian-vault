@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-16 — Thank you for applying to GitLab (UID 2441)
+
+- **Date:** 2026-12-16T08:03:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Mailgun-Variables: {"org_id":"4001209002","person_id":"294632675002","silo_id":"2","user_id":""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2441; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to GitLab
+- **Message-Id:** <20261216080305.e3d8c2060e95774c@us.greenhouse-mail.io>
+- **UID:** 2441 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to the **Senior Backend Engineer** role at **GitLab**. Body: "Hi Reed, Thanks for applying to GitLab! We're thrilled you'd consider joining us, and wanted to confirm that we have received your application for the Senior Backend Engineer role." "Although this is an automated message, our team is working hard to evaluate applications and we will be in touch if your experience is a good match for the position. Please know that it may take some time for us to get back to you." Plus GitLab values/team/culture/handbook links, an "add @gitlab.com as a safe sender" note, and Recruitment Privacy Policy pointer. Pure submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (14,477 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass. No `List-Unsubscribe` header in fetched RFC822 → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step ("will be in touch" / "may take some time" is not a date). Dedupe: Message-Id at us.greenhouse-mail.io domain and UID 2441 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for INBOX/2441) → distinct event, own section (dedupe by Message-Id, never subject). Prior GitLab entry UID 1455 (2026-11-25) was a different role (Senior Applied AI Engineer, Enterprise AI) — this is a separate Senior Backend Engineer submission, not a duplicate or resend.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-25 — Thank you for applying to GitLab (UID 1455)]]
+
 ## 2026-12-16 — Thank you for applying to Clover Health! (UID 2440)
 
 - **Date:** 2026-12-16T07:50:03Z
