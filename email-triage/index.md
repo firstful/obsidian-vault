@@ -523,6 +523,7 @@ tags: [email-triage, index]
   - 2026-11-25 — Dependabot bot comment on ci-dependencies group PR #4 (UID 1471) → [[github-dependabot-pr#2026-11-25 — Dependabot bot comment on ci-dependencies group PR #4 (UID 1471)]]
   - 2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (closed), firstful/quartz, action no (UID 1472) → [[github-dependabot-pr#2026-11-25 — Dependabot bot comment on typescript-group bump PR #6 (UID 1472)]]
   - 2026-12-04 — Dependabot bot comment on typescript-group bump PR #10 (closed), firstful/quartz, action no (UID 1865) → [[github-dependabot-pr#2026-12-04 — Dependabot bot comment on typescript-group bump PR #10 (UID 1865)]]
+  - 2026-12-16 — Dependabot bot comment on quartz-ecosystem group PR #17 (closed), firstful/quartz, action no (UID 2477) → [[github-dependabot-pr#2026-12-16 — Dependabot bot comment on quartz-ecosystem group PR #17 (UID 2477)]]
   - 2026-12-16 — Dependabot bot comment on typescript-group bump PR #18 (closed), firstful/quartz, action no (UID 2478) → [[github-dependabot-pr#2026-12-16 — Dependabot bot comment on typescript-group bump PR #18 (UID 2478)]]
   - 2026-12-16 — Dependabot bot comment on ci-dependencies group PR #16 (closed), firstful/quartz, action no (UID 2476) → [[github-dependabot-pr#2026-12-16 — Dependabot bot comment on ci-dependencies group PR #16 (UID 2476)]]
 
