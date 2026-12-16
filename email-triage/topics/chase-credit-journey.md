@@ -25,12 +25,3 @@ tags: [email-triage, chase-credit-journey]
 - **Summary:** Chase Credit Journey summary reporting "It looks like your score went down" for the monitoring window Sep 26 – Nov 14. Highlights: 1 late payment ("making on-time payments will help your score"), 47% credit usage (above the recommended <30%), 0 new accounts, 0 credit checks. No absolute score value appears in the body — only "See your score" / "See score details" CTAs into the Credit Journey dashboard. Credit data provided by Experian; the "Did you know?" tip references VantageScore 3.0. DKIM/DMARC/SPF passed (chase.com). The 1 late payment and score drop plausibly relate to the earlier [[chase-credit-journey#2026-11-14 — You have a past-due balance|past-due balance notice (UID 912)]], and 47% usage is consistent with the ~$10,722 owed on a $20,800 limit in [[Chase]]. Genuine credit-monitoring service notice, not marketing (no List-Unsubscribe).
 - **Action required:** no (informational; worth tracking the late payment and elevated 47% utilization against the prior past-due notice)
 
-## 2026-12-14 — Account closed alert (verify recognition) (UID 2331)
-
-- **Date:** 2026-12-14T16:40:02Z
-- **Sender:** Chase Credit Journey <no.reply.alerts@chase.com>
-- **To:** emileesutliff@gmail.com
-- **Subject:** Did you close this account?
-- **UID:** 2331 (INBOX, message-id `<572685311.645450.1797266402742@final-delivery-engine-prod-77f7ff7fdf-grvdv>`)
-- **Summary:** Chase Credit Journey alert that one of Emilee's credit-report accounts appears closed. Body states a lender may have closed it due to inactivity or because the account holder asked them to; no specific creditor/account name, last-4, closure date, or balance is shown in the email. Directs user to Credit Journey to confirm the closure is recognized and to get help if not. DKIM/DMARC/SPF passed (chase.com) per headers. Genuine credit-monitoring/account-status notice (no List-Unsubscribe).
-- **Action required:** yes (sign in to Credit Journey to identify which account was closed and confirm it was expected; if unrecognized, treat as potential fraud/identity issue and follow up with lender/bureau)

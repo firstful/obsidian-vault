@@ -5,19 +5,6 @@ tags: [email-triage, freedom-mortgage]
 
 # Freedom Mortgage — home-financing / winter-prep marketing
 
-## 2026-12-16 — Freedom Mortgage: ACH payment confirmation (UID 2434)
-
-- **Date:** 2026-12-16T03:39:39Z (header: Wed, 16 Dec 2026 03:39:39 +0000)
-- **Sender:** noreply@freedommortgagewebservices.com (Freedom Mortgage Corporation, Customer Care)
-- **To:** reedsut+fmort@gmail.com (forwarded; Delivered-To: reed@ffilt.us)
-- **Folder/UID:** INBOX/2434
-- **Message-ID:** <nKG4w_arRmKC6er91yEpvw@geopod-ismtpd-108>
-- **Subject:** Confirmation of Your ACH Request
-- **Summary:** Transactional confirmation that a one-time electronic transfer (ACH debit) has been scheduled from the bank account for the mortgage loan ending in **0185**. Scheduled payment: **$3209.9** (as stated), scheduled date **2026-12-16**, confirmation number **01642501850021**. Customer-care phone 855-690-5900 (Mon-Fri 8:00am-8:00pm ET, Sat 9:00am-2:00pm ET). Standard bankruptcy/discharge compliance notice in footer. DKIM/SPF/DMARC all pass (`dkim=pass header.d=freedommortgagewebservices.com`; sendgrid.info DKIM; `dmarc=pass`). No List-Unsubscribe / marketing content.
-- **Action required:** no (informational confirmation that payment was scheduled; verify bank debit if needed)
-- **Classification:** relevant (transactional payment confirmation, important financial fact)
-- **Related notes:** [[2026-12-16 - Freedom Mortgage ACH payment scheduled]], [[freedom-mortgage]]
-
 ## 2026-11-16 — Freedom Mortgage: ACH payment confirmation (UID 997)
 
 - **Date:** 2026-11-16T17:08:48Z (header: Mon, 16 Nov 2026 17:08:48 +0000)

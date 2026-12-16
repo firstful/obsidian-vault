@@ -23,7 +23,7 @@ Sources: [[Todos]] (handwritten desk inventory 2026-11-17), [[Money]] / money/in
 | Best Egg | personal loan #2 | — | — | — (inventory: "Best Egg 1+2") | [[Todos]] |
 | Freedom Mortgage | mortgage loan ...0185 | — | — | $3,209.90 ACH debit 11-16 | [[freedom-mortgage]] |
 | Rocket Loans | Cross River Bank servicing | — | — | $153.61 withdrawal 11-23 | [[rocket-loans]] |
-| Synchrony | Google Store Financing ...2023 | $677.45 (12-2026), min $67.00, due 2027-01-05 (past-due notice 12-16) | — | $67.00 min due 01-05-2027 | [[billing]] |
+| Synchrony | Google Store Financing ...2023 | $655.24 (11-2026), min $22.21, due 12-05 | — | — | [[billing]] |
 | U.S. Bank | credit card (1), $500 limit | $323.09 (08-2026) | — | — | [[U.S. Bank]] |
 | PayPal | negative balance | $522.00 — collections referral 11-26 | n/a (overdraft) | one-time payment to resolve | [[paypal]] |
 | OSU Wexner MyChart | medical payment plan (Emilee) | $3,679.21 remaining ($770.47 not on plan) | — (medical, often 0%) | $81 autopay 11-15 | [[billing]] |
