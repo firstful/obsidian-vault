@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-16 — Thank you for applying to Clover Health! (UID 2440)
+
+- **Date:** 2026-12-16T07:50:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Mailgun-Tag: CandidateAutoReply`, `X-Gh-Email-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`, `X-Mailgun-Variables: {"org_id":"1868","person_id":"513705373","silo_id":"1","user_id":""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2440; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Clover Health!
+- **Message-Id:** <20261216075003.181bf161517d37b1@us.greenhouse-mail.io>
+- **UID:** 2440 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to the **Senior Software Engineer, Agentic AI** role at **Clover Health**. Body: "Hi Reed, thanks for applying. We received your application for the Senior Software Engineer, Agentic AI role." "What happens next: Our recruiting team is reviewing your application now. If your background looks like a strong match, a recruiter will be in touch about next steps. You don't need to do anything in the meantime." Plus Clover hiring-principles boilerplate (transparency, thoughtful approach, right fit, honest expectations, inclusive environment) and accommodations contact recruiting@cloverhealth.com. Pure submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (24,362 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass. `List-Unsubscribe` header present but empty → no unsubscribe (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id hex tail `181bf161517d37b1`, Mailgun timestamp prefix `20261216075003`, and UID 2440 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for `INBOX/2440`) → distinct event, own section (dedupe by Message-Id, never subject). First Clover Health entry in this topic.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
+
 ## 2026-12-16 — PatientPoint application update (not moving forward): Senior Staff Software Engineer, Android & IoT (UID 2436)
 
 - **Date:** 2026-12-16T04:59:22Z
