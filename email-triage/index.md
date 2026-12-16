@@ -586,6 +586,7 @@ tags: [email-triage, index]
   - 2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275, run 49099109843) → [[intel-web#2026-12-13 — Run failed: Playwright Tests - main (4018ba5) (UID 2275)]]
   - 2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314, run 49274358417) → [[intel-web#2026-12-14 — Run failed: Playwright Tests - main (4018ba5) (UID 2314)]]
   - 2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390, run 49601689334) → [[intel-web#2026-12-15 — Run failed: Playwright Tests - main (4018ba5) (UID 2390)]]
+  - 2026-12-16 — Run failed: Playwright Tests - main (4018ba5) (UID 2443, run 49775161329) → [[intel-web#2026-12-16 — Run failed: Playwright Tests - main (4018ba5) (UID 2443)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
