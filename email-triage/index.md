@@ -868,6 +868,7 @@ tags: [email-triage, index]
   - 2026-12-16 — Amazon Kids+ subscription canceled (no charge, content removed from Kids profiles), action no (UID 2458) → [[amazon-orders#2026-12-16 — Amazon Kids+ subscription canceled (UID 2458)]]
   - 2026-12-16 — Amazon delivered: 1 item (Automotive), order #112-7196056-6609055, completes UID 2347/2415 chain, action no (UID 2459) → [[amazon-orders#2026-12-16 — Amazon delivered: 1 item (Automotive) — order #112-7196056-6609055, completes confirmation UID 2347 (UID 2459)]]
   - 2026-12-16 — Amazon delivered: 1 item (Travel Accessories), order #112-3999647-1789010, action no (UID 2461) → [[amazon-orders#2026-12-16 — Amazon delivered: 1 item (Travel Accessories) — order #112-3999647-1789010 (UID 2461)]]
+  - 2026-12-16 — Amazon delivered: 2 items (Luggage, Bags), order #112-1819623-6869810, discrepant shipment ids (no total stated), action no (UID 2462) → [[amazon-orders#2026-12-16 — Amazon delivered: 2 items (Luggage, Bags) — order #112-1819623-6869810, discrepant shipment ids (UID 2462)]]
   - 2026-11-24 — Tue 11/24 digest, Reed mailbox: 1 mailpiece, 0 packages, action no (UID 1405) → [[usps-informed-delivery#2026-11-24 13:07 — USPS Informed Delivery: "Your Daily Digest for Tue, 11/24 is ready to view"]]
   - 2026-11-25 — Wed 11/25 digest, Emilee mailbox: 1 mailpiece (US Bank), 1 inbound package (SHIPBOB, awaiting from sender), action no (UID 1474) → [[usps-informed-delivery#2026-11-25 12:51 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view" (Emilee copy)]]
 
