@@ -68,3 +68,15 @@ tags: [email-triage, github-security]
 - summary: GitHub Dependabot weekly vulnerability digest (X-GitHub-Reason: security_alert) for personal account reedsutliff — same open finding as [[github-security#2026-11-17 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (UID 1044)|UID 1044]]/[[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)|UID 1439]]. Repo [[reedsutliff/AgilityPartners]]: Newtonsoft.Json < 13.0.1 (upgrade to 13.0.1), defined in packages.config; CVE-2024-21907 (High severity, listed 3x). View all: https://github.com/reedsutliff/AgilityPartners/security/dependabot
 - action-required: yes (recurrence — high-severity Newtonsoft.Json CVE still open in AgilityPartners; bump to 13.0.1 or archive/remove the old repo if unmaintained)
 - notes: Genuine GitHub security mail (dkim=pass d=github.com, dmarc=pass, spf=pass, arc=pass). Carries RFC 8058 List-Unsubscribe but intentionally NOT unsubscribed (transactional security alert; suppressing would hide future alerts). No calendar/bills note.
+
+## 2026-12-15 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 2425)
+- date: 2026-12-16T02:33:45Z (Tue, 15 Dec 2026 18:33:45 -0800)
+- sender: GitHub <noreply@github.com>
+- to: Reed Sutliff <sutliff.reed@gmail.com> (Delivered-To reed@ffilt.us)
+- subject: [GitHub] Your Dependabot alerts for the week of Dec 8 - Dec 15
+- message_id: <6b21f88921f0c_12d12581973c@sharedworker-7459f5659-gjw7v.mail>
+- uid: 2425
+- folder: INBOX
+- summary: GitHub Dependabot weekly vulnerability digest (X-GitHub-Reason/security alert context; List-Unsubscribe present) for personal account reedsutliff (X-GitHub-Recipient: reedsutliff) — same open finding as [[github-security#2026-11-17 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (UID 1044)|UID 1044]] / [[github-security#2026-11-24 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1439)|UID 1439]] / [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)|UID 1722]]. Repo reedsutliff/AgilityPartners: Newtonsoft.Json vulnerable versions < 13.0.1 (upgrade to 13.0.1), defined in packages.config; CVE-2024-21907 (High severity, listed 3x in digest). View: https://github.com/reedsutliff/AgilityPartners/security/dependabot
+- action-required: yes (recurrence — high-severity Newtonsoft.Json CVE-2024-21907 still open in AgilityPartners; bump to 13.0.1 or archive/remove the old personal repo if unmaintained)
+- notes: Genuine GitHub security mail (noreply@github.com). Carries RFC 8058 one-click List-Unsubscribe + unsubscribe footer but intentionally NOT unsubscribed (transactional security alert; suppressing would hide future alerts). No calendar/bills note (no dated obligation).

@@ -47,3 +47,40 @@ tags: [email-triage, google-play]
 - Subject: Your Google Play Order Receipt from Dec 6, 2026
 - Summary: Transactional Google Play order receipt for reedsut@gmail.com — the combined "Google AI Plus (2 TB) + YouTube Premium Individual Add On" subscription from Google LLC on Google Play renewed on Dec 6, 2026 9:11:19 AM EST. Itemized monthly cost: Google AI Plus (2 TB) $9.99/month + YouTube Premium Individual Add On $11.99/month; state sales tax $1.26 + local sales tax $0.49 → total $23.73/month. Charged to Mastercard-0916. Order number SOP.3365-9405-4685-98039..1; "Keep this for your records." Genuine Google mail: Message-ID <8d2c1bc67d83bac3c0f0ca182b5a4e1458897ab0-10044049-110294243@google.com>, Gmail-forwarded via caf_=ingest=ffilt.us; DKIM/SPF/DMARC/ARC pass. No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk — only a Feedback-ID bulk-style header, so this is a transactional receipt, NOT marketing; no unsubscribe performed even though the To address contains "reed" (receipts are never unsubscribed, and no List-Unsubscribe mechanism exists). Auto-renewing monthly charge to a single charged card (Mastercard-0916); no failed-primary/backup-card scenario. Body invites Reed to manage/cancel the subscription in Google Play if desired.
 - Action required: no (informational receipt; optional: manage/cancel the subscription in Google Play if unwanted)
+
+## 2026-12-11 — Backup payment method charged for No Ads (Solitaire Associations Journey) (UID 2188)
+
+- Date: 2026-12-11T06:33:37Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Backup payment method used on Dec 11, 2026 for No Ads (Solitaire Associations Journey) plan from Solitaire Associations Journey | Your Google Play Order Receipt
+- Summary: Google Play transactional order receipt. Purchase: "No Ads (Solitaire Associations Journey)" from Solitaire Associations Journey (HITAPPS GAMES LTD). Order number GPA.3307-9132-4470-91160; order date Dec 11, 2026 1:33:34 AM EST. Total $10.78. Primary payment method Mastercard-4780 failed/was not charged; backup Visa-5030 was charged instead. Google notes backup payment methods can be reviewed/updated in Google Play.
+- Action required: no (informational receipt; review if unexpected or if the primary card failure needs attention)
+## 2026-12-11 — Google Play order receipt: Starter Pack (Solitaire Associations Journey) $5.39 (UID 2189)
+
+- Date: 2026-12-11T06:35:14Z (order 2026-12-11 01:35:14 AM EST; email 2026-12-10T22:35:16-0800)
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Your Google Play Order Receipt from Dec 11, 2026
+- Summary: Transactional Google Play order receipt for emileesutliff@gmail.com — purchase from HITAPPS GAMES LTD on Google Play: "Starter Pack (Solitaire Associations Journey)" $4.99 + state sales tax $0.29 + local sales tax $0.11 = total $5.39. Order number GPA.3394-7137-1922-85441; order date Dec 11, 2026 1:35:14 AM EST. Charged to Visa-5030. Genuine Google mail (googleplay-noreply@google.com, Message-ID <01e4fe728397726ae84904ea9783236eca13a31b-10044049-100240651@google.com>, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional receipt, NOT marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed"). Related purchase note: [[purchases/Google Play GPA.3394-7137-1922-85441]].
+- Action required: no (informational receipt; review if unexpected)
+
+## 2026-12-12 — Google Play purchase verification changing to biometrics by default (UID 2246)
+
+- Date: 2026-12-12T12:15:37Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Upcoming changes to Google Play purchase verification
+- Message-ID: <5e56f085bd37797e49133a873260af7d0de029f8-20421356-111932044@google.com>
+- Summary: Transactional Google Play mandatory service announcement for emileesutliff@gmail.com stating that in the coming weeks biometrics (face or fingerprint) will become the default purchase verification method on Google Play instead of the Google Account password. Exceptions: no change if the user already explicitly set a different verification preference, or if the device has no biometrics set up / does not support biometrics. Notes: purchase verification method can be changed anytime in Google Play Settings; all biometrics stored on the device can verify purchases for this Google Account (emileesutliff@gmail.com) — relevant if the device is shared (especially with children); stored face/fingerprint models can be removed in device settings anytime. Genuine Google mail (googleplay-noreply@google.com, DKIM/SPF/DMARC/ARC pass, policy=reject); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional, not marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed"). Household sibling of the identical Dec 5 notice for reedsut@gmail.com (UID 1932) in this same topic, and of the earlier purchase-verification settings change notice UID 587.
+- Action required: no (informational; review/change verification method in Google Play Settings if desired, especially if device is shared)
+
+## 2026-12-14 — Google Play purchase verification changing to biometrics by default (UID 2312)
+
+- Date: 2026-12-14T08:45:18Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: sutliff.reed@gmail.com
+- Subject: Upcoming changes to Google Play purchase verification
+- Message-ID: <19d4f31cae7bf7dacbd43a625398f5897df4aee4-20421356-111932044@google.com>
+- Summary: Transactional Google Play mandatory service announcement for sutliff.reed@gmail.com stating that in the coming weeks biometrics (face or fingerprint) will become the default purchase verification method on Google Play instead of the Google Account password. Exceptions: no change if the user already explicitly set a different verification preference, or if the device has no biometrics set up / does not support biometrics. Notes: purchase verification method can be changed anytime in Google Play Settings; all biometrics stored on the device can verify purchases for this Google Account (sutliff.reed@gmail.com) — relevant if the device is shared (especially with children); stored face/fingerprint models can be removed in device settings anytime. Genuine Google mail (googleplay-noreply@google.com, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional, not marketing; no unsubscribe attempted. Same notice family as UID 1932 (reedsut@gmail.com, 2026-12-05) and UID 2246 (emileesutliff@gmail.com, 2026-12-12); this is the sutliff.reed@gmail.com recipient copy.
+- Action required: no (informational; review/change verification method in Google Play Settings if desired, especially if device is shared)

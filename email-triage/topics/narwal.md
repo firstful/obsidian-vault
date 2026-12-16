@@ -1,0 +1,107 @@
+---
+title: Narwal
+tags: [email-triage, topic, narwal, account, verification]
+---
+
+# Narwal
+
+Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SES). Verification codes for Narwal robot vacuum / IoT account actions.
+
+## 2026-12-16 — Narwal verification code (UID 2451)
+
+- **UID / Message-ID:** 2451 / `<010f01a27f897218-cca1e4b3-d874-4c0d-b634-dc0f26edd050-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T15:47:23Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `164365`, expires 5 minutes after send. No unsubscribe/footer links present; transactional account security/verification message. Amazon SES (Feedback-ID present), no List-Unsubscribe. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `164365` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-16 — Narwal verification code (UID 2432)
+
+- **UID / Message-ID:** 2432 / `<010f01a27ce176fa-71b3230f-a1aa-4ad5-9afa-2c848941f522-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:40Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `130659`, expires 5 minutes after send. No unsubscribe/footer links present; transactional account security/verification message. DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (p=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `130659` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-16 — Narwal verification code (UID 2431)
+
+- **UID / Message-ID:** 2431 / `<010f01a27ce16fa9-cf51b61c-dc00-42bc-9069-2f1b9f84cc9a-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:38Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us via Gmail forward -> ingest@ffilt.us)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `571665`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. Amazon SES (Feedback-ID present), no List-Unsubscribe. Not promo/marketing - no unsubscribe attempted.
+- **Action required:** yes - time-sensitive: enter `571665` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant - transactional account verification code.
+
+## 2026-12-16 — Narwal verification code (UID 2428)
+
+- **UID / Message-ID:** 2428 / `<010f01a27ce1689c-2c079822-e3dd-4983-8885-b79db61378dd-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:36Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered via Gmail forward path; see prior entries)
+- **Subject:** Narwal
+- **Summary:** Narwal account verification email (body: "Welcome to NARWAL System 842220... expires five minutes after this email was sent"). Verification code `842220`, valid 5 minutes. No List-Unsubscribe/footer links; transactional account security/verification message (Amazon SES). Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `842220` in Narwal only if self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify the account).
+- **Classification:** relevant — transactional account verification code (Narwal iot@narwal.com).
+
+## 2026-12-16 — Narwal system verification code (UID 2430)
+
+- **UID / Message-ID:** 2430 / `<010f01a27ce16216-591318ed-d1a8-479c-8494-51ecafea08bd-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:35Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered to Reed inbox)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL" system verification email. Code `105790` shown; body states "This code will expire five minutes after this email was sent." No unsubscribe/footer links present; transactional account/verification message (Amazon SES). Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `105790` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-16 — Narwal system verification code (UID 2427)
+
+- **UID / Message-ID:** 2427 / `<010f01a27ce16328-23736589-7c66-4015-835f-a5e411c78753-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:35Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email (subject "Narwal"). Verification code issued, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. Amazon SES (us-east-2), Feedback-ID present; no List-Unsubscribe header observed. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter code `647891` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-16 — Narwal verification code (UID 2429)
+
+- **UID / Message-ID:** 2429 / `<010f01a27ce16966-f341aa5f-a735-4bae-9eb0-10f75dd7609a-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T03:24:37Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (Gmail-forwarded into ingest)
+- **Subject:** Narwal
+- **Summary:** Narwal "Welcome to NARWAL System" account verification email. Verification code `867036`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message (Amazon SES, Feedback-ID present, no List-Unsubscribe). Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `867036` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-16 — Narwal verification code (UID 2424)
+
+- **UID / Message-ID:** 2424 / `<010f01a27cb29826-ec5ae597-c789-48aa-bf4e-e84072c958d6-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-16T02:33:28Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal Verification Code
+- **Summary:** Narwal "Welcome to NARWAL!" account verification email. Verification code `799084`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (p=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `799084` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
+## 2026-12-14 — Narwal verification code (UID 2327)
+
+- **UID / Message-ID:** 2327 / `<010f01a2751e2f43-431c9298-9c07-4950-bd96-95dab44f720c-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-14T15:14:02Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Subject:** Narwal Verification Code
+- **Summary:** Narwal "Welcome to NARWAL!" account verification email. Verification code `792264`, valid 5 minutes. No unsubscribe/footer links present; transactional account security/verification message. DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (p=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted.
+- **Action required:** yes — time-sensitive: enter `792264` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.

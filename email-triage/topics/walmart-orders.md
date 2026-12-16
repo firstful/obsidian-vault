@@ -239,6 +239,19 @@ tags: [email-triage, walmart-orders, purchases]
 - **Classification:** relevant (transactional delivery completion / informational)
 - **Calendar:** [[calendar/2026-12-07 - Walmart order 2000155-48635248 delivered]]
 
+## 2026-12-12 — Walmart package arrived (UID 2255, Order 2000155-48635248)
+
+- **Date:** 2026-12-12T16:29:53Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Arrived: Your Mixed Up Chameleon (Bo...
+- **Summary:** Transactional Walmart package-arrived notice for order #2000155-48635248 (order date Sun, Dec 6, 2026). "Your package arrived, emilee!" — 1 item arrived, left at front door, shopped as ordered. Arrived item (full name from image alt text `quantity 1 item Mixed Up Chameleon Board Book`): Mixed Up Chameleon Board Book (qty 1). This is the additional Dec 12 shipment for this order (confirmation UID 1977 stated 1 additional item arriving Sat, Dec 12); the item is the Mixed Up Chameleon Board Book named in the confirmation preview, not the Toymendous Rainbow 3D Pin Art that remained unavailable in the Dec 7 store delivery (UID 1990, flagged by UID 1989) — no inference that the unavailable pin art arrived. Same-order siblings: [[email-triage/topics/walmart-orders#2026-12-07 — Walmart delivery order confirmed (UID 1977, Order 2000155-48635248)|UID 1977 confirmation]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart reminder for upcoming order (UID 1984, Order 2000155-48635248)|UID 1984 reminder]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart unavailable item / take action by 2:00pm (UID 1989, Order 2000155-48635248)|UID 1989 unavailable-item act-by-2:00pm]], [[email-triage/topics/walmart-orders#2026-12-07 — Walmart order delivered (UID 1990, Order 2000155-48635248)|UID 1990 delivered (Dec 7 store drop-off)]]. Payment method ending 4780; charged for the final total, but no explicit dollar amount is stated in this email (do not inherit the confirmation total $84.78); bank typically removes temporary holds within ~7 days. DKIM pass (header.d=ib.transaction.walmart.com), DMARC pass (policy=reject), SPF pass, ARC pass. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers; To is non-Reed (emilee.sutliff@gmail.com) ⇒ no auto-unsubscribe (transactional regardless).
+- **Action required:** no — informational terminal arrival for the Dec 12 additional shipment; verify item/left-at-front-door drop-off and start a return from order details if needed. No deadline. Tracked in [[calendar/2026-12-12 - Walmart order 2000155-48635248 package arrived]].
+- **Message-ID:** <6254a4bc54886a8168a50e40653fcd62141035be7483bd35beccfd396487f036@walmart.com>
+- **UID:** 2255 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional package arrived / informational)
+- **Calendar:** [[calendar/2026-12-12 - Walmart order 2000155-48635248 package arrived]]
+
 ## 2026-12-08 — Walmart package arriving (UID 2013, Order 2000155-96395644)
 
 - **Date:** 2026-12-08T04:06:03Z

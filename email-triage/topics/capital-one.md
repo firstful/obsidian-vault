@@ -325,3 +325,79 @@ tags: [email-triage, capital-one]
 - **Summary:** CreditWise from Capital One score-change alert for Emilee — FICO® Score 8 (TransUnion data) **improved by 5 points** over the monitoring window **December 01, 2026 – December 06, 2026**. The delta is the only number in the message: the `text/plain` part shows a bare `[5]` next to "Credit score change", corroborated by the score-change image `alt` value `5` and its tracking param `mi_score=5` (the graphic is `3100470_creditUp_x2.gif` — an upward-change asset); the body contains **no absolute score value** (only a "See my score" smart.link to the CreditWise dashboard), so the resulting score is unknown from the mail. Subject "improved" establishes direction. This is Emilee's first score-change alert in the ledger — her only prior Capital One entry is the $0-balance alert ([[capital-one#2026-12-02 — Emilee, a credit account reached $0 (UID 1768)|UID 1768, 2026-12-02]]); Reed's parallel alerts in the same period: [[capital-one#2026-12-06 — Reed, your credit score has improved (UID 1967) — +16 points|UID 1967]] (+16, window Dec 1–4) and [[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)|UID 1947]]. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` header — footer requires unenrolling from CreditWise to stop these emails — transactional account alert, never unsubscribe (and the To is Emilee's mailbox, not a Reed mailbox, so the unsub gate would not fire anyway).
 - **Action required:** no (informational credit-health fact; optional — sign in to CreditWise to view the actual score)
 - **Related notes:** [[capital-one|UID 1768]] (Emilee prior $0-balance alert), [[capital-one|UID 1967]] (Reed +16 same window), [[capital-one|UID 1947]] (Reed $0-balance, 2026-12-06)
+
+## 2026-12-12 — We're excited for you to get 0% APR for 12 months, Emilee (UID 2240)
+
+- **Date:** 2026-12-12T01:28:01Z
+- **Sender:** Capital One <features-and-upgrades@message.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** We're excited for you to get 0% APR for 12 months, Emilee
+- **UID:** 2240 (INBOX, message-id `<E7.C7.10284.123AC1B6@i-0bee1b9403d24fc0c.mta6vrest.sd.prd.sparkpost>`, 108621 bytes, no attachments)
+- **Summary:** Promo/marketing balance-transfer offer for Emilee — transfer a balance to her existing Capital One account ending in 6099 at 0% promo APR for 12 months with a 4% transfer fee, reverting to the standard purchase APR currently 24.74% variable (Prime-based); transfer requests must be submitted by 8:00 p.m. ET on January 25, 2027. Marketing stream, not a servicing notice: List-Unsubscribe present (526 chars, withheld) with List-Unsubscribe-Post One-Click, List-Id "Account features and upgrades" (features-and-upgrades.capitalone.com), Reply-To no-reply@capitalone.com, footer self-labels "This email advertisement was sent to emileesutliff@gmail.com. You received this email as a current or potential Capital One customer." Authentic: DKIM pass (message.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. To is Emilee's mailbox (no "reed"), so the auto-unsubscribe gate did not fire and no POST was attempted — logged to topics/unsubscribes.md with method none. Distinct from the transactional CreditWise stream (capitalone@notification.capitalone.com) above; prior same-subject promo to Emilee logged at INBOX/364 (2026-11-10, unsubscribes.md).
+- **Action required:** no (optional balance-transfer offer; act only if Emilee wants the transfer before 2027-01-25 8pm ET — minimum payments still due each cycle)
+- **Related notes:** [[capital-one]] (Capital One servicing/CreditWise entries; most recent Emilee alert [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]]); [[unsubscribes]] (INBOX/2240 row, method none)
+
+## 2026-12-13 — Congrats, Emilee: Your $25 travel offer is officially here (UID 2294)
+
+- **Date:** 2026-12-13T20:09:45Z
+- **Sender:** Capital One <rewards-and-benefits@message.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Congrats, Emilee: Your $25 travel offer is officially here
+- **UID:** 2294 (INBOX, message-id `<22.A9.54008.98BFE1B6@i-02e5ad7302ccb3633.mta2vrest.sd.prd.sparkpost>`, 89681 bytes, no attachments)
+- **Summary:** Promo/marketing Capital One Travel offer for Emilee — $25 travel offer usable on Capital One Travel; offer valid until 2027-02-28 (per message body "Enjoy your offer until February 28, 2027, on Capital One Travel"). Marketing stream (List-ID "Rewards and benefits" <rewards-and-benefits.capitalone.com>, List-Unsubscribe HTTPS + mailto present, List-Unsubscribe-Post: List-Unsubscribe=One-Click). Authentic: DKIM pass (message.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. To is Emilee's mailbox (no "reed"), so auto-unsubscribe gate did not fire and no POST attempted — logged to [[unsubscribes]] (INBOX/2294 row, method none).
+- **Action required:** no (optional travel promo; act only if Emilee wants to redeem before 2027-02-28)
+- **Related notes:** [[capital-one]] (other Capital One promos/alerts for Emilee); [[unsubscribes]] (INBOX/2294 row)
+## 2026-12-14 — Your Quicksilver Credit Card statement is ready (UID 2329)
+
+- **Date:** 2026-12-14T15:42:56Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Your Quicksilver Credit Card statement is ready
+- **UID:** 2329 (INBOX, message-id `<4C.89.33722.08E002B6@i-078252ac8972a6001.mta6vrest.sd.prd.sparkpost>`)
+- **Summary:** Capital One Quicksilver credit card statement-ready notice for Emilee. Statement balance **-$17.69** (credit balance) and the message states **no payment is due at this time**. No minimum payment amount or due date stated in the extracted body text. Review full statement in Capital One app/online for account-specific details and confirm any AutoPay/payment status. Transactional account notice — no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers observed in the fetched envelope/body context; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
+- **Action required:** no (informational statement notice; credit balance/no payment due stated)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and statement notices)
+
+## 2026-12-14 — See your latest review from CreditWise (UID 2337)
+
+- **Date:** 2026-12-14T20:40:31Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** See your latest review from CreditWise
+- **UID:** 2337 (INBOX, message-id `<15.86.48248.F34502B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`, 58477 bytes, no attachments)
+- **Summary:** Capital One CreditWise monthly review for Emilee — highlights of changes from November 15, 2026 to December 13, 2026: Payment history 10/11 account payments made on time; New accounts 0; Credit usage 3% → 4% of total credit used. No absolute score and no point delta stated in the mail (FICO® Score 8 on TransUnion® data per footer; sign-in required to view score). Transactional CreditWise stream (`capitalone@notification.capitalone.com`, SparkPost relay) — no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` / `List-Id` headers; footer states the mail must be stopped by unenrolling from CreditWise (mechanism-less footer), so no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass. Distinct variant from the score-change alerts (e.g. [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]]) — this is the periodic review summary template, not a delta alert.
+- **Action required:** no (informational review; optional sign-in to CreditWise to view the actual score and the 10/11 payment-history detail)
+- **Related notes:** [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]] (Emilee prior CreditWise score-change alert); [[capital-one]] (all Capital One / CreditWise entries)
+
+## 2026-12-15 — Your payment is due tomorrow, December 16, 2026 (UID 2389)
+
+- **Date:** 2026-12-15T16:55:35Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via Gmail forwarding / Cloudflare Email Routing)
+- **Subject:** Your payment is due tomorrow, December 16, 2026
+- **UID:** 2389 (INBOX, message-id `<13.12.24532.701712B6@i-0417c8c2878a3fde7.mta2vrest.sd.prd.sparkpost>`)
+- **Summary:** Due-tomorrow/minimum-payment reminder for Quicksilver Credit Card ...4809 (Reed): Capital One states it has not received the **$74.00 minimum payment** this month (payment information as of **December 14, 2026**) and asks that a payment be scheduled **by tomorrow, December 16, 2026** to avoid a late fee (cutoff times may vary; see statement). This is the day-before reminder for the statement already ledgered as [[capital-one#2026-11-22 — Your Quicksilver Credit Card statement is ready (UID 1309)|UID 1309]] (statement balance $79.38, minimum $74.00, due 2026-12-16) — the mail itself states no statement balance, only the $74.00 minimum. If a qualifying payment was already made after Dec 14 it states Reed is all set; verify payment/AutoPay status in the Capital One app. Transactional account alert — no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence` header (body one-click link is an account-alert opt-out, not marketing); never auto-unsubscribe despite the Reed mailbox. Auth: DKIM pass (notification.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject); SparkPost relay. No attachments.
+- **Action required:** yes (schedule/pay at least the $74.00 minimum by 2026-12-16 to avoid a late fee, or confirm a qualifying payment/AutoPay already covers it; full statement balance per UID 1309 is $79.38)
+- **Related notes:** [[capital-one#2026-11-22 — Your Quicksilver Credit Card statement is ready (UID 1309)|UID 1309]] (statement: $79.38 balance, $74.00 minimum, due 2026-12-16); [[calendar/2026-12-16 - Quicksilver payment 79.38 due]] (existing bill-due note, Dec 15 reminder appended); [[money/Debt Catalog]] (...4809 trade-line context)
+
+## 2026-12-16 — Important security tips when using AI agents and assistants (UID 2422)
+
+- **Date:** 2026-12-16T01:44:09Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Important security tips when using AI agents and assistants
+- **UID:** 2422 (INBOX, message-id `<C9.60.37385.9ECE12B6@i-0c80443b91c8ec95b.mta2vrest.sd.prd.sparkpost>`)
+- **Summary:** Capital One security-education notice (not a transaction alert): advises customers to be thoughtful when authorizing AI agents/assistants. Key guidance: never share login credentials (username/password/one-time passcode) with anyone including AI agents; do not allow an AI agent to sign in to capitalone.com or the Capital One Mobile app on your behalf; AI agents can disclose information in unintended ways. States that if you grant a person/tool/AI agent access to your account, card, or payment credentials, you remain responsible for actions/transactions they take (even if instructions are not followed). Transactional/servicing notice from notification.capitalone.com — no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers observed; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. No attachments.
+- **Action required:** no (informational security guidance; review/be mindful of AI-agent access to Capital One credentials)
+- **Related notes:** [[capital-one]] (ongoing Capital One account/security/servicing notices)
+
+## 2026-12-16 — Important security tips when using AI agents and assistants (UID 2467)
+
+- **Date:** 2026-12-16T19:32:06Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (Delivered-To reed@ffilt.us via Gmail `caf_=ingest=ffilt.us` forwarding)
+- **Subject:** Important security tips when using AI agents and assistants
+- **UID:** 2467 (INBOX, message-id `<B2.50.13468.637E22B6@i-078252ac8972a6001.mta6vrest.sd.prd.sparkpost>`, 44841 bytes, no attachments)
+- **Summary:** Capital One security-education notice (not a transaction alert), the same advisory template as UID 2422 sent to Emilee: be thoughtful about what you authorize AI agents/assistants to see or do. Key guidance: never share login credentials (username, password, one-time passcode) with anyone including AI agents; do not allow an AI agent to sign in to capitalone.com or the Capital One Mobile app on your behalf; AI agents can disclose information in unintended ways. States that if you grant a person/tool/AI agent access to your account, card information or payment credentials, you remain responsible for the actions and resulting transactions, even if the agent doesn't follow your instructions. Transactional/servicing notice from notification.capitalone.com (footer: "contains information directly related to your account") — no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers observed; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay.
+- **Action required:** no (informational security guidance; be mindful of what AI-agent access to Capital One credentials is authorized)
+- **Related notes:** [[capital-one#2026-12-16 — Important security tips when using AI agents and assistants (UID 2422)|UID 2422]] (same advisory to Emilee); [[capital-one]] (ongoing Capital One account/security/servicing notices)

@@ -24,3 +24,7 @@ OSU Wexner Medical Center MyChart statement for account ending 1929 addressed to
 - Auto pay: suspended (declined 2026-10-16)
 
 Source: email-triage ledger entry (UID 995).
+
+## Update (2026-12-13, UID 2277)
+
+- Payment plan for acct 1929 was **canceled** (MyChart notice 2026-12-13). Full balance now due: **$1,334.89** (no due date stated). See [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]] and [[email-triage/topics/billing#2026-12-13 — OSU Wexner MyChart payment plan canceled, full balance $1,334.89 due (acct 1929) (UID 2277)]].

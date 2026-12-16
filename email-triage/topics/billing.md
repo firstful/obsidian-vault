@@ -5,6 +5,85 @@ tags: [email-triage, billing]
 
 # Billing / Invoices
 
+## 2026-12-14 — Google Store Financing monthly statement ready ($677.45 balance, $66.63 min due 2027-01-05, acct 2023) (UID 2328)
+
+- **Date:** 2026-12-14T15:26:25Z
+- **UID:** 2328 (INBOX) · message-id: <0.0.4.13D.1DD8BDF7B6B867A.0@omptrans.mail.synchronybank.com>
+- **Sender:** Synchrony for your Google Store Financing Account credit card <statements@mail.synchronybank.com> (reply-to donotreply@synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your Google Store Financing Account credit card monthly statement is ready to view online
+- **Classification:** relevant (transactional account-servicing / monthly statement notice; not marketing). Footer states "important account servicing information" sent even after marketing opt-out; unmonitored mailbox. No List-Unsubscribe header observed; no unsubscribe.
+- **Summary:** Synchrony/Google Store Financing (account ending **2023**) monthly statement is available to view online. Balance: **$677.45**. Minimum payment due: **$66.63**. Payment due date: **01/05/2027**. Log in at google.syf.com/login to view/print statement, see payment options, and review recent transactions. No PDF attachment.
+- **Action required:** yes (review statement and pay at least $66.63 minimum by 2027-01-05 for Google Store Financing acct ending 2023; confirm in Synchrony portal whether AutoPay is scheduled/covers minimum).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[synchrony]]
+- **ledger-note:** no unsubscribe (transactional servicing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo.
+
+## 2026-12-13 — OSU Wexner MyChart payment plan canceled, full balance $1,334.89 due (acct 1929) (UID 2277)
+
+- **Date:** 2026-12-13T13:04:08Z
+- **UID:** 2277 (INBOX) · message-id: <150613bb-84a7-4bd3-ad4f-0040f7aab3fe@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** OSUMyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Your payment plan has been canceled.
+- **Classification:** relevant (transactional medical billing/payment-plan notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** OSU Wexner MyChart (account ending **1929**, greeted "Hi Reed") notified that the payment plan has been canceled. "You are now responsible for your full balance." **Full balance due: $1,334.89**. No due date, payment method, or reason for cancellation stated in the body. Links to make a payment / view balance details in MyChart. Questions: 614-293-2100.
+- **Action required:** yes (payment plan canceled; full balance $1,334.89 is now due for acct ending 1929 — review in MyChart, confirm why plan was canceled, and pay/reinstate plan/make arrangements as needed).
+- **Related notes:** [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+
+## 2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due Dec 13 (UID 2276)
+
+- **Date:** 2026-12-13T12:58:04Z
+- **UID:** 2276 (INBOX) · message-id: <wDqJf27FP3hgFTmY97dJwSXrT2TXXjmzBcXL@notify.cloudflare.com>
+- **Sender:** Cloudflare <noreply@notify.cloudflare.com> (notify.cloudflare.com)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Your invoice is available (Reedsut@gmail[.]com's Account)
+- **Classification:** relevant (transactional billing/invoice notice; not marketing). No List-Unsubscribe/Precedence: bulk; Feedback-ID present but not a marketing signal for Cloudflare transactional mail (per cloudflare sender-family ref). DKIM/SPF/DMARC pass per headers. No unsubscribe.
+- **Summary:** Cloudflare notified that invoice **IN-94360387** for account **Reedsut@gmail[.]com's Account** (224469ecf8e8a619106fe8ffa19c7a43) is ready for review. **Amount: $0.00**, **Due: 2026-12-13**. View in Cloudflare dashboard billing/invoices. "Why am I receiving this email?" states billing contact settings send invoice notifications to this address.
+- **Action required:** no ($0.00 invoice; informational/billing record only).
+- **Related notes:** [[cloudflare]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+## 2026-12-12 — Reliant Capital Solutions: Radiology, Inc payment received $9.94 (UID 2259)
+
+- **Date:** 2026-12-12T19:13:01Z
+- **UID:** 2259 (INBOX) · message-id: <63.A7.43606.DBC9D1B6@i-0c27a6214e482d9f4.mta1vrest.sd.prd.sparkpost>
+- **Sender:** Reliant Capital Solutions <support@m.pay-reliant-cap.com> (SparkPost; Reply-To payments@reliant-cap.com)
+- **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** Radiology, Inc payment received
+- **Classification:** relevant (transactional payment confirmation; debt-collector servicing notice on behalf of Radiology, Inc — not marketing/promo). No List-Unsubscribe/List-Unsubscribe-Post/Precedence: bulk/List-Id; Feedback-ID present (SparkPost). DKIM/SPF/DMARC/ARC all pass (m.pay-reliant-cap.com / pay-reliant-cap.com, policy=reject). Footer carries the FDCPA debt-collector disclosure. No unsubscribe.
+- **Summary:** Reliant Capital Solutions confirmed receipt of Emilee's payment for her Radiology, Inc balance on **December 12, 2026**: **Amount paid: $9.94**, **Convenience fee: $3.95** (listed separately in the email), **Payment method: Mastercard ending in 4780**. "View Account" link to pay-reliant-cap.com for payment history; questions via reply or (888) 397 0473. Signed "Reliant Capital Solutions on behalf of Radiology, Inc", 670 Cross Pointe Road, Gahanna, OH 43230. No remaining balance or next due date stated.
+- **Action required:** no (payment already received; verify the posting on the Mastercard ending 4780 if desired)
+- **Related notes:** [[bills/paid/2026-12-12 - Radiology, Inc (Reliant Capital Solutions) - 9.94]], [[billing]]
+- **ledger-note:** no unsubscribe performed (relevant transactional payment confirmation; To is emileesutliff@gmail.com with no "reed", and no List-Unsubscribe header was offered).
+
+## 2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (UID 2254)
+
+- **Date:** 2026-12-12T14:07:41Z
+- **UID:** 2254 (INBOX) · message-id: <99b4b8f8-faae-478c-bc0a-4c5e432a5d5e@H1PWEXCHSVR01.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded via Gmail → ingest@ffilt.us → reed@ffilt.us; no "reed" in envelope To)
+- **Subject:** Your payment method will be processed on Dec 15
+- **Classification:** relevant (transactional medical billing autopay notice; not marketing). No List-Unsubscribe/List-Unsubscribe-Post/Precedence: bulk → never unsubscribe. DKIM/SPF/DMARC/ARC all pass (Proofpoint/Google) — genuine NCH mail.
+- **Summary:** "Upcoming Payment" notice from Nationwide Children's, account ending **5519**, greeted "Hi Reed": **$225.00** will be processed **Dec 15** from **Checking x9145** (day of month: 15th). This is the recurring $225/month payment-plan autopay — follow-up to UID 745 (Nov 12 upcoming-autopay notice) and confirms the Dec 15 autopay flagged in the UID 1544 past-due statement. HTML-only, no attachments; "View Details" / "Send us a message" / call **614-722-2055**.
+- **Account:** patient account ending 5519; autopay from checking x9145; ongoing plan tracked in [[Nationwide Children's Hospital]]
+- **Action required:** no (autopay scheduled; verify funds in Checking x9145). Note: this $225 autopay covers the on-plan balance only — the separate **$75.00 past-due / not-on-plan** balance from UID 1544 (2026-11-26) is still outstanding and needs its own resolution via MyChart.
+- **Related notes:** [[Nationwide Children's Hospital]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice, no List-Unsubscribe offered; To is Emilee's mailbox, no "reed").
+
+## 2026-12-10 — Plaid invoice S-384YX9Z2EV-2611 paid (Nov 2026 usage) (UID 2116)
+
+- **Date:** 2026-12-10T00:32:17Z
+- **UID:** 2116 (INBOX, message-id <010001a25d5d7d0e-b3c071a3-541b-487f-9643-dd4b29865dcb-000000@email.amazonses.com>, size 51151, attachments 1: Plaid-2026-12-Invoice.pdf application/pdf 31750B)
+- **Sender:** Plaid <billing@plaid.com> (Amazon SES; dkim/spf/dmarc/arc pass for plaid.com/amazonses.com, policy=reject)
+- **To:** Reed Sutliff <reedsut@gmail.com> (forwarded to reed@ffilt.us; To contains "reed")
+- **Subject:** Plaid Invoice S-384YX9Z2EV-2611 paid for November 2026
+- **Classification:** relevant (transactional billing receipt / invoice-paid notice; not marketing). No List-Unsubscribe/Precedence: bulk observed; Feedback-ID present (Amazon SES). No unsubscribe.
+- **Summary:** Plaid confirmed invoice S-384YX9Z2EV-2611 for service month November 2026 was paid: "We successfully charged your card on file today, December 12 2026." PDF invoice attached (Plaid-2026-12-Invoice.pdf); amount/details are in the attachment (not parsed). Usage also available in Plaid Dashboard. Links point to dashboard.plaid.com (usage/billing/support) and plaid.com/docs/support.plaid.com billing help — no lookalike hosts.
+- **Action required:** no (invoice already charged/paid; informational receipt). Review dashboard/invoice PDF if you want to confirm amount.
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
 ## 2026-12-01 — OSU Wexner MyChart new statement: $30.00 payment plan due Dec 4 (autopay) (UID 1729)
 
 - **Date:** 2026-12-01T17:51:12Z
@@ -227,3 +306,51 @@ tags: [email-triage, billing]
 - action-required: yes (Emilee: update the payment method or cancel — the premium subscription lapses otherwise. Do not click links unless the Slowdive subscription is actually wanted.)
 - ledger-note: backfill run — no unsubscribe performed (none offered; transactional billing notice)
 - message-id: <6af142cb754b_124b87848474da@emaily-consumer-c67596-5jptf.mail>
+## 2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026) (UID 2127)
+
+- **Date:** 2026-12-10T06:32:55Z
+- **UID:** 2127 (INBOX, message-id <nam-cu11_4d462388-fe5d-4fbb-b185-5d881b1735ac@meo-prod.az.eastus2.microsoft.com>, size 192760, attachments 1: G204578440.pdf application/pdf 98852B)
+- **Sender:** Microsoft <microsoft-noreply@microsoft.com> (Azure/Microsoft billing notice)
+- **To:** reedsut@gmail.com (delivered to reed@ffilt.us; To contains "reed")
+- **Subject:** Your Microsoft invoice G204578440 is ready
+- **Classification:** relevant (transactional billing/invoice notice; not marketing). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** Microsoft Azure invoice G204578440 for Reed Sutliff is ready. Amount: $0.00 USD. Billing period: 2026-11-01 to 2026-11-30. Billing date: 2026-12-09. Due date: 2026-12-09. If paying by credit card, Microsoft charges card on file within two days of billing date (N/A at $0.00). "If you've already paid, disregard this email." PDF invoice attached (G204578440.pdf; not parsed). View link points to Azure portal InvoiceDetailsBlade for invoice G204578440 (tenant f6483ed3-4857-4155-953f-09cc83f7f550).
+- **Action required:** no ($0.00 invoice; review only if desired; disregard if already paid).
+## 2026-12-15 — OSU Wexner MyChart automatic payment processed $81.00 (payment plan) (UID 2370)
+
+- **Date:** 2026-12-15T13:02:22Z
+- **UID:** 2370 (INBOX) · message-id: <1c9df10c-bb59-4112-ac80-330f865d1a60@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your automatic payment has been processed
+- **Classification:** relevant (transactional medical billing/payment confirmation; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** OSU Wexner MyChart automatic payment processed for a payment plan. Amount: **$81.00**. Payment method/date/account number fields were present in the notice but not legible in the text extract (not stated here). Remaining balance: **$3,598.21**. Note: **$770.47 is not on your payment plan**. View/payment details link points to MyChart.
+- **Action required:** no (payment confirmation/informational). Review in MyChart if desired to confirm which plan/account was charged and the $770.47 amount not on the payment plan.
+- **Related notes:** [[medical-appointments]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo.
+
+## 2026-12-16 — Google Store Financing past due: $67.00 min due 2027-01-05, "missed a payment" collection notice (acct 2023) (UID 2466)
+
+- **Date:** 2026-12-16T19:20:37Z
+- **UID:** 2466 (INBOX) · message-id: <0.0.1.1CC.1DD8D9287F316C4.0@omp.servicing.synchronyfinancial.com>
+- **Sender:** Synchrony Bank <notice@servicing.Synchronyfinancial.com> (reply-to reply@servicing.Synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** EMILEE, Did you forget something?
+- **Classification:** relevant (transactional account-servicing / past-due collection notice; not marketing). Footer states "This email was sent to you by Synchrony Bank to provide important information about your account. You may receive collection emails even if you have requested not to receive email marketing offers" and "This is an unmonitored email box."
+- **Summary:** Synchrony past-due ("You missed a payment. Let's get back on track.") notice for the **Google Store Financing** account ending **2023**, addressed "Hi EMILEE". Current Balance **$677.45**, Total Minimum Payment Due **$67.00**, Due Date **01/05/2027**. Header account label "Untitled Account Ending In 2023" (the Google Store Financing card is the vault-known acct 2023). Includes credit-score access instructions and a debt-collection disclaimer ("This email is an attempt to collect a debt"). HTML-only (no plain part); no attachments.
+- **Action required:** yes (pay at least **$67.00** by **2027-01-05** on Google Store Financing acct ending 2023 via google.syf.com/login; the notice says a payment was missed, so check the portal for the past-due amount and whether AutoPay is active. Note the min due rose from $66.63 (statement UID 2328) to $67.00).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[synchrony]], [[money/Debt Catalog]]
+- **ledger-note:** no unsubscribe (transactional servicing/collection notice; not promo/marketing). To is Emilee (no "reed") so the auto-unsubscribe gate would not apply even if promo. Carries RFC 8058 one-click `List-Unsubscribe` + `mailto:` fallback but content is account servicing → never unsubscribe.
+
+## 2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929) (UID 2468)
+
+- **Date:** 2026-12-16T19:53:16Z
+- **UID:** 2468 (INBOX) · message-id: <fc7690a9-2ee9-492a-b60c-19dccf19e63d@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** reedsut@gmail.com (contains "reed"; forwarded to reed@ffilt.us)
+- **Subject:** Action Needed: Your balance is now past due
+- **Classification:** relevant (transactional medical billing/past-due notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe. HTML-only body (no plain part).
+- **Summary:** OSU Wexner MyChart new-statement/past-due notice for account ending **1929**, greeted "Hi Reed": "You have an outstanding balance from your previous statement which is now past due." **Amount due: $485.08**. No due date, payment method, or itemization stated in the body; links to Make a payment / View balance details in MyChart, financial-assistance management, and communication preferences. Questions: 614-293-2100. Footer: OSU Wexner Medical Center, 410 W 10th Ave, Columbus, OH 43210.
+- **Action required:** yes (Reed: pay or arrange assistance for the $485.08 past-due amount on acct 1929 in MyChart). Context: this is the same acct 1929 whose payment plan was canceled on 2026-12-13 with $1,334.89 full balance due (UID 2277) and which had $770.47 not on plan (UID 1682, 2026-11-30) — the $485.08 figure is this statement's past-due amount only, not the full account balance.
+- **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
