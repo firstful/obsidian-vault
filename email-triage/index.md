@@ -201,6 +201,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Walmart package arrived: 1 item (Mixed Up Chameleon Board Book, left at front door), order #2000155-48635248, action no (UID 2255) → [[walmart-orders#2026-12-12 — Walmart package arrived (UID 2255, Order 2000155-48635248)]]
 - [walmart-recalls](topics/walmart-recalls.md) — Walmart product recall / safety notifications (action required when affected product may be owned)
   - 2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard; 7 Berry Crunch/Colossal Crunch products, check pantry/discard/refund), action YES (UID 1926) → [[walmart-recalls#2026-12-05 — Post Consumer Brands cereal recall (potential choking hazard) (UID 1926)]]
+  - 2026-12-16 — Kroger recall notice: Malt-O-Meal Berry Cereal (choking hazard; return to any Kroger store for full refund), action YES (UID 2469) → [[walmart-recalls#2026-12-16 — Kroger recall notice: Malt-O-Meal Berry Cereal (choking hazard) (UID 2469)]]
 - [wonderbly](topics/wonderbly.md) — Wonderbly Books personalized children's books: $15 credit/promo mail (marketing)
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
   - 2026-12-15 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days per email; claim via account creation), action no (UID 2364) → [[wonderbly#2026-12-15 — Wonderbly: "You've got $15 credit to spend" (UID 2364)]]
