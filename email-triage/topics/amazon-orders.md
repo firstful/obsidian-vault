@@ -2277,3 +2277,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a280438450-ea3f24b5-91b0-4088-8080-9a76bc328ce1-000000@email.amazonses.com>
 - **UID:** 2461 (INBOX)
 - **Related notes:** [[amazon-orders]] (delivered counterpart of confirmation UID 2358 and shipped UID 2414, order #112-3999647-1789010)
+
+## 2026-12-16 — Amazon delivered: 2 items (Luggage, Bags) — order #112-1819623-6869810, discrepant shipment ids (UID 2462)
+
+- **Date:** 2026-12-16T19:10:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered 2 items: Luggage, Bags
+- **Summary:** Amazon delivered notice. "Emilee, your package was delivered!" 2 items: 1 Luggage, 1 Bags. Left near the front door or porch. Ship to Emilee - PICKERINGTON, OH. Visible Order #112-1819623-6869810. NO total stated in either MIME part. Item breakdown is HTML-only (plain part carries none); no item-level product names or ASINs in the body. Two shipmentIds in one notice: plain-part Track package link `shipmentId=NvvXxBZx5`; HTML-part return/feedback links `shipmentId=528973289226301` (same orderId in both parts). Neither shipmentId appears anywhere in the vault, so the link chain cannot be resolved against a prior notice. Prior ledger on this order #: UID 2344 order confirmation, 1 item (Bags), Grand Total $23.47 (2026-12-14) → this 2-item notice EXCEEDS that confirmation by count; do not treat as its exact fulfillment and do not inherit $23.47. Category mix (Luggage, Bags) matches UID 2435's shipped notice (2 items Luggage, Bags, $90.71) but that notice names order #112-2132506-1391409 → flagged as possible linkage only; orders NOT merged. Genuine Amazon mail: Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT; envelope to_addr emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe.
+- **Action required:** no — delivery is complete; verify contents on arrival (2 items vs the 1-item confirmation above).
+- **Message-ID:** <010001a2804385a6-2ad8cfea-21e8-4420-8b5a-40ff0d1d0127-000000@email.amazonses.com>
+- **UID:** 2462 (INBOX)
+- **Related notes:** [[amazon-orders]] (see UID 2344 confirmation #112-1819623-6869810 $23.47 1 item Bags; UID 2435 shipped 2 items Luggage, Bags order #112-2132506-1391409)
