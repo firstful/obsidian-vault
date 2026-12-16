@@ -2244,3 +2244,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a27f3d37be-5d85e276-b880-4307-ade6-704baa2610a3-000000@email.amazonses.com>
 - **UID:** 2448 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmation UID 2352, order #112-0067662-0029024)
+
+## 2026-12-16 — Amazon Kids+ subscription canceled (UID 2458)
+
+- **Date:** 2026-12-16T18:40:33Z
+- **Sender:** "Amazon Kids" <amazonkids@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Your Amazon Kids+ Subscription has been Canceled
+- **Summary:** Amazon Kids+ account notice (X-AMAZON-MAIL-RELAY-TYPE: notification) closing out the expiring-soon track from UID 2217: subscription has been canceled, credit card will NOT be charged, and all Amazon Kids+ content was removed from the Amazon Kids profiles; CTA is a resubscribe link. Body states NO amount and NO charge date. Genuine Amazon mail: Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe (recipient gate off; account notice).
+- **Action required:** no — cancellation is complete and there is no charge; resubscribe only if the family wants Kids+ back. Informational close-out of the 2026-12-16 expiry recorded in UID 2217.
+- **Message-ID:** <010001a28027fbf7-68d44b98-3205-4582-913e-b11b7be3363c-000000@email.amazonses.com>
+- **UID:** 2458 (INBOX)
+- **Related notes:** [[calendar/2026-12-16 - Amazon Kids+ subscription expires]] (the expiry this cancellation resolves)
