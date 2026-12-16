@@ -712,6 +712,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Tebra Greenhouse CandidateAutoReply submission ack: AI Senior Forward Deployed Engineer (UID 2407), action no → [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
   - 2026-12-15 — Thank you for applying to 6sense (UID 2408), action no → [[job-applications#2026-12-15 — Thank you for applying to 6sense (UID 2408)]]
   - 2026-12-16 — PatientPoint application update, not moving forward (Senior Staff Software Engineer, Android & IoT; UID 2436) → [[job-applications#2026-12-16 — PatientPoint application update (not moving forward): Senior Staff Software Engineer, Android & IoT (UID 2436)]]
+  - 2026-12-16 — Clover Health Greenhouse CandidateAutoReply submission ack (Senior Software Engineer, Agentic AI; UID 2440), action no → [[job-applications#2026-12-16 — Thank you for applying to Clover Health! (UID 2440)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
