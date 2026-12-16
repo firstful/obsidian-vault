@@ -774,6 +774,7 @@ tags: [email-triage, index]
   - 2026-12-16 — Refill reminder via Express Checkout (Rx 509895737, DUP****), action if refill due, no unsub (UID 2438) → [[optum-specialty-pharmacy#2026-12-16 — Optum Specialty Pharmacy refill reminder / Express Checkout invite (UID 2438)]]
 - [pickerington-schools](topics/pickerington-schools.md) — Pickerington Local School District (PLSD) superintendent/district communications + BusRight school-bus service notices (transactional, important)
   - 2026-12-11 — Communication During Crisis, PLSD safety letter: Pickerington Central threat rumors unfounded, action YES (UID 2224) → [[pickerington-schools#2026-12-11 — Communication During Crisis (UID 2224)]]
+  - 2026-12-16 — A Statement from the Board of Education: December financial forecast (+$3.38M state aid), FY2028 deficit / FY2030 negative balance outlook (UID 2474) → [[pickerington-schools#2026-12-16 — A Statement from the Board of Education (UID 2474)]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 749) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
   - 2026-11-12 — Superintendent Video Message Regarding Project 256 (UID 750) → [[pickerington-schools#2026-11-12 — Superintendent Video Message Regarding Project 256]]
   - 2026-11-12 — A message from PICKERINGTON EARLY LEARNING CENTER (BusRight, UID 759) → [[pickerington-schools#2026-11-12 — A message from PICKERINGTON EARLY LEARNING CENTER]]
