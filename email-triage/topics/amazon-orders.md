@@ -2288,3 +2288,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2804385a6-2ad8cfea-21e8-4420-8b5a-40ff0d1d0127-000000@email.amazonses.com>
 - **UID:** 2462 (INBOX)
 - **Related notes:** [[amazon-orders]] (see UID 2344 confirmation #112-1819623-6869810 $23.47 1 item Bags; UID 2435 shipped 2 items Luggage, Bags order #112-2132506-1391409)
+
+## 2026-12-16 — Amazon delivered: 3 items (Baby Products, Arts & Crafts) — order #112-3005786-5265831 (UID 2463)
+
+- **Date:** 2026-12-16T19:10:38Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via ingest@ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 3 items: Baby Products, Arts & Crafts
+- **Summary:** Amazon delivery notice (order-update@amazon.com; transactional, Feedback-ID SES header present, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). Body: "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." (Emilee - PICKERINGTON, OH). 3 items: 2 Baby Products, 1 Arts & Crafts (HTML-only breakdown; category names only, no item-level product titles, no total stated). Visible Order #112-3005786-5265831 in BOTH plain and HTML parts; Track package link orderId=112-3005786-5265831 & shipmentId=Nh3QygBQ5 (plain), HTML feedback/return links carry shipmentId 529085016766301 — both order references agree on the same order #, so this is a matching-link notice, not the discrepant-link variant. This shipmentId chain continues UID 2416 (2026-12-15 shipped notice, 3 items Baby Products/Arts & Crafts, $29.85, whose Track link also named #112-3005786-5265831 + Nh3QygBQ5 while its body order was #112-9909875-4116220 with confirmation UID 2355 $10.66). This delivered notice states no total, so no arithmetic can be checked against either; it is the delivery counterpart of that link chain, and the body order #112-9909875-4116220 has no delivered notice in this email. Genuine Amazon mail: DKIM pass header.d=amazon.com + header.d=amazonses.com, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com, SPF pass (Gmail forwarder 54.240.13.165 designated); Message-ID @email.amazonses.com.
+- **Action required:** no — informational delivery notice; no unsubscribe (transactional sender class; envelope To emilee.sutliff@gmail.com has no "reed"; no List-Unsubscribe header present). No dated event/bill in body, no calendar note.
+- **Message-ID:** <010001a28043866c-38e7ec92-e1dc-433f-a7a0-6daf32edd08e-000000@email.amazonses.com>
+- **UID:** 2463 (INBOX)
+- **Related notes:** [[amazon-orders]] (cross-refs: UID 2416 shipped 3 items $29.85 with same Track link #112-3005786-5265831 / shipmentId Nh3QygBQ5; UID 2355 confirmation body order #112-9909875-4116220 $10.66 1 item)
