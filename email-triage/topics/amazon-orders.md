@@ -2255,3 +2255,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a28027fbf7-68d44b98-3205-4582-913e-b11b7be3363c-000000@email.amazonses.com>
 - **UID:** 2458 (INBOX)
 - **Related notes:** [[calendar/2026-12-16 - Amazon Kids+ subscription expires]] (the expiry this cancellation resolves)
+
+## 2026-12-16 — Amazon delivered: 1 item (Automotive) — order #112-7196056-6609055, completes confirmation UID 2347 (UID 2459)
+
+- **Date:** 2026-12-16T19:10:37Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered 1 item: Automotive
+- **Summary:** Amazon delivery notice (Delivered step; transactional, order-update@amazon.com; Feedback-ID SES header present, no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id). Body: "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch." (Emilee - PICKERINGTON, OH). 1 item (Automotive; HTML-only breakdown `1 Automotive item`, no item-level product name, no total stated in this notice). Order #112-7196056-6609055; Track package link names the same orderId (shipmentId NxKrB7Mb5 in plain part; HTML shipmentId 529064549452301) — no discrepant link. This closes the chain for that order: confirmation UID 2347 (1 item Automotive, Grand Total $22.41) → shipped UID 2415 (1 item, Total $22.41, full shipment) → this delivered notice. Genuine Amazon mail via SES (@email.amazonses.com); no List-Unsubscribe headers; envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe.
+- **Action required:** no — informational delivery notice; no Rook action. No dated event/bill in body, no calendar note.
+- **Message-ID:** <010001a280438382-dc7966bc-1ebd-4d8e-b0ad-0c33453544c6-000000@email.amazonses.com>
+- **UID:** 2459 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation UID 2347, shipped UID 2415, order #112-7196056-6609055)
