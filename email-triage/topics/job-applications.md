@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-17 — Tebra hiring decision (not moving forward): Senior Software Engineer (UID 2502)
+
+- **Date:** 2026-12-17T17:00:24Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Tebra Talent Acquisition; Greenhouse via Mailgun; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:ScheduledCandidateEmail:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables: {"org_id":"4001147005","person_id":"90628332005","silo_id":"5","user_id":""}`, `X-Gh-Email-Transport: mailgun`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2502; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Update on Your Application for Senior Software Engineer at Tebra
+- **Message-Id:** <20261217170024.785183e5aa9fa664@us.greenhouse-mail.io>
+- **UID:** 2502 (INBOX)
+- **Summary:** Greenhouse (Mailgun) hiring DECISION / rejection notice for Reed's **Senior Software Engineer** application at **Tebra** (PatientPop and Kareo merged to form Tebra). Body (from Emily Whitelaw (Hall), Talent Acquisition Operations Specialist, People & Culture): "Thank you for your interest in Tebra and for taking the time to apply for the Senior Software Engineer position. After reviewing your resume, we were truly impressed with your background and experience. However, we have decided to move forward with other candidates at this time." Encourages watching the Tebra careers page / LinkedIn for future opportunities. Same decision-notice subtype as Tebra UID 1310 / Affirm UID 2386: `X-Mailgun-Tag: ScheduledCandidateEmail` (NOT CandidateAutoReply), `org_id` 4001147005 / `person_id` 90628332005 / `silo_id` 5. No attachments (12,588 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (i=1 and i=2). `List-Unsubscribe` header present but EMPTY → no unsubscribe (transactional application decision; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no date, deadline, or next step. Dedupe: Message-Id hex tail `785183e5aa9fa664`, 14-digit Mailgun timestamp prefix `20261217170024`, and UID 2502 not previously in topic/index (repo-wide grep = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject — the near-identical "Update on Your Application for ... at Tebra" subject was UID 1310 for a different role).
+- **Action required:** no — rejection decision, informational; no next step. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-15 — Application submission acknowledgement: AI Senior Forward Deployed Engineer at Tebra (UID 2407)]]
+- [[job-applications#2026-11-22 — Tebra hiring decision (not moving forward): Staff Software Engineer, AI Engineering (uid 1310)]]
+
 ## 2026-12-17 — Thank you for applying to Honeycomb! (UID 2483)
 
 - **Date:** 2026-12-17T01:06:03Z
