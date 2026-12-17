@@ -122,3 +122,14 @@ tags: [email-triage, mcdonalds]
 - **Message-ID:** `<010001a28135f31b-5b10a64a-8d0f-4432-abfe-0ac8eb4a467f-000000@email.amazonses.com>`
 - **Auth:** DKIM present (us.mcdonalds.com, amazonses.com), SPF pass (amazonses.com), ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
 - **Related notes:** [[mcdonalds]]
+
+## 2026-12-17 — McDonald's mobile order receipt (UID 2491)
+
+- **UID:** 2491 (INBOX)
+- **Date:** 2026-12-17T10:09:28Z
+- **Sender:** McDonald's Account Services <DoNotReply_US@us.mcdonalds.com> (To: reedsut@gmail.com; forwarded to ingest@ffilt.us / reed@ffilt.us)
+- **Subject:** Thanks for placing a mobile order!
+- **Summary:** McDonald's Mobile Order & Pay receipt email (transactional). Metadata confirmed via email-sync (UID 2491, INBOX, size 57453, no attachments, Message-ID <010001a2837a6cdf-9f1de1f7-fb83-4099-928f-853a4cb42503-000000@email.amazonses.com>). Full body not exposed by email-sync API endpoints at triage time (body/text/source endpoints returned metadata only), so order number/total/items not extracted; classify as standard mobile-order receipt sibling of prior McDonald's receipts. No List-Unsubscribe header observed in fetched headers.
+- **Action required:** no (transactional receipt; no order issue/refund/follow-up indicated by subject/metadata)
+- **Auth/signals:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass per relay headers. AmazonSES relay Feedback-ID present — ESP tell, not marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
+- **Related notes:** [[mcdonalds]]
