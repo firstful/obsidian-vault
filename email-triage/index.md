@@ -362,7 +362,6 @@ tags: [email-triage, index]
   - 2026-12-13 — Mixtiles: "Final Call ⏳" (UID 2297), action no → [[mixtiles#2026-12-13 — Mixtiles: "Final Call ⏳" (UID 2297)]]
   - 2026-12-15 — Mixtiles: "9 Tiles for $59—Holiday Walls Start Here" (UID 2371), action no → [[mixtiles#2026-12-15 — Mixtiles: "9 Tiles for $59—Holiday Walls Start Here" (UID 2371)]]
   - 2026-12-17 — Mixtiles: "Still Time to Order Gifts for Christmas 🎄" (UID 2494), action no → [[mixtiles#2026-12-17 — Mixtiles: "Still Time to Order Gifts for Christmas 🎄" (UID 2494)]]
-  - 2026-12-17 — Mixtiles: "9 Tiles for $59— Guaranteed Christmas Delivery 🎄" (UID 2508), action no → [[mixtiles#2026-12-17 — Mixtiles: "9 Tiles for $59— Guaranteed Christmas Delivery 🎄" (UID 2508)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
@@ -552,7 +551,6 @@ tags: [email-triage, index]
 - [google-drive-shares](topics/google-drive-shares.md) — Google Drive file/folder shares (personal/family shares requiring review)
   - 2026-12-05 — Folder shared by Peggy Sutliff: "MIMI AND POPPO TONIE PROJECT" (Tonie MP3s/stories), action YES (UID 1931) → [[google-drive-shares#2026-12-05 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff)]]
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
-  - 2026-12-17 — Google Fi: "Come back and get 50% off any unlimited phone plan" (UID 2506), action no → [[google-fi#2026-12-17 — Google Fi: "Come back and get 50% off any unlimited phone plan" (UID 2506)]]
   - 2026-12-11 — Google Fi: "Come back and get 50% off any unlimited plan when you bring a Google Pixel phone" (UID 2177), action no → [[google-fi#2026-12-11 — Google Fi: "Come back and get 50% off any unlimited plan when you bring a Google Pixel phone" (UID 2177)]]
 - [google-gemini](topics/google-gemini.md) — Google Gemini mandatory privacy/settings service announcements (e.g. Keep Activity split into history-retention + AI-training settings; informational, not marketing)
   - 2026-11-20 — Important updates in Gemini Apps / Keep Activity → two settings (UID 1257, action no, Emilee) → [[google-gemini#2026-11-20 — Important updates in Gemini Apps (UID 1257)]]
@@ -944,7 +942,6 @@ tags: [email-triage, index]
   - 2026-11-22 — Standard transfer initiated: $195.00 to Huntington ····3792, est. arrival 11/25, action no (UID 1320) → [[venmo#2026-11-22 - Standard transfer initiated ($195.00) - UID 1320]]
   - 2026-12-15 — Abigail Zafris paid you $100.00 (note "Tonie"), action no (UID 2409) → [[venmo#2026-12-15 - Abigail Zafris paid you $100.00 - UID 2409]]
   - 2026-12-15 — You paid Zoe Harmon $300.00 (note "Wonderfold"), action no (UID 2410) → [[venmo#2026-12-15 - You paid Zoe Harmon $300.00 - UID 2410]]
-  - 2026-12-17 — Tawnya Jackson paid you $8.00 (note "Food"), action no (UID 2507) → [[venmo#2026-12-17 - Tawnya Jackson paid you $8.00 - UID 2507]]
 
 - [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
   - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
