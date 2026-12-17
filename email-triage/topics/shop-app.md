@@ -73,6 +73,18 @@ tags: [email-triage, shop-app]
 - Classification: promo/marketing.
 - Auto-unsubscribe: NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
 
+## 2026-12-17 — Shop: "Your cart? It's saved on Shop ☃️" (UID 2484)
+
+- **UID / Message-ID:** 2484 (INBOX) / <E1020100-18F1E877C485CF72-07189A3D@shopify.com>
+- **Date:** 2026-12-17T02:08:47Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your cart? It's saved on Shop ☃️
+- **Summary:** Shop app (Shopify) cart-saved / holiday-carts marketing promo ("Save all your holiday carts and get special offers", Shop app download CTA, product carousel including Flare Audio / tonies-style featured items visible in HTML). 95,999 bytes, HTML-only, no attachments. DKIM pass (mailer3.email.shop.app + mailgun.org), DMARC pass (reject, header.from=shop.app), ARC/SPF pass. RFC 8058 one-click List-Unsubscribe present (shop.app unsubscribe endpoint) with List-Unsubscribe-Post: List-Unsubscribe=One-Click. No order, billing, account, or household action.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
 ## 2026-12-07 — Shop: "Your cart? It's saved on Shop ☃️" (UID 1976)
 
 - **UID / Message-ID:** 1976 (INBOX) / <E1020100-18EED7E9680B19F5-FC78180C@shopify.com>

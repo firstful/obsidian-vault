@@ -59,3 +59,16 @@ tags: [email-triage, cvs-pharmacy]
 - **Auth:** SPF pass, DKIM pass (d=alerts.cvs.com s=10dkim1; second sig d=s10.y.mc.salesforce.com), DMARC pass p=REJECT, ARC pass. `X-Delivery: Transactional`, Feedback-ID 100030864:2650905:13.111.143.86:sfmktgcld.
 - **Summary:** Transactional order confirmation dated December 15, 2026 for Emilee ("Hello EMILEE — We've received your order and will begin processing it shortly."). Rx#***2407 — a new masked Rx, distinct from prior confirmations (UIDs 560/656 Rx#***8392; UID 2200 Rx#***8255). Pickup at CVS Pharmacy Store #6185, 1100 Hill Rd N, Pickerington, OH 43147. Payment method: payment due at checkout. CVS will call or text when the order is ready for pickup or delivery; no hard ready date/time or amount stated in the body. No `List-Unsubscribe` header; no unsubscribe action.
 - **Action required:** no (informational receipt; the separate ready-for-pickup notice is the actionable one)
+
+## 2026-12-16 — CVS Medallia post-visit survey reminder (UID 2481)
+
+- **Date:** 2026-12-16T22:43:47Z
+- **Sender:** CVS Pharmacy <cvs@express.medallia.com> (via Medallia express.medallia.com, administered by Medallia on behalf of CVS)
+- **To:** jackson.emileemae@gmail.com (Emilee mailbox, forwarded via Gmail to ingest@ffilt.us / reed@ffilt.us)
+- **Subject:** Reminder : Please Tell Us How We Did
+- **UID:** 2481 (INBOX)
+- **message-id:** <mxqpw345.10erhwujfvkp0@express.medallia.com> (tail mxqpw345)
+- **Auth:** DKIM d=express.medallia.com; Feedback-ID cvs-66c636ce:cvs.medallia.com-cvs:MedalliaInc. List-Unsubscribe (mailto + HTTPS survey.medallia.com reject=yes) + List-Unsubscribe-Post: One-Click present; no auto-unsubscribe performed because envelope To is jackson.emileemae@gmail.com (does not contain "reed") — gate not met, no POST/no mailto sent, no unsubscribes.md row.
+- **Summary:** Reminder for the CVS post-visit survey at 1100 Hill Rd. N, Pickerington, OH ("Hello Emilee, Thanks for visiting the CVS® ... Please tell us about your experience by completing this short survey; it will take about a minute"; plain part shows unrendered "Hello FIRSTNAME", HTML renders "Hello Emilee"). Same survey expiration as the UID 2303 invitation: December 20, 2026 at 2:42 PM. No bill, order, appointment, or required household action. No survey token/URL recorded.
+- **Action required:** no (optional feedback survey; expires 2026-12-20 14:42 — informational only, no calendar/bills/purchases/money note)
+- **Classification:** promo/marketing (survey solicitation with List-Unsubscribe + one-click; same family as UID 2303)

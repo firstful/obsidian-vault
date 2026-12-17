@@ -26,8 +26,8 @@ Sources: [[Todos]] (handwritten desk inventory 2026-11-17), [[Money]] / money/in
 | Synchrony | Google Store Financing ...2023 | $677.45 (12-2026), min $67.00, due 2027-01-05 (past-due notice 12-16) | — | $67.00 min due 01-05-2027 | [[billing]] |
 | U.S. Bank | credit card (1), $500 limit | $323.09 (08-2026) | — | — | [[U.S. Bank]] |
 | PayPal | negative balance | $522.00 — collections referral 11-26 | n/a (overdraft) | one-time payment to resolve | [[paypal]] |
-| OSU Wexner MyChart | medical payment plan (Emilee) | $3,679.21 remaining ($770.47 not on plan) | — (medical, often 0%) | $81 autopay 11-15 | [[billing]] |
-| Nationwide Children's MyChart | patient acct ...5519 | — | — (medical, often 0%) | $225 autopay 11-15 | [[billing]] |
+| OSU Wexner MyChart | medical payment plan (Emilee) | $3,598.21 remaining ($770.47 not on plan) | — (medical, often 0%) | $81 autopay 12-15 | [[billing]] |
+| Nationwide Children's MyChart | patient acct ...5519 | $3,201.11 remaining ($75.00 not on plan) | — (medical, often 0%) | $225 autopay 12-15 | [[billing]] |
 
 ## Tier 2 — in handwritten inventory, no detail in vault (identify, then log in)
 

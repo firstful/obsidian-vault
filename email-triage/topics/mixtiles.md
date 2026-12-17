@@ -125,3 +125,27 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 2371 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` present (HTTPS + mailto) with `List-Unsubscribe-Post: List-Unsubscribe=One-Click` (RFC 8058). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+
+## 2026-12-17 — Mixtiles: "Still Time to Order Gifts for Christmas 🎄" (UID 2494)
+
+- **Date:** 2026-12-17T13:46:52Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** Still Time to Order Gifts for Christmas 🎄
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, known Mixtiles family). Subject advertises "Still Time to Order Gifts for Christmas 🎄" — holiday gift-order urgency. Promotional sale only — optional shopping, no bill/event/important fact. Classified from envelope/metadata (known Mixtiles promo family, UIDs 1576/1702/1820/1954/2232/2250/2260/2278/2297/2371); no body fetch needed.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <16.8D.38881.CC7E32B6@i-04c58c8a7470b4784.mta1vrest.sd.prd.sparkpost>
+- **UID:** 2494 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). `List-Unsubscribe` likely present per family, but envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+
+## 2026-12-17 — Mixtiles: "9 Tiles for $59— Guaranteed Christmas Delivery 🎄" (UID 2508)
+
+- **Date:** 2026-12-17T22:13:23Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** 9 Tiles for $59— Guaranteed Christmas Delivery 🎄
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, known Mixtiles family). Subject advertises "9 Tiles for $59" with guaranteed Christmas delivery urgency. Promotional sale only — optional shopping, no bill/event/important fact. Classified from envelope/metadata (known Mixtiles promo family, UIDs 1576/1702/1820/1954/2232/2250/2260/2278/2297/2371/2494); no body fetch needed.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <70.EF.15267.48E542B6@i-0fdacef68674bd570.mta1vrest.sd.prd.sparkpost>
+- **UID:** 2508 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope metadata: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
