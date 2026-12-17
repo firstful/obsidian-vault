@@ -193,7 +193,6 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts), body order #112-9909875-4116220 (links name #112-3005786-5265831), Total $29.85, action no (UID 2416) → [[amazon-orders#2026-12-15 — Amazon shipping notification: 3 items (Baby Products, Arts & Crafts) — Shipped (UID 2416)]]
   - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $27.94 (partial of UID 2397/2396 $83.93), action no (UID 2417) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2417)]]
   - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $55.99 (2nd partial; UID 2417 $27.94 + this = $83.93 confirmation UID 2397), action no (UID 2418) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2418)]]
-  - 2026-12-17 — Amazon delivered: 6 items (Baby Products), order #112-0067662-0029024, completes shipped UID 2448 (partial of confirmation UID 2352), action no (UID 2509) → [[amazon-orders#2026-12-17 — Amazon delivered: 6 items (Baby Products) — order #112-0067662-0029024, completes shipped UID 2448 (UID 2509)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
@@ -280,7 +279,6 @@ tags: [email-triage, index]
   - 2026-12-15 — Quicksilver ...4809 payment due tomorrow Dec 16: minimum $74.00 not received as of Dec 14 (statement balance $79.38 per UID 1309), action YES (UID 2389) → [[capital-one#2026-12-15 — Your payment is due tomorrow, December 16, 2026 (UID 2389)]] · [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
   - 2026-12-16 — Capital One security tips: never share credentials or let AI agents sign in to capitalone.com/app; you remain responsible for agent actions; action no (UID 2422) → [[capital-one#2026-12-16 — Important security tips when using AI agents and assistants (UID 2422)]]
   - 2026-12-16 — Capital One security tips (Reed): never share credentials or let AI agents sign in to capitalone.com/app; you remain responsible for agent actions; action no (UID 2467) → [[capital-one#2026-12-16 — Important security tips when using AI agents and assistants (UID 2467)]]
-  - 2026-12-17 — CreditWise score improved +49 points for Emilee (window Dec 07–16, FICO 8/TransUnion, no absolute score in mail); action no (UID 2513) → [[capital-one#2026-12-17 — Emilee, your credit score has improved (UID 2513) — +49 points]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
@@ -492,7 +490,6 @@ tags: [email-triage, index]
   - 2026-12-16 — Run failed: Gitea mirror - main (9d37763) (UID 2480, run 49906400099) → [[gitea-mirror#2026-12-16 — Run failed: Gitea mirror - main (9d37763) (UID 2480)]]
   - 2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2489, run 49989357158) → [[gitea-mirror#2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2489)]]
   - 2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2493, run 50063977404) → [[gitea-mirror#2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2493)]]
-  - 2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2510, run 50170723257) → [[gitea-mirror#2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2510)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-15 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439/1722) (UID 2425, action YES) → [[github-security#2026-12-15 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 2425)]]
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
@@ -634,7 +631,6 @@ tags: [email-triage, index]
   - 2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391), action no → [[job-alerts#2026-12-15 — DataAnnotation is hiring now. December 15, 2026 (UID 2391)]]
   - 2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401), action no → [[job-alerts#2026-12-15 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 15) (UID 2401)]]
   - 2026-12-16 — Northrop Grumman may want to hire you (UID 2446), action no → [[job-alerts#2026-12-16 — Northrop Grumman may want to hire you (UID 2446)]]
-  - 2026-12-17 — Reed, Business System Solutions has an open position (UID 2512), action no → [[job-alerts#2026-12-17 — Reed, Business System Solutions has an open position (UID 2512)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
