@@ -859,6 +859,7 @@ tags: [email-triage, index]
 - [playful-pathways](topics/playful-pathways.md) — Playful Pathways Therapy, LLC (Therabyte) appointment reminders/cancellations and OT session invoices (transactional, Elijah S./Emilee S.)
   - 2026-11-30 — Playful Pathways: "Invoice: : 45 Min OT Session" (Invoice TMC569, action YES — review/pay, amount in PDF) (UID 1701) → [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)]]
   - 2026-12-16 — Playful Pathways: "Appointment Reminder: Playful Pathways Therapy, LLC Dec 16, 2026 02:30pm" — Elijah 45 Min OT Session Wed Dec 16 2:30pm ET at Home (action YES — attend/join via Client Portal) (UID 2402) → [[playful-pathways#2026-12-16 — Reminder: Elijah's 45 Min OT Session on Dec 16 (Playful Pathways)]]
+  - 2026-12-17 — Playful Pathways: "Invoice shared with you: Playful Pathways Therapy, LLC" (Therabyte invoice share; action YES — review/pay invoice when details/PDF retrieved) (UID 2496) → [[playful-pathways#2026-12-17 — Invoice shared: Playful Pathways Therapy, LLC (Therabyte, UID 2496)]]
 
 - [united-brick](topics/united-brick.md) — United Brick Co® marketing via Marsello (promo sales; unsub attempted via in-body link, not confirmed)
 - [unitedhealthcare](topics/unitedhealthcare.md) — UnitedHealthcare: member-benefit marketing (Real Appeal/Wellos), plan notices, and account/verification OTPs (transactional)

@@ -52,3 +52,15 @@ tags: [email-triage, playful-pathways, therapy, occupational-therapy]
 - **Summary:** Therabyte appointment reminder for Emilee S. — Elijah S.'s 45 Min OT Session with Tonia Messmer and Lindsey Ross is scheduled **Wed Dec 16, 2026 2:30pm (America/New_York)**, location Home (telehealth via Client Portal). Client Portal login + password-reset link provided; "Reschedule" link to contact clinic. No `List-Unsubscribe` header; To is Emilee's mailbox (non-Reed) → no unsubscribe action.
 - **Action required:** yes (attend/join the telehealth OT session at the scheduled time; use Client Portal)
 - **Related notes:** [[calendar/2026-12-16 - Elijah OT session (Playful Pathways, Tonia Messmer).md|2026-12-16 Elijah OT session]] · [[medical-appointments]]
+
+## 2026-12-17 — Invoice shared: Playful Pathways Therapy, LLC (Therabyte, UID 2496)
+
+- **Date:** 2026-12-17T14:23:53Z
+- **UID:** 2496 (INBOX) · message-id: <260-RBVmA3aPkLhqpjZ@therabyte.com>
+- **Sender:** "Playful Pathways Therapy, LLC" <donotreply@mail.therabyte.com> (Reply-To not shown in available headers; typical Therabyte notices use Reply-To to clinic per prior entries)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail route to ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** "Invoice shared with you: Playful Pathways Therapy, LLC"
+- **Summary:** Therabyte invoice-share notice from Playful Pathways Therapy, LLC (via donotreply@mail.therabyte.com). Email indicates an invoice was shared (attachment listed: therabyte_logo_bw.png, 4744 bytes; full invoice details/amount/PDF not retrievable via current email-sync body endpoints — envelope/metadata only). Clinic: Playful Pathways Therapy, LLC, 7531 Jenkins Dr, Canal Winchester OH 43110, +1 (614) 419-4005, toniamessmer.therabyte.com, tonia@ohioplayfulpathways.com (per prior Playful Pathways entries). No List-Unsubscribe/Precedence/List-Id headers visible in fetched envelope; To is Emilee's mailbox (non-Reed) → no auto-unsubscribe action.
+- **Action required:** yes (review the shared invoice in Therabyte/clinic portal or via any attached invoice PDF if later retrieved; confirm amount/service/date and pay if due). If you need the invoice body/PDF text, retrieve from the original email in the mailbox or ask Emilee/Reed to forward the PDF.
+- **Classification:** relevant (transactional billing/invoice notice; not marketing/promo)
+- **Related notes:** [[playful-pathways]] (topic). Consider adding/updating a bill note under `bills/` if this is a new payable invoice (amount/service not yet known from available metadata).
