@@ -743,6 +743,7 @@ tags: [email-triage, index]
   - 2026-12-16 — GitLab Greenhouse CandidateAutoReply submission ack (Senior Backend Engineer; UID 2441), action no → [[job-applications#2026-12-16 — Thank you for applying to GitLab (UID 2441)]]
   - 2026-12-17 — Honeycomb Greenhouse CandidateAutoReply submission ack (Senior Software Engineer II - Agentic Intelligence; re-application; UID 2483), action no → [[job-applications#2026-12-17 — Thank you for applying to Honeycomb! (UID 2483)]]
   - 2026-12-17 — Tebra hiring decision, not moving forward (Senior Software Engineer; UID 2502), action no → [[job-applications#2026-12-17 — Tebra hiring decision (not moving forward): Senior Software Engineer (UID 2502)]]
+  - 2026-12-17 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Staff Backend Engineer - Grafana Enterprise; UID 2503), action no → [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
