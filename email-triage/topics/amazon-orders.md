@@ -5,6 +5,17 @@ tags: [email-triage, amazon-orders]
 
 # Amazon Orders
 
+## 2026-12-17 — Amazon delivered: 6 items (Baby Products) — order #112-0067662-0029024, completes shipped UID 2448 (UID 2509)
+
+- **Date:** 2026-12-17T22:23:27Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via ingest, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 6 items: Baby Products
+- **Summary:** Amazon delivery confirmation (order-update@amazon.com). "Emilee, your package was delivered!" Order #112-0067662-0029024, 6 items (Baby Products), ship to Emilee - PICKERINGTON, OH, "Delivered today" / "Your package was left near the front door or porch" (no carrier delivery time or tracking number in body beyond the shipmentId track link). Track link names the same order # and shipmentId NqkTNmSY5 (no discrepant order link). Chain cross-ref: confirmation UID 2352 (2026-12-15, 7 items, Grand Total $74.62) → shipped UID 2448 (2026-12-16, 6 items, Total $63.96, partial) → this delivered notice, which closes the shipped package (6 items). Delivered notices carry no total; the 1-item remainder of UID 2352 has no notice in this email. Item-level product names not extractable from body (category only). Genuine Amazon mail via SES (@email.amazonses.com, amazonses.com); no List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers; envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe. No calendar/purchase note exists for this order and none needed (delivery is the terminal event; nothing dated remains).
+- **Action required:** no — informational delivery confirmation; no Rook action.
+- **Message-ID:** <010001a2861a67b7-0a67ab3e-c19d-4041-ad6d-a31f1226a104-000000@email.amazonses.com>
+- **UID:** 2509 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation UID 2352, shipped UID 2448, order #112-0067662-0029024)
+
 ## 2026-11-10 — Amazon seller review solicitation (UID 619)
 
 - **Date:** 2026-11-10T01:30:34Z
