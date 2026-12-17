@@ -31,3 +31,4 @@ account (patient account ending **5519**; notices arrive from
 - 2026-11-26 — New statement: $75.00 balance not on the payment plan is now past
   due; plan down to $978.11 / 5 payments / $225.00 monthly, autopay Dec 15
   (UID 1544, [[billing#2026-11-26 — Nationwide Children's past-due balance: $75.00 not on payment plan (UID 1544)]]). **Action: pay or fold the $75.00 into the plan via MyChart — the Dec 15 autopay covers only the on-plan balance.**
+- 2026-12-15 — Autopay of $225.00 processed (authorization 007738, Checking x9145); remaining balance $3,201.11 with $75.00 not on the payment plan (UID 2373, [[medical-appointments#2026-12-15 — Nationwide Children's automatic payment processed (UID 2373)]]; paid note [[bills/paid/2026-12-15 - Nationwide Children's Hospital - 225.00]]).
