@@ -5,6 +5,8 @@ tags: [email-triage, index]
 
 # Email Triage Index
 
+- [starbucks](topics/starbucks.md) — Starbucks Card reload/auto-reload receipts (transactional)
+  - 2026-12-17 — Starbucks Card reload: $25.00, Order# F3K2A15TC92PHCTGFTXLLDPKH0, action no (UID 2500) → [[starbucks#2026-12-17 — Starbucks Card reload: $25.00 (UID 2500)]]
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [ionos](topics/ionos.md) — IONOS marketing/promotional deal emails (marketing; no List-Unsubscribe header)
   - 2026-12-04 — IONOS: "A deal every day – but only for 24 hours 🎁" (UID 1875), action no → [[ionos#2026-12-04 — "A deal every day – but only for 24 hours 🎁" (UID 1875)]]

@@ -28,3 +28,15 @@ tags: [email-triage, starbucks]
 - **Message-ID:** `<TAGIAR23VUU4.FV2AC0GY8KLI@general-email-worker-68ddc6fdc5-8zj6b>`
 - **Auth:** SPF pass (orders@starbucks.com designates 216.71.145.149 via esa.starbucks.iphmx.com), DKIM pass (s=corp), ARC pass (google.com i=2), DMARC pass (policy=reject); forwarded through Gmail → Namecheap Private Email relay → ffilt.us.
 - **Related notes:** [[starbucks]]
+
+## 2026-12-17 — Starbucks Card reload: $25.00 (UID 2500)
+
+- **UID:** 2500 (INBOX)
+- **Date:** 2026-12-17T16:24:48Z (Thu, 17 Dec 2026 16:24:48 +0000)
+- **Sender:** Starbucks Coffee Company <orders@starbucks.com> (To: reedsut@gmail.com; forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us)
+- **Subject:** Success! Your Starbucks Card has been reloaded
+- **Summary:** Starbucks Card reload confirmation (transactional). Thank you for reloading your Starbucks Card. Order Number F3K2A15TC92PHCTGFTXLLDPKH0, received Thursday, December 17, 2026. Subtotal $25.00, Tax $0.00, **Total USD 25.00** (values in USD). No attachments, no List-Unsubscribe, no bulk/marketing headers. Customer service 1-800-782-7282 (5 a.m.–8 p.m. PT, 7 days/week). Third $25.00 card reload in this series after UIDs 989 and 1118, distinct order/message-id.
+- **Action required:** no (reload receipt; informational, no issue/refund/follow-up requested)
+- **Message-ID:** `<A0CS5H104VU4.549JS1YBE9L1@general-email-worker-68ddc6fdc5-fql6p>`
+- **Auth:** SPF pass (orders@starbucks.com designates 216.71.155.186), DKIM pass (s=corp), DMARC pass (p=REJECT), ARC pass (google.com i=1/i=2); forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us.
+- **Related notes:** [[starbucks]]
