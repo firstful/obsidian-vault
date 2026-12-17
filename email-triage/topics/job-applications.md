@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-17 — Thank you for applying to Honeycomb! (UID 2483)
+
+- **Date:** 2026-12-17T01:06:03Z
+- **Sender:** no-reply@honeycomb.io (Honeycomb Talent Acquisition; Greenhouse/Mailgun application mail, gh-mail.honeycomb.io)
+- **To:** sutliff.reed@gmail.com (INBOX/2483; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Honeycomb!
+- **Message-Id:** <20261217010603.d443f4e36d045ad9@gh-mail.honeycomb.io>
+- **UID:** 2483 (INBOX)
+- **Summary:** Greenhouse (Mailgun) application-submission acknowledgement for Reed's application to **Senior Software Engineer II - Agentic Intelligence** at **Honeycomb** (same role as prior ack UID 1110 and rejection UID 1447). Body: "Hi Reed, Thank you for your interest in Honeycomb! We have received your application for Senior Software Engineer II - Agentic Intelligence, and we are delighted that you would consider joining our team. Our team will review your..." (review/follow-up implied) and "Kind regards, Honeycomb Talent Acquisition Team." Explicit "Do not reply to this email. This email is sent from an unattended mailbox. Replies will not be read." Footer includes Honeycomb product blurb + X/LinkedIn/YouTube links + Terms/Acceptable Use/Privacy (company footer inside transactional ack, not promo). Pure submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (14,616 B, multipart/alternative). No `List-Unsubscribe` header in fetched RFC822 → no unsubscribe (transactional application ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `d443f4e36d045ad9`, Mailgun timestamp prefix `20261217010603`, and UID 2483 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for 2483) → distinct event, own section (dedupe by Message-Id, never subject). New submission for the same Honeycomb Agentic Intelligence role previously closed by rejection UID 1447 — distinct event, not a resend.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-18 — Application received: Senior Software Engineer II - Agentic Intelligence at Honeycomb (uid 1110)]]
+- [[job-applications#2026-11-24 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Agentic Intelligence (UID 1447)]]
+
 ## 2026-12-16 — Thank you for applying to GitLab (UID 2441)
 
 - **Date:** 2026-12-16T08:03:05Z
