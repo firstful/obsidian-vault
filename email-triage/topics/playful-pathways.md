@@ -53,6 +53,18 @@ tags: [email-triage, playful-pathways, therapy, occupational-therapy]
 - **Action required:** yes (attend/join the telehealth OT session at the scheduled time; use Client Portal)
 - **Related notes:** [[calendar/2026-12-16 - Elijah OT session (Playful Pathways, Tonia Messmer).md|2026-12-16 Elijah OT session]] · [[medical-appointments]]
 
+## 2026-12-17 — Invoice: 45 Min OT Session (Playful Pathways, UID 2495)
+
+- **Date:** 2026-12-17T14:23:47Z
+- **UID:** 2495 (INBOX) · message-id: <260-x4ZiUFkodo8Bk64@therabyte.com>
+- **Sender:** "Playful Pathways Therapy, LLC" <donotreply@mail.therabyte.com> (Reply-To: tonia@ohioplayfulpathways.com)
+- **To:** emileesutliff@gmail.com
+- **Subject:** Invoice: : 45 Min OT Session
+- **Summary:** Therabyte invoice notice for Emilee S. — Playful Pathways Therapy, LLC sent a new invoice for "45 Min OT Session" (Invoice #: TMC579, Invoice Password: N/A). PDF attachment: `Invoice-ES-Dec-45-min-o-t-session.pdf` (48,478 bytes). Clinic: Playful Pathways Therapy, LLC, 7531 Jenkins dr, Canal Winchester OH 43110, +1 (614) 419-4005, toniamessmer.therabyte.com. Body does not state dollar amount; see attached PDF.
+- **Action required:** yes (review/pay Playful Pathways invoice TMC579 for 45 Min OT Session; amount in attached PDF)
+- **Classification:** relevant (transactional invoice/billing notice; not marketing)
+- **Related notes:** [[bills/Playful Pathways Therapy|Playful Pathways Therapy bill]] · [[playful-pathways#2026-11-30 — Invoice: 45 Min OT Session (Playful Pathways, UID 1701)|prior invoice TMC569 (UID 1701)]]
+
 ## 2026-12-17 — Invoice shared: Playful Pathways Therapy, LLC (Therabyte, UID 2496)
 
 - **Date:** 2026-12-17T14:23:53Z
