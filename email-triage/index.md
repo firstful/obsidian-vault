@@ -1033,5 +1033,3 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
 - 2026-12-13 19:16:53Z — **Delivered (Amazon, order-update, UID 2291, emilee)** — Delivered 3 items (Tea, Oral Care, and more). Visible Order #112-4748303-8797849 (track link orderId 113-0676794-1924249 differs; anchor on visible order). Left near front door/porch. No total in body. Matches 6-item order UID 2119 ($177.95) / shipped UID 2244+2262. Action: no. Topic: `email-triage/topics/amazon-orders.md`.
-- [studentaid](topics/studentaid.md) — StudentAid.gov / U.S. Department of Education federal student aid notices (transactional)
-  - 2026-12-18 — StudentAid.gov: sender-address expansion to login/mail/info.studentaid.gov (UID 2556), action no → [[studentaid#2026-12-18 — Updates to Our Email Address (UID 2556)]]
