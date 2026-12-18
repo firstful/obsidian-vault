@@ -397,3 +397,16 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/49990345796
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 31st recorded failure section in this topic; same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit SHA is a red herring. No unsubscribe (GitHub CI notification, To is noreply address).
+
+## 2026-12-18 — Run failed: Deploy to Azure Static Web Apps - main (6df783b)
+
+- **Date:** 2026-12-18T06:18:17Z (message date 2026-12-17 22:18:17 -0800; uid 2522, INBOX)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (Cc ci_activity@noreply.github.com; routed via sutliff.reed@gmail.com -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** [reedsutliff/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (6df783b)
+- **Message-ID:** <reedsutliff/personal-blog/check-suites/CS_kwDOIyXqvc8AAAAfnM2RGA/1797574676@github.com>
+- **UID:** 2522
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in reedsutliff/personal-blog failed on main (commit 6df783b, run 50238715510). Job "Build & Deploy" failed (2 annotations) in 49s; "PR Test" skipped (0 annotations). Duration 56.0s, finished 2026-12-18 06:17:56 UTC. Public API enrichment not available (repo returned 404 unauthenticated; private or inaccessible) — no step-level/annotation detail beyond email. Raw job logs require repo admin rights; email-reported job/annotation counts are best-available detail.
+- **Run:** https://github.com/reedsutliff/personal-blog/actions/runs/50238715510
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 32nd recorded failure section in this topic (by fresh-clone section count before append). Different repo than the earlier firstful/personal-blog entries in this topic (this run is reedsutliff/personal-blog). No unsubscribe (GitHub CI notification, To is noreply address).
