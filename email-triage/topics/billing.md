@@ -354,3 +354,17 @@ tags: [email-triage, billing]
 - **Action required:** yes (Reed: pay or arrange assistance for the $485.08 past-due amount on acct 1929 in MyChart). Context: this is the same acct 1929 whose payment plan was canceled on 2026-12-13 with $1,334.89 full balance due (UID 2277) and which had $770.47 not on plan (UID 1682, 2026-11-30) — the $485.08 figure is this statement's past-due amount only, not the full account balance.
 - **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
 - **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309) (UID 2532)
+
+- **Date:** 2026-12-18T14:17:40Z (Fri, 18 Dec 2026 06:17:40 -0800)
+- **UID:** 2532 (INBOX) · message-id: <0b5a0480874e4017a2570b44f93e48832252ed6b-20259933-111307593@google.com> · 52836 B · 0 attachments
+- **Sender:** Google Payments <payments-noreply@google.com> (Reply-To same)
+- **To:** reedsut@gmail.com (contains "reed"; Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`)
+- **Subject:** Google Cloud Platform & APIs: Your credit card is expiring soon
+- **Classification:** relevant (transactional billing/service notice; "mandatory service announcement" per footer). No List-Unsubscribe / List-Unsubscribe-Post header observed in either MIME part; no unsubscribe.
+- **Summary:** Google Payments warns that the credit card used with Google Cloud Platform & APIs is expiring soon. Payment method: Mastercard •••• 4309. Payments profile ID 2792-5076-7035; billing account / GCP customer ID 0180E1-CB4A0F-17CEDD. To keep service running, update the expiration date or add another primary payment method; any outstanding balance may be charged when the payment method is updated. Links: update card, add backup payment method, Help Center, Contact us. Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043.
+- **Action required:** yes (update the expiry or add a new primary payment method for GCP billing acct 0180E1-CB4A0F-17CEDD / profile 2792-5076-7035 before the card expires, or GCP services may be interrupted; confirm whether Mastercard ••••4309 is still the intended primary)
+- **Auth:** dkim=pass (google.com, s=20260707), Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com; Feedback-ID P-58-0:C20259933:M110676811-en-US:gamma
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
