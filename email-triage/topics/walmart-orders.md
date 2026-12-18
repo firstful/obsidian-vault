@@ -264,3 +264,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional shipping/tracking notice / informational)
 - **Calendar:** [[calendar/2026-12-09 - Walmart order 2000155-96395644 expected delivery]]
+
+## 2026-12-17 — Walmart delivery order confirmed (UID 2515, Order 2000159-93534796)
+
+- **Date:** 2026-12-18T01:39:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000159-93534796 (order date Thu, Dec 17, 2026). Delivery from store: 18 items, arrives Thu, Dec 17, 11pm-11:08pm to 201 S Ocean Blvd, Myrtle Beach, SC 29577. Item preview shown: "Red Baron Pepperoni Fr..." + 17 more items (full item names not stated in extracted body). Order total $67.98 (includes all fees, taxes, discounts); saved $9.95. Payment method ending 4780; temporary hold $72.23 (temporary authorization, not final charge). No List-Unsubscribe / List-Unsubscribe-Post headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional).
+- **Action required:** no — informational order confirmation; verify items on delivery/arrival and check final charge when posted.
+- **Message-ID:** <bb03873f0b2bef754917150310d9718f15e45876fd850a3d3e08cd873d89e495@walmart.com>
+- **UID:** 2515 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery order confirmation / informational)
+- **Calendar:** [[calendar/2026-12-17 - Walmart order 2000159-93534796 delivery window]]
