@@ -601,6 +601,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Statement Available (account ...9145, REEDSUT@gmail.com), action yes (UID 2194) → [[huntington-bank#2026-12-11 — Statement Available (account ...9145, REEDSUT@gmail.com)]]
   - 2026-12-11 — Statement Available (account ...5864, REEDSUT@gmail.com), action yes (UID 2206) → [[huntington-bank#2026-12-11 — Statement Available (account ...5864, REEDSUT@gmail.com)]]
   - 2026-12-18 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com), action yes (UID 2543) → [[huntington-bank#2026-12-18 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com)]]
+  - 2026-12-18 — Statement Available (account ...3792, REEDSUT@gmail.com), action yes (UID 2542) → [[huntington-bank#2026-12-18 — Statement Available (account ...3792, REEDSUT@gmail.com)]]
 - [idme](topics/idme.md) — ID.me / IDMe Wallet welcome and email-confirmation messages (transactional)
   - 2026-11-24 — Welcome to IDMe: new Wallet sign-up for Emilee, email confirmation required (15-min expiry), action YES (Emilee) (UID 1416) → [[idme#2026-11-24 — Welcome to IDMe (UID 1416)]]
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
