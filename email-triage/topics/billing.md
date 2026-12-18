@@ -382,3 +382,17 @@ tags: [email-triage, billing]
 - **Auth:** dkim=pass (d=servicing.synchronyfinancial.com s=synchronyfinancial2), spf=pass, dmarc=pass (p=REJECT), arc pass; Feedback-ID 9073:501799182:oraclersys (Oracle Responsys).
 - **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[money/Debt Catalog]]
 - **ledger-note:** no unsubscribe (transactional servicing/collection mail; not promo/marketing). Carries RFC 8058 one-click `List-Unsubscribe` + `mailto:` fallback but content is account servicing → never unsubscribe; To is Emilee (no "reed") so the recipient gate would not apply anyway. No `unsubscribes.md` row.
+
+## 2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04 (autopay draft; acct 1069805) (UID 2560)
+
+- **Date:** 2026-12-18T23:16:02Z
+- **UID:** 2560 (INBOX) · message-id: <AatRYFylR8-7_tB_XHQ-cw@geopod-ismtpd-11> · 19774 B · 0 attachments
+- **Sender:** southcentralpower@smarthub.coop (Reply-To southcentralpower-no-reply@southcentralpower.com)
+- **To:** reedsut@gmail.com (contains "reed")
+- **Subject:** Your Electric Bill is Available
+- **Classification:** relevant (transactional utility bill notice; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id headers; "Unsubscribe" appears only as an HTML footer link. HTML-only body (no plain part).
+- **Summary:** South Central Power bill for REED SUTLIFF: Account **1069805**, service location 12703 STONECREEK DR LT 373, service Electric. **Amount: $252.00**, **Due Date: Jan 4, 2027**, **Paid With: drafted**, **Draft Date: Jan 4, 2027** (autopay). Visit the site to log in and manage billing.
+- **Action required:** yes (review the bill and make sure funds cover the $252.00 draft on 2027-01-04; no manual payment needed if the draft clears).
+- **Auth:** Received-SPF pass (50.31.62.250, em9967.smarthub.coop); dkim=pass d=smarthub.coop s=s1 and d=sendgrid.info s=smtpapi; dmarc=pass (policy=reject); ARC pass via Google.
+- **Related notes:** [[billing]], [[Electric]], [[calendar/2027-01-04 - South Central Power electric bill due]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
