@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-18 — Temporal hiring decision (not moving forward): Staff Software Engineer, CDS (UID 2540)
+
+- **Date:** 2026-12-18T16:14:33Z
+- **Sender:** Temporal's Hiring Team <no-reply@ashbyhq.com> (Ashby ATS; Amazon SES transport `in-app-mail.ashbyhq.com`; `X-Ashby-Stage: 79fad072-936e-408b-b3c8-c8e1a2ff8895`; `X-Jellyfish-No-Auto-Response: 1`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.18-54.240.78.44`)
+- **To:** sutliff.reed@gmail.com (INBOX/2540; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Temporal
+- **Message-Id:** <010001a289ef0906-23fa4cb5-89e8-4cb0-9140-93e6cb52ca2f-000000@email.amazonses.com>
+- **UID:** 2540 (INBOX)
+- **Summary:** Ashby hiring DECISION / rejection notice for Reed's application to the **Staff Software Engineer, CDS** position at **Temporal**. Body: "Thank you for taking the time to apply for the Staff Software Engineer, CDS position at Temporal. After carefully reviewing your application, we've decided not to move forward with your candidacy for this particular role... If another role catches your eye down the road, we'd be happy to hear from you again." Closes the track opened by the submission ACK [[job-applications#2026-12-11 — Hello from Temporal! We have your application. (UID 2222)]]. No security code, no deadline, no concrete date, no next step. No attachments (13,161 B, multipart/alternative). Authentic: DKIM pass (ashbyhq.com s=35ilcxfelejdmu2qkbchu4gfsqislwzy; amazonses.com s=224i4yxa5dv7c2xz3womw6peuasteono), SPF pass, ARC pass i=1/i=2. No `List-Unsubscribe` header at all → no auto-unsubscribe (transactional decision mail; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: stage UUID `79fad072-…`, Message-Id UUID `23fa4cb5-…`, and bounded `**UID:** 2540 (INBOX)` all 0 pre-write in the vault; Discord content scan hits=0 → distinct event, own section (dedupe by Message-Id/stage UUID, never subject — this wraps the ACK subject template "Thank you for applying to X"). No calendar/bills/purchases/money note — no date, deadline, or next step. Do not reply (unattended mailbox).
+- **Action required:** no — rejection decision, informational; no next step.
+
+### Related notes
+- [[job-applications#2026-12-11 — Hello from Temporal! We have your application. (UID 2222)]]
+
 ## 2026-12-18 — Thank you for applying to GitLab (UID 2524)
 
 - **Date:** 2026-12-18T11:06:02Z
