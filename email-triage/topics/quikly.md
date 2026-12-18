@@ -55,6 +55,18 @@ Promo/contest enrollment mail from `hello@quikly.com` (Freedom Mortgage via Quik
 - **Classification:** promo/marketing (contest earn-a-heads-up reminder; footer self-labels as promotion signup)
 - **Auth:** DKIM pass header.d=quikly.com s=s1 + sendgrid.info, DMARC pass (policy=none) header.from=quikly.com, SPF pass (forwarded). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer unsubscribe link only, both MIME parts scanned); envelope To reedsut+fmort@gmail.com contains "reed" → footer unsubscribe attempted (GET confirm page + POST confirm form) = HTTP 200 "You have unsubscribed." (confirmed). Logged to topics/unsubscribes.md INBOX/2268.
 
+## 2026-12-18 — Quikly: "Heads up! $4,500 in cash prizes..." Freedom Mortgage pre-release warning (UID 2545)
+
+- **Date:** 2026-12-18T17:48:11Z
+- **Sender:** Freedom Mortgage via Quikly <hello@quikly.com>
+- **To:** reedsut+fmort@gmail.com
+- **Subject:** Heads up! $4,500 in cash prizes from Freedom Mortgage are going up for grabs soon! 💰
+- **Summary:** Pre-release heads-up for the Freedom Mortgage "Freedom for the Holidays" Quikly speed-claim contest: $4,500 in cash prizes releases ~1:00 p.m. ET today; a one-time secret claim link will follow by email; "the faster you act, the better your chances." No amount due, no account fact, no servicing action. The follow-up LIVE claim blast (UID 2547, 17:58Z) was acted on immediately: the claim link resolved to Quikly's "All top prizes have been claimed" sold-out page, so no prize was won. Footer unsubscribe (GET → form POST) completed: "You have unsubscribed."
+- **Action required:** no
+- **UID:** 2545 (INBOX, message-id <6b2571d430b08_287244632f3@dfade36b-175d-41ca-bfdb-90777adb23ef.mail>, size 40380, attachments none)
+- **Classification:** promo/marketing (Quikly speed-claim contest heads-up; footer self-labels as promotion participation)
+- **Auth:** DKIM pass d=quikly.com (s1) + d=sendgrid.info; DMARC pass (policy=none) header.from=quikly.com; no List-Unsubscribe / List-Unsubscribe-Post headers (footer unsubscribe link only). Envelope To reedsut+fmort@gmail.com contains "reed" → auto-unsubscribe gate ON; footer unsubscribe completed via form POST (result "You have unsubscribed.") and logged to topics/unsubscribes.md INBOX/2545.
+
 ## 2026-12-18 — Quikly: "The Freedom Mortgage \"Freedom for the Holidays\" Giveaway is LIVE!" claim-now blast (UID 2547)
 
 - **Date:** 2026-12-18T17:58:10Z
