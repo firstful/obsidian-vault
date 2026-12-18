@@ -54,3 +54,15 @@ Promo/contest enrollment mail from `hello@quikly.com` (Freedom Mortgage via Quik
 - **UID:** 2268 (INBOX, message-id <6b1ddeb544ac6_2865c426642d9@47f1e4f7-7161-4fe0-94d9-4fcf6833e8c1.mail>, size 52499, attachments none)
 - **Classification:** promo/marketing (contest earn-a-heads-up reminder; footer self-labels as promotion signup)
 - **Auth:** DKIM pass header.d=quikly.com s=s1 + sendgrid.info, DMARC pass (policy=none) header.from=quikly.com, SPF pass (forwarded). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer unsubscribe link only, both MIME parts scanned); envelope To reedsut+fmort@gmail.com contains "reed" → footer unsubscribe attempted (GET confirm page + POST confirm form) = HTTP 200 "You have unsubscribed." (confirmed). Logged to topics/unsubscribes.md INBOX/2268.
+
+## 2026-12-18 — Quikly: "The Freedom Mortgage \"Freedom for the Holidays\" Giveaway is LIVE!" claim-now blast (UID 2547)
+
+- **Date:** 2026-12-18T17:58:10Z
+- **Sender:** Freedom Mortgage via Quikly <hello@quikly.com>
+- **To:** rook@ffilt.us
+- **Subject:** The Freedom Mortgage "Freedom for the Holidays" Giveaway is LIVE! Only the fastest scores $3,000!
+- **Summary:** Claim-now blast for the Freedom Mortgage "Freedom for the Holidays" Quikly speed-claim contest: "The Freedom Mortgage \"Freedom for the Holidays\" Giveaway is now LIVE! Click fast to score up to $3,000 cash!" with CTA "Act Now!" and a claim link. Footer self-labels: "You are receiving this email because you signed up to participate in this promotion on Quikly" + "Official Rules" + "Unsubscribe" (Quikly Inc., 1555 Broadway St., 3rd Floor, Detroit, MI 48226). A live claim link arrived (17:58Z) and no Quikly contest watcher cron is currently armed, so the claim-now window is likely missed unless read promptly; no amount due, no account fact, no servicing action.
+- **Action required:** no
+- **UID:** 2547 (INBOX, message-id <6b25742b514c3_28668c3446e@43b7a606-b044-4566-8746-ee46555df7cf.mail>, size 38821, attachments none)
+- **Classification:** promo/marketing (speed-claim contest blast; footer self-labels as promotion participation)
+- **Auth:** DKIM-Signature d=quikly.com present (relaxed/relaxed rsa-sha256), Authentication-Results via asp-relay-pe.jellyfish.systems. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer unsubscribe link only); envelope To rook@ffilt.us contains no "reed" → no auto-unsubscribe; logged to topics/unsubscribes.md INBOX/2547 method none.
