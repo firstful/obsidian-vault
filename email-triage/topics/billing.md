@@ -368,3 +368,17 @@ tags: [email-triage, billing]
 - **Auth:** dkim=pass (google.com, s=20260707), Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com; Feedback-ID P-58-0:C20259933:M110676811-en-US:gamma
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-18 — Google Store Financing past-due nudge: $67.00 min due 2027-01-05, pay $22.21 to stop further delinquency (acct 2023) (UID 2551)
+
+- **Date:** 2026-12-18T19:00:37Z
+- **UID:** 2551 (INBOX) · message-id: <0.3.15.5E2.1DD8F22119F81BA.0@omp.servicing.synchronyfinancial.com> · 21873 B · 0 attachments
+- **Sender:** Synchrony Bank <notice@servicing.Synchronyfinancial.com> (reply-to reply@servicing.Synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** EMILEE, Just checking in
+- **Classification:** relevant (transactional past-due / collection reminder; not marketing). Footer: "This email was sent to you by Synchrony Bank to provide important information about your account. You may receive collection emails even if you have requested not to receive email marketing offers" and "This is an unmonitored email box."
+- **Summary:** Second Synchrony past-due nudge for the **Google Store Financing** account ending **2023**, addressed "Hi EMILEE" (header label still "Untitled Account Ending In 2023"): "A friendly reminder that your Google Store Financing account is past due." Current Balance **$677.45**, Total Minimum Payment Due **$67.00**, Due Date **01/05/2027**; "If you are unable to pay the Total Minimum Payment Due, please pay **$22.21** to prevent your account from going further delinquent." Late fee if the min due is missed by the due date. Debt-collection disclaimer present. HTML-only (no plain part).
+- **Action required:** yes (same account as UID 2466 two days earlier: pay at least $67.00 by 2027-01-05, or $22.21 now to stop further delinquency, at google.syf.com/login; check past-due amount and AutoPay in the portal). Figures match the 2026-12-16 notice exactly, so this is a repeat reminder, not new information.
+- **Auth:** dkim=pass (d=servicing.synchronyfinancial.com s=synchronyfinancial2), spf=pass, dmarc=pass (p=REJECT), arc pass; Feedback-ID 9073:501799182:oraclersys (Oracle Responsys).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[money/Debt Catalog]]
+- **ledger-note:** no unsubscribe (transactional servicing/collection mail; not promo/marketing). Carries RFC 8058 one-click `List-Unsubscribe` + `mailto:` fallback but content is account servicing → never unsubscribe; To is Emilee (no "reed") so the recipient gate would not apply anyway. No `unsubscribes.md` row.
