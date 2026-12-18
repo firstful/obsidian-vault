@@ -26,7 +26,6 @@ tags: [email-triage, index]
 - [cloudflare](topics/cloudflare.md) — Cloudflare account notifications — zone activation confirmations, invoices, and service notices (transactional)
   - 2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan), action no (UID 1344) → [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]
   - 2026-12-01 — Please update your payment information, action YES (UID 1713) → [[cloudflare#2026-12-01 — Please update your payment information (UID 1713)]]
-  - 2026-12-18 — ESA/SSA and Privacy Policy update effective 2027-01-15, action no (UID 2562) → [[cloudflare#2026-12-18 — Cloudflare ESA/SSA and Privacy Policy update (effective 2027-01-15) (UID 2562)]]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
   - 2026-11-26 — AliExpress: "To pair with what you purchased" (UID 1527) → [[aliexpress#2026-11-26 — To pair with what you purchased (UID 1527)]]
@@ -240,7 +239,6 @@ tags: [email-triage, index]
   - 2026-11-21 — Slowdive Premium $29.99 payment issue, 6th repeat, action YES (Emilee) (UID 1271) → [[billing#2026-11-21 - Payment issue notice: Slowdive Premium $29.99 (UID 1271)]]
   - 2026-11-24 — Slowdive Premium subscription expired (Google Pay $29.99 declined), action YES (Emilee) (UID 1389) → [[billing#2026-11-24 — Slowdive Premium subscription expired due to non-payment (UID 1389)]]
   - 2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929, Reed; UID 2468, action YES) → [[billing#2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929) (UID 2468)]]
-  - 2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04, autopay draft (acct 1069805, UID 2560, action YES) → [[billing#2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04 (autopay draft; acct 1069805) (UID 2560)]]
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [backblaze](topics/backblaze.md) — Backblaze Privacy Notice / DPA / Cookie Notice / Subprocessor List legal policy updates (transactional, not marketing)
   - 2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (effective 2026-12-01), action no (UID 1255) → [[backblaze#2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (UID 1255)]]
@@ -290,7 +288,6 @@ tags: [email-triage, index]
   - 2026-12-17 — CreditWise score improved +49 points for Emilee (window Dec 07–16, FICO 8/TransUnion, no absolute score in mail); action no (UID 2513) → [[capital-one#2026-12-17 — Emilee, your credit score has improved (UID 2513) — +49 points]]
   - 2026-12-18 — CreditWise alert: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 2529) → [[capital-one#2026-12-18 — Reed, a credit account reached $0 (UID 2529)]]
   - 2026-12-18 — CreditWise alert for Emilee: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 2546) → [[capital-one#2026-12-18 — Emilee, a credit account reached $0 (UID 2546)]]
-  - 2026-12-18 — CreditWise alert for Emilee: total credit limit decreased (no creditor/amount in mail); action no (UID 2561) → [[capital-one#2026-12-18 — Emilee, your total credit limit decreased (UID 2561)]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
@@ -511,7 +508,6 @@ tags: [email-triage, index]
   - 2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2510, run 50170723257) → [[gitea-mirror#2026-12-17 — Run failed: Gitea mirror - main (9d37763) (UID 2510)]]
   - 2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2521, run 50233653274) → [[gitea-mirror#2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2521)]]
   - 2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2530, run 50300507346) → [[gitea-mirror#2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2530)]]
-  - 2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2559, run 50399094187) → [[gitea-mirror#2026-12-18 — Run failed: Gitea mirror - main (9d37763) (UID 2559)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-15 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439/1722) (UID 2425, action YES) → [[github-security#2026-12-15 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 2425)]]
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
@@ -642,8 +638,6 @@ tags: [email-triage, index]
   - 2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518, run 50213563230) → [[intel-web#2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
-- [studentaid](topics/studentaid.md) — StudentAid.gov / U.S. Department of Education Federal Student Aid communications (sender-address notices, aid announcements; government bulk mail)
-  - 2026-12-18 — Federal Student Aid: "Updates to Our Email Address" (new sender addresses noreply@login/mail/info.studentaid.gov; whitelist optional), action no (UID 2556) → [[studentaid#2026-12-18 — Updates to Our Email Address (UID 2556)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
@@ -781,9 +775,6 @@ tags: [email-triage, index]
   - 2026-12-17 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Staff Backend Engineer - Grafana Enterprise; UID 2503), action no → [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
   - 2026-12-18 — GitLab Greenhouse CandidateAutoReply submission ack (Staff Backend Engineer, Unified Search and Query API; UID 2524), action no → [[job-applications#2026-12-18 — Thank you for applying to GitLab (UID 2524)]]
   - 2026-12-18 — Temporal hiring decision, not moving forward (Staff Software Engineer, CDS; UID 2540), action no → [[job-applications#2026-12-18 — Temporal hiring decision (not moving forward): Staff Software Engineer, CDS (UID 2540)]]
-  - 2026-12-18 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Senior Backend Engineer - Databases - Analytics | US | Remote; UID 2553), action no → [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)]]
-  - 2026-12-18 — Grafana Labs application update: Staff Backend Engineer - Grafana Enterprise no longer open (UID 2554), action no → [[job-applications#2026-12-18 — Grafana Labs application update: Staff Backend Engineer - Grafana Enterprise no longer open (UID 2554)]]
-  - 2026-12-18 — Grafana Labs Greenhouse CandidateAutoReply submission ack (Senior Backend Software Engineer - Loki | US | Remote; UID 2555), action no → [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2555)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
@@ -1037,5 +1028,3 @@ tags: [email-triage, index]
 - [link-payments](topics/link-payments.md) — Link (Stripe) payment account: transactional account notices + marketing monthly activity recaps (notifications@link.com)
   - 2026-12-05 — Link: "Your November activity" monthly spending recap (Uber Eats, Nov 2026, UID 1922), action no → [[link-payments#2026-12-05 - Link: "Your November activity" monthly spending recap (UID 1922)]]
 - 2026-12-13 19:16:53Z — **Delivered (Amazon, order-update, UID 2291, emilee)** — Delivered 3 items (Tea, Oral Care, and more). Visible Order #112-4748303-8797849 (track link orderId 113-0676794-1924249 differs; anchor on visible order). Left near front door/porch. No total in body. Matches 6-item order UID 2119 ($177.95) / shipped UID 2244+2262. Action: no. Topic: `email-triage/topics/amazon-orders.md`.
-- [river-city-cafe](topics/river-city-cafe.md) — River City Cafe (Myrtle Beach) Toast take-out receipts (transactional)
-  - 2026-12-18 — River City Cafe: take-out Check #21, $113.32 (UID 2558), action no → [[river-city-cafe#2026-12-18 — River City Cafe take-out receipt, Check #21, $113.32 (UID 2558)]]
