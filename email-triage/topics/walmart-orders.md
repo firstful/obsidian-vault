@@ -277,3 +277,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery order confirmation / informational)
 - **Calendar:** [[calendar/2026-12-17 - Walmart order 2000159-93534796 delivery window]]
+
+## 2026-12-18 — Walmart delivery delayed / check options (UID 2517, Order 2000159-93534796)
+
+- **Date:** 2026-12-18T02:59:27Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delayed: Please check your available options. ⚠️
+- **Summary:** Transactional Walmart delivery-delay notice for order #2000159-93534796 (order date Thu, Dec 17, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-17 — Walmart delivery order confirmed (UID 2515, Order 2000159-93534796)|UID 2515 confirmation]]). "Sorry, your delivery won't arrive tonight" — delivery from store (19 items; item names not stated in extracted body) is delayed. Walmart instructs: "Your delivery from store won't arrive tonight. Please check your order details for available options. If this doesn’t work for your schedule, you can cancel." Original confirmation (UID 2515): 18 items, Thu Dec 17 11pm-11:08pm delivery window to 201 S Ocean Blvd, Myrtle Beach, SC 29577, $67.98, payment ending 4780; delay notice states 19 items (reported as stated). No List-Unsubscribe / List-Unsubscribe-Post headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional).
+- **Action required:** yes (for Emilee) — check Walmart order details for available options and cancel if the revised timing does not work; Rook takes no action.
+- **Message-ID:** <20261218025927.315c44585d81c990@prod.walmart.com>
+- **UID:** 2517 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery delay / action required)
+- **Calendar:** [[calendar/2026-12-17 - Walmart order 2000159-93534796 delivery window]] (original window; delay means it did not arrive tonight as scheduled)
