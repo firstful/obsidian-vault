@@ -638,6 +638,8 @@ tags: [email-triage, index]
   - 2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518, run 50213563230) → [[intel-web#2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
+- [studentaid](topics/studentaid.md) — StudentAid.gov / U.S. Department of Education Federal Student Aid communications (sender-address notices, aid announcements; government bulk mail)
+  - 2026-12-18 — Federal Student Aid: "Updates to Our Email Address" (new sender addresses noreply@login/mail/info.studentaid.gov; whitelist optional), action no (UID 2556) → [[studentaid#2026-12-18 — Updates to Our Email Address (UID 2556)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
