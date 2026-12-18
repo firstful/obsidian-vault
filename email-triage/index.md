@@ -674,6 +674,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2267), action no → [[quikly#2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2267)]]
   - 2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2268), action no → [[quikly#2026-12-12 — Quikly: "Don't forget: Improve your chances at $3,000!" Freedom Mortgage "Fall Into Freedom" earn-a-heads-up reminder (UID 2268)]]
   - 2026-12-18 — Quikly: claim-now blast, "Freedom for the Holidays" giveaway is LIVE (UID 2547), action no → [[quikly#2026-12-18 — Quikly: "The Freedom Mortgage \"Freedom for the Holidays\" Giveaway is LIVE!" claim-now blast (UID 2547)]]
+  - 2026-12-18 — Quikly: pre-release heads-up, $4,500 in cash prizes releasing ~1pm ET (UID 2545), action no → [[quikly#2026-12-18 — Quikly: "Heads up! $4,500 in cash prizes..." Freedom Mortgage pre-release warning (UID 2545)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
