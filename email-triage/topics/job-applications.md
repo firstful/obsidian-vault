@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-18 — Thank you for applying to GitLab (UID 2524)
+
+- **Date:** 2026-12-18T11:06:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (GitLab Recruiting team; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Mailgun-Variables: {"org_id":"4001209002","person_id":"294632675002","silo_id":"2","user_id":""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2524; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to GitLab
+- **Message-Id:** <20261218110602.b933a813b84ead37@us.greenhouse-mail.io>
+- **UID:** 2524 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to the **Staff Backend Engineer, Unified Search and Query API** role at **GitLab**. Body: "Hi Reed, Thanks for applying to GitLab! We're thrilled you'd consider joining us, and wanted to confirm that we have received your application for the Staff Backend Engineer, Unified Search and Query API role." "Although this is an automated message, our team is working hard to evaluate applications and we will be in touch if your experience is a good match for the position. Please know that it may take some time for us to get back to you." Plus GitLab values/team/culture/handbook links, an "add @gitlab.com as a safe sender" note, the global remote-interview handbook pointer, and Recruitment Privacy Policy footer. Pure submission ACK — NOT a hiring decision/rejection, no security code, no deadline, no concrete date. No attachments (14,538 B, multipart/alternative). Authentic: DKIM signatures (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), ARC-Seal i=1/i=2, relayed via jellyfish.systems. `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or next step. Dedupe: Message-Id hex tail `b933a813b84ead37`, Mailgun timestamp prefix `20261218110602`, and UID 2524 not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0 for INBOX/2524) → distinct event, own section (dedupe by Message-Id, never subject, and never org_id/person_id — same GitLab person_id 294632675002 across distinct submissions). Third GitLab submission in this topic: UID 1455 (Senior Applied AI Engineer, Enterprise AI) and UID 2441 (Senior Backend Engineer) were different roles.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-16 — Thank you for applying to GitLab (UID 2441)]]
+- [[job-applications#2026-11-25 — Thank you for applying to GitLab (UID 1455)]]
+
 ## 2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)
 
 - **Date:** 2026-12-17T18:07:06Z
