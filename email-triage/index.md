@@ -579,6 +579,7 @@ tags: [email-triage, index]
 - [google-home](topics/google-home.md) — Google Home hardware/feature marketing (Nest Thermostat 4th gen updates, Gemini Live improvements, Google Wallet home key) (marketing)
   - 2026-11-19 — Google Home "Black Friday savings start today" promo → [[google-home#2026-11-19 — Google Home: "Black Friday savings start today" (uid 1196)]]
   - 2026-12-18 — Google Home Nest app retirement reminder (Nest app/web app end 2027-01-25; transfer to Google Home app automatic; download saved camera clips), action YES (UID 2548) → [[google-home#2026-12-18 — Google Home: "Reminder: The Nest app retires on January 25, 2027" (UID 2548)]]
+  - 2026-12-18 — Google Home Nest app retirement reminder re-sent to Reed's mailbox (Nest app/web app end 2027-01-25; transfer to Google Home app automatic; download saved camera clips), action YES (UID 2552) → [[google-home#2026-12-18 — Google Home: "Reminder: The Nest app retires on January 25, 2027" (UID 2552)]]
 - [google-merchant-center](topics/google-merchant-center.md) — Google Merchant Center onboarding/feature-adoption nudges (conversion tracking etc.; marketing)
 - [google-pixel](topics/google-pixel.md) — Google Pixel device / Google AI feature marketing (Gemini, Circle to Search promos; marketing)
 - [google-play](topics/google-play.md) — Google Play account/security and purchase settings notices, order receipts
