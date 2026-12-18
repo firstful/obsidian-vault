@@ -34,3 +34,10 @@ tags: [calendar, bills]
 - Due date: 2027-01-05
 - Action: pay at least the minimum by the due date at google.syf.com/login; check the past-due amount and AutoPay status in the portal.
 - Source: UID 2466 (INBOX, 2026-12-16T19:20:37Z) from notice@servicing.Synchronyfinancial.com to emileesutliff@gmail.com (forwarded to reed@ffilt.us)
+
+## Repeat past-due nudge (UID 2551, 2026-12-18)
+
+- Synchrony sent a second past-due reminder ("A friendly reminder that your Google Store Financing account is past due.").
+- Figures unchanged from the 2026-12-16 notice: current balance $677.45, minimum payment due $67.00, due date 2027-01-05.
+- New detail: paying $22.21 prevents the account from going further delinquent if the full minimum cannot be paid.
+- Source: UID 2551 (INBOX, 2026-12-18T19:00:37Z) from notice@servicing.Synchronyfinancial.com to emileesutliff@gmail.com (forwarded to reed@ffilt.us)

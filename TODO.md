@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-17
+created: 2026-12-18
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 16 | High: 35 | Medium: 48 | Low: 52
-- Retired as complete: 1
-- Generated: 2026-12-17T06:38:00Z
+- Critical: 16 | High: 37 | Medium: 50 | Low: 52
+- Retired as complete: 0
+- Generated: 2026-12-18T06:38:28Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -38,7 +38,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Rocket Loans payment $153.61 scheduled 2026-12-23 — ensure funds available in linked bank account or reschedule in Rocket Loans dashboard by ~2026-12-18 (UID 2286) — [[2026-12-23 - Rocket Loans payment withdrawal]], [[rocket-loans]]
 - [ ] Reply to Debbie Reger (The Judge Group) re .NET opportunity — direct email now provided (dreger@judge.com; UID 2229, 2026-12-11; follow-up to UIDs 2202/2223/2227) — action requested, reply to continue conversation — [[recruiter-outreach]]
 - [ ] Complete DataAnnotation Coder Starter Assessment (UID 2218, 2026-12-11; follow-up UID 2365, 2026-12-15) — sign in to app.dataannotation.tech and finish assessment to continue application; passing grants access to paid platform work — [[job-applications]]
-- [ ] Namecheap: update expired credit card before ffilt.us Private Email auto-renewal window opens TODAY 2026-12-17 ($14.88, renews 2027-01-16; UID 2182) — expired default card will block auto-renewal; update card in Namecheap billing — [[2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]], [[email-triage/topics/namecheap]]
+- [ ] Namecheap: update expired credit card for ffilt.us Private Email (renewal window opened 2026-12-17; renews 2027-01-16, $14.88; UID 2182) — expired default card will block auto-renewal; update card in Namecheap billing now — [[2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]], [[email-triage/topics/namecheap]]
 - [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if not Emilee, use "This wasn't me" flow immediately, review linked profiles/devices, and secure account — [[security-alerts]]
 - [ ] Meta: Emilee account recovery code received (UID 2180, 2026-12-11) — if Emilee requested it, enter promptly via official Meta flow; if not, do not share code and secure account (password, sessions, 2FA/passkey) — [[security-alerts]]
 - [ ] Facebook: confirm ID verification request for Emilee is legitimate (UID 2179, 2026-12-11) — if unexpected, do not submit ID and secure the account; if expected, complete via official Facebook flow only — [[security-alerts]]
@@ -49,6 +49,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Chase Credit Journey: account closed alert — verify which account was closed and confirm it was expected (UID 2331, 2026-12-14); if unrecognized treat as potential fraud/identity issue and follow up with lender/bureau — [[chase-credit-journey]], [[security-alerts]]
 - [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
 - [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
+- [ ] Review/pay Playful Pathways invoice TMC579 (45 Min OT Session, Elijah; UID 2495/2496, 2026-12-17) — amount in attached PDF; review and pay via Therabyte/clinic portal — [[playful-pathways]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
 - [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438), #114-3102547-5883406 (UID 1750, 2026-12-01), #112-2132506-1391409 (Luggage $67.24, UIDs 2341/2342 2026-12-14, payment revision needed), and #112-9385949-5012235 ($83.93, UIDs 2396/2397 on 2026-12-15 payment revision needed; 1 item shipped 2026-12-15 per UIDs 2417/2418, remaining item(s) unresolved) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
 - [ ] Resolve Amazon held/declined orders — update payment method on #112-7026691-5399453; Emilee to repair TeleCheck/Synchrony method on held orders — held orders need payment-method repair — [[amazon-orders]]
@@ -59,11 +60,12 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560; new message UID 2394, 2026-12-15) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — date passed; confirm visit occurred and complete any follow-up/e-check-in items — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window, likely stale) — [[consulting-guidepoint]]
+- [ ] Guidepoint consultation request #1872291 (Renters Insurance Platforms, UID 2498, 2026-12-17) — accept or decline via Review/Decline links (typical 24-48h window; paid expert-network consultation) — [[consulting-guidepoint]]
 - [ ] Chase credit card payment due $402.00 (2026-12-28, ...8471) — upcoming credit card payment due — [[2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) by 2026-12-31 — expiring card can cause future payment failures (same card also on T-Mobile/other autopays) — [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]], [[cloudflare]]
-- [ ] Sandy Beach Resort stay starts TODAY 2026-12-17 (conf 416767) — reservation pending acceptance; accept/confirm and pay remaining balance $218.12; review details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
+- [ ] Sandy Beach Resort stay started 2026-12-17 (conf 416767) — reservation was pending acceptance; confirm check-in/acceptance status and pay remaining balance $218.12 if still due; review details/modifications — [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]], [[sandy-beach-resort]]
 - [ ] Enter security code 66675783 in Twilio Greenhouse application and resubmit (UID 1547) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter Ping Identity security code 71815945 in application and resubmit (UID 1599; earlier codes 73615411 UID 1598 and 60718812 UID 1597 superseded if pending) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Wyze: confirm new login 2026-12-16 14:17 UTC (Pixel 8a, Ohio) was Reed/Emilee — if unrecognized, change Wyze password, review account security settings, enable 2FA — [[security-alerts]]
@@ -81,6 +83,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
 - [ ] Sam's Club order 8000-0011-8924-681 $220.23 (9 items, card 4780) — delivery delayed (UID 2129: now expected 1-4 days from 2026-12-10); confirm delivered/received or cancel via order details if unacceptable — [[2026-12-08 - Sam's Club order 8000-0011-8924-681 expected delivery]], [[samsclub]]
 - [ ] Amazon order 112-5896464-8862651 $8.53 — expected 2026-12-08, date passed; confirm delivered/received — [[2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]]
+- [ ] Amazon order 112-2046212-2890658 $26.68 — expected 2026-12-17, date passed; confirm delivered/received — [[2026-12-17 - Amazon order 112-2046212-2890658 expected delivery]]
+- [ ] Amazon order 112-2132506-1391409 $90.71 (luggage) — expected 2026-12-17, date passed; confirm delivered/received (note: payment revision also unresolved, see High) — [[2026-12-17 - Amazon order 112-2132506-1391409 expected delivery]], [[amazon-orders]]
 - [ ] Walmart order 2000155-96395644 — expected 2026-12-08/2026-12-09, dates passed; confirm delivered/received — [[2026-12-08 - Walmart order 2000155-96395644 expected delivery]]
 - [ ] Walmart order 2000155-48635248 — Dec 7 delivery window passed; Dec 12 additional shipment arrived (Mixed Up Chameleon Board Book, left at front door, UID 2255) but Toymendous Rainbow 3D Pin Art remains unavailable/unresolved — confirm final status/refund/replacement as needed — [[2026-12-07 - Walmart order 2000155-48635248 delivery window]], [[2026-12-12 - Walmart order 2000155-48635248 package arrived]]
 - [ ] eBay order 23-15488-54747 expected delivery 2026-12-07 $35.22 — date passed; confirm received — [[2026-12-07 - eBay order 23-15488-54747 expected delivery]]
@@ -173,5 +177,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Narwal account verification code requested 2026-12-14 (UID 2327, reedsut@gmail.com) — confirm it was you; if not, secure the Narwal account (code already expired) — [[narwal]], [[security-alerts]]
 
 ## Retired this run
-- [x] Amazon Kids+ subscription expires 2026-12-16 (UID 2217) — completed: subscription canceled (UID 2458), card will not be charged and Kids+ content was removed; calendar note marked resolved — [[2026-12-16 - Amazon Kids+ subscription expires]], [[amazon-orders]]
-- Superseded (merged, not complete): Google Store Financing $22.21 due 2026-12-05 and $66.63 minimum due 2027-01-05 → merged into the UID 2466 past-due item above (balance $677.45, min $67.00 due 2027-01-05) — [[2027-01-05 - Google Store Financing payment due (acct 2023)]]
+- None (no clear completion evidence in last 24h; OSU Wexner $81.00 and NCH $225.00 autopays processed 2026-12-15 but underlying past-due/off-plan balances remain open).

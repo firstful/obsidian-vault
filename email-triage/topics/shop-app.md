@@ -96,3 +96,15 @@ tags: [email-triage, shop-app]
 - **Action required:** no
 - **Classification:** promo/marketing.
 - **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
+
+## 2026-12-18 — Shop: "Need last-minute gifts? 👀" (UID 2534)
+
+- **UID / Message-ID:** 2534 (INBOX) / <E1020100-18F260595A2E92AB-0043E8AE@shopify.com>
+- **Date:** 2026-12-18T14:45:38Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** reedsut@gmail.com
+- **Subject:** Need last-minute gifts? 👀
+- **Summary:** Last-minute gifting promo from the Shop app (Shopify) — "Shop gifts that don't need shipping": instant gifts (gift cards, subscription gifts), a "Shop for yourself, too" carousel (United Brick Co bulk LEGO Duplo, SparkJump Birdhouse Kit, KidKraft Building Bricks table), plus a shipping-cutoff disclaimer and "Shop now" CTA. Footer states "This email contains promotional or sponsored content" and points at Shopify, 151 O'Connor Street, Ottawa ON. 90,373 bytes, HTML-only, no attachments; DKIM pass (mailer3.email.shop.app s=pdk2, mailgun.org), Feedback-ID t_217915:c_172981:e_shopapp:shopify. No order, cart, billing, account, or household action.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** performed. Envelope to_addr = reedsut@gmail.com (contains "reed") → gate passes. RFC 8058 one-click POST to the shop.app List-Unsubscribe HTTPS URL returned HTTP 200 with a 2-byte body (accepted) — first confirmed acceptance from this sender family after a long run of 404/429s. Logged in `unsubscribes.md`.
