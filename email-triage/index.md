@@ -220,6 +220,7 @@ tags: [email-triage, index]
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
+  - 2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309; profile 2792-5076-7035); action YES (UID 2532) → [[billing#2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309) (UID 2532)]]
   - 2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026; UID 2127, action NO) → [[billing#2026-12-10 — Microsoft Azure invoice G204578440 ready ($0.00, Nov 2026) (UID 2127)]]
   - 2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (Emilee; UID 2254, action NO) → [[billing#2026-12-12 — Nationwide Children's Hospital upcoming autopay $225.00 on Dec 15 (UID 2254)]]
   - 2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due 2026-12-13 (UID 2276, action NO) → [[billing#2026-12-13 — Cloudflare invoice available: IN-94360387 $0.00 due Dec 13 (UID 2276)]]
