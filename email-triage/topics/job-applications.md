@@ -7,6 +7,22 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-18 — Grafana Labs application update: Staff Backend Engineer - Grafana Enterprise no longer open (UID 2554)
+
+- **Date:** 2026-12-18T19:45:12Z
+- **Sender:** no-reply@grafana.com (Grafana Labs Recruiting; Greenhouse via Mailgun, `gh-mail.grafana.com`; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:ScheduledCandidateEmail:61c011c84b9889d0f87e625b:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2554; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for applying to Grafana Labs- Update
+- **Message-Id:** <20261218194512.d92c45f8a45adc8d@gh-mail.grafana.com>
+- **UID:** 2554 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `ScheduledCandidateEmail` STATUS update closing Reed's application to **Staff Backend Engineer - Grafana Enterprise | US | Remote** at **Grafana Labs**. Body: "Hi Reed, Thank you for considering Grafana Labs as your next place of employment. While we appreciate you taking the time to apply to Staff Backend Engineer - Grafana Enterprise | US | Remote, we have fulfilled the needs for this position and the role is no longer open." + LinkedIn and Greenhouse careers-page pointers. Role-closed notice (not a personalized rejection, not a submission ack) — no security code, no deadline, no concrete date, no next step. No attachments (11,671 B, multipart/alternative). Authentic: DKIM pass (`gh-mail.grafana.com` s=smtp, `mailgun.org` s=mg), SPF pass (postmaster@gh-mail.grafana.com → 69.72.40.93), relayed via asp-relay-pe.jellyfish.systems; `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional ATS mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id UUID `d92c45f8a45adc8d`, Mailgun prefix `20261218194512`, and this UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0) → distinct event, own section (dedupe by Message-Id, never subject). Same `person_id` 174916951004 as UIDs 2263/2503/2553 but a distinct event (status update, different Mailgun tag). No calendar/bills/purchases/money note — no date, deadline, or next step.
+- **Action required:** no — informational; this closes the track opened by [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
+- [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)]]
+- [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
+
 ## 2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)
 
 - **Date:** 2026-12-18T19:32:06Z
