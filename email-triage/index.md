@@ -441,6 +441,7 @@ tags: [email-triage, index]
 - [transunion-creditview](topics/transunion-creditview.md) — TransUnion CreditView Dashboard credit-report alerts (e.g. delinquency notices, score decreases; via financial institution)
   - 2026-12-01 — CreditView Report Alert for Emilee (account paid off), action no (UID 1752) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (account paid off)]]
   - 2026-12-01 — CreditView Report Alert for Emilee (score increased), action no (UID 1753) → [[transunion-creditview#2026-12-01 — CreditView Report Alert for Emilee (score increased)]]
+  - 2026-12-18 — CreditView Report Alert for Emilee (account status improved), action no (UID 2541) → [[transunion-creditview#2026-12-18 — CreditView Report Alert for Emilee (account status improved)]]
 - [eyebuydirect](topics/eyebuydirect.md) — EyeBuyDirect post-purchase survey / follow-up emails (marketing)
 - [fairfield-dd](topics/fairfield-dd.md) — Fairfield County Board of Developmental Disabilities — Elijah's services, assistive-technology follow-ups and equipment links
 - [ferrari-home-group](topics/ferrari-home-group.md) — Ferrari Home Group (eXp Realty) home-valuation lead-gen marketing via SparkPost (promo)
