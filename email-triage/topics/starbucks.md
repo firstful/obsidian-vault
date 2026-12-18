@@ -40,3 +40,15 @@ tags: [email-triage, starbucks]
 - **Message-ID:** `<A0CS5H104VU4.549JS1YBE9L1@general-email-worker-68ddc6fdc5-fql6p>`
 - **Auth:** SPF pass (orders@starbucks.com designates 216.71.155.186), DKIM pass (s=corp), DMARC pass (p=REJECT), ARC pass (google.com i=1/i=2); forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us.
 - **Related notes:** [[starbucks]]
+
+## 2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02 (UID 2537)
+
+- **UID:** 2537 (INBOX)
+- **Date:** 2026-12-18T15:27:48Z (Fri, 18 Dec 2026 15:27:48 +0000; estimated delivery Today, Dec 18, 2026 10:47 AM – 10:57 AM local)
+- **Sender:** Starbucks <noreply@order.online> (To: emileesutliff@gmail.com; forwarded via Cloudflare Email Routing -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Your order from Starbucks (order #6a2986ed)
+- **Summary:** Transactional delivery order confirmation and receipt for a Starbucks **delivery** order placed via the Starbucks app/website (Olo `order.online` platform, fulfilled by DoorDash; "Thanks for your order, Emilee!"). Order #6a2986ed, delivery address 201 S Ocean Blvd, Myrtle Beach, SC 29577, USA; merchant footer 1301 N Kings Hwy, Myrtle Beach, SC 29577. Items: 1× Iced Pecan Crunch Latte (Venti; Blonde Espresso, 2% Milk, Pecan Crunch Topping, Pecan Syrup, Vanilla Sweet Cream Cold Foam) $10.60; 1× Iced Pumpkin Spice Latte (Venti; No Whipped Cream, Signature Espresso, 2% Milk, Pumpkin Spice Topping, Pumpkin Sauce) $12.25. Subtotal $22.85, Delivery fee $1.99, Service fee $3.43, Taxes $3.25, Tip $4.50, **Total charged $36.02** to MasterCard ***4780 on Dec 18, 2026. No attachments. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers — transactional receipt, not marketing. Support (800) 782-7282.
+- **Action required:** no (receipt only; no issue, refund, or follow-up requested)
+- **Message-ID:** `<HZcZVlglR1Gr7Eo937TsDQ@geopod-ismtpd-8>`
+- **Auth:** DKIM pass (header.d=order.online s=s1; header.d=sendgrid.info s=smtpapi), SPF pass (asp-relay-pe.jellyfish.systems), DMARC pass (policy=reject) header.from=order.online, ARC pass (google.com i=2). SendGrid MTA via Jellyfish relay.
+- **Related notes:** [[starbucks]]; same Olo/order.online + DoorDash receipt family as the Wendy's delivery receipt UID 2001 ([[wendys#2026-12-07 — Wendy's delivery order receipt: $67.01 (UID 2001)]]) but a different merchant. Distinct from the Starbucks Card reload series UIDs 989/1118/2500 (`orders@starbucks.com`) — this is a Starbucks-store purchase receipt, not a card reload.
