@@ -1,6 +1,6 @@
 ---
 type: reminder
-status: upcoming
+status: overdue
 date: 2026-12-17
 source: "[[email-triage/topics/walmart-orders]]"
 confirmation: "2000159-93534796"
@@ -19,3 +19,10 @@ tags: [calendar, purchases, walmart]
 - **Action:** none — informational. Verify items on delivery/arrival and check final charge when posted.
 
 Source: [[email-triage/topics/walmart-orders#2026-12-17 — Walmart delivery order confirmed (UID 2515, Order 2000159-93534796)]]
+
+## Delay (2026-12-18)
+
+- Walmart notice (UID 2517, 2026-12-18T02:59:27Z, "Delayed: Please check your available options. ⚠️"): "Your delivery from store won't arrive tonight. Please check your order details for available options. If this doesn’t work for your schedule, you can cancel."
+- Delay notice stated 19 items (original confirmation stated 18 items); reported as stated.
+- Action required (Emilee): check Walmart order details for available options and cancel if revised timing does not work.
+- Source: [[email-triage/topics/walmart-orders#2026-12-18 — Walmart delivery delayed / check options (UID 2517, Order 2000159-93534796)]]
