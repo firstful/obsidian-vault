@@ -501,3 +501,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2526). To is Emilee's mailbox (does not contain "reed") and USPS digests are informational, not marketing for unsubscribing purposes — no unsubscribe performed (no List-Unsubscribe header present). No sibling Reed copy observed at triage time (INBOX search returned only UID 2526); a later Reed copy would be a distinct entry keyed on its own message-id. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2526/body, raw RFC822, 872490 B); counts/senders from QP-decode of the whole message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-18 13:03 — USPS Informed Delivery: "Your Daily Digest for Fri, 12/18 is ready to view" (Reed copy)
+
+- UID: 2527 (INBOX) · message-id: <20261218130308.4a1c4eebba70b3fa@email.informeddelivery.usps.com>
+- To: reedsut@gmail.com (Reed mailbox) — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us; greeting "Hi , Reed !")
+- Date: 2026-12-18T13:03:08Z
+- Summary: "You have 6 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 6 item(s) FROM: USPS". Mailpiece senders visible: USPS, BJ's Wholesale Club, Imagine Visa. No packages (no shipper/tracking spans). 9 mailpiece/scan JPEG attachments (mailer-52211.jpg 259818 B; content-52211.jpg 37834 B; 2884371168-010.jpg 77256 B; content-58215.jpg 101616 B; 2884427667-010.jpg 24220 B; content-19821.jpg 117692 B; 2884387777-010.jpg 42042 B; 2884447774-010.jpg 28872 B; 2884448808-010.jpg 39220 B; message 872405 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2527). Sibling Emilee copy: UID 2526 (2026-12-18T12:50:37Z, emileesutliff@gmail.com, msg-id tail 617d65d55fe9e08b) already ledgered; its "No sibling Reed copy observed at triage time" note was accurate as of its earlier triage and is left as-is. Byte-identical subject, distinct mailbox/message-id; same 9 mailpiece JPEG filenames/sizes (correlation, never a dedupe signal). No List-Unsubscribe/List-Id/Precedence headers present, and USPS digests are never unsubscribed. Body fetched via email-sync MCP email_fetch_body (uid 2527, reason triage-usps-digest-parse-counts), truncated at 200000 chars; counts/senders from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
