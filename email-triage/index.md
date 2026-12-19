@@ -1059,3 +1059,6 @@ tags: [email-triage, index]
   - 2026-12-18 — River City Cafe: take-out Check #21, $113.32 (UID 2558), action no → [[river-city-cafe#2026-12-18 — River City Cafe take-out receipt, Check #21, $113.32 (UID 2558)]]
 - [bangkok-house](topics/bangkok-house.md) — Bangkok House (Myrtle Beach) Toast order receipts (transactional)
   - 2026-12-19 — Bangkok House: order received, Order #6, $55.01 (UID 2584), action no → [[bangkok-house#2026-12-19 — Bangkok House order received, Order #6, $55.01 (UID 2584)]]
+
+- [mellow-mushroom](topics/mellow-mushroom.md) — Mellow Mushroom (Olo) online order confirmations/receipts (transactional)
+  - 2026-12-19 — Mellow Mushroom: order received, Order #48796222747951105, $61.94 (UID 2588), action no → [[mellow-mushroom#2026-12-19 — Mellow Mushroom order received, Order #48796222747951105, $61.94 (UID 2588)]]
