@@ -295,6 +295,7 @@ tags: [email-triage, index]
   - 2026-12-18 — CreditWise alert for Emilee: a credit account reached $0.00 outstanding balance (no specific account named in mail); action no (UID 2546) → [[capital-one#2026-12-18 — Emilee, a credit account reached $0 (UID 2546)]]
   - 2026-12-18 — CreditWise alert for Emilee: total credit limit decreased (no creditor/amount in mail); action no (UID 2561) → [[capital-one#2026-12-18 — Emilee, your total credit limit decreased (UID 2561)]]
   - 2026-12-19 — CreditWise alert for Emilee: a lender reported an account is now current (no creditor/account/balance in mail); action no (UID 2569) → [[capital-one#2026-12-19 — Emilee, you're current on an account (UID 2569)]]
+  - 2026-12-19 — Quicksilver ...4809 past due: minimum $74 still owed as of Dec 17, pay ASAP to avoid further late fees; action YES (UID 2579) → [[capital-one#2026-12-19 — Your payment is past due (UID 2579)]] · [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
