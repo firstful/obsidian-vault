@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-19 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (AI Enablement) (UID 2587)
+
+- **Date:** 2026-12-19T22:05:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Affirm Talent Team; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2587; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We’ve received your application for Staff Software Engineer, Backend (AI Enablement) at Affirm
+- **Message-Id:** <20261219220504.9031caddf6747018@us.greenhouse-mail.io>
+- **UID:** 2587 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Staff Software Engineer, Backend (AI Enablement)** at **Affirm**. Body: "Hi Reed, Thank you for applying for the Staff Software Engineer, Backend (AI Enablement) position at Affirm! We're excited to learn more about you and appreciate your interest in joining our team." + high-volume review caveat and Affirm investor/recruiter/culture/CEO links, plus a recruiting-scam warning (legit mail only from @affirm.com or @us.greenhouse-mail.io). Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date, no next step. Attachment: GM___Immi_one_pager.pdf (application/pdf, 155,634 B; 169,556 B total, multipart/mixed). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=2 google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables` org_id 4000580003 / person_id 190843093003 / silo_id 3. `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `9031caddf6747018`, Mailgun prefix `20261219220504`, and UID 2587 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject, never org_id/person_id). Sibling-in-family to prior Affirm acks (UID 1109 Continuous Delivery, UID 1187-family Cards/Compute/AI Platform) but a different role → new submission. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-18 — Application received: Senior Software Engineer, Backend (Continuous Delivery) at Affirm (uid 1109)]]
+
 ## 2026-12-18 — Thank you for applying to Grafana Labs (UID 2555)
 
 - **Date:** 2026-12-18T19:56:04Z
