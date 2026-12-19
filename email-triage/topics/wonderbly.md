@@ -55,3 +55,15 @@ Always advertising; never action-required. Credit expiry notices are soft promos
 - **UID:** 2485 (INBOX)
 - **Related notes:** [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]], [[wonderbly#2026-12-07 — Wonderbly: "You've got $20 credit to spend" (UID 2004)]], [[wonderbly#2026-12-15 — Wonderbly: "You've got $15 credit to spend" (UID 2364)]]
 - **Auth:** DKIM pass (e.wonderbly.com s=key6 + emarsys.net s=emarsys-2048a), SPF pass (bounces.e.wonderbly.com / google relay), DMARC pass (policy=reject) header.from=e.wonderbly.com, ARC pass (google.com). No `List-Unsubscribe` / `List-Unsubscribe-Post` header present (unsubscribe via in-email link only). Envelope `to_addr` is emileesutliff@gmail.com (no "reed") → no auto-unsubscribe gating; no unsubscribe performed. Distinct Message-ID/UID from prior reminders → own entry, not a duplicate.
+
+## 2026-12-19 — Wonderbly: "Don't forget you've got $15 credit to spend" (UID 2563)
+
+- **Date:** 2026-12-19T02:23:59Z
+- **Sender:** "Wonderbly Books" <hello_en@e.wonderbly.com> (to emileesutliff@gmail.com)
+- **Subject:** Don't forget you've got $15 credit to spend
+- **Summary:** Wonderbly promo reminder: $15 USD credit from Emilee's last purchase; to claim it, finish creating an account for emileesutliff@gmail.com, then shop as normal (credit auto-applied at checkout). Credit expires at midnight tonight per email (sent 2026-12-19; exact expiry not stated beyond "midnight tonight"). Reminder variant of earlier $15/$20 credit notices; marketing only — optional shopping action, no bill/event/important fact.
+- **Action required:** no — informational promo; optional account creation + shopping to use credit before expiry.
+- **Message-ID:** <0.0.16.215.1DD8F60018DC7F8.0@mta-2d567655.ip4.emarsys.us>
+- **UID:** 2563 (INBOX)
+- **Related notes:** [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]], [[wonderbly#2026-12-07 — Wonderbly: "You've got $20 credit to spend" (UID 2004)]], [[wonderbly#2026-12-15 — Wonderbly: "You've got $15 credit to spend" (UID 2364)]], [[wonderbly#2026-12-17 — Wonderbly: "You've got $15 credit to spend" (UID 2485)]]
+- **Auth:** DKIM pass (e.wonderbly.com s=key6 + emarsys.net s=emarsys-2048a), SPF pass (emarsys.net / google relay), DMARC pass (policy=reject) header.from=e.wonderbly.com, ARC pass (google.com). No `List-Unsubscribe` / `List-Unsubscribe-Post` header present (unsubscribe via in-email link only). Envelope `to_addr` is emileesutliff@gmail.com (no "reed") → no auto-unsubscribe gating; no unsubscribe performed. Distinct Message-ID/UID from prior reminders → own entry, not a duplicate.
