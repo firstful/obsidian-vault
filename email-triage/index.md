@@ -1055,3 +1055,5 @@ tags: [email-triage, index]
 - 2026-12-13 19:16:53Z — **Delivered (Amazon, order-update, UID 2291, emilee)** — Delivered 3 items (Tea, Oral Care, and more). Visible Order #112-4748303-8797849 (track link orderId 113-0676794-1924249 differs; anchor on visible order). Left near front door/porch. No total in body. Matches 6-item order UID 2119 ($177.95) / shipped UID 2244+2262. Action: no. Topic: `email-triage/topics/amazon-orders.md`.
 - [river-city-cafe](topics/river-city-cafe.md) — River City Cafe (Myrtle Beach) Toast take-out receipts (transactional)
   - 2026-12-18 — River City Cafe: take-out Check #21, $113.32 (UID 2558), action no → [[river-city-cafe#2026-12-18 — River City Cafe take-out receipt, Check #21, $113.32 (UID 2558)]]
+- [bangkok-house](topics/bangkok-house.md) — Bangkok House (Myrtle Beach) Toast order receipts (transactional)
+  - 2026-12-19 — Bangkok House: order received, Order #6, $55.01 (UID 2584), action no → [[bangkok-house#2026-12-19 — Bangkok House order received, Order #6, $55.01 (UID 2584)]]
