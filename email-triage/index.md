@@ -308,6 +308,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Let's Fix This Together!: FUN PASS still paused, $7.99 unpaid, action YES (Emilee update payment via Recurly, UID 1938) → [[chuck-e-cheese#2026-12-05 — Let’s Fix This Together! (UID 1938)]]
   - 2026-12-07 — Don't Miss Out on the Fun!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99 (Dec 3-Jan 3), action YES (Emilee update payment via Recurly, UID 2003) → [[chuck-e-cheese#2026-12-07 — Don’t Miss Out on the Fun! (UID 2003)]]
   - 2026-12-13 — Avoid Additional Fees—Act Now!: FUN PASS still paused, invoice #9094356 PAST DUE $7.99, 5th notice, action YES (Emilee update payment via Recurly, UID 2289) → [[chuck-e-cheese#2026-12-13 — Avoid Additional Fees—Act Now! (UID 2289)]]
+  - 2026-12-19 — Don’t Let Fees Hold You Back!: FUN PASS still paused, $10 fee threatened "within the next few days", action YES (update payment via Recurly, UID 2583) → [[chuck-e-cheese#2026-12-19 — Don’t Let Fees Hold You Back! (UID 2583)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
 - [chick-fil-a](topics/chick-fil-a.md) — Chick-fil-A mobile ordering/delivery receipts from one@email.chick-fil-a.com (transactional; no List-Unsubscribe)
