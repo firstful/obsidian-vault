@@ -511,3 +511,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2527). Sibling Emilee copy: UID 2526 (2026-12-18T12:50:37Z, emileesutliff@gmail.com, msg-id tail 617d65d55fe9e08b) already ledgered; its "No sibling Reed copy observed at triage time" note was accurate as of its earlier triage and is left as-is. Byte-identical subject, distinct mailbox/message-id; same 9 mailpiece JPEG filenames/sizes (correlation, never a dedupe signal). No List-Unsubscribe/List-Id/Precedence headers present, and USPS digests are never unsubscribed. Body fetched via email-sync MCP email_fetch_body (uid 2527, reason triage-usps-digest-parse-counts), truncated at 200000 chars; counts/senders from QP-decode of the whole raw message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-19 12:48 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/19 is ready to view" (Reed copy)
+
+- UID: 2572 (INBOX) · message-id: <20261219124837.20469226d8c15b78@email.informedelivery.usps.com>
+- To: reedsut@gmail.com (Reed mailbox) — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us; greeting "Hi , Reed !")
+- Date: 2026-12-19T12:48:37Z
+- Summary: "You have 4 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 4 item(s) FROM: USPS Informed Delivery". Mailpiece sender visible: USPS Informed Delivery. No packages (no shipper/tracking spans). 5 mailpiece/scan JPEG attachments (mailer-64821.jpg 123108 B; content-64821.jpg 13332 B; 2884811653-010.jpg 40494 B; 2884831353-010.jpg 35050 B; 2884836572-010.jpg 42612 B; message 368238 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2572). No List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. No sibling Emilee copy section in the topic file at triage time; a later copy would be a distinct entry keyed on its own message-id. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2572/body, raw RFC822, 368238 B); counts/senders from QP-decode of the whole message. Triage summary posted to #email-triage per inbound trigger.
