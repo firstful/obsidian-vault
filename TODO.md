@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-18
+created: 2026-12-19
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 16 | High: 37 | Medium: 50 | Low: 52
+- Critical: 16 | High: 40 | Medium: 51 | Low: 52
 - Retired as complete: 0
-- Generated: 2026-12-18T06:38:28Z
+- Generated: 2026-12-19T06:34:33Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -28,7 +28,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Chuck E. Cheese FUN PASS $7.99 PAST DUE (invoice 9094356, billed 2026-12-03, Dec 3–Jan 3; membership paused) — 5th notice (UID 2289, 2026-12-13); update card via Recurly to reactivate and avoid $10 late-payment deactivation fee — [[2026-12-03 - Chuck E. Cheese membership renewal charge]], [[chuck-e-cheese]]
 - [ ] Airbnb free cancellation deadline PASSED (Logan OH stay HM3C83929K, was 2026-12-09) — free-cancel window closed; decide if you still want the stay or accept paid terms / cancel with penalty (charge $585.20 on 2026-12-24) — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 - [ ] T-Mobile bill due $22.60 (due 2026-12-10, now overdue) — verify replacement card 4772 stays on file before AutoPay (card expires 2026-12-31) and confirm whether payment posted — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
-- [ ] Google Store Financing (acct 2023) PAST DUE — Synchrony past-due notice 2026-12-16 (UID 2466): "You missed a payment"; minimum $67.00 due 2027-01-05, balance $677.45 — pay at least the minimum at google.syf.com/login and check the past-due amount + AutoPay status; supersedes the $22.21 (due 2026-12-05) and $66.63 statement items — [[2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]]
+- [ ] Google Store Financing (acct 2023) PAST DUE — Synchrony past-due notice 2026-12-16 (UID 2466) and repeat nudge 2026-12-18 (UID 2551, same figures): "You missed a payment"; minimum $67.00 due 2027-01-05, balance $677.45 (pay $22.21 now to stop further delinquency if unable to pay minimum) — pay at google.syf.com/login and check past-due amount + AutoPay status; supersedes the $22.21 (due 2026-12-05) and $66.63 statement items — [[2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]]
 - [ ] Capital One Quicksilver (card ending 4809, Reed) payment $79.38 (minimum $74.00) was due 2026-12-16 (yesterday) — no payment confirmation seen; verify it posted or pay now to avoid a late fee; distinct from Emilee Quicksilver credit-balance statement (UID 2329, no payment due) — [[2026-12-16 - Quicksilver payment 79.38 due]], [[capital-one]]
 
 ## High
@@ -39,6 +39,9 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Reply to Debbie Reger (The Judge Group) re .NET opportunity — direct email now provided (dreger@judge.com; UID 2229, 2026-12-11; follow-up to UIDs 2202/2223/2227) — action requested, reply to continue conversation — [[recruiter-outreach]]
 - [ ] Complete DataAnnotation Coder Starter Assessment (UID 2218, 2026-12-11; follow-up UID 2365, 2026-12-15) — sign in to app.dataannotation.tech and finish assessment to continue application; passing grants access to paid platform work — [[job-applications]]
 - [ ] Namecheap: update expired credit card for ffilt.us Private Email (renewal window opened 2026-12-17; renews 2027-01-16, $14.88; UID 2182) — expired default card will block auto-renewal; update card in Namecheap billing now — [[2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]], [[email-triage/topics/namecheap]]
+- [ ] Google Cloud Platform & APIs card expiring soon (Mastercard ••••4309, billing acct 0180E1-CB4A0F-17CEDD, profile 2792-5076-7035; UID 2532, 2026-12-18) — update card expiry or add a new primary payment method before expiration to avoid GCP service interruption; confirm 4309 is intended primary — [[billing]]
+- [ ] South Central Power electric bill $252.00 due 2027-01-04 (acct 1069805, autopay draft scheduled 2027-01-04; UID 2560, 2026-12-18) — ensure funds cover the autopay draft; no manual payment needed if draft clears (separate from overdue $331.00 Dec 4 bill) — [[billing]], [[calendar/2026-12-04 - South Central Power electric bill due]]
+- [ ] Walmart delivery delayed / check options (Order 2000159-93534796, Myrtle Beach delivery to 201 S Ocean Blvd; UID 2517, 2026-12-18) — "won't arrive tonight"; check Walmart order details for available options and cancel if revised timing doesn't work (Emilee action) — [[calendar/2026-12-17 - Walmart order 2000159-93534796 delivery window]], [[email-triage/topics/walmart-orders]]
 - [ ] Meta: confirm Emilee moved Instagram profile kelseypaynebd967 out of her Meta Account (UID 2016, 2026-12-08) — if not Emilee, use "This wasn't me" flow immediately, review linked profiles/devices, and secure account — [[security-alerts]]
 - [ ] Meta: Emilee account recovery code received (UID 2180, 2026-12-11) — if Emilee requested it, enter promptly via official Meta flow; if not, do not share code and secure account (password, sessions, 2FA/passkey) — [[security-alerts]]
 - [ ] Facebook: confirm ID verification request for Emilee is legitimate (UID 2179, 2026-12-11) — if unexpected, do not submit ID and secure the account; if expected, complete via official Facebook flow only — [[security-alerts]]
@@ -60,7 +63,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560; new message UID 2394, 2026-12-15) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — date passed; confirm visit occurred and complete any follow-up/e-check-in items — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window, likely stale) — [[consulting-guidepoint]]
-- [ ] Guidepoint consultation request #1872291 (Renters Insurance Platforms, UID 2498, 2026-12-17) — accept or decline via Review/Decline links (typical 24-48h window; paid expert-network consultation) — [[consulting-guidepoint]]
+- [ ] Guidepoint consultation request #1872291 (Renters Insurance Platforms, UID 2498, 2026-12-17; re-sent UID 2533 2026-12-18) — accept or decline via Review/Decline links (typical 24-48h window, likely stale; paid expert-network consultation) — [[consulting-guidepoint]]
 - [ ] Chase credit card payment due $402.00 (2026-12-28, ...8471) — upcoming credit card payment due — [[2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
@@ -78,6 +81,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Enter ngrok Inc. Greenhouse security codes and resubmit if pending (UID 1735 code 39733897, UID 1736 code 14171582) — applications blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter Freenome Greenhouse security code (UID 1955, 2026-12-06) in application and resubmit if pending — application blocked pending code entry — [[job-applications]]
 - [ ] Huntington statement available (account ...4710, UID 2131, 2026-12-10) — log in to Huntington (app or huntington.com) and review the new statement — [[huntington-bank]]
+- [ ] Huntington statement available (account ...3792, UIDs 2542/2543, 2026-12-18) — log in to Huntington (app or huntington.com) and review the new statement (Reed + Emilee copies) — [[huntington-bank]]
 - [ ] Huntington Online Services Agreement update effective (overdue reminder, 2026-11-20) — account agreement changed; review when convenient — [[2026-11-20 - Huntington Online Services Agreement update effective]]
 - [ ] Domino's Terms of Use / Arbitration Agreement update (UID 2348, 2026-12-15) — optional but time-sensitive: review updated terms and opt out within 30 days of first notice if you do not want to be bound by updated arbitration/mass-arbitration terms (opt-out per Terms of Use instructions) — [[dominos]]
 - [ ] Pixel Care+ renewal charge $5.40 (2026-12-27, MC •••• 4780) — auto-renews monthly unless cancelled at least one day before billing date — [[2026-12-27 - Pixel Care+ renewal charge]], [[google-store]]
@@ -102,7 +106,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Cancel T-Mobile Home Internet — household/admin errand, avoid ongoing charges — [[Todos]]
 - [ ] Return equipment — household errand (clarify which equipment) — [[Todos]]
 - [ ] Order dishwasher — see [[Bosch 300 Series Dishwashers (SHE43DM5N & SHP53EM5N)]] — household purchase task — [[Todos]]
-- [ ] Refill cosentyx / Optum Specialty Pharmacy refill reminder (Rx 509895737; place via Express Checkout at specialty.optumrx.com if a refill is due) — medication refill, health maintenance; no deadline stated — [[Todos]], [[optum-specialty-pharmacy]]
+- [ ] Refill cosentyx / Optum Specialty Pharmacy refill reminder (Rx 509895737; latest reminder UID 2523, 2026-12-18; place via Express Checkout at specialty.optumrx.com if a refill is due) — medication refill, health maintenance; no deadline stated — [[Todos]], [[optum-specialty-pharmacy]]
 - [ ] Get copy of IEP report — school/medical admin follow-up for Elijah — [[Todos]]
 - [ ] Give Eli antibiotics — medication administration reminder (confirm still active/relevant) — [[Todos]]
 - [ ] Get letter from board dd — benefits/admin documentation task — [[Todos]]
@@ -177,4 +181,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Narwal account verification code requested 2026-12-14 (UID 2327, reedsut@gmail.com) — confirm it was you; if not, secure the Narwal account (code already expired) — [[narwal]], [[security-alerts]]
 
 ## Retired this run
-- None (no clear completion evidence in last 24h; OSU Wexner $81.00 and NCH $225.00 autopays processed 2026-12-15 but underlying past-due/off-plan balances remain open).
+- None (no clear completion evidence in last 24h; Walmart 2000159-93534796 delayed but not completed/resolved).
