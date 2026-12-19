@@ -521,3 +521,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2572). No List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. No sibling Emilee copy section in the topic file at triage time; a later copy would be a distinct entry keyed on its own message-id. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2572/body, raw RFC822, 368238 B); counts/senders from QP-decode of the whole message. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-19 13:06 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/19 is ready to view" (Emilee copy)
+
+- UID: 2574 (INBOX) · message-id: <20261219130639.45c54804078990a3@email.informedelivery.usps.com>
+- To: emileesutliff@gmail.com (Delivered-To also reed@ffilt.us via Cloudflare ingest; greeting "Hi , EMILEE !")
+- Date: 2026-12-19T13:06:39Z
+- Summary: "You have 4 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 4 item(s) FROM: USPS Informed Delivery". No packages (no shipper/tracking spans). 5 mailpiece/scan JPEG attachments (mailer-64821.jpg 123108 B; content-64821.jpg 13332 B; 2884811653-010.jpg 40494 B; 2884831353-010.jpg 35050 B; 2884836572-010.jpg 42612 B; message 368322 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2574). To is Emilee's mailbox (does not contain "reed") and USPS digests are informational, not marketing for unsubscribing purposes — no unsubscribe performed (no List-Unsubscribe header present). Sibling Reed copy: UID 2572 (2026-12-19T12:48:37Z, msg-id tail 20469226d8c15b78) already ledgered; same 4 mailpieces / 0 packages / same 5 JPEG filenames+sizes (correlation, never a dedupe signal) — distinct mailbox/message-id, so a distinct entry. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2574/body?folder=INBOX, raw RFC822, 368322 B); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
