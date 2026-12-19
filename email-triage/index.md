@@ -213,6 +213,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days; claim via account creation), action no (UID 1517) → [[wonderbly#2026-11-26 — Wonderbly: "You've got $15 credit to spend" (UID 1517)]]
   - 2026-12-15 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 4 days per email; claim via account creation), action no (UID 2364) → [[wonderbly#2026-12-15 — Wonderbly: "You've got $15 credit to spend" (UID 2364)]]
   - 2026-12-17 — Wonderbly: "You've got $15 credit to spend" ($15 USD credit, expires midnight in 2 days per email; claim via account creation), action no (UID 2485) → [[wonderbly#2026-12-17 — Wonderbly: "You've got $15 credit to spend" (UID 2485)]]
+  - 2026-12-19 — Wonderbly: "Don't forget you've got $15 credit to spend" ($15 USD credit, expires midnight tonight per email; claim via account creation), action no (UID 2563) → [[wonderbly#2026-12-19 — Wonderbly: "Don't forget you've got $15 credit to spend" (UID 2563)]]
 - [warner-records](topics/warner-records.md) — Warner Records / Mac Miller artist marketing mail (promo)
   - 2026-12-04 — Mac Miller "The Divine Feminine Live" streaming promo, action no (UID 1889) → [[warner-records#2026-12-04 — Mac Miller "The Divine Feminine Live" streaming promo (UID 1889)]]
 - [welo](topics/welo.md) — Welo (joinwelo.com) account/payment-method notices (card on file expiring, etc.) (transactional)
