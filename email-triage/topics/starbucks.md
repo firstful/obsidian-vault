@@ -52,3 +52,15 @@ tags: [email-triage, starbucks]
 - **Message-ID:** `<HZcZVlglR1Gr7Eo937TsDQ@geopod-ismtpd-8>`
 - **Auth:** DKIM pass (header.d=order.online s=s1; header.d=sendgrid.info s=smtpapi), SPF pass (asp-relay-pe.jellyfish.systems), DMARC pass (policy=reject) header.from=order.online, ARC pass (google.com i=2). SendGrid MTA via Jellyfish relay.
 - **Related notes:** [[starbucks]]; same Olo/order.online + DoorDash receipt family as the Wendy's delivery receipt UID 2001 ([[wendys#2026-12-07 — Wendy's delivery order receipt: $67.01 (UID 2001)]]) but a different merchant. Distinct from the Starbucks Card reload series UIDs 989/1118/2500 (`orders@starbucks.com`) — this is a Starbucks-store purchase receipt, not a card reload.
+## 2026-12-19 — Starbucks (order.online) delivery receipt: $36.21 (UID 2568)
+
+- **UID:** 2568 (INBOX)
+- **Date:** 2026-12-19T10:50:41Z (Sat, 19 Dec 2026 10:50:41 +0000; estimated delivery Today, Dec 19, 2026 6:10 AM – 6:20 AM local)
+- **Sender:** Starbucks <noreply@order.online> (To: reedsut@gmail.com; forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us)
+- **Subject:** Your order from Starbucks (order #fe147b27)
+- **Summary:** Transactional delivery order confirmation and receipt for a Starbucks **delivery** order placed via the Starbucks app/website (Olo `order.online` platform, fulfilled by DoorDash; "Thanks for your order, Reed!"). Order #fe147b27, delivery address 201 S Ocean Blvd, Myrtle Beach, SC 29577, USA; merchant footer 1301 N Kings Hwy, Myrtle Beach, SC 29577. Items: 1× Cold Brew (Trenta, Light Ice, Vanilla Syrup) $10.75; 1× Iced Pumpkin Spice Latte (Venti, Shots, No Whipped Cream, Signature Espresso, 2% Milk, Ice, Pumpkin Spice Topping, Pumpkin Sauce) $12.25. Subtotal $23.00, Delivery fee $1.99, Service fee $3.45, Taxes $3.27, Tip $4.50, **Total charged $36.21** to MasterCard ***4317 on Dec 19, 2026. No attachments. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers — transactional receipt, not marketing. Support (800) 782-7282. Sibling to UID 2537 (2026-12-18, order #6a2986ed, $36.02) — same Olo/order.online + DoorDash receipt family, distinct order number + message-id, not a duplicate.
+- **Action required:** no (receipt only; no issue, refund, or follow-up requested)
+- **Message-ID:** `<2F-lKviMQIyL1_mOiO0JHA@geopod-ismtpd-canary-0>`
+- **Auth:** DKIM pass (header.d=order.online s=s1; header.d=sendgrid.info s=smtpapi), SPF pass (bounce.order.online designates 159.183.193.101), DMARC pass (policy=reject) header.from=order.online, ARC pass (google.com i=2). SendGrid MTA via Jellyfish relay.
+- **Related notes:** [[starbucks]]; same Olo/order.online + DoorDash receipt family as UID 2537 ([[starbucks#2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02 (UID 2537)]]) and the Wendy's delivery receipt UID 2001. Distinct from the Starbucks Card reload series UIDs 989/1118/2500 (`orders@starbucks.com`) — this is a Starbucks-store purchase receipt, not a card reload.
+
