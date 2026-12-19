@@ -396,3 +396,17 @@ tags: [email-triage, billing]
 - **Auth:** Received-SPF pass (50.31.62.250, em9967.smarthub.coop); dkim=pass d=smarthub.coop s=s1 and d=sendgrid.info s=smtpapi; dmarc=pass (policy=reject); ARC pass via Google.
 - **Related notes:** [[billing]], [[Electric]], [[calendar/2027-01-04 - South Central Power electric bill due]]
 - **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-19 — Branch Insurance payment processed for auto policy 334509302-auto-003-BX (UID 2570)
+
+- **Date:** 2026-12-19T11:04:18Z
+- **UID:** 2570 (INBOX) · message-id: <3bW0dQDORQC3xWlwjlSWUw@geopod-ismtpd-17> · 35503 B · 0 attachments
+- **Sender:** Branch <support@c.branch.com> (Reply-To support@ourbranch.com; SendGrid/Iterable relay)
+- **To:** reedsut@gmail.com (contains "reed"; Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`)
+- **Subject:** Your payment is processing
+- **Classification:** relevant (transactional payment-processing notice for an insurance premium; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers; footer has only Privacy Policy + app links. No unsubscribe.
+- **Summary:** Branch Insurance ("Hello, Reed") confirmed it received a payment for policy **334509302-auto-003-BX** (the auto insurance policy in [[Auto Insurance]]), processed **December 19, 2026**. The email states no amount, remaining balance, or next due date. This corresponds to the scheduled monthly auto-insurance installment of **$119.98** (installment 3 of 6) in [[calendar/2026-12-19 - Auto insurance installment]].
+- **Action required:** no (payment received; optionally confirm the $119.98 posting on the Branch account at account.ourbranch.com/billing and that the next installment 2027-01-19 remains scheduled)
+- **Auth:** Received-SPF pass (149.72.202.128, em6119.c.branch.com); DKIM pass d=c.branch.com and d=sendgrid.info; ARC pass via Google; Feedback-ID 11184406:8429665:74654:iterable.
+- **Related notes:** [[Auto Insurance]], [[calendar/2026-12-19 - Auto insurance installment]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional premium-payment notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
