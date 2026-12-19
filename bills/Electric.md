@@ -21,7 +21,7 @@ Utility: South Central Power. Service location: 12703 Stonecreek Dr LT 373. Acco
 ## Due dates
 
 Due dates and amounts live in `calendar/` (single source of truth) — see [[Calendar]].
-Latest: [[calendar/2026-12-04 - South Central Power electric bill due]] ($331.00, due 2026-12-04).
+Latest: [[calendar/2027-01-04 - South Central Power electric bill due]].
 
 ## Notes
 

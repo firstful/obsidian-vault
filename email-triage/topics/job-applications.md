@@ -7,6 +7,67 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-19 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (AI Enablement) (UID 2587)
+
+- **Date:** 2026-12-19T22:05:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Affirm Talent Team; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2587; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We’ve received your application for Staff Software Engineer, Backend (AI Enablement) at Affirm
+- **Message-Id:** <20261219220504.9031caddf6747018@us.greenhouse-mail.io>
+- **UID:** 2587 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Staff Software Engineer, Backend (AI Enablement)** at **Affirm**. Body: "Hi Reed, Thank you for applying for the Staff Software Engineer, Backend (AI Enablement) position at Affirm! We're excited to learn more about you and appreciate your interest in joining our team." + high-volume review caveat and Affirm investor/recruiter/culture/CEO links, plus a recruiting-scam warning (legit mail only from @affirm.com or @us.greenhouse-mail.io). Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date, no next step. Attachment: GM___Immi_one_pager.pdf (application/pdf, 155,634 B; 169,556 B total, multipart/mixed). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (p=none), ARC pass (i=2 google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables` org_id 4000580003 / person_id 190843093003 / silo_id 3. `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `9031caddf6747018`, Mailgun prefix `20261219220504`, and UID 2587 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject, never org_id/person_id). Sibling-in-family to prior Affirm acks (UID 1109 Continuous Delivery, UID 1187-family Cards/Compute/AI Platform) but a different role → new submission. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-11-18 — Application received: Senior Software Engineer, Backend (Continuous Delivery) at Affirm (uid 1109)]]
+
+## 2026-12-18 — Thank you for applying to Grafana Labs (UID 2555)
+
+- **Date:** 2026-12-18T19:56:04Z
+- **Sender:** no-reply@grafana.com (Grafana Labs Recruiting; Greenhouse via Mailgun, `gh-mail.grafana.com`; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:CandidateAutoReply:61c011c84b9889d0f87e625b:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2555; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Grafana Labs
+- **Message-Id:** <20261218195604.f0030924955f54f9@gh-mail.grafana.com>
+- **UID:** 2555 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Backend Software Engineer - Loki | US | Remote** at **Grafana Labs**. Body: "Reed, Thank you for your interest in Grafana Labs! We wanted to let you know we received your application for Senior Backend Software Engineer - Loki | US | Remote, and are delighted that you would consider joining our team. We will do our best to respond to your application as quickly as possible." + 7 Cultural Values link + jobs page pointer. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (11,934 B, multipart/alternative). Authentic: DKIM pass (gh-mail.grafana.com s=smtp, mailgun.org s=mg), SPF pass (postmaster@gh-mail.grafana.com → 198.244.59.35), ARC pass i=1/i=2 (mx.google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables: {\"org_id\": \"4003392004\", \"person_id\": \"174916951004\", \"silo_id\": \"4\"}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id UUID and this UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0) → distinct event, own section (dedupe by Message-Id, never subject). Same Greenhouse person_id as UIDs 2263/2503/2553/2554 but a DIFFERENT role → new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)]]
+- [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
+- [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
+
+## 2026-12-18 — Grafana Labs application update: Staff Backend Engineer - Grafana Enterprise no longer open (UID 2554)
+
+- **Date:** 2026-12-18T19:45:12Z
+- **Sender:** no-reply@grafana.com (Grafana Labs Recruiting; Greenhouse via Mailgun, `gh-mail.grafana.com`; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:ScheduledCandidateEmail:61c011c84b9889d0f87e625b:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2554; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for applying to Grafana Labs- Update
+- **Message-Id:** <20261218194512.d92c45f8a45adc8d@gh-mail.grafana.com>
+- **UID:** 2554 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `ScheduledCandidateEmail` STATUS update closing Reed's application to **Staff Backend Engineer - Grafana Enterprise | US | Remote** at **Grafana Labs**. Body: "Hi Reed, Thank you for considering Grafana Labs as your next place of employment. While we appreciate you taking the time to apply to Staff Backend Engineer - Grafana Enterprise | US | Remote, we have fulfilled the needs for this position and the role is no longer open." + LinkedIn and Greenhouse careers-page pointers. Role-closed notice (not a personalized rejection, not a submission ack) — no security code, no deadline, no concrete date, no next step. No attachments (11,671 B, multipart/alternative). Authentic: DKIM pass (`gh-mail.grafana.com` s=smtp, `mailgun.org` s=mg), SPF pass (postmaster@gh-mail.grafana.com → 69.72.40.93), relayed via asp-relay-pe.jellyfish.systems; `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional ATS mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id UUID `d92c45f8a45adc8d`, Mailgun prefix `20261218194512`, and this UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0) → distinct event, own section (dedupe by Message-Id, never subject). Same `person_id` 174916951004 as UIDs 2263/2503/2553 but a distinct event (status update, different Mailgun tag). No calendar/bills/purchases/money note — no date, deadline, or next step.
+- **Action required:** no — informational; this closes the track opened by [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
+- [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)]]
+- [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
+
+## 2026-12-18 — Thank you for applying to Grafana Labs (UID 2553)
+
+- **Date:** 2026-12-18T19:32:06Z
+- **Sender:** no-reply@grafana.com (Grafana Labs Recruiting; Greenhouse via Mailgun, `gh-mail.grafana.com`; `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:CandidateAutoReply:61c011c84b9889d0f87e625b:mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2553; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Grafana Labs
+- **Message-Id:** <20261218193206.4a1e22eb754eab10@gh-mail.grafana.com>
+- **UID:** 2553 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Backend Engineer - Databases - Analytics | US | Remote** at **Grafana Labs**. Body: "Reed, Thank you for your interest in Grafana Labs! We wanted to let you know we received your application for Senior Backend Engineer - Databases - Analytics | US | Remote, and are delighted that you would consider joining our team. We will do our best to respond to your application as quickly as possible." + 7 Cultural Values link + jobs page pointer. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (11,956 B, multipart/alternative). Authentic: DKIM pass (gh-mail.grafana.com s=smtp, mailgun.org s=mg), SPF pass (postmaster@gh-mail.grafana.com → 198.244.59.30), ARC pass i=1/i=2 (mx.google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Jellyfish-No-Auto-Response: 1`, `X-Gh-Email-Transport: mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4003392004", "person_id": "174916951004", "silo_id": "4", "user_id": ""}`. `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id UUID `4a1e22eb754eab10` and this UID not previously in topic/index (repo-wide grep = 0 pre-write; Discord content scan hits=0) → distinct event, own section (dedupe by Message-Id, never subject). Same Greenhouse person_id as UID 2263 and UID 2503 but a DIFFERENT role → new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-17 — Thank you for applying to Grafana Labs (UID 2503)]]
+- [[job-applications#2026-12-12 — Thank you for applying to Grafana Labs (UID 2263)]]
+
 ## 2026-12-18 — Temporal hiring decision (not moving forward): Staff Software Engineer, CDS (UID 2540)
 
 - **Date:** 2026-12-18T16:14:33Z

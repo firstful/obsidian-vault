@@ -20,3 +20,17 @@ Restaurant marketing from "The Oven" (`theoven@mg.owner.com`, sent via Mailgun `
 - **Action required:** no
 - **Auto-unsubscribe:** NOT performed — promo/marketing, but To address (emileesutliff@gmail.com) does not contain "reed" (case-insensitive), so recipient gating is not met. No unsubscribe attempted; no unsubscribes.md row.
 - **Notes:** Classified on sender domain + subject (obvious promo, no unsubscribe action needed) — body not fetched.
+
+## 2026-12-19 — Cooking is officially canceled 🙅 (UID 2578)
+
+- **Date:** 2026-12-19T16:57:21Z
+- **Sender:** The Oven <theoven@mg.owner.com>
+- **To:** emileesutliff@gmail.com (forwarded to ingest@ffilt.us)
+- **Subject:** Cooking is officially canceled 🙅
+- **UID / Message-ID:** 2578 (INBOX) / `<20261219165721.fc28d871fec71f0b@mg.owner.com>`
+- **Classification:** promo/marketing (restaurant campaign, Mailgun bulk send, `X-Mailgun-Variables` marketing-engine campaign `online-ordering-121926`)
+- **Summary:** December online-ordering campaign from The Oven (1430 S Hamilton Rd, Columbus OH) pushing delivery of menu pizzas (Pepperoni Pineapple, Spicy Grilled Chicken, B.B.Q.) plus a 100-rewards-points nudge and gift-card CTA. No order, receipt, price, due date, or account action — advertising only.
+- **Action required:** no
+- **Auto-unsubscribe:** NOT performed — promo/marketing with `List-Unsubscribe` HTTPS + `List-Unsubscribe-Post: One-Click` present, but To address (emileesutliff@gmail.com) does not contain "reed" (case-insensitive), so recipient gating is not met. No unsubscribe attempted; no unsubscribes.md row.
+- **Notes:** Envelope fetched from email-sync `/mail/2578`; body inspected for classification (44,078 B, 0 attachments, no text/plain part).
+

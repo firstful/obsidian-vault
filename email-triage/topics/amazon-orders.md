@@ -2331,3 +2331,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a289ebae18-fc85374f-8f02-4ce9-b411-ce6c5f75e544-000000@email.amazonses.com>
 - **UID:** 2539 (INBOX)
 - **Related notes:** [[amazon-orders]] (solicitation for order #112-4748303-8797849; same order chain as confirmation UID 2119 $177.95 6 items, partial shipped UID 2244 $102.33 / UID 2262 $68.33, delivered UID 2291)
+
+## 2026-12-19 — Amazon seller review solicitation: order #112-4748303-8797849, seller Paradine Services (UID 2576)
+
+- **Date:** 2026-12-19T14:32:00Z
+- **Sender:** no-reply <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **Summary:** Amazon seller review solicitation (promo/marketing class, paper-trail entry): "Your opinion matters! Seller Paradine Services requests you to share your experience for your recent order with other Amazon shoppers." Order #112-4748303-8797849, ASIN B0DFHJYK72, with review-listing / preferences / `gp/gss/o/...` unsubscribe links. No status, payment, delivery, refund or account text; no order total stated. Plain part (907 chars) carries the whole payload; HTML (39,739 chars) is nav noise. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass via Gmail forwarder relay, DMARC pass, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). Bulk headers: List-Unsubscribe PRESENT (296 chars) + List-Unsubscribe-Post: List-Unsubscribe=One-Click; Precedence / List-Id ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => auto-unsubscribe recipient gate OFF: no RFC 8058 POST, no unsubscribes.md row.
+- **Action required:** no — optional product review request; not a household task, no deadline, no calendar/bills/purchases/money note.
+- **Message-ID:** <010001a28eb781b9-99acf72c-6ce1-42f7-8b0d-15b662443aad-000000@email.amazonses.com>
+- **UID:** 2576 (INBOX)
+- **Related notes:** [[amazon-orders]] (solicitation for order #112-4748303-8797849; same order chain as confirmation UID 2119 $177.95 6 items, partial shipped UID 2244 $102.33 / UID 2262 $68.33, delivered UID 2291; another seller's solicitation for the same order is UID 2539 Alosalut ASIN B0FS6CVB89)
