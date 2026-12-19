@@ -672,6 +672,7 @@ tags: [email-triage, index]
   - 2026-12-16 — Northrop Grumman may want to hire you (UID 2446), action no → [[job-alerts#2026-12-16 — Northrop Grumman may want to hire you (UID 2446)]]
   - 2026-12-17 — Reed, Business System Solutions has an open position (UID 2512), action no → [[job-alerts#2026-12-17 — Reed, Business System Solutions has an open position (UID 2512)]]
   - 2026-12-18 — $150K/yr Senior Software Engineer - Python/Django/Vue job in Chicago, IL (UID 2538), action no → [[job-alerts#2026-12-18 — $150K/yr Senior Software Engineer - Python/Django/Vue job in Chicago, IL (UID 2538)]]
+  - 2026-12-19 — DataAnnotation is hiring now. December 19, 2026 (UID 2581), action no → [[job-alerts#2026-12-19 — DataAnnotation is hiring now. December 19, 2026 (UID 2581)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
