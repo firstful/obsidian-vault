@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-19
+created: 2026-12-20
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 16 | High: 40 | Medium: 51 | Low: 52
+- Critical: 17 | High: 40 | Medium: 50 | Low: 54
 - Retired as complete: 0
-- Generated: 2026-12-19T06:34:33Z
+- Generated: 2026-12-20T06:55:49Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -21,6 +21,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Follow up on Figo claim 26FP0524357 (Maxine) $1203.04 (overdue since 2026-11-17) — claim still Open, money owed back — [[2026-11-17 - Follow up on Figo claim 26FP0524357]], [[bills/Pet Claim 26FP0524357 (Maxine)]]
 - [ ] Dbp Follow Up (45min) with Kristen Crabtree for Elijah (overdue since 2026-11-18) — overdue medical appointment follow-up — [[2026-11-18 - Dbp Follow Up (Kristen Crabtree, Elijah)]]
 - [ ] Auto insurance installment $119.98 (overdue since 2026-11-19, Branch Insurance; manual pay) — overdue insurance payment, manual pay required — [[2026-11-19 - Auto insurance installment]]
+- [ ] Auto insurance installment $119.98 (overdue since 2026-12-19, Branch Insurance; manual pay) — installment due date passed, verify payment posted or pay now to avoid lapse — [[2026-12-19 - Auto insurance installment]]
+
 - [ ] PayPal negative balance payment deadline $522.00 (overdue; due 2026-11-26 passed, collections referral risk) — overdue negative balance with collections escalation risk — [[2026-11-26 - PayPal negative balance payment deadline]]
 - [ ] OSU Wexner MyChart balance past due $770.47 (not on plan; 2026-11-30) — past-due medical balance outside plan; $81.00 plan autopay processed 2026-12-15 (UID 2370) does not cover this amount; review/pay or update plan in MyChart; contact 614-293-2100 — [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]], [[medical-appointments]]
 - [ ] Nationwide Children's $75.00 past-due off-plan balance (account 5519) — past-due medical balance; pay or fold into plan; Dec 15 $225.00 autopay processed (UID 2373) covers on-plan only, $75.00 confirmed still not on plan, remaining balance $3,201.11 — [[bills/Nationwide Children's Hospital]]
@@ -32,6 +34,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Capital One Quicksilver (card ending 4809, Reed) payment $79.38 (minimum $74.00) was due 2026-12-16 (yesterday) — no payment confirmation seen; verify it posted or pay now to avoid a late fee; distinct from Emilee Quicksilver credit-balance statement (UID 2329, no payment due) — [[2026-12-16 - Quicksilver payment 79.38 due]], [[capital-one]]
 
 ## High
+- [ ] Notion export download link expires today (2026-12-20, UID 2283, reedsut@gmail.com) — download the workspace export ZIP before it expires if you need it; hard same-day deadline — [[2026-12-20 - Notion export download link expires]], [[notion]]
 - [ ] DoorDash: confirm new login from Android device (2026-12-11 5:12 PM EST, UID 2233) — if not Reed, update DoorDash password immediately, review sessions/devices, and secure linked Gmail (reedsut@gmail.com) — [[security-alerts]]
 - [ ] Freedom Mortgage: one-time verification code received (UID 2235, Okta, 2026-12-11) — enter only if Reed initiated sign-in now; if not requested, do not use code and secure Freedom Mortgage account (password/sessions/2FA) — [[security-alerts]], [[freedom-mortgage]]
 - [ ] Notion: confirm new device login for reedsut@gmail.com (UIDs 2280/2281, 2026-12-13) — if not Reed, secure Notion account immediately (password, sessions, 2FA); if expected, no action — [[notion]], [[security-alerts]]
@@ -50,7 +53,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
 - [ ] Chase Credit Journey: account closed alert — verify which account was closed and confirm it was expected (UID 2331, 2026-12-14); if unrecognized treat as potential fraud/identity issue and follow up with lender/bureau — [[chase-credit-journey]], [[security-alerts]]
-- [ ] Auto insurance installment $119.98 (2026-12-19, Branch Insurance) — upcoming insurance installment — [[2026-12-19 - Auto insurance installment]]
 - [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
 - [ ] Review/pay Playful Pathways invoice TMC579 (45 Min OT Session, Elijah; UID 2495/2496, 2026-12-17) — amount in attached PDF; review and pay via Therabyte/clinic portal — [[playful-pathways]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
@@ -74,7 +76,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Wyze: confirm new login 2026-12-16 14:17 UTC (Pixel 8a, Ohio) was Reed/Emilee — if unrecognized, change Wyze password, review account security settings, enable 2FA — [[security-alerts]]
 
 ## Medium
-- [ ] Notion export download link expires 2026-12-20 (UID 2283, reedsut@gmail.com) — download the workspace export ZIP before expiry if you need it — [[2026-12-20 - Notion export download link expires]], [[notion]]
 - [ ] Pickerington Schools "Communication During Crisis" safety notice (UIDs 2224/2225, 2026-12-11) — read update (Pickerington Central threat rumors determined unfounded); ensure Infinite Campus/TalkingPoints contact info current; reinforce See Something, Say Something (844-SAFER-OH); do not attempt pickup during lockdown — [[pickerington-schools]]
 - [ ] Enter NetDocuments security code 07719106 in application and resubmit (UID 1663) — application blocked pending code entry (may be stale) — [[job-applications]]
 - [ ] Enter AlphaSense Greenhouse security codes and resubmit if pending (UID 1730 code 88564239, UID 1731 code 48979141, UID 1732 code 66518140) — applications blocked pending code entry (may be stale) — [[job-applications]]
@@ -180,5 +181,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Discord account emileesutliff6644 scheduled for deletion 2027-01-15 — decide whether to keep or let it be deleted; export anything wanted before then — [[2027-01-15 - Discord account emileesutliff6644 scheduled for deletion]]
 - [ ] Narwal account verification code requested 2026-12-14 (UID 2327, reedsut@gmail.com) — confirm it was you; if not, secure the Narwal account (code already expired) — [[narwal]], [[security-alerts]]
 
+- [ ] Cloudflare ESA, SSA and Privacy Policy update effective (2027-01-15) — informational policy update; review if desired before effective date — [[2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]], [[cloudflare]]
+- [ ] Nest app retires (2027-01-25, Google Home app migration) — household tech reminder; migrate Nest app usage to Google Home before retirement — [[2027-01-25 - Nest app retires (Google Home app migration)]]
+
 ## Retired this run
-- None (no clear completion evidence in last 24h; Walmart 2000159-93534796 delayed but not completed/resolved).
+- (none) — no clear completion evidence in last 24h window; Walmart 2000159-93534796 is delayed (not completed).
