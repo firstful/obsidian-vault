@@ -5,6 +5,17 @@ tags: [email-triage, best-egg, bills, loans]
 
 # Best Egg
 
+## 2026-12-20 — Payment posted: $872.41, account 46417580 (UID 2606)
+
+- **Date:** 2026-12-20 21:01:05 +0000 (Sun)
+- **Sender:** Best Egg <loan_assistance@bestegg.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your payment has posted to your account
+- **UID:** 2606 (INBOX)
+- **Message-ID:** <010001a2954213b3-81ab76e4-31b5-4443-829a-1615186f3ae7-000000@email.amazonses.com>
+- **Summary:** Best Egg payment-posted receipt for personal loan account **46417580**: a payment of **$872.41** dated **2026-12-20** was received and posted; **current account balance $33,301.72**. Body states it may take a few days to see the payment reflected in the bank account. No confirmation number was printed, and no List-Unsubscribe headers are present (transactional servicing notice). This is the second Best Egg loan (loan #1, acct 45680281, was paid in full 2026-11-19, UID 1170).
+- **Action required:** no (informational; verify the $872.41 debit posted and the remaining balance in the Best Egg dashboard)
+- **Related notes:** [[calendar/2026-12-20 - Best Egg personal loan payment received]], [[bills/paid/2026-12-20 - Best Egg - 872.41]], [[money/Debt Catalog]]
 
 ## 2026-12-02 — Monthly statement activity update available (UID 1777)
 
