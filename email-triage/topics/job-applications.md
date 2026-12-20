@@ -7,6 +7,21 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-20 — Grafana Labs hiring decision (not moving forward): Senior Backend Software Engineer - Loki (UID 2599)
+
+- **Date:** 2026-12-20T14:30:08Z
+- **Sender:** no-reply@grafana.com (Grafana Labs Recruiting; Greenhouse via Mailgun, `gh-mail.grafana.com`; `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:ScheduledCandidateEmail:61c011c84b9889d0f87e625b:mailgun`, `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2599; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your application for Grafana Labs
+- **Message-Id:** <20261220143008.774bb5b5424a87df@gh-mail.grafana.com>
+- **UID:** 2599 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `ScheduledCandidateEmail` HIRING DECISION closing Reed's application to **Senior Backend Software Engineer - Loki | US | Remote** at **Grafana Labs**. Body: "Hi Reed, Thank you for your interest in Grafana Labs. We appreciate the time you took to explore our opportunities and complete an application. At this time, we've decided to not move forward with your candidacy for Senior Backend Software Engineer - Loki | US | Remote position, but encourage you to keep an eye on our Careers Page and follow us on LinkedIn for future opportunities as we grow!" + Careers Page (job-boards.greenhouse.io/grafanalabs) and LinkedIn pointers. Plain not-moving-forward notice (not a role-closed update, not a submission ack) — no security code, no deadline, no concrete date, no next step. No attachments (12,115 B, multipart/alternative). Authentic: DKIM pass (`gh-mail.grafana.com` s=smtp, `mailgun.org` s=mg), SPF pass (postmaster@gh-mail.grafana.com → 69.72.40.94), ARC pass i=1/i=2 (mx.google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables:` org_id 4003392004 / person_id 174916951004 / silo_id 4. `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional ATS mail; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id UUID `774bb5b5424a87df`, Mailgun prefix `20261220143008`, and UID 2599 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (dedupe by Message-Id, never subject, never person_id). Same Greenhouse `person_id` 174916951004 as UIDs 2263/2503/2553/2554/2555 but a distinct event (decision, different Mailgun tag) → not a resend. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — informational; this closes the track opened by [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2555)]]. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-18 — Thank you for applying to Grafana Labs (UID 2555)]]
+- [[job-applications#2026-12-18 — Grafana Labs application update: Staff Backend Engineer - Grafana Enterprise no longer open (UID 2554)]]
+
 ## 2026-12-19 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (AI Enablement) (UID 2587)
 
 - **Date:** 2026-12-19T22:05:04Z
