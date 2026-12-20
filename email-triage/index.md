@@ -427,6 +427,7 @@ tags: [email-triage, index]
   - 2026-12-15 — tonies: "Toniebox Lite is 40% off 😍" (UID 2393), action no → [[tonies#2026-12-15 — tonies: "Toniebox Lite is 40% off 😍" (UID 2393)]]
   - 2026-12-17 — tonies: "Set up before you wrap up 🎁" (UID 2501), action no → [[tonies#2026-12-17 — tonies: "Set up before you wrap up 🎁" (UID 2501)]]
   - 2026-12-18 — tonies: "The littlest big deal of the year!" (UID 2544), action no → [[tonies#2026-12-18 — tonies: "The littlest big deal of the year!" (UID 2544)]]
+  - 2026-12-20 — tonies: "Reminder: set up before you wrap up 🎁" (UID 2602), action no → [[tonies#2026-12-20 — tonies: "Reminder: set up before you wrap up 🎁" (UID 2602)]]
   - 2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456) → [[ticketmaster#2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456)]]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
   - 2026-11-20 — New buyer offer $200.00 for Narwal Freo Z Ultra (item 267822716429) from chubs230, expires Sat Nov 21 10:55 AM, action YES (UID 1245) → [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)]]
