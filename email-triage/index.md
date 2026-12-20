@@ -356,6 +356,8 @@ tags: [email-triage, index]
   - 2026-12-15 — Domino's: "Important Updates to Domino’s Terms of Use and Arbitration Agreement" (UID 2348), action YES (optional 30-day arbitration opt-out) → [[dominos#2026-12-15 — Important Updates to Domino’s Terms of Use and Arbitration Agreement (UID 2348)]]
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
 - [donatos](topics/donatos.md) — Donatos Pizza pickup order confirmations and receipts
+- [dolly-llama](topics/dolly-llama.md) — The Dolly Llama (Clover) purchase receipts (transactional)
+  - 2026-12-19 — The Dolly Llama receipt: $35.32, action no (UID 2592, INBOX) → [[dolly-llama#2026-12-19 — The Dolly Llama receipt: $35.32 (UID 2592)]]
 - [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
   - 2026-12-19 — The Oven: "Cooking is officially canceled 🙅" online-ordering promo (UID 2578), action no → [[the-oven#2026-12-19 — Cooking is officially canceled 🙅 (UID 2578)]]
 - [magnolia-thunderpussy](topics/magnolia-thunderpussy.md) — Magnolia Thunderpussy (Broadtime) music newsletter promos (marketing)
