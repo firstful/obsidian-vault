@@ -1062,3 +1062,5 @@ tags: [email-triage, index]
 
 - [mellow-mushroom](topics/mellow-mushroom.md) — Mellow Mushroom (Olo) online order confirmations/receipts (transactional)
   - 2026-12-19 — Mellow Mushroom: order received, Order #48796222747951105, $61.94 (UID 2588), action no → [[mellow-mushroom#2026-12-19 — Mellow Mushroom order received, Order #48796222747951105, $61.94 (UID 2588)]]
+- [home-chef](topics/home-chef.md) — Home Chef (Kroger meal kit) account/legal notices and marketing (transactional legal + marketing)
+  - 2026-12-20 — Home Chef: "We Updated Our Privacy Policy and Terms" (effective 2026-12-17), action no (UID 2591) → [[home-chef#2026-12-20 — We Updated Our Privacy Policy and Terms (UID 2591)]]
