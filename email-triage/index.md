@@ -30,6 +30,7 @@ tags: [email-triage, index]
   - 2026-12-18 — ESA/SSA and Privacy Policy update effective 2027-01-15, action no (UID 2562) → [[cloudflare#2026-12-18 — Cloudflare ESA/SSA and Privacy Policy update (effective 2027-01-15) (UID 2562)]]
 
 - [aliexpress](topics/aliexpress.md) — AliExpress marketing digests / personalized product recommendations (marketing)
+  - 2026-12-20 — AliExpress: "To pair with what you purchased" (UID 2605) → [[aliexpress#2026-12-20 — To pair with what you purchased (UID 2605)]]
   - 2026-11-26 — AliExpress: "To pair with what you purchased" (UID 1527) → [[aliexpress#2026-11-26 — To pair with what you purchased (UID 1527)]]
   - 2026-12-12 — AliExpress: "To pair with what you purchased" (UID 2256) → [[aliexpress#2026-12-12 — To pair with what you purchased (UID 2256)]]
   - 2026-12-16 — AliExpress: "To pair with what you purchased" (UID 2456) → [[aliexpress#2026-12-16 — To pair with what you purchased (UID 2456)]]
