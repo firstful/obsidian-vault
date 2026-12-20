@@ -271,6 +271,7 @@ tags: [email-triage, index]
   - 2026-12-16 — Narwal verification code (code 164365, 5-min validity), action YES (UID 2451) → [[narwal#2026-12-16 — Narwal verification code (UID 2451)]]
 
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
+  - 2026-12-20 — Payment posted: $872.41 on acct 46417580, balance $33,301.72, action no (UID 2606) → [[best-egg#2026-12-20 — Payment posted: $872.41, account 46417580 (UID 2606)]]
   - 2026-12-02 — Monthly statement activity update available, account 46417580, action yes (UID 1777) → [[best-egg#2026-12-02 — Monthly statement activity update available (UID 1777)]]
 - [rocket-loans](topics/rocket-loans.md) — Rocket Loans personal loan servicing: upcoming-payment reminders, payment-processed confirmations, and forwarded hardship/modification threads (transactional)
   - 2026-12-13 — Payment reminder: $153.61 scheduled withdrawal 2026-12-23, action yes (UID 2286) → [[rocket-loans#2026-12-13 — Payment reminder: $153.61 scheduled 2026-12-23 (UID 2286)]]
