@@ -356,6 +356,8 @@ tags: [email-triage, index]
   - 2026-12-15 — Domino's: "Important Updates to Domino’s Terms of Use and Arbitration Agreement" (UID 2348), action YES (optional 30-day arbitration opt-out) → [[dominos#2026-12-15 — Important Updates to Domino’s Terms of Use and Arbitration Agreement (UID 2348)]]
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
 - [donatos](topics/donatos.md) — Donatos Pizza pickup order confirmations and receipts
+- [dolly-llama](topics/dolly-llama.md) — The Dolly Llama (Clover) purchase receipts (transactional)
+  - 2026-12-19 — The Dolly Llama receipt: $35.32, action no (UID 2592, INBOX) → [[dolly-llama#2026-12-19 — The Dolly Llama receipt: $35.32 (UID 2592)]]
 - [the-oven](topics/the-oven.md) — The Oven (theoven@mg.owner.com) restaurant marketing campaigns (marketing)
   - 2026-12-19 — The Oven: "Cooking is officially canceled 🙅" online-ordering promo (UID 2578), action no → [[the-oven#2026-12-19 — Cooking is officially canceled 🙅 (UID 2578)]]
 - [magnolia-thunderpussy](topics/magnolia-thunderpussy.md) — Magnolia Thunderpussy (Broadtime) music newsletter promos (marketing)
@@ -523,6 +525,7 @@ tags: [email-triage, index]
   - 2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2567, run 50448960471) → [[gitea-mirror#2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2567)]]
   - 2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2571, run 50487717741) → [[gitea-mirror#2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2571)]]
   - 2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2586, run 50542022580) → [[gitea-mirror#2026-12-19 — Run failed: Gitea mirror - main (9d37763) (UID 2586)]]
+  - 2026-12-20 — Run failed: Gitea mirror - main (9d37763) (UID 2595, run 50585233724) → [[gitea-mirror#2026-12-20 — Run failed: Gitea mirror - main (9d37763) (UID 2595)]]
 - [github-security](topics/github-security.md) — GitHub security alerts and notifications
   - 2026-12-15 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439/1722) (UID 2425, action YES) → [[github-security#2026-12-15 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 2425)]]
   - 2026-12-01 — Dependabot vulnerability digest: Newtonsoft.Json < 13.0.1 in AgilityPartners (CVE-2024-21907, recurrence of UID 1044/1439) (UID 1722, action YES) → [[github-security#2026-12-01 - Dependabot vulnerability digest: Newtonsoft.Json in AgilityPartners (recurrence) (UID 1722)]]
@@ -652,6 +655,7 @@ tags: [email-triage, index]
   - 2026-12-17 — Run failed: Playwright Tests - main (4018ba5) (UID 2487, run 49970258133) → [[intel-web#2026-12-17 — Run failed: Playwright Tests - main (4018ba5) (UID 2487)]]
   - 2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518, run 50213563230) → [[intel-web#2026-12-18 — Run failed: Playwright Tests - main (4018ba5) (UID 2518)]]
   - 2026-12-19 — Run failed: Playwright Tests - main (4018ba5) (UID 2566, run 50434518492) → [[intel-web#2026-12-19 — Run failed: Playwright Tests - main (4018ba5) (UID 2566)]]
+  - 2026-12-20 — Run failed: Playwright Tests - main (4018ba5) (UID 2593, run 50571571628) → [[intel-web#2026-12-20 — Run failed: Playwright Tests - main (4018ba5) (UID 2593)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
 - [studentaid](topics/studentaid.md) — StudentAid.gov / U.S. Department of Education Federal Student Aid communications (sender-address notices, aid announcements; government bulk mail)
@@ -1062,3 +1066,5 @@ tags: [email-triage, index]
 
 - [mellow-mushroom](topics/mellow-mushroom.md) — Mellow Mushroom (Olo) online order confirmations/receipts (transactional)
   - 2026-12-19 — Mellow Mushroom: order received, Order #48796222747951105, $61.94 (UID 2588), action no → [[mellow-mushroom#2026-12-19 — Mellow Mushroom order received, Order #48796222747951105, $61.94 (UID 2588)]]
+- [home-chef](topics/home-chef.md) — Home Chef (Kroger meal kit) account/legal notices and marketing (transactional legal + marketing)
+  - 2026-12-20 — Home Chef: "We Updated Our Privacy Policy and Terms" (effective 2026-12-17), action no (UID 2591) → [[home-chef#2026-12-20 — We Updated Our Privacy Policy and Terms (UID 2591)]]
