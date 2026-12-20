@@ -874,6 +874,7 @@ tags: [email-triage, index]
   - 2026-12-15 — PayPal autopay to Patreon failed ($5.35), action YES (UID 2361) → [[paypal#2026-12-15 - PayPal autopay to Patreon failed ($5.35) - UID 2361]]
   - 2026-12-15 — PayPal November account statement available, action no (UID 2411) → [[paypal#2026-12-15 - PayPal November account statement available - UID 2411]]
 - [personal-blog](topics/personal-blog.md) — firstful/personal-blog GitHub Actions "Deploy to Azure Static Web Apps" CI failures
+  - 2026-12-20 — Run failed: Deploy to Azure Static Web Apps - main (00268b0) (UID 2596, run 50626795715) → [[personal-blog#2026-12-20 — Run failed: Deploy to Azure Static Web Apps - main (00268b0)]]
   - 2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117) (UID 1863, run 47295016350) → [[personal-blog#2026-12-04 — Run failed: Deploy to Azure Static Web Apps - main (43c6117)]]
   - 2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06) (UID 1920, run 47497566643) → [[personal-blog#2026-12-05 — Run failed: Deploy to Azure Static Web Apps - main (b252a06)]]
   - 2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (159eb94) (UID 2271, run 49068325700) → [[personal-blog#2026-12-13 — Run failed: Deploy to Azure Static Web Apps - main (159eb94)]]
