@@ -69,3 +69,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
 - related: [[Venmo - Personal]]
 - message-id: <010001a286110a82-8de7a8a0-87e7-4cb9-9c09-d0f6039f61b9-000000@email.amazonses.com>
+
+## 2026-12-21 - November 2026 transaction history available - UID 2619
+- date: 2026-12-21T09:49:30Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: Your November 2026 transaction history
+- summary: Venmo periodic (legally required) notification that the November 2026 transaction history is available to view on Venmo.com. Body carries no amounts, transactions or account changes - informational only. HTML-only (plain part empty). No List-Unsubscribe header and no footer unsubscribe (Venmo: "For security reasons, you cannot unsubscribe from payment emails.") -> To contains "reed" but no auto-unsubscribe.
+- action-required: no (review history on Venmo.com at leisure)
+- related: [[Venmo - Personal]]
+- message-id: <010001a2980194e7-43e9f61c-6d47-4901-ab77-34acde61c4c1-000000@email.amazonses.com>
