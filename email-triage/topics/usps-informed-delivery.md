@@ -531,3 +531,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2574). To is Emilee's mailbox (does not contain "reed") and USPS digests are informational, not marketing for unsubscribing purposes — no unsubscribe performed (no List-Unsubscribe header present). Sibling Reed copy: UID 2572 (2026-12-19T12:48:37Z, msg-id tail 20469226d8c15b78) already ledgered; same 4 mailpieces / 0 packages / same 5 JPEG filenames+sizes (correlation, never a dedupe signal) — distinct mailbox/message-id, so a distinct entry. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2574/body?folder=INBOX, raw RFC822, 368322 B); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-21 13:04 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/21 is ready to view" (Reed copy)
+
+- UID: 2625 (INBOX) · message-id: <20261221130446.823bf9e25d274c83@email.informedelivery.usps.com>
+- To: reedsut@gmail.com (Reed mailbox) — forwarded into ingest via Cloudflare Email Routing (Delivered-To: reed@ffilt.us; greeting "Hi , Reed !")
+- Date: 2026-12-21T13:04:46Z
+- Summary: "You have 5 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 5 item(s) FROM: U.S. Postal Inspection Service". Mailpiece senders visible: U.S. Postal Inspection Service, Imagine Visa, Brian Ackerman. No packages (no shipper/tracking spans). 8 mailpiece/scan JPEG attachments (mailer-33896.jpg 26930 B; content-33896.jpg 111498 B; 2885238140-010.jpg 22688 B; content-40025.jpg 117692 B; mailer-3291.jpg 209832 B; content-3291.jpg 45478 B; 2885238251-010.jpg 29976 B; 2885174552-010.jpg 41028 B; message 760035 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2625). No List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. No sibling Emilee copy section in the topic file at triage time; a later copy would be a distinct entry keyed on its own message-id. Body fetched via the host LAN entry point (http://email.ffilt.us/mail/2625/body?folder=INBOX, raw RFC822, 760035 B); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
