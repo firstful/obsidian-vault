@@ -424,3 +424,15 @@ tags: [email-triage, billing]
 - **Auth:** DKIM pass d=columbiagasohio.com s=key1; DMARC pass (policy=reject) header.from=columbiagasohio.com; SPF pass for the Gmail CAF envelope sender; ARC pass via google.com. Genuine.
 - **Related notes:** [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]], [[Columbia Gas of Ohio]], [[billing]]
 - **ledger-note:** no unsubscribe (transactional bill notice; no opt-out offered). To contains "reed" but the auto-unsubscribe gate applies only to promo/marketing mail.
+
+## 2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (UID 2618)
+
+- **Date:** 2026-12-21T08:03:08Z
+- **UID:** 2618 (INBOX) · message-id: <645641780.80065.1797840259192@a284895fc6d5>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com> ("Do Not Reply" sender; contact via ColumbiaGasOhio.com or 1-800-344-4077)
+- **To:** REEDSUT@GMAIL.COM (forwarded via Cloudflare Email Routing to reed@ffilt.us)
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (utility bill notice — concrete amount + due date)
+- **Summary:** New Columbia Gas bill ready. **Current charges due: $102.00**, **due 01/13/2027**, account ****02850010006**. Greeting "Hi Reed Sutliff". HTML-only body; no attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post`, no `Precedence: bulk` — transactional billing notice, not marketing. Received-SPF pass (148.163.159.104 permitted sender for columbiagasohio.com); DKIM-signed. The next bill after the $265.00 bill (UID 1105/1106) paid 2026-11-22.
+- **Action required:** yes — review and pay $102.00 by 2027-01-13 via the Columbia Gas online account (sign in directly, do not reply to the sender). Due date tracked in [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]; account details in [[Columbia Gas of Ohio]].
+- **ledger-note:** no unsubscribe (transactional bill; not marketing). No marketing headers.
