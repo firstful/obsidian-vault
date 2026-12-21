@@ -66,3 +66,15 @@ TransUnion CreditView Dashboard alerts (via financial institution / CreditView c
 - **Classification:** relevant (transactional credit-monitoring alert; not marketing)
 - **Action required:** no — informational positive alert; Emilee can log in to the CreditView Dashboard through her financial institution to review details if desired.
 - **Notes:** Recipient is Emilee (no "reed" in To) — no auto-unsubscribe action. No List-Unsubscribe header; unsubscribe/preferences managed via CreditView Dashboard. No attachments. Related: [[transunion-creditview]] prior delinquency alert (UID 963), score-decrease alert (UID 1009), account paid-off alert (UID 1752), score-increase alert (UID 1753).
+
+## 2026-12-21 — CreditView Report Alert for Emilee (score increased)
+
+- **Date:** 2026-12-21T11:28:18Z
+- **Sender:** TransUnion <transunion@em-tuci.transunion.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** CreditView Report Alert for Emilee
+- **UID:** 2623 (INBOX, message-id `<81.ED.23293.25D092B6@i-06215fcc817afdfa0.mta1vrest.sd.prd.sparkpost>`)
+- **Summary:** TransUnion CreditView Dashboard (enrolled through a financial institution) daily monitoring detected a critical change to Emilee's TransUnion credit file: **"Great Work! Your Credit Score Has Increased"**. The email provides no score value, point change, or account-level detail — sign in to the CreditView Dashboard through the financial institution to see what changed. The change may not be visible on the credit report/score until after the next weekly report and score refresh. Distinct from prior alerts in this topic (UID 963 delinquency, UID 1009 score decreased, UIDs 1752/1753 account paid off + score increased, UID 2541 account status improved).
+- **Classification:** relevant (transactional credit-monitoring alert; not marketing)
+- **Action required:** no — informational positive alert; Emilee can log in to the CreditView Dashboard through her financial institution to review details if desired.
+- **Notes:** Recipient is Emilee (no "reed" in To) — no auto-unsubscribe action. No List-Unsubscribe header; unsubscribe/preferences managed via CreditView Dashboard. No attachments. Related: [[transunion-creditview]] prior alerts (UID 963 delinquency, UID 1009 score decreased, UID 1752 account paid off, UID 1753 score increased, UID 2541 account status improved).
