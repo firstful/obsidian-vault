@@ -2353,3 +2353,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a29428fab3-1691fe4c-dba3-4132-9ecb-3cee42bd21d1-000000@email.amazonses.com>
 - **UID:** 2601 (INBOX)
 - **Related notes:** [[amazon-orders]] (solicitation for order #112-5896464-8862651; same order chain as confirmation UID 1917 $8.53 1 item Outdoor Gear, ETA 2026-12-08; [[purchases/Amazon 112-5896464-8862651]]; [[calendar/2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]])
+
+## 2026-12-21 — Amazon seller review solicitation: order #112-7394584-9615428, seller Wefuit Store (UID 2640)
+
+- **Date:** 2026-12-21T21:17:15Z
+- **Sender:** no-reply <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via ca=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **Summary:** Amazon seller review solicitation (promo/marketing class, paper-trail entry): "Your opinion matters! Seller Wefuit Store requests you to share your experience for your recent order with other Amazon shoppers." Order #112-7394584-9615428, ASIN B0HPBJXKCJ, with review-listing / preferences / `gp/gss/o/...` unsubscribe links. No status, payment, delivery, refund or account text; no order total stated. Plain part (902 chars) carries the whole payload; HTML (39,734 chars) is nav noise. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass via Gmail forwarder relay (asp-relay-pe.jellyfish.systems), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). Bulk headers: List-Unsubscribe PRESENT (296 chars) + List-Unsubscribe-Post: List-Unsubscribe=One-Click; Precedence / List-Id ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => auto-unsubscribe recipient gate OFF: no RFC 8058 POST, no unsubscribes.md row.
+- **Action required:** no — optional product review request; not a household task, no deadline, no calendar/bills/purchases/money note.
+- **Message-ID:** <010001a29a773c38-6a517f6a-a922-4803-b4fd-1566e13b38e5-000000@email.amazonses.com>
+- **UID:** 2640 (INBOX)
+- **Related notes:** [[amazon-orders]] (solicitation for order #112-7394584-9615428; same order chain as confirmation UID 2288 $55.04 3 items, partial shipped UID 2310 $22.82, shipped UID 2324 $56.66 with discrepant track link, delivered UID 2413 1 item Electronics / UID 2412 3 items)
