@@ -19,3 +19,16 @@ Payment/billing notices from Plaid (accounts-receivable@plaid.com / billing@plai
 - **Action required:** no (payment confirmation; review PDF in inbox if amount/invoice details needed)
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional; not promo/marketing).
+
+## 2026-12-21 — [Important] Upcoming Plaid OAuth transitions: Q1 2027 Update (UID 2638)
+
+- **Date:** 2026-12-21T20:35:45Z
+- **UID:** 2638 (INBOX) · message-id: <944445706.11041.1797885345586@marketo-platform--email-sender-prod-batch-cluster-98667764j7vjm>
+- **Sender:** The Plaid Team (developers@plaid.com) · Marketo
+- **To:** reedsut@gmail.com
+- **Subject:** [Important] Upcoming Plaid OAuth transitions: Q1 2027 Update
+- **Classification:** relevant (developer-platform service/API migration notice; action required only if Reed still uses these data partners). Marketing footer present but content is a service announcement.
+- **Summary:** Plaid API OAuth migration update for data partners: Wealthfront In Progress (new connections go live November 2026), First Horizon Bank Planned Q1 2027, M&T Bank Planned 2027+, Royal Bank of Canada (RBC) Planned 2027+. No additional requirements beyond the Addendum to Master Services Agreement. New connections (Items) migrate first; existing Items follow via Update Mode. Live status available in the Plaid Dashboard under Activity > Status > Migrations.
+- **Action required:** yes (light) — no action until the migrations go live; if Reed connects accounts at those institutions via Plaid, verify OAuth flow works and watch the Dashboard migration status. Nothing to pay or sign now.
+- **Related notes:** [[plaid]]
+- **ledger-note:** not unsubscribed (service announcement about the Plaid API, not bulk promo; List-Unsubscribe is a marketing-page link only).
