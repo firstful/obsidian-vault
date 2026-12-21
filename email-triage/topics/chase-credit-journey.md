@@ -34,3 +34,13 @@ tags: [email-triage, chase-credit-journey]
 - **UID:** 2331 (INBOX, message-id `<572685311.645450.1797266402742@final-delivery-engine-prod-77f7ff7fdf-grvdv>`)
 - **Summary:** Chase Credit Journey alert that one of Emilee's credit-report accounts appears closed. Body states a lender may have closed it due to inactivity or because the account holder asked them to; no specific creditor/account name, last-4, closure date, or balance is shown in the email. Directs user to Credit Journey to confirm the closure is recognized and to get help if not. DKIM/DMARC/SPF passed (chase.com) per headers. Genuine credit-monitoring/account-status notice (no List-Unsubscribe).
 - **Action required:** yes (sign in to Credit Journey to identify which account was closed and confirm it was expected; if unrecognized, treat as potential fraud/identity issue and follow up with lender/bureau)
+
+## 2026-12-21 — Credit Summary: score up 13 points, 0 late payments, 48% usage (UID 2620)
+
+- **Date:** 2026-12-21T11:10:41Z
+- **Sender:** Chase Credit Journey <no.reply.alerts@chase.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Here's your latest Credit Summary
+- **UID:** 2620 (INBOX, message-id `<793649345.1929235.1797851441179@final-delivery-engine-prod-6849fff47d-vddb9>`)
+- **Summary:** Chase Credit Journey summary reporting "Great job! Your credit score went up 13 points" for the monitoring window Nov 14 – Dec 13. Highlights: 0 late payments, 48% credit usage (above the recommended <30%), 0 new accounts, 0 credit checks. No absolute score value appears in the body — only "See your score" / "See score details" CTAs into the Credit Journey dashboard. Credit data provided by Experian. DKIM/DMARC/SPF passed (chase.com). Continues the [[chase-credit-journey#2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage (UID 1316)|prior Credit Summary (UID 1316)]]: the 1 late payment is now cleared and the score moved up, while usage rose 47% → 48%. Genuine credit-monitoring service notice, not marketing (no List-Unsubscribe).
+- **Action required:** no (informational; usage is still above the 30% recommendation)
