@@ -396,6 +396,7 @@ tags: [email-triage, index]
   - 2026-12-19 — Mixtiles: "🚨 Final 48 Hours – 9 Tiles for $59" (UID 2575), action no → [[mixtiles#2026-12-19 — Mixtiles: "🚨 Final 48 Hours – 9 Tiles for $59" (UID 2575)]]
   - 2026-12-20 — Mixtiles: "Last Day: 9 Tiles for $59 Guaranteed to Arrive on Time" (UID 2598), action no → [[mixtiles#2026-12-20 — Mixtiles: "Last Day: 9 Tiles for $59 Guaranteed to Arrive on Time" (UID 2598)]]
   - 2026-12-20 — Mixtiles: "     Final Hours 🎄 9 Tiles for $59—in Time for Christmas" (UID 2609), action no → [[mixtiles#2026-12-20 — Mixtiles: "     Final Hours 🎄 9 Tiles for $59—in Time for Christmas" (UID 2609)]]
+  - 2026-12-21 — Mixtiles: "     We found a way—one more day! 🎉" (UID 2627), action no → [[mixtiles#2026-12-21 — Mixtiles: "     We found a way—one more day! 🎉" (UID 2627)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
