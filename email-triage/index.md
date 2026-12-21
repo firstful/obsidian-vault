@@ -225,6 +225,7 @@ tags: [email-triage, index]
 - [bibibop](topics/bibibop.md) — Bibibop Rewards transactional emails (verification codes, account notices)
 - [bosch](topics/bosch.md) — Bosch appliance registration confirmations and product care (transactional)
 - [billing](topics/billing.md) — Bills and invoices (Microsoft/Azure, Columbia Gas and South Central Power electric, other utilities, etc.)
+  - 2026-12-21 — Columbia Gas bill ready: $102.00 due 2027-01-13 (acct 02850010006), action YES (UID 2618) → [[billing#2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (UID 2618)]]
   - 2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (acct 02850010006; UID 2617, action YES) → [[billing#2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (acct 02850010006) (UID 2617)]]
   - 2026-12-19 — Branch Insurance payment processed for auto policy 334509302-auto-003-BX ($119.98 installment), action no (UID 2570) → [[billing#2026-12-19 — Branch Insurance payment processed for auto policy 334509302-auto-003-BX (UID 2570)]]
   - 2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309; profile 2792-5076-7035); action YES (UID 2532) → [[billing#2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309) (UID 2532)]]
