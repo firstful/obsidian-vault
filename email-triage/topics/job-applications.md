@@ -21,6 +21,17 @@ tags: [email-triage, job-applications]
 ### Related notes
 - [[job-applications#2026-12-21 — Security code for Prove application (UID 2631)]]
 
+## 2026-12-21 — Security code for Prove application, resend (UID 2632)
+
+- **Date:** 2026-12-21T16:33:54Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2632; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Prove
+- **Message-Id:** <6b2954f259f84_449b5561845442@prod-jben-web-7cf4f55445-kct7w.mail>
+- **UID:** 2632 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's job application to **Prove** — second send 4m34s after UID 2631 (same campaign `X-Feedback-Id` hash, different Message-Id and code, so a resend, not a duplicate). Body (HTML part): "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 46682398. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6,756 B declared / 4,938 B decoded; 18,311 B total, multipart/related). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), DMARC pass (policy=none), SPF pass (via Gmail forward chain), ARC pass (i=2 google.com); relayed asp-relay-pe.jellyfish.systems. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers → no unsubscribe mechanism (transactional security code; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id `6b2954f259f84_449b5561845442@prod-jben-web-7cf4f55445-kct7w.mail`, code `46682398`, and UID 2632 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Same `X-Feedback-Id` campaign hash `5ff5c19deab70c1acacf09a2` as UID 2631, PlanetScale UIDs 1195/1197/1198 and the 2615/2610 GitLab acks, but a new Message-Id → not a duplicate. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** yes — enter code 46682398 in the Prove application security-code field and resubmit (the newer code supersedes 67272614 from UID 2631 if the page is still open). Do not reply (unattended mailbox).
+
 ## 2026-12-21 — Security code for Prove application (UID 2631)
 
 - **Date:** 2026-12-21T16:29:20Z
