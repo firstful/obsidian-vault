@@ -7,6 +7,20 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-21 — Thank you for applying to Prove (UID 2633)
+
+- **Date:** 2026-12-21T16:37:08Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun; `X-Gh-Action: JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker-...:5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2633; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Prove
+- **Message-Id:** <20261221163708.084350cb25770669@us.greenhouse-mail.io>
+- **UID:** 2633 (INBOX)
+- **Summary:** Greenhouse (Mailgun) job-board application-import acknowledgement for Reed's application to **Prove**. Body (plain and HTML parts agree): "Reed, Thanks for applying to Prove. Your application has been received and we will review it right away." + "If your application seems like a good fit for the position we will contact you soon." + "Do not reply to this email. This email is sent from an unattended mailbox." Plain submission ACK — NOT a hiring decision, NOT a security code; no role title, code, deadline, or concrete date stated. No attachments (11,644 B, multipart/alternative). Authentic: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass (via Gmail forward chain), DMARC pass (policy=none), ARC pass (i=2 google.com); relayed asp-relay-pe.jellyfish.systems. `X-Mailgun-Variables` org_id 4000619004 / silo_id 4. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers → no unsubscribe mechanism (transactional ack; recipient-based gate does not apply even though To contains "reed"); no `unsubscribes.md` row. Dedupe: Message-Id hex tail `084350cb25770669`, Mailgun prefix `20261221163708`, and UID 2633 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (dedupe by Message-Id + role named in body, never subject/org/person_id). Same `X-Feedback-Id` campaign hash `5ff5c19deab70c1acacf09a2` as the Prove security code UID 2631 minutes earlier, but a different Message-Id and different action → not a duplicate. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-21 — Security code for Prove application (UID 2631)]]
+
 ## 2026-12-21 — Security code for Prove application (UID 2631)
 
 - **Date:** 2026-12-21T16:29:20Z
