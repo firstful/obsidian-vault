@@ -7,6 +7,22 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-21 — Thank you for applying to GitLab (UID 2615)
+
+- **Date:** 2026-12-21T07:58:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (GitLab Recruiting; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2615; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to GitLab
+- **Message-Id:** <20261221075803.0c0e3bfa99c8268f@us.greenhouse-mail.io>
+- **UID:** 2615 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)** at **GitLab**. Body: "Hi Reed, Thanks for applying to GitLab! We're thrilled you'd consider joining us, and wanted to confirm that we have received your application for the Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST) role." + "our team is working hard to evaluate applications and we will be in touch if your experience is a good match ... it may take some time for us to get back to you." Plus GitLab values/team/communication/culture links, an "add @gitlab.com as a safe sender" note, a remote-interview handbook pointer, and the Recruitment Privacy Policy footer. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date, no next step. No attachments (14,563 B, multipart/alternative). Authentic: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass, ARC pass (i=2 google.com), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables` org_id 4001209002 / person_id 294632675002 / silo_id 2. `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no `unsubscribes.md` row. Dedupe: Message-Id hex tail `0c0e3bfa99c8268f`, Mailgun prefix `20261221075803`, and UID 2615 absent repo-wide (grep topic/index = 0 pre-write; Discord content scan hits=0) → distinct event, own section (dedupe by Message-Id + role in body, never subject, never org_id/person_id). Same Greenhouse org_id/person_id as UIDs 1455 (Senior Applied AI Engineer, Enterprise AI), 2441 (Senior Backend Engineer), 2524 (Staff Backend Engineer, Unified Search and Query API), 2610 (Senior Backend Engineer, Platform Enablement) but a DIFFERENT role → new submission, not a resend. No calendar/bills/purchases/money note — no concrete date, amount, or order.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-20 — Thank you for applying to GitLab (UID 2610)]]
+- [[job-applications#2026-12-18 — Thank you for applying to GitLab (UID 2524)]]
+- [[job-applications#2026-12-16 — Thank you for applying to GitLab (UID 2441)]]
+
 ## 2026-12-20 — Thank you for applying to GitLab (UID 2610)
 
 - **Date:** 2026-12-20T23:37:07Z
