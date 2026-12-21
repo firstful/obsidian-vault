@@ -2205,3 +2205,17 @@ Thank you for your application to Figma (UID 2221)
 
 ### Related notes
 - [[job-applications]]
+
+## 2026-12-21 — Linear hiring decision (not moving forward): Senior / Staff Product Engineer, Applied AI (UID 2634)
+
+- **Date:** 2026-12-21T18:15:43Z
+- **Sender:** Talent at Linear <no-reply@ashbyhq.com> (Ashby ATS via Amazon SES; `X-Ashby-Stage: 8486e9aa-8cf9-49fe-80af-0e765cc308ae`; `Feedback-ID: ::1.us-east-1.WOmir7uCwltm0aTT8gfbA5rz60mv7TkX4bFsmUZNNF0=:AmazonSES`; `X-SES-Outgoing: 2026.12.21-54.240.78.44`; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2634; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for your interest in Linear
+- **Message-Id:** <010001a299d10990-71f52bb8-0141-438b-8c68-1347a4788b41-000000@email.amazonses.com>
+- **UID:** 2634 (INBOX)
+- **Summary:** Ashby hiring decision (rejection) from Linear for the **Senior / Staff Product Engineer, Applied AI** role. Body (plain part): "Thanks for applying to the Senior / Staff Product Engineer, Applied AI role at Linear and for your interest in what we're building. We read through your application and won't be moving forward at this time." Adds that they are a small team with high volume so no individualized feedback is given, but "a human did make the assessment"; invites following x.com/linear for future roles. No attachments (12,521 B, multipart/alternative plain + HTML). Authentic: SES transport, Ashby stage header present, DKIM/SPF/DMARC pass family (same as prior Ashby mail). No `List-Unsubscribe` header → no unsubscribe mechanism (transactional application mail; recipient gate does not apply even though To contains "reed"); no `unsubscribes.md` row. Dedupe: Message-Id hex tail 71f52bb8, stage UUID 8486e9aa, and bounded UID field all absent repo-wide pre-write → distinct event, own section.
+- **Action required:** no — decision notice closing the track; nothing to do. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-10 — Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118)]]
