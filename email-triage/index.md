@@ -19,6 +19,7 @@ tags: [email-triage, index]
   - 2026-12-13 — Taco Bell: "Success, we got your delivery order." Order #931244 (UID 2270), action no → [[taco-bell#2026-12-13 — Delivery order confirmation (Order #931244) (UID 2270)]]
 - [aerozone](topics/aerozone.md)
 - [plaid](topics/plaid.md) — Plaid payment/billing notices (accounts-receivable/billing via NetSuite; transactional)
+  - 2026-12-21 — Plaid OAuth transitions Q1 2027 update: Wealthfront in progress, First Horizon Q1 2027, M&T/RBC 2027+; no requirements beyond MSA addendum (UID 2638), action yes (watch migration status) → [[plaid#2026-12-21 — [Important] Upcoming Plaid OAuth transitions: Q1 2027 Update (UID 2638)]]
   - 2026-12-10 — Thank you for your payment to Plaid (UID 2115), action no → [[plaid#2026-12-10 — Thank you for your payment to Plaid (UID 2115)]] — Aerozone Pickerington (ROLLER) post-visit guest experience survey requests (marketing; unsubscribed via in-email link)
 - [advance-auto-parts](topics/advance-auto-parts.md) — Advance Auto Parts marketing (win-back / "We Miss You") (marketing; auto-unsubscribe attempted, not completed — truncated List-Unsubscribe JWT)
   - 2026-11-17 — Advance Auto Parts: "We Miss You!" (UID 1035), action no → [[advance-auto-parts#2026-11-17 — "We Miss You!" (UID 1035)]]
