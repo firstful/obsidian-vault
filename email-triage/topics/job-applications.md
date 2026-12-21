@@ -7,6 +7,17 @@ tags: [email-triage, job-applications]
 
 ## 2026-12-11 — 
 
+## 2026-12-21 — Security code for Prove application (UID 2631)
+
+- **Date:** 2026-12-21T16:29:20Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse; `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2631; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to Prove
+- **Message-Id:** <6b2953e0c9840_f16614d5012704a@prod-jben-web-7cf4f55445-tllgh.mail>
+- **UID:** 2631 (INBOX)
+- **Summary:** Greenhouse (Mailgun) security verification-code interstitial for Reed's job application to **Prove**. Body (HTML part): "Copy and paste this code into the security code field on your application" / "After you enter the code, resubmit your application." 8-digit code: 67272614. Time-sensitive transactional/application verification (not marketing). 1 inline image attachment (Greenhouse logo, image/png, 6756 B; 18,314 B total, multipart/related). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), DMARC pass (policy=none), SPF pass (via Gmail forward chain), ARC pass (i=2 google.com); relayed asp-relay-pe.jellyfish.systems. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers → no unsubscribe mechanism (transactional security code; recipient-based gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id `6b2953e0c9840_f16614d5012704a@prod-jben-web-7cf4f55445-tllgh.mail`, code `67272614`, and UID 2631 absent repo-wide (grep topic/index = 0 pre-write) → distinct event, own section (Greenhouse security-code subtype, action YES; dedupe by Message-Id, never subject). Same `X-Feedback-Id` campaign hash `5ff5c19deab70c1acacf09a2` as PlanetScale UIDs 1195/1197/1198 and the 2615/2610 GitLab acks, but a different company/application and a new Message-Id → not a duplicate. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** yes — enter code 67272614 in the Prove application security-code field and resubmit (if still pending). Do not reply (unattended mailbox).
+
 ## 2026-12-21 — Thank you for applying to GitLab (UID 2615)
 
 - **Date:** 2026-12-21T07:58:03Z
