@@ -828,6 +828,7 @@ tags: [email-triage, index]
   - 2026-12-20 — GitLab Greenhouse CandidateAutoReply submission ack (Senior Backend Engineer, Platform Enablement; UID 2610), action no → [[job-applications#2026-12-20 — Thank you for applying to GitLab (UID 2610)]]
   - 2026-12-21 — GitLab Greenhouse CandidateAutoReply submission ack (Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST); UID 2615), action no → [[job-applications#2026-12-21 — Thank you for applying to GitLab (UID 2615)]]
   - 2026-12-21 — Prove Greenhouse security code (67272614, action YES; UID 2631) → [[job-applications#2026-12-21 — Security code for Prove application (UID 2631)]]
+  - 2026-12-21 — Prove Greenhouse JobBoardCandidateImporting ack (application received; UID 2633), action no → [[job-applications#2026-12-21 — Thank you for applying to Prove (UID 2633)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
