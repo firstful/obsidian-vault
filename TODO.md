@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-20
+created: 2026-12-21
 tags: [todo, auto-generated, personal]
 ---
 
@@ -11,7 +11,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 ## Summary
 - Critical: 17 | High: 40 | Medium: 50 | Low: 54
 - Retired as complete: 0
-- Generated: 2026-12-20T06:55:49Z
+- Generated: 2026-12-21T06:32:02Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -31,10 +31,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Airbnb free cancellation deadline PASSED (Logan OH stay HM3C83929K, was 2026-12-09) — free-cancel window closed; decide if you still want the stay or accept paid terms / cancel with penalty (charge $585.20 on 2026-12-24) — [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 - [ ] T-Mobile bill due $22.60 (due 2026-12-10, now overdue) — verify replacement card 4772 stays on file before AutoPay (card expires 2026-12-31) and confirm whether payment posted — [[2026-12-10 - T-Mobile bill due]], [[t-mobile]]
 - [ ] Google Store Financing (acct 2023) PAST DUE — Synchrony past-due notice 2026-12-16 (UID 2466) and repeat nudge 2026-12-18 (UID 2551, same figures): "You missed a payment"; minimum $67.00 due 2027-01-05, balance $677.45 (pay $22.21 now to stop further delinquency if unable to pay minimum) — pay at google.syf.com/login and check past-due amount + AutoPay status; supersedes the $22.21 (due 2026-12-05) and $66.63 statement items — [[2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]]
-- [ ] Capital One Quicksilver (card ending 4809, Reed) payment $79.38 (minimum $74.00) was due 2026-12-16 (yesterday) — no payment confirmation seen; verify it posted or pay now to avoid a late fee; distinct from Emilee Quicksilver credit-balance statement (UID 2329, no payment due) — [[2026-12-16 - Quicksilver payment 79.38 due]], [[capital-one]]
+- [ ] Capital One Quicksilver (card ending 4809, Reed) payment $79.38 (minimum $74.00) was due 2026-12-16 — no payment confirmation seen; verify it posted or pay now to avoid a late fee; distinct from Emilee Quicksilver credit-balance statement (UID 2329, no payment due) — [[2026-12-16 - Quicksilver payment 79.38 due]], [[capital-one]]
 
 ## High
-- [ ] Notion export download link expires today (2026-12-20, UID 2283, reedsut@gmail.com) — download the workspace export ZIP before it expires if you need it; hard same-day deadline — [[2026-12-20 - Notion export download link expires]], [[notion]]
+- [ ] Notion export download link expired 2026-12-20 (UID 2283, reedsut@gmail.com) — if you still need the workspace export ZIP, re-request it in Notion settings; otherwise ignore (link is dead) — [[2026-12-20 - Notion export download link expires]], [[notion]]
 - [ ] DoorDash: confirm new login from Android device (2026-12-11 5:12 PM EST, UID 2233) — if not Reed, update DoorDash password immediately, review sessions/devices, and secure linked Gmail (reedsut@gmail.com) — [[security-alerts]]
 - [ ] Freedom Mortgage: one-time verification code received (UID 2235, Okta, 2026-12-11) — enter only if Reed initiated sign-in now; if not requested, do not use code and secure Freedom Mortgage account (password/sessions/2FA) — [[security-alerts]], [[freedom-mortgage]]
 - [ ] Notion: confirm new device login for reedsut@gmail.com (UIDs 2280/2281, 2026-12-13) — if not Reed, secure Notion account immediately (password, sessions, 2FA); if expected, no action — [[notion]], [[security-alerts]]
@@ -53,7 +53,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
 - [ ] Chase Credit Journey: account closed alert — verify which account was closed and confirm it was expected (UID 2331, 2026-12-14); if unrecognized treat as potential fraud/identity issue and follow up with lender/bureau — [[chase-credit-journey]], [[security-alerts]]
-- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
+- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET (tomorrow) — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
 - [ ] Review/pay Playful Pathways invoice TMC579 (45 Min OT Session, Elijah; UID 2495/2496, 2026-12-17) — amount in attached PDF; review and pay via Therabyte/clinic portal — [[playful-pathways]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
 - [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438), #114-3102547-5883406 (UID 1750, 2026-12-01), #112-2132506-1391409 (Luggage $67.24, UIDs 2341/2342 2026-12-14, payment revision needed), and #112-9385949-5012235 ($83.93, UIDs 2396/2397 on 2026-12-15 payment revision needed; 1 item shipped 2026-12-15 per UIDs 2417/2418, remaining item(s) unresolved) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
