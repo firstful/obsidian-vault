@@ -305,6 +305,7 @@ tags: [email-triage, index]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
   - 2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage, 0 new accounts, 0 credit checks, window Sep 26–Nov 14; action no (UID 1316) → [[chase-credit-journey#2026-11-22 — Credit Summary: score down, 1 late payment, 47% usage (UID 1316)]]
   - 2026-12-14 — Account closed alert (verify recognition); action yes (UID 2331) → [[chase-credit-journey#2026-12-14 — Account closed alert (verify recognition) (UID 2331)]]
+  - 2026-12-21 — Credit Summary: score up 13 points, 0 late payments, 48% usage, 0 new accounts, 0 credit checks, window Nov 14–Dec 13; action no (UID 2620) → [[chase-credit-journey#2026-12-21 — Credit Summary: score up 13 points, 0 late payments, 48% usage (UID 2620)]]
 - [cheaper-inference](topics/cheaper-inference.md) — Cheaper Inference (Keak AI) model launch / discount announcements
 - [chuck-e-cheese](topics/chuck-e-cheese.md) — Chuck E. Cheese membership account notices — automatic monthly charge reminders (transactional, not marketing)
   - 2026-11-28 — Upcoming Membership Charge Reminder: $7.99 monthly fee charged Dec 3, action no (UID 1623) → [[chuck-e-cheese#2026-11-28 — Upcoming Membership Charge Reminder (UID 1623)]] · [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
