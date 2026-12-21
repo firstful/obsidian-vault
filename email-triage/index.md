@@ -44,6 +44,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Atlassian Bitbucket: [Correction] Workspace deletion notice from Dec 9 — deleted workspace reed_sutliff (UID 2220), action no → [[atlassian#2026-12-11 — [Correction] Workspace deletion notice from Dec 9 (UID 2220)]]
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
 - [airbnb](topics/airbnb.md) — Airbnb travel mail: booking confirmations/receipts and marketing trip picks (mixed; to Emilee)
+  - 2026-12-21 — Airbnb payment reminder: $585.20 to be charged 2026-12-24 (Logan OH stay, UID 2642), action no → [[airbnb#2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)]]
   - 2026-12-04 — Airbnb host message: Hocking Hills Family Cabin reservation (Jan 8-10 2027, check-in 2027-01-08 4:00 PM, checkout 2027-01-10 11:00 AM, UID 1893, action no) → [[airbnb#2026-12-04 — Airbnb host message: Hocking Hills Family Cabin reservation (Jan 8-10 2027) (UID 1893)]]
   - 2026-12-04 — Airbnb: "Personalized picks for your next trip" (UID 1862), action no → [[airbnb#2026-12-04 — Airbnb: "Personalized picks for your next trip" (UID 1862)]]
   - 2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (HM3C83929K, $1107.70, UID 1892), action no → [[airbnb#2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (UID 1892)]]
