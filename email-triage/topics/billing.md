@@ -410,3 +410,17 @@ tags: [email-triage, billing]
 - **Auth:** Received-SPF pass (149.72.202.128, em6119.c.branch.com); DKIM pass d=c.branch.com and d=sendgrid.info; ARC pass via Google; Feedback-ID 11184406:8429665:74654:iterable.
 - **Related notes:** [[Auto Insurance]], [[calendar/2026-12-19 - Auto insurance installment]], [[billing]]
 - **ledger-note:** no unsubscribe (transactional premium-payment notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (acct 02850010006) (UID 2617)
+
+- **Date:** 2026-12-21T08:03:08Z
+- **UID:** 2617 (INBOX) · message-id: <1187945834.79381.1797840258834@43d99fda1639>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com>
+- **To:** REEDSUT+CGOO@GMAIL.COM (Gmail +tag alias forwarded to reed@ffilt.us; To contains "reed")
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (transactional utility bill-ready notice; HTML-only body). No List-Unsubscribe / List-Unsubscribe-Post headers, no bulk precedence → not marketing.
+- **Summary:** Columbia Gas of Ohio bill is ready to view and pay. Current charges due: **$102.00**. Due on: **01/13/2027**. Account: **\*\*\*\*02850010006**. Sign in at ColumbiaGasOhio.com to view/pay; support 1-800-344-4077. No autopay withdrawal date is stated (autopay status still unconfirmed in the account).
+- **Action required:** yes (view and pay $102.00 by 2027-01-13; confirm in the online account whether AutoPay is active)
+- **Auth:** DKIM pass d=columbiagasohio.com s=key1; DMARC pass (policy=reject) header.from=columbiagasohio.com; SPF pass for the Gmail CAF envelope sender; ARC pass via google.com. Genuine.
+- **Related notes:** [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]], [[Columbia Gas of Ohio]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional bill notice; no opt-out offered). To contains "reed" but the auto-unsubscribe gate applies only to promo/marketing mail.
