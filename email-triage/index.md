@@ -721,6 +721,8 @@ tags: [email-triage, index]
   - 2026-12-18 — Quikly: claim-now blast, "Freedom for the Holidays" giveaway is LIVE (UID 2547), action no → [[quikly#2026-12-18 — Quikly: "The Freedom Mortgage \"Freedom for the Holidays\" Giveaway is LIVE!" claim-now blast (UID 2547)]]
   - 2026-12-18 — Quikly: pre-release heads-up, $4,500 in cash prizes releasing ~1pm ET (UID 2545), action no → [[quikly#2026-12-18 — Quikly: "Heads up! $4,500 in cash prizes..." Freedom Mortgage pre-release warning (UID 2545)]]
 - [unsubscribes](topics/unsubscribes.md) — Unsubscribe action ledger for marketing/promo senders (per-message attempts, method, result)
+- [roku](topics/roku.md) — Roku Developers newsletter / platform announcements (marketing; one-click unsub POST 200 not confirmed)
+  - 2026-12-21 — Roku Developers: "RSG 2.0 SDK beta, Roku OS 16.1, legacy tool sunset, and more!" (UID 2628), action no → [[roku#2026-12-21 — Roku Developers newsletter: RSG 2.0 SDK beta, Roku OS 16.1, legacy tool sunset (UID 2628)]]
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
   - 2026-11-19 — PlanetScale Greenhouse security code (45477767, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1195)]]
