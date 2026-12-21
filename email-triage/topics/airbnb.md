@@ -42,3 +42,16 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **UID:** 1893 (INBOX)
 - **Related notes:** [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=express.airbnb.com header.s=s1 header.b=PxMtZ7KX; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=ISlf2GDI; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 209.85.128.171 as permitted sender). No List-Unsubscribe/Precedence/List-Id/Feedback-ID. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe.
+
+## 2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)
+
+- **Date:** 2026-12-21T22:26:23Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Reminder: $585.20 will be charged on December 24
+- **Summary:** Airbnb payment reminder for the previously booked Logan, OH stay "Hocking Hills Family Cabin w/ Theater & Disc Golf!" (host Sarah, room 711665083180847426). Second installment of $585.20 scheduled to auto-charge to Mastercard 4317 on 2026-12-24 (first $522.50 paid 2026-12-04; total $1,107.70). Airbnb asks the card be up to date; early payment possible before Dec 24. No new amount, date change, or problem stated.
+- **Action required:** no (automatic charge; only act if card 4317 details change)
+- **Message-ID:** <YA6pxeEqRQikeV19-sUMSg@geopod-ismtpd-126>
+- **UID:** 2642 (INBOX)
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing reminder; matches booking UID 1892 payment schedule)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1; dkim=pass header.d=sendgrid.info header.s=smtpapi; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass. List-Unsubscribe: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (and transactional anyway).
