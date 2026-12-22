@@ -329,3 +329,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional order update / action required)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 unavailable item act by 11-20am]]
+
+## 2026-12-22 — Walmart order delivered (UID 2690, Order 2000155-65216340)
+
+- **Date:** 2026-12-22T23:41:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Delivered: Little Live Pets Ouchi... +12 items
+- **Summary:** Transactional Walmart delivery-complete notice for order #2000155-65216340 (order date Tue, Dec 22, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2681, Order 2000155-65216340)|order confirmed UID 2681]] and [[email-triage/topics/walmart-orders#2026-12-22 — Walmart unavailable item / take action by 11:20am (UID 2687, Order 2000155-65216340)|unavailable-item notice UID 2687]]). Driver Siyera completed the delivery from store at 6:41pm on Tue, Dec 22; 13 items arrived, "Shopped as ordered"; a delivery-proof photo is attached (deliveryProofLabel, image/jpeg, 31,950 bytes). Body says to refrigerate perishable items and that returns for refund/replacement can be started from order details. Payment method ending 4780 "has been charged for the final total" (no amount stated in this email); temporary holds typically clear in 7 days. No List-Unsubscribe / List-Unsubscribe-Post headers (footer is a communication-preferences link); To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional). Auth: DKIM pass (prod.walmart.com, mailgun.org), SPF pass, DMARC pass (p=REJECT).
+- **Action required:** no (for Emilee) — informational; verify items received (13 arrived vs 14 on the confirmation, the Mama Surprise Kittens was the unavailable item) and check the final charge when posted.
+- **Message-ID:** <20261222234158.3df279358ab66f65@prod.walmart.com>
+- **UID:** 2690 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery confirmation / informational)
+- **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 delivery window]]
