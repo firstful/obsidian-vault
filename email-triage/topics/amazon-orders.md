@@ -2354,6 +2354,17 @@ tags: [email-triage, amazon-orders]
 - **UID:** 2601 (INBOX)
 - **Related notes:** [[amazon-orders]] (solicitation for order #112-5896464-8862651; same order chain as confirmation UID 1917 $8.53 1 item Outdoor Gear, ETA 2026-12-08; [[purchases/Amazon 112-5896464-8862651]]; [[calendar/2026-12-08 - Amazon order 112-5896464-8862651 expected delivery]])
 
+## 2026-12-22 — Amazon order confirmation: 1 item (Headphones) (UID 2645)
+
+- **Date:** 2026-12-22T01:06:59Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Headphones
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com). "Emilee, thanks for your order!" / Ordered. 1 item (Headphones; item-level product name not extractable from the body). Ship to Emilee - PICKERINGTON, OH. Order #112-7412332-5369854. Grand Total $32.01 USD (plain part: "32.01 USD"; HTML part: "$32.01"). ETA "Arriving Wednesday" (soft relative weekday only; no hard calendar date stated). Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com. No payment-revision/decline language. No List-Unsubscribe / List-Unsubscribe-Post headers => no auto-unsubscribe (transactional confirmation). Envelope to_addr is emilee.sutliff@gmail.com (no "reed").
+- **Action required:** no — informational order confirmation; no Rook action. Soft ETA => no calendar/purchase note.
+- **Message-ID:** <010001a29b49921a-8bd9952f-72fd-43e5-8b0a-361ed5e74bf9-000000@email.amazonses.com>
+- **UID:** 2645 (INBOX)
+- **Related notes:** [[amazon-orders]]
+
 ## 2026-12-21 — Amazon seller review solicitation: order #112-7394584-9615428, seller Wefuit Store (UID 2640)
 
 - **Date:** 2026-12-21T21:17:15Z
