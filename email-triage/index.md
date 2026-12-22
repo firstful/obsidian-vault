@@ -713,6 +713,7 @@ tags: [email-triage, index]
   - 2026-12-19 — DataAnnotation is hiring now. December 19, 2026 (UID 2581), action no → [[job-alerts#2026-12-19 — DataAnnotation is hiring now. December 19, 2026 (UID 2581)]]
   - 2026-12-20 — DataAnnotation may want to hire you (UID 2604), action no → [[job-alerts#2026-12-20 — DataAnnotation may want to hire you (UID 2604)]]
   - 2026-12-21 — Reed, DataAnnotation may want to hire you (UID 2637), action no → [[job-alerts#2026-12-21 — Reed, DataAnnotation may want to hire you (UID 2637)]]
+  - 2026-12-22 — DataAnnotation may want to hire you (UID 2670), action no → [[job-alerts#2026-12-22 — DataAnnotation may want to hire you (UID 2670)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
