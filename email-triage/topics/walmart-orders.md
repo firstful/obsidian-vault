@@ -290,3 +290,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery delay / action required)
 - **Calendar:** [[calendar/2026-12-17 - Walmart order 2000159-93534796 delivery window]] (original window; delay means it did not arrive tonight as scheduled)
+
+## 2026-12-22 — Walmart delivery order confirmed (UID 2681, Order 2000155-65216340)
+
+- **Date:** 2026-12-22T19:47:28Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000155-65216340 (order date Tue, Dec 22, 2026). Delivery from store: 14 items, arrives Tue, Dec 22, 6pm-8pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Item preview: "Little Live Pets Ouchi..." + 13 items; full names exposed in img alt attrs for 3 of them: Little Live Pets Ouchies Vet Kit Coco The Hamster (qty 1), Great Value Confectioners Powdered Sugar 32 oz (qty 3), Jet Puffed Mini Marshmallows 10 oz Bag (qty 5); remaining items not named. Order total $107.25 (includes fees, taxes, discounts); saved $25.82. Payment method ending 4780; temporary hold $111.13 (temporary authorization, not final charge). Changes allowed until Tue, Dec 22, 3pm. No List-Unsubscribe / List-Unsubscribe-Post headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional). Auth: DKIM pass (prod.walmart.com), DMARC pass (policy=reject), SPF pass, ARC pass.
+- **Action required:** no — informational order confirmation; verify items on delivery and check final charge when posted.
+- **Message-ID:** <20261222194728.8d09a2c96dfca599@prod.walmart.com>
+- **UID:** 2681 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery order confirmation / informational)
+- **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 delivery window]]
