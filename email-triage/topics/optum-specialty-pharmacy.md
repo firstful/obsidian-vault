@@ -73,3 +73,16 @@ Transactional order-status and prescription-fulfillment messages from Optum Spec
 - **Summary:** Refill reminder (Express Checkout): "Ordering your Optum Specialty Pharmacy refills is easier than ever" via Reed's personal Express Checkout page (specialty.optumrx.com). Prescription number 509895737 for online-account registration; medication available for refill masked in source ("DUP****", may not include all medication due to be refilled). Same Rx as prior order #950481204 / refill-reminder thread (UID 1504/1563/1615/2438). Footer "Show medication names" opt-in and tokenized "Unsubscribe" link (medorderinfo-subscription.optum.com, `RXPROCOMM_ALERT`) are transactional pharmacy-notice preference management, not marketing — no unsubscribe action, even with a Reed To-address. No order number, charge, or delivery date stated.
 - **Action required:** yes (if a refill is due, place it via Optum Specialty Pharmacy Express Checkout; no deadline stated in email)
 - **Related notes:** [[optum-specialty-pharmacy#2026-12-16 — Optum Specialty Pharmacy refill reminder / Express Checkout invite (UID 2438)]], [[unitedhealthcare]], [[calendar/2026-11-28 - Optum Specialty Pharmacy scheduled delivery]]
+
+## 2026-12-22 — Optum Specialty Pharmacy refill reminder (UID 2657)
+
+- **Date:** 2026-12-22 08:11:40Z
+- **Sender:** Optum Specialty Pharmacy <OptumSpecialty@information.optum.com>
+- **To:** REEDSUT@GMAIL.COM (forwarded to reed@ffilt.us)
+- **Subject:** Don't forget to refill your specialty prescriptions today
+- **UID:** 2657 (INBOX)
+- **message-id:** <7e6ed091-79f3-4f80-a807-89e71f762a09.99626afa-3839-45b5-9ef7-f6a2d10275ed@information.optum.com>
+- **Auth:** DKIM pass (d=information.optum.com), SPF pass. `x-message-type: transactional`. No `List-Unsubscribe`, `List-Unsubscribe-Post`, `List-Id`, `Precedence: bulk`, or `Feedback-ID` header.
+- **Summary:** Refill reminder (Express Checkout), third in the reminder series after UID 2438 and UID 2523: "Our records show you have not refilled one or more of your Optum® Specialty Pharmacy prescriptions"; refill via Reed's personal Express Checkout page (specialty.optumrx.com/click-to-fill). Prescription number 509895737 for online-account registration; medication available for refill masked in the source ("DUP****", footnote 2: may not include all prescription medication due to be refilled). Same Rx as the order #950481204 thread (UID 1504 order-received → 1563 shipped → 1615 delivered). Footer "Show medication names" opt-in and tokenized "Unsubscribe" link (medorderinfo-subscription.optum.com, `RXPROCOMM_ALERT`) are transactional pharmacy-notice preference management, not marketing — no unsubscribe action, even with a Reed To-address. No order number, charge, or delivery date stated.
+- **Action required:** yes (if a refill is due, place it via Optum Specialty Pharmacy Express Checkout; no deadline stated in the email)
+- **Related notes:** [[optum-specialty-pharmacy#2026-12-18 — Optum Specialty Pharmacy refill reminder (UID 2523)]], [[optum-specialty-pharmacy#2026-12-16 — Optum Specialty Pharmacy refill reminder / Express Checkout invite (UID 2438)]], [[unitedhealthcare]], [[calendar/2026-11-28 - Optum Specialty Pharmacy scheduled delivery]]
