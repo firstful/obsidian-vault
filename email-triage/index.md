@@ -1113,3 +1113,4 @@ tags: [email-triage, index]
   - 2026-12-20 — Home Chef: "We Updated Our Privacy Policy and Terms" (effective 2026-12-17), action no (UID 2591) → [[home-chef#2026-12-20 — We Updated Our Privacy Policy and Terms (UID 2591)]]
 - [pinterest](topics/pinterest.md) — Pinterest recommendation/marketing pin digests (inspire.pinterest.com; marketing, action no)
   - 2026-12-21 — Pinterest: "Emilee, feels like your style" (UID 2612, emileesutliff@gmail.com), action no → [[pinterest#2026-12-21 — Pinterest: "Emilee, feels like your style" (UID 2612)]]
+  - 2026-12-22 — Pinterest: "Emilee, you'll love these" (UID 2651, emileesutliff@gmail.com), action no → [[pinterest#2026-12-22 — Pinterest: "Emilee, you'll love these" (UID 2651)]]
