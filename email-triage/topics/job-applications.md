@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-22 — Thank you for applying to Cresta, Staff Machine Learning Engineer (UID 2646)
+
+- **Date:** 2026-12-22T01:20:02Z
+- **Sender:** recruiting@cresta.ai (Greenhouse CandidateAutoReply via Mailgun; `X-Feedback-Id: postmaster@gh-mail.cresta.ai:CandidateAutoReply:6679cd7646e64ef8e94fecc1:mailgun`, `X-Jellyfish-No-Auto-Response` relay via asp-relay-pe.jellyfish.systems)
+- **To:** sutliff.reed@gmail.com (INBOX/2646; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Cresta
+- **Message-Id:** <20261222012002.c2f18b2c3fd4d7ff@gh-mail.cresta.ai>
+- **UID:** 2646 (INBOX)
+- **Summary:** Greenhouse CandidateAutoReply submission acknowledgement for Reed's application to the **Staff Machine Learning Engineer** role at Cresta. Body (plain part): "Thank you for applying for the Staff Machine Learning Engineer position at Cresta… Our hiring team is currently reviewing all applications, and we will be reaching out to candidates whose qualifications best match the requirements of the position." Adds that they may not respond to every applicant, encourages future applications, and warns about recruiting impersonation scams (official mail only from the @cresta.ai domain; report suspicion to recruiting@cresta.com). Explicit "do not reply — unattended mailbox". No attachments (12,860 B, multipart/alternative plain + HTML). `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional ack; recipient gate would not apply anyway). Dedupe: Message-Id hex tail `c2f18b2c3fd4d7ff`, Mailgun prefix `20261222012002`, and UID 2646 absent repo-wide pre-write → distinct event, own section (dedupe by Message-Id + role named in body, never subject/org). Second Cresta ack in this topic (earlier: UID 2369, Senior Software Engineer, Backend (AI Agent), 2026-12-15) — different role and Message-Id. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-15 — Thank you for applying to Cresta (Senior Software Engineer, Backend (AI Agent)) (UID 2369)]]
+
 ## 2026-12-21 — Linear hiring decision (not moving forward): Senior / Staff Product Engineer, Applied AI (UID 2634)
 
 - **Date:** 2026-12-21T18:15:43Z
