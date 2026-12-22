@@ -64,3 +64,14 @@ tags: [email-triage, starbucks]
 - **Auth:** DKIM pass (header.d=order.online s=s1; header.d=sendgrid.info s=smtpapi), SPF pass (bounce.order.online designates 159.183.193.101), DMARC pass (policy=reject) header.from=order.online, ARC pass (google.com i=2). SendGrid MTA via Jellyfish relay.
 - **Related notes:** [[starbucks]]; same Olo/order.online + DoorDash receipt family as UID 2537 ([[starbucks#2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02 (UID 2537)]]) and the Wendy's delivery receipt UID 2001. Distinct from the Starbucks Card reload series UIDs 989/1118/2500 (`orders@starbucks.com`) — this is a Starbucks-store purchase receipt, not a card reload.
 
+## 2026-12-22 — Starbucks Card reload: $25.00 (UID 2664)
+
+- **UID:** 2664 (INBOX)
+- **Date:** 2026-12-22T14:46:38Z (Tue, 22 Dec 2026 14:46:38 +0000)
+- **Sender:** Starbucks Coffee Company <orders@starbucks.com> (To: reedsut@gmail.com; forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us)
+- **Subject:** Success! Your Starbucks Card has been reloaded
+- **Summary:** Starbucks Card reload confirmation (transactional). Thank you for reloading your Starbucks Card. Order Number 4W0HWU3W3H2DHE559V5H1NS0UC, received Tuesday, December 22, 2026. Subtotal $25.00, Tax $0.00, **Total USD 25.00** (values in USD). HTML-only body, no attachments, no List-Unsubscribe, no bulk/marketing headers. Customer service 1-800-782-7282 (5 a.m.–8 p.m. PT, 7 days/week). Fourth $25.00 card reload in this series after UIDs 989, 1118 and 2500, distinct order/message-id.
+- **Action required:** no (reload receipt; informational, no issue/refund/follow-up requested)
+- **Message-ID:** `<ZSSUZZEI5VU4.BJ89TVJEN64@general-email-worker-68ddc6fdc5-pdjkp>`
+- **Auth:** SPF pass (orders@starbucks.com designates 216.71.145.149 via esa.starbucks.iphmx.com), DKIM pass (s=corp), DMARC pass (p=REJECT), ARC pass (google.com i=2); forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us.
+- **Related notes:** [[starbucks]]
