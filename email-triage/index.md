@@ -416,6 +416,7 @@ tags: [email-triage, index]
   - 2026-11-23 — Papa John's pizza order #1339290922: 2 pizzas, $47.90, action no (UID 1390) → [[papajohns#2026-11-23 — Papa John's pizza order #1339290922, $47.90 (UID 1390)]]
   - 2026-12-14 — Papa John's password reset requested (Emilee), action YES (UID 2307) → [[papajohns#2026-12-14 — Papa John's password reset requested (UID 2307)]]
   - 2026-12-14 — Papa John's order confirmed #1343358567: delivery (Store #4031 Pickerington), $33.69, action no (UID 2308) → [[papajohns#2026-12-14 — Papa John's order confirmed #1343358567, $33.69 delivery (UID 2308)]]
+  - 2026-12-22 — Papa John's order confirmed #1345034759: delivery (Store #4031 Pickerington), $36.02, action no (UID 2680) → [[papajohns#2026-12-22 — Papa John's order confirmed #1345034759, $36.02 delivery (UID 2680)]]
 - [uber-eats](topics/uber-eats.md) — Uber Eats / food delivery receipts (Uber Receipts; transactional purchase records, no unsubscribe)
   - 2026-11-24 — Uber Eats receipt: Papa John's Pizza, $40.91, action no (UID 1393) → [[uber-eats#2026-11-24 - Uber Eats receipt: Papa John's Pizza $40.91 (UID 1393)]]
   - 2026-11-24 — Uber Eats receipt (tip-inclusive re-send): Papa John's Pizza, $46.05, action no (UID 1394) → [[uber-eats#2026-11-24 - Uber Eats receipt: Papa Johns Pizza $46.05 (UID 1394)]]
