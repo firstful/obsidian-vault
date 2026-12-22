@@ -265,7 +265,7 @@ tags: [email-triage, huntington-bank]
 - **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...3792.
 - **Related:** [[Huntington Bank]] (money/institutions); prior statement notices for this account: UID 1267/1268 (2026-11-21, ...3792).
 
-## 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com)
+## 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com) (UID 2655)
 
 - **Date:** 2026-12-22T07:49:29Z (email dated 2026-12-22 01:49:29 -0600)
 - **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
