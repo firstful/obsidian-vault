@@ -78,3 +78,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (review history on Venmo.com at leisure)
 - related: [[Venmo - Personal]]
 - message-id: <010001a2980194e7-43e9f61c-6d47-4901-ab77-34acde61c4c1-000000@email.amazonses.com>
+
+## 2026-12-21 - Matthew Jackson paid you $600.00 - UID 2648
+- date: 2026-12-22T01:38:03Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: Matthew Jackson paid you $600.00
+- summary: Venmo payment received: Matthew Jackson paid $600.00 to @Reed-Sutliff, note "Cabin", transaction ID 4757477249267897621, dated Dec 21 2026. Money credited to Venmo account. Venmo is a PayPal service. Transactional payment email; no List-Unsubscribe header (Venmo states "For security reasons, you cannot unsubscribe from payment emails"). To contains "reed" but no unsubscribe permitted -> no auto-unsubscribe.
+- action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
+- related: [[Venmo - Personal]]
+- message-id: <010001a29b66032c-a27583b3-072e-417d-b5f1-449c3a41c030-000000@email.amazonses.com>
