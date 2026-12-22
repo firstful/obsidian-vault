@@ -2,7 +2,7 @@
 title: Update Namecheap expired credit card before ffilt.us Private Email auto-renewal
 date: 2026-12-17
 type: reminder
-status: upcoming
+status: overdue
 amount: 14.88
 currency: USD
 bill: "[[ffilt.us Private Email]]"
@@ -22,3 +22,9 @@ tags: [calendar, bills, namecheap]
 - Auto-renewal window: 2026-12-17 to 2027-01-15. Auto-renewal will not succeed unless the card is updated (Namecheap tries account funds first, then default card).
 - Action: update/replace the expired credit card in Namecheap account billing settings before 2026-12-17.
 - Source: [[email-triage/topics/namecheap#2026-12-11 — Expired credit card blocks auto-renewal (privateemail-launch for ffilt.us) (UID 2182)]]
+
+## Update 2026-12-22
+
+- The auto-renewal attempt **failed**: Namecheap Support (UID 2659, 2026-12-22 11:27 UTC, "Sorry, we couldn’t auto-renew your subscription") says the Private Email payment could not be processed and asks Reed to update payment details or renew manually. Plan `Private-launch`, domain ffilt.us, expiration Jan 16, 2027, renewal price $14.88.
+- Namecheap will attempt payment **one more time** if the subscription is not renewed manually. Status moved to `overdue`.
+- Source: [[email-triage/topics/namecheap#2026-12-22 — Private Email auto-renewal payment failed (ffilt.us) (UID 2659)]]
