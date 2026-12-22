@@ -18,3 +18,15 @@ Recommendation/marketing mail from `recommendations@inspire.pinterest.com` (Pint
 - **Classification:** promo/marketing (mass recommendation digest; `List-Unsubscribe` mailto + HTTPS on unsubscribe.spmta.com plus `List-Unsubscribe-Post: List-Unsubscribe=One-Click`)
 - **Action required:** no
 - **Unsubscribe:** none attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire (one-click header present but not executed). Not a Reed mailbox; no row in [[unsubscribes]].
+
+## 2026-12-22 — Pinterest: "Emilee, you'll love these" (UID 2651)
+
+- **UID:** 2651 (INBOX) · message-id: <9F.0A.29397.135E92B6@i-041f50819d296cfd0.mta2vrest.sd.prd.sparkpost>
+- **Date:** 2026-12-22T02:49:21Z
+- **Sender:** Pinterest <recommendations@inspire.pinterest.com>
+- **To:** "Emilee Sutliff" <emileesutliff@gmail.com>
+- **Subject:** Emilee, you'll love these
+- **Summary:** Pinterest engagement/recommendation digest (SparkPost MTA, `List-Id: <pinterest.1.0.sparkpostmail.com>`). Multi-part alternative, 124,308 bytes, 0 attachments; the text part (2,309 chars) carries only the browser-view URL plus Help Center / Privacy Policy footer links, so no pin titles are recoverable from it. No amount, order, appointment, or household-specific action.
+- **Classification:** promo/marketing (mass recommendation digest; `List-Unsubscribe` mailto + HTTPS on unsubscribe.spmta.com plus `List-Unsubscribe-Post: List-Unsubscribe=One-Click`)
+- **Action required:** no
+- **Unsubscribe:** none attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire (one-click header present but not executed). Not a Reed mailbox; no row in [[unsubscribes]].
