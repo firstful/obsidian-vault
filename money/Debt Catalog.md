@@ -20,7 +20,7 @@ Sources: [[Todos]] (handwritten desk inventory 2026-11-17), [[Money]] / money/in
 | Chase | credit card (1) | $10,722.16 (08-2026), $20,800 limit | — | past-due alert via Credit Journey (Emilee) | [[Chase]] |
 | Capital One | Quicksilver ...4809 (Reed); inventory says ×3 cards | $79.38 statement (due 12-16-2026, min $74.00); issuer confirmed **officially up to date / out of Collections 2026-11-23** (UID 1373), paid down via 11-17 payments; **past-due notice 2026-12-19** (UID 2579: min $74 still owed as of Dec 17) | — | $3,751.74 + $1,262.41 paid 11-17; prior min $157 in collections | [[capital-one]] |
 | Best Egg | personal loan #1 acct 45680281 | **PAID IN FULL 2026-11-19** | — | $362 autopay 11-26 cancelled; 0 payments remaining | [[best-egg]] |
-| Best Egg | personal loan #2 | — | — | — (inventory: "Best Egg 1+2") | [[Todos]] |
+| Best Egg | personal loan #2 | $33,301.72 (2026-12-20, after $872.41 payment) | — | $872.41 posted 2026-12-20 (UID 2606) | [[Todos]], [[best-egg]] |
 | Freedom Mortgage | mortgage loan ...0185 | — | — | $3,209.90 ACH debit 11-16 | [[freedom-mortgage]] |
 | Rocket Loans | Cross River Bank servicing | — | — | $153.61 withdrawal 11-23 | [[rocket-loans]] |
 | Synchrony | Google Store Financing ...2023 | $677.45 (12-2026), min $67.00, due 2027-01-05 (past-due notices 12-16, 12-18) | — | $67.00 min due 01-05-2027 | [[billing]] |
