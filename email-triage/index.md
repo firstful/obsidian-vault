@@ -1114,3 +1114,5 @@ tags: [email-triage, index]
 - [pinterest](topics/pinterest.md) — Pinterest recommendation/marketing pin digests (inspire.pinterest.com; marketing, action no)
   - 2026-12-21 — Pinterest: "Emilee, feels like your style" (UID 2612, emileesutliff@gmail.com), action no → [[pinterest#2026-12-21 — Pinterest: "Emilee, feels like your style" (UID 2612)]]
   - 2026-12-22 — Pinterest: "Emilee, you'll love these" (UID 2651, emileesutliff@gmail.com), action no → [[pinterest#2026-12-22 — Pinterest: "Emilee, you'll love these" (UID 2651)]]
+- [family](topics/family.md) — Family & personal correspondence (person-to-person mail with household/family members; not marketing)
+  - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
