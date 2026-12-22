@@ -287,7 +287,7 @@ tags: [email-triage, huntington-bank]
 - **Action required:** yes — log in to Huntington, review the HOUCHK account, and fund it today to cover the returned/NSF transactions (the 24-hour window is already running), or adjust overdraft options.
 - **Related:** [[Huntington Bank]] (money/institutions); same-campaign companion notice UID 2655 (2026-12-22, acct GROCER, EMILEESUTLIFF@gmail.com).
 
-## 2026-12-22 -- Huntington (Notice Available) (secure message)
+## 2026-12-22 — Huntington (Notice Available) (secure message)
 
 - **Date:** 2026-12-22T10:05:04Z (email dated 2026-12-22 05:05:04 -0500)
 - **Sender:** HuntingtonOnline@huntington.com
