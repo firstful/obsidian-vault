@@ -316,3 +316,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery order confirmation / informational)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivery window]]
+
+## 2026-12-22 — Walmart unavailable item / take action by 11:20am (UID 2687, Order 2000155-65216340)
+
+- **Date:** 2026-12-22T22:20:21Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Take action by 11:20am to receive unavailable item later for free
+- **Summary:** Transactional Walmart order update for order #2000155-65216340 (order date Tue, Dec 22, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2681, Order 2000155-65216340)|order confirmed UID 2681]]). 1 item is unavailable and won't arrive with this order, but Walmart can deliver it later for free: Little Live Pets Mama Surprise Kittens, Interactive Mama with 15+ Sounds & Reactions, Reacts to Touch, Portable Basket, Ages 4+ — $19.97/EA, Qty 1, now available to deliver ($19.97). Emilee must review and accept the alternate delivery option by 11:20am; if nothing is done, unavailable items are removed from the order and she is charged only for items received. Payment method ending 4780; temporary hold $111.13 (temporary authorization, not the final charge). No List-Unsubscribe / List-Unsubscribe-Post headers (HTML-only body, footer is a communication-preferences link); To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional).
+- **Action required:** yes (for Emilee) — accept the alternate delivery for the unavailable item (or let it be removed) before 11:20am. Rook takes no action.
+- **Message-ID:** <20261222222021.eb6ec7c6ff6bad08@prod.walmart.com>
+- **UID:** 2687 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional order update / action required)
+- **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 unavailable item act by 11-20am]]
