@@ -837,6 +837,7 @@ tags: [email-triage, index]
   - 2026-12-21 — Prove Greenhouse security code resend (46682398, action YES; UID 2632) → [[job-applications#2026-12-21 — Security code for Prove application, resend (UID 2632)]]
   - 2026-12-21 — Prove Greenhouse JobBoardCandidateImporting ack (application received; UID 2633), action no → [[job-applications#2026-12-21 — Thank you for applying to Prove (UID 2633)]]
   - 2026-12-21 — Linear hiring decision, not moving forward (Senior / Staff Product Engineer, Applied AI; UID 2634), action no → [[job-applications#2026-12-21 — Linear hiring decision (not moving forward): Senior / Staff Product Engineer, Applied AI (UID 2634)]]
+  - 2026-12-22 — Cresta Greenhouse CandidateAutoReply submission ack (Staff Machine Learning Engineer; UID 2646), action no → [[job-applications#2026-12-22 — Thank you for applying to Cresta, Staff Machine Learning Engineer (UID 2646)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
