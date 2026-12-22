@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-22 — Thank you for applying to Spark Advisors (UID 2676)
+
+- **Date:** 2026-12-22T19:13:10Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse job-board import worker on behalf of Spark Advisors; `X-Gh-Action: JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`)
+- **To:** sutliff.reed@gmail.com (INBOX/2676)
+- **Subject:** Thank you for applying to Spark Advisors
+- **Message-Id:** <20261222191310.27722c69b161ddba@us.greenhouse-mail.io>
+- **UID:** 2676 (INBOX)
+- **Summary:** Greenhouse job-board import acknowledgement for Reed's application to the **Staff Software Engineer** role at **Spark Advisors**. Body: "Thank you for your interest in Spark Advisors. We wanted to let you know we received your application for the Staff Software Engineer position and we are delighted that you would consider joining our team…" Encourages reading about Spark (sparkadvisors.com company / customer-stories / Series B fundraising post, plus a Vimeo "About Spark" video). No attachments (13,944 B, multipart/alternative plain + HTML). No `List-Unsubscribe` header at all → transactional ack, no unsubscribe mechanism (recipient gate would not apply). Dedupe: Message-Id hex tail `27722c69b161ddba` and UID 2676 absent repo-wide pre-write → distinct event, own section (dedupe by Message-Id + role named in body, never subject/org). No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-22 — Thank you for applying to Domino AI (UID 2675)
 
 - **Date:** 2026-12-22T19:08:05Z
