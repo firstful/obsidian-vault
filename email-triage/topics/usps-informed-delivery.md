@@ -561,3 +561,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2660). No List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. No sibling Emilee copy section in the topic file at triage time; a later copy would be a distinct entry keyed on its own message-id. Body fetched via MCP email_fetch_body (capped at 200000 chars, truncated=True) — attachment filenames/sizes taken from the envelope metadata; counts/senders from QP-decode of the fetched message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-22 13:16 — USPS Informed Delivery: "Your Daily Digest for Tue, 12/22 is ready to view" (Emilee copy)
+
+- UID: 2661 (INBOX) · message-id: <20261222131654.1514222da92395c5@email.informedelivery.usps.com>
+- To: emileesutliff@gmail.com (Emilee mailbox) — Delivered-To lists BOTH reed@ffilt.us and emileesutliff@gmail.com via Cloudflare ingest; greeting "Hi , EMILEE !" (to_addr is authoritative)
+- Date: 2026-12-22T13:16:54Z
+- Summary: "You have 2 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 2 item(s) FROM: U.S. Postal Inspection Service". Mailpiece senders visible: U.S. Postal Inspection Service, Progressive. No packages (no shipper/tracking spans). 4 mailpiece/scan JPEG attachments (mailer-33896.jpg 26930 B; content-33896.jpg 111498 B; 2885530334-010.jpg 38334 B; content-41113.jpg 16884 B; message 327510 bytes). No package exceptions, bills, deadlines, or account actions referenced.
+- Action required: no
+- Classification: relevant (informational USPS daily digest) — action no
+- Notes: Live triage (inbound trigger event id 2661). Sibling Reed copy: UID 2660 (2026-12-22T13:15:05Z, msg-id tail 2b3b827e262208ab) already ledgered; same 2 mailpieces / 0 packages / same 4 JPEG filenames+sizes (correlation, never a dedupe signal) — distinct mailbox/message-id, so a distinct entry. To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. Body fetched via MCP email_fetch_body (capped at 200000 chars, truncated=True) and then the host LAN entry point (http://email.ffilt.us/mail/2661/body?folder=INBOX, raw RFC822, 327510 B, untruncated); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
