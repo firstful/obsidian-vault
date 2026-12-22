@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-21
+created: 2026-12-22
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 17 | High: 40 | Medium: 50 | Low: 54
-- Retired as complete: 0
-- Generated: 2026-12-21T06:32:02Z
+- Critical: 17 | High: 41 | Medium: 51 | Low: 54
+- Retired as complete: 1
+- Generated: 2026-12-22T06:33:53Z
 
 ## Critical
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up, needs rescheduling/completion — [[2026-11-05 - Maxine vet recheck and drain removal]]
@@ -53,7 +53,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Verify Venmo Standard transfer to Huntington $195.00 arrived (est. 2026-11-25; not yet confirmed) — money movement not yet confirmed in destination account — [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact information (arewefucked.xyz) (2026-12-05) — deadline passed; confirm/complete verification to avoid suspension risk — [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
 - [ ] Chase Credit Journey: account closed alert — verify which account was closed and confirm it was expected (UID 2331, 2026-12-14); if unrecognized treat as potential fraud/identity issue and follow up with lender/bureau — [[chase-credit-journey]], [[security-alerts]]
-- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET (tomorrow) — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
+- [ ] TransUnion CreditView: account reported closed 2026-12-21 (UID 2621) — Emilee sign in to CreditView to identify the closed account and confirm it was expected; if unrecognized, contact the creditor and consider a dispute (same-day score-up and paid-off alerts UIDs 2622/2623 are informational) — [[transunion-creditview]]
+- [ ] Bright Echoes Therapy make-up slot 2026-12-22 08:30 ET (today) — reply to Courtney Bardelang to confirm or decline (Christmas week; office closed 2026-12-25 and 2027-01-01) — [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]], [[medical-appointments]]
 - [ ] Review/pay Playful Pathways invoice TMC579 (45 Min OT Session, Elijah; UID 2495/2496, 2026-12-17) — amount in attached PDF; review and pay via Therabyte/clinic portal — [[playful-pathways]]
 - [ ] Reply to eBay buyer lakboh33 (item 267849469808): confirm everything works, address shipping-cost offset request (action required) — buyer awaiting response, affects transaction outcome — [[ebay]]
 - [ ] Resolve Amazon payment declines — retry/update payment method on orders #112-4094759-8624262, #112-3213619-4258628, #112-5130203-3571450, #112-3892735-4604262 (UIDs 1429-1438), #114-3102547-5883406 (UID 1750, 2026-12-01), #112-2132506-1391409 (Luggage $67.24, UIDs 2341/2342 2026-12-14, payment revision needed), and #112-9385949-5012235 ($83.93, UIDs 2396/2397 on 2026-12-15 payment revision needed; 1 item shipped 2026-12-15 per UIDs 2417/2418, remaining item(s) unresolved) — payment failures can cancel orders/affect delivery — [[amazon-orders]]
@@ -65,7 +66,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Read/respond to Elijah's new Nationwide Children's MyChart message (UID 1560; new message UID 2394, 2026-12-15) — unread medical portal message may contain care instructions — [[medical-appointments]]
 - [ ] Elijah appointment 2026-12-03 1:00 PM EST with Dr. Kent Williams (Nationwide Children's) — date passed; confirm visit occurred and complete any follow-up/e-check-in items — [[2026-12-03 - Elijah appointment Nationwide Children's (Dr. Kent Williams)]]
 - [ ] Guidepoint consultation request #1853973 (Renters Insurance Technology & Property Management Software) — accept or decline via Review/Decline links (re-sent 2026-12-04; typical 24-48h window, likely stale) — [[consulting-guidepoint]]
-- [ ] Guidepoint consultation request #1872291 (Renters Insurance Platforms, UID 2498, 2026-12-17; re-sent UID 2533 2026-12-18) — accept or decline via Review/Decline links (typical 24-48h window, likely stale; paid expert-network consultation) — [[consulting-guidepoint]]
+- [ ] Guidepoint consultation request #1872291 (Renters Insurance Platforms, UID 2498, 2026-12-17; re-sent UID 2533 2026-12-18 and UID 2629 2026-12-21) — accept or decline via Review/Decline links (typical 24-48h window, likely stale; paid expert-network consultation) — [[consulting-guidepoint]]
 - [ ] Chase credit card payment due $402.00 (2026-12-28, ...8471) — upcoming credit card payment due — [[2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity Card minimum payment due $40.00 (2026-12-28) — upcoming credit card minimum payment — [[2026-12-28 - Citi Simplicity Card minimum payment due]], [[citi]]
 - [ ] Airbnb scheduled charge $585.20 (2026-12-24, Logan OH stay HM3C83929K) — ensure funds/payment method ready before charge (free-cancel deadline passed 2026-12-09) — [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[airbnb]]
@@ -100,6 +101,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Airbnb Hocking Hills stay Jan 8-10 2027 (HM3C83929K) — free-cancel window passed 2026-12-09; confirm plan and payment method — [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[airbnb]]
 - [ ] Replit personal projects deletion deadline (2027-01-11 00:00:00 UTC, UID 2181) — decide before deadline whether to upgrade to keep personal projects or let them be deleted; account/team projects unaffected — [[2027-01-11 - Replit personal projects deletion deadline]], [[replit]]
 - [ ] Water/Sewage next expected issue $349.99 (2027-01-15, Fairfield County Utilities) — future utility bill to budget for — [[2027-01-15 - Water Sewage next expected issue]]
+- [ ] Columbia Gas of Ohio bill $102.00 due 2027-01-13 (acct ending 02850010006, bill ready 2026-12-21, UID 2617) — upcoming utility bill; no autopay date stated, pay via ColumbiaGasOhio.com account (not the email link) — [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]], [[billing]]
 - [ ] Auto insurance installment $119.98 (2027-01-19, Branch Insurance) — future scheduled installment — [[2027-01-19 - Auto insurance installment]]
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) (2027-01-19) — future medical appointment to keep on radar — [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
 - [ ] Notion account deletion deadline (Emilee) (2027-02-13) — account/data deletion deadline if action desired — [[2027-02-13 - Notion account deletion deadline (Emilee)]]
@@ -133,11 +135,11 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Review Google Drive folder "MIMI AND POPPO TONIE PROJECT" (shared by Peggy Sutliff) — pick which MP3s/stories to put on a Tonie for the kids; confirm Editor access on subfolders; watch for storytelling recordings ~next week — [[google-drive-shares]]
 - [ ] Target Circle 360 membership — 3-month free trial started 2026-12-05 ($0.00 charged); $10.99/mo after ~2027-03-05; cancel before first charge if unwanted — [[Target Circle 360]], [[target]]
 - [ ] Complete ElevenLabs optional AI pre-screen for Forward Deployed Engineer - Software Engineer - USA (UID 1971, 2026-12-06) if interested — optional/no stated deadline; opting out does not affect application — [[elevenlabs]], [[job-applications]]
-- [ ] Linear application received: Senior / Staff Product Engineer, Applied AI (UID 2118, 2026-12-10) — no action now; follow up if no recruiting response in ~2 weeks — [[job-applications]]
 - [ ] Bambu Lab verification code (UID 1998, 2026-12-07) — confirm request was self-initiated; if not, secure account (code likely expired) — [[bambu-lab]], [[security-alerts]]
 - [ ] Backblaze Privacy Notice and policies effective (2026-12-01) — informational policy update, review if desired — [[2026-12-01 - Backblaze Privacy Notice and policies effective]]
 - [ ] Temu Terms of Use and Privacy Policy effective (2026-12-07) — informational policy update, review if desired — [[2026-12-07 - Temu Terms of Use and Privacy Policy effective]]
 - [ ] OpenRouter DPA update effective (2027-01-10) — informational policy update; review sensitive-data routing if desired — [[2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
+- [ ] Plaid OAuth transitions Q1 2027 (UID 2638, 2026-12-21) — no action until migrations go live; if you connect accounts at affected institutions via Plaid, verify the OAuth flow and watch Dashboard migration status — [[plaid]]
 - [ ] Foxen 2027 benefits plan year begins (2027-01-01) — future benefits milestone, review when closer — [[2027-01-01 - Foxen 2027 benefits plan year begins]]
 - [ ] Facebook message requests and Marketplace chats may start auto-deleting (2027-04-05) — informational; download a copy before then if you want to preserve inactive threads — [[2027-04-05 - Facebook message requests and Marketplace chats may start auto-deleting]], [[meta-platform-notices]]
 - [ ] Auto insurance installment $119.98 (2027-02-19, Branch Insurance) — future scheduled installment — [[2027-02-19 - Auto insurance installment]]
@@ -160,7 +162,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Fix bonus room — home improvement errand — [[Todos]]
 - [ ] Clean microwave — small household chore — [[Todos]]
 - [ ] Dumpster for basement? — home cleanup planning decision — [[Todos]]
-- [ ] Order headphones — small household purchase errand (duplicate in Todos.md; confirm which pair/need) — [[Todos]]
+- [ ] Order headphones — Amazon order #112-7412332-5369854 placed 2026-12-22 ($32.01, UID 2645); confirm it was the intended pair, then check it off in Todos.md (listed twice there) — [[Todos]], [[amazon-orders]]
 - [ ] Verify Meta passkey creation was Reed's; secure account if unrecognized (UID 1361) — account security check — [[security-alerts]]
 - [ ] Confirm ESPN/MyDisney sign-in OTP (UID 1647, 2026-11-29) was Reed's; secure account if unrecognized (code body-only/expired) — account security check — [[security-alerts]]
 - [ ] Manual unsubscribe from Credit Karma cash-flow promo emails (UID 1653 one-click returned maintenance page, not confirmed; use Credit Karma notification prefs; reattempt UID 2405 on 2026-12-15 also not confirmed, 200 maintenance page) — inbox hygiene — [[unsubscribes]]
@@ -185,4 +187,4 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Nest app retires (2027-01-25, Google Home app migration) — household tech reminder; migrate Nest app usage to Google Home before retirement — [[2027-01-25 - Nest app retires (Google Home app migration)]]
 
 ## Retired this run
-- (none) — no clear completion evidence in last 24h window; Walmart 2000159-93534796 is delayed (not completed).
+- Linear application (Senior / Staff Product Engineer, Applied AI, UID 2118) — hiring decision received 2026-12-21 ("not moving forward", UID 2634); track closed.
