@@ -303,3 +303,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery order confirmation / informational)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 delivery window]]
+
+## 2026-12-22 — Walmart delivery order confirmed (UID 2682, Order 2000158-04048555)
+
+- **Date:** 2026-12-22T20:18:17Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com, forwarded into reed@ffilt.us)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order #2000158-04048555 (order date Tue, Dec 22, 2026). Delivery from store: 4 items, arrives Tue, Dec 22, 7pm-9pm to 12703 Stonecreek Dr, Pickerington, OH 43147. Item preview "Dr. Seuss's The Sounds..." + 3 items; 3 of 4 named in img alt attrs: tonies Dr Seuss How The Grinch Stole Christmas Audio Play Figurine (qty 1), Little Debbie Big Pack Christmas Tree Cakes 6 Count (qty 2), Dr Seuss's The Sounds of Grinchmas Interactive Board Book (qty 1); the 4th item is not named. Order total $49.87 (includes fees, taxes, discounts); saved $9.95. Payment method ending 4780 charged $49.87; no separate temporary-hold line stated. Changes allowed until Tue, Dec 22, 4pm. No List-Unsubscribe / List-Unsubscribe-Post headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional). Auth: DKIM pass (prod.walmart.com, mailgun.org), DMARC pass (policy=reject), SPF pass, ARC pass.
+- **Action required:** no — informational order confirmation; verify items on delivery and check the final charge when posted.
+- **Message-ID:** <20261222201817.476a7093d5f6c6a1@prod.walmart.com>
+- **UID:** 2682 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery order confirmation / informational)
+- **Calendar:** [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivery window]]
