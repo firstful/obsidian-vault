@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-22 — Thank you for applying to Domino AI (UID 2675)
+
+- **Date:** 2026-12-22T19:08:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse CandidateAutoReply on behalf of Domino AI)
+- **To:** sutliff.reed@gmail.com (INBOX/2675)
+- **Subject:** e received your application for Staff Software Engineer, Identity and Authorization
+- **Message-Id:** <20261222190805.1daeac9ef2a53ca6@us.greenhouse-mail.io>
+- **UID:** 2675 (INBOX)
+- **Summary:** Greenhouse CandidateAutoReply submission acknowledgement for Reed's application to the **Staff Software Engineer, Identity and Authorization** role at **Domino AI**. Body: "Thanks for applying for Staff Software Engineer, Identity and Authorization at Domino AI. Someone on our team will review your application, and we'll be in touch about next steps shortly." Points to https://domino.ai/careers. No attachments (10,962 B, multipart/alternative plain + HTML). `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (transactional ack). Dedupe: Message-Id hex tail `1daeac9ef2a53ca6` and UID 2675 absent repo-wide pre-write → distinct event, own section (dedupe by Message-Id + role named in body, never subject/org). Subject is truncated in the sender's own subject line ("e received your application…") and names no company, so the company is taken from the body, not the subject.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-22 — Thank you for applying to Cresta, Staff Machine Learning Engineer (UID 2646)
 
 - **Date:** 2026-12-22T01:20:02Z
