@@ -8,18 +8,6 @@ tags: [email-triage, github, dependabot]
 
 Transactional GitHub notifications for Dependabot pull-request activity (comments, state changes, review state) on repos where the household account is subscribed. Distinct from [[github-security]] (vulnerability digests/PAT/OAuth security mail) and the CI-failure topics (`personal-blog`, `gitea-mirror`, `intel-web`). These are dev-process facts, not marketing and not vulnerabilities — no concrete household action unless a real code change/review is requested.
 
-## 2026-12-23 — Dependabot bot comment on typescript-group bump PR #22 (UID 2710)
-
-- date: 2026-12-23T14:09:37Z (Wed, 23 Dec 2026 06:09:37 -0800)
-- sender: "dependabot[bot]" <notifications@github.com>
-- to: firstful/quartz <quartz@noreply.github.com>
-- subject: Re: [firstful/quartz] chore(deps-dev): bump typescript from 5.9.3 to 7.1.2 in the typescript group (PR #22)
-- uid: 2710 (INBOX)
-- message_id: <firstful/quartz/pull/22/c7995664659@github.com>
-- summary: Dependabot left a canned comment on PR [[firstful/quartz#22]] (dev-dependency bump: typescript 5.9.3 → 7.1.2, typescript group). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependency should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/22#issuecomment-7996564659
-- action-required: no (informational bot comment; no review, approval, merge, or code action requested)
-- notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change@noreply.github.com. Labels: dependencies; javascript. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth passes (DKIM d=github.com, DMARC/SPF/ARC) via Gmail forward to reed@ffilt.us. Sibling of UID 2478 (PR #18, same typescript group) and UID 1865 (PR #10) but distinct PR/message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note. PR status closed per headers.
-
 ## 2026-11-18 — Dependabot bot comment on TypeScript bump PR (UID 1147)
 
 - date: 2026-11-18T21:06:36Z (Wed, 18 Nov 2026 13:06:36 -0800)
@@ -151,3 +139,15 @@ Transactional GitHub notifications for Dependabot pull-request activity (comment
 - summary: Dependabot left a canned comment on PR [[firstful/quartz#21]] (quartz-ecosystem group bump, 31 updates). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependency should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/21#issuecomment-7995664268
 - action-required: no (informational bot comment; no review, approval, merge, or code action requested)
 - notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + state_change@noreply.github.com. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth passes (DKIM d=github.com, DMARC/SPF/ARC) via Gmail forward to reed@ffilt.us. Sibling of UID 2477 (PR #17, same group) but distinct PR/message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note. PR status closed per headers.
+
+## 2026-12-23 — Dependabot bot comment on typescript-group bump PR #22 (UID 2710)
+
+- date: 2026-12-23T14:09:37Z (Wed, 23 Dec 2026 06:09:37 -0800)
+- sender: "dependabot[bot]" <notifications@github.com>
+- to: firstful/quartz <quartz@noreply.github.com>
+- subject: Re: [firstful/quartz] chore(deps-dev): bump typescript from 5.9.3 to 7.1.2 in the typescript group (PR #22)
+- uid: 2710 (INBOX)
+- message_id: <firstful/quartz/pull/22/c7995664659@github.com>
+- summary: Dependabot left a canned comment on PR [[firstful/quartz#22]] (dev-dependency bump: typescript 5.9.3 → 7.1.2, typescript group). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependency should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/22#issuecomment-7996564659
+- action-required: no (informational bot comment; no review, approval, merge, or code action requested)
+- notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change@noreply.github.com. Labels: dependencies; javascript. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth passes (DKIM d=github.com, DMARC/SPF/ARC) via Gmail forward to reed@ffilt.us. Sibling of UID 2478 (PR #18, same typescript group) and UID 1865 (PR #10) but distinct PR/message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note. PR status closed per headers.
