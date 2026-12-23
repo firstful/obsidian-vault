@@ -203,6 +203,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Amazon shipped: 1 item (Baby Products), order #112-9385949-5012235, Total $55.99 (2nd partial; UID 2417 $27.94 + this = $83.93 confirmation UID 2397), action no (UID 2418) → [[amazon-orders#2026-12-15 — Amazon shipped: 1 item (Baby Products) — order #112-9385949-5012235 (UID 2418)]]
   - 2026-12-17 — Amazon delivered: 6 items (Baby Products), order #112-0067662-0029024, completes shipped UID 2448 (partial of confirmation UID 2352), action no (UID 2509) → [[amazon-orders#2026-12-17 — Amazon delivered: 6 items (Baby Products) — order #112-0067662-0029024, completes shipped UID 2448 (UID 2509)]]
   - 2026-12-22 — Amazon order confirmation: 1 item (Headphones), order #112-7412332-5369854, $32.01, action no (UID 2645) → [[amazon-orders#2026-12-22 — Amazon order confirmation: 1 item (Headphones) (UID 2645)]]
+  - 2026-12-23 — Amazon shipped: 1 item (Headphones), order #112-7412332-5369854, Total $32.01 (full shipment of confirmation UID 2645), action no (UID 2701) → [[amazon-orders#2026-12-23 — Amazon shipped: 1 item (Headphones) — order #112-7412332-5369854, Total $32.01, full shipment of confirmation UID 2645 (UID 2701)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
