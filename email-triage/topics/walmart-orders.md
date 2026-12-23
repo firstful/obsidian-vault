@@ -343,6 +343,19 @@ tags: [email-triage, walmart-orders, purchases]
 - **Classification:** relevant (transactional delivery confirmation / informational)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 delivery window]]
 
+## 2026-12-23 — Walmart package arrived (second drop-off, UID 2724, Order 2000155-65216340)
+
+- **Date:** 2026-12-23T19:42:44Z (2:42pm EST, Wed Dec 23)
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com, forwarded into reed@ffilt.us)
+- **Subject:** Delivered: Little Live Pets Mama...
+- **Summary:** Transactional Walmart delivery-complete notice for order #2000155-65216340 (order date Tue, Dec 22, 2026) — a SECOND drop-off for this order, not a re-send. Same order as [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2681, Order 2000155-65216340)|order confirmed UID 2681]], [[email-triage/topics/walmart-orders#2026-12-22 — Walmart unavailable item / take action by 11:20am (UID 2687, Order 2000155-65216340)|unavailable-item notice UID 2687]] and [[email-triage/topics/walmart-orders#2026-12-22 — Walmart order delivered (UID 2690, Order 2000155-65216340)|first delivered notice UID 2690]]. Driver Raul completed the delivery from store at 2:42pm on Wed, Dec 23; 1 item arrived, "Shopped as ordered". The arrived item is named only in an img alt attr: Little Live Pets Mama Surprise Kittens Interactive Mama with 15 Sounds Reactions Reacts to Touch Portable Basket Ages 4 (qty 1) — the same item UID 2687 flagged as unavailable and UID 2690 did not deliver, so this closes it out as delivered. Body says to refrigerate perishables and that returns for refund/replacement can be started from order details; it mentions a photo of where the order was left, but this envelope has no attachment (attachment_count 0). Payment method ending 4780 "has been charged for the final total" (no dollar amount stated in this email); temporary holds typically clear in 7 days. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer is a communication-preferences link); To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional). Auth: DKIM pass (ib.transaction.walmart.com), SPF pass, DMARC pass (policy=reject), ARC pass.
+- **Action required:** no (for Emilee) — informational; the Mama Surprise Kittens from the UID 2687 notice arrived here, so verify it and check the final charge when posted.
+- **Message-ID:** <5b05fe32b92136374515ce0281ec59a44bd72a9fa80ff811a2a6d3caee9baaf1@walmart.com>
+- **UID:** 2724 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery confirmation / informational)
+- **Calendar:** [[calendar/2026-12-23 - Walmart order 2000155-65216340 second delivery]]
+
 ## 2026-12-22 — Walmart order delivered (UID 2691, Order 2000158-04048555)
 
 - **Date:** 2026-12-23T00:01:23Z (7:01pm EST, Tue Dec 22)
