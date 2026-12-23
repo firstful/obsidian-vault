@@ -508,6 +508,7 @@ tags: [email-triage, index]
 - [sandy-beach-resort](topics/sandy-beach-resort.md) — Sandy Beach Resort (Guestdesk) transactional reservation confirmations and stay notices
   - 2026-12-04 — Reservation confirmation Dec 17-20 2026 (conf 416767, pending acceptance, deposit $95.61), action yes (UID 1897) → [[sandy-beach-resort#2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767) (UID 1897)]]
   - 2026-12-04 — Reservation confirmation follow-up (conf 416767, confirmed details, balance due $218.12), action yes (UID 1898) → [[sandy-beach-resort#2026-12-04 — Sandy Beach Resort reservation confirmation (Dec 17-20 2026, conf 416767, confirmed) (UID 1898)]]
+  - 2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (promo/feedback, no action), action no (UID 2704) → [[sandy-beach-resort#2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (UID 2704)]]
 - [sauk-mortgage-group](topics/sauk-mortgage-group.md) — Sauk Mortgage Group (Joseph Sauk) mortgage-monitoring marketing emails/promos — Freedom Mortgage marketing: seasonal home-maintenance and refinance/move promos (marketing)
 - [gift-exchange](topics/gift-exchange.md) — Gift exchange / Secret Santa (drawnames.com)
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Emilee, action no (UID 1522) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing (drawnames.com)]]
@@ -1152,4 +1153,3 @@ tags: [email-triage, index]
   - 2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694, emileesutliff@gmail.com), action no → [[pinterest#2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694)]]
 - [family](topics/family.md) — Family & personal correspondence (person-to-person mail with household/family members; not marketing)
   - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
-  - 2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (promo/feedback, no action), action no (UID 2704) → [[sandy-beach-resort#2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (UID 2704)]]
