@@ -1153,3 +1153,5 @@ tags: [email-triage, index]
   - 2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694, emileesutliff@gmail.com), action no → [[pinterest#2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694)]]
 - [family](topics/family.md) — Family & personal correspondence (person-to-person mail with household/family members; not marketing)
   - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
+- [slowdive](topics/slowdive.md) — Slowdive app marketing / win-back offers (support@slowdive.app; promo, action no)
+  - 2026-12-23 — Slowdive: "$49.99 once, until 31 December" lifetime-offer win-back (UID 2705, emileesutliff@gmail.com), action no → [[slowdive#2026-12-23 — Slowdive: "Slowdive without a subscription: $49.99 once, until 31 December" (UID 2705)]]
