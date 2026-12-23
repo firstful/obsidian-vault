@@ -566,3 +566,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain-text body (202 bytes): "Hello Emilee Sutliff, There is a new message for Elijah in MyChart. View the message:" with a MyChart login link (postloginurl to /Messaging; token not recorded). HTML greeting "Hello Emilee Sutliff" / "There is a new message for Elijah in MyChart. View message" + "Please call 614-938-3000 if you have any questions." No verification code, appointment, billing detail, or concrete dated event. Patient named in body is Elijah (recipient is Emilee, proxy access). Same plain-notice family as prior NCH "New Message" entries (UIDs 768/847/1142/1239/1560); distinct UID + Message-Id = distinct delivery owing its own entry. Size 19472, 0 attachments.
 - **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to the new message for Elijah)
 - **Related:** [[medical-appointments]]
+
+## 2026-12-23 — New MyChart message for Gracie (Nationwide Children's, Emilee; UID 2723)
+
+- **Date:** 2026-12-23T18:15:48Z (Wed 13:15:48 -0500)
+- **UID:** 2723 (INBOX) · message-id: <c3d5afce-e18a-411a-8f43-8bd523547f47@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** New Message
+- **To:** emilee.sutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Plain-text body: "Hello Reed C Sutliff, There is a new message for Gracie in MyChart. View the message:" with a MyChart login link (postloginurl to /Messaging; token not recorded). No verification code, appointment, billing detail, or concrete dated event. Patient named in body is Gracie (recipient is Emilee's mailbox, greeting Reed, proxy access). Same plain-notice family as prior NCH "New Message" entries (UIDs 768/847/1142/1239/1560/2394); distinct UID + Message-Id = distinct delivery owing its own entry. Size 19478, 0 attachments.
+- **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to the new message for Gracie)
+- **Related:** [[medical-appointments]]
