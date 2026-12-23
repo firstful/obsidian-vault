@@ -479,3 +479,13 @@ tags: [email-triage, capital-one]
 - **Action required:** yes (pay at least the $119.00 minimum by 2027-01-16; the 12-19 past-due minimum may still be owed first — verify in the Capital One app whether the prior $74 was paid and whether AutoPay is active)
 - **Related notes:** [[capital-one]], [[calendar/2026-12-16 - Quicksilver payment 79.38 due]] (prior cycle), [[money/Debt Catalog]]
 
+## 2026-12-23 — Please review your credit card account (UID 2720)
+
+- **Date:** 2026-12-23T17:11:14Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | Quicksilver)
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** 💳 Please review your credit card account
+- **UID:** 2720 (INBOX, message-id `<E1.FC.33079.2B00C2B6@i-066724f3518b49ed3.mta2vrest.sd.prd.sparkpost>`, 59565 bytes, no attachments)
+- **Summary:** Capital One past-due reminder for Quicksilver Credit Card ...4809 (Reed Sutliff): "Catch up on your past-due payment." / "If you haven't yet made your past-due payment on your Quicksilver Credit Card ending in 4809, now is a good time to check your balance and get caught up." No balance, minimum amount, or due date stated in the body (the plain part's only $ figure is a footer tax-notice "$600 or more" boilerplate, not an account amount); info stated accurate as of 2026-12-21. This is a repeat of the 2026-12-19 past-due notice ([[capital-one#2026-12-19 — Your payment is past due (UID 2579)|UID 2579]], minimum $74 owed) and post-dates the new statement ([[capital-one#2026-12-23 — Your Quicksilver Credit Card statement is ready (UID 2716)|UID 2716]]: balance $242.75, min $119.00, due 2027-01-16). Transactional servicing/collection notice, not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post` headers (body carries a debt-collection email opt-out link only); never auto-unsubscribe despite the Reed mailbox. Authentic: SparkPost relay, same family as UID 2579.
+- **Action required:** yes (verify in the Capital One app whether a payment is in flight; if not, pay at least the outstanding minimum)
+- **Related notes:** [[capital-one]], [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
