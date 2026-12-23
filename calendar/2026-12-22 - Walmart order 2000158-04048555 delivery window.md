@@ -1,6 +1,6 @@
 ---
 type: reminder
-status: upcoming
+status: done
 date: 2026-12-22
 source: "[[email-triage/topics/walmart-orders]]"
 confirmation: "2000158-04048555"
@@ -22,3 +22,7 @@ tags: [calendar, purchases, walmart]
 - **Action:** none — informational. Verify items on delivery and check final charge when posted.
 
 Source: [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2682, Order 2000158-04048555)]]
+
+## Completed
+
+Delivery completed Tue, Dec 22, 2026 at 7:01pm by driver Calvin (4 items arrived) — see [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivered]].
