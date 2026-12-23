@@ -32,3 +32,17 @@ tags: [email-triage, lowes, synchrony, marketing]
 - **Action required:** no — marketing promo; no action needed.
 - **Auto-unsubscribe:** NOT performed. Promo/marketing, but the To address (emileesutliff@gmail.com) does not contain "reed" (case-insensitive), so the auto-unsubscribe recipient-gating condition is not met. No unsubscribe attempted; no unsubscribes.md row.
 - **Related notes:** [[synchrony]] (issuer; account-servicing notices)
+
+
+## 2026-12-23 — Choose your next offer (UID 2730)
+
+- **Date:** 2026-12-23T22:48:43Z
+- **Sender:** Lowe's Credit Services <cardholder@emails.synchrony.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Choose your next offer
+- **UID / Message-ID:** 2730 (INBOX) / `<mid-1798065814379b367af4e26b2@emails.synchrony.com>`
+- **Classification:** promo/marketing
+- **Summary:** Lowe's Credit Services (Synchrony) marketing promo for account ending 9769: "5% Off, 6 Months Special Financing, OR 84 Fixed Monthly Payments" — 5% off eligible purchase; no-interest-if-paid-in-full within 6 months on $299+; or 84 fixed monthly payments at 9.99% APR on $2,000+. No balance, due date, or transaction data. Bulk marketing send (`Precedence: bulk`, `Feedback-ID: …:syf-marketing-prod:broadcast:bme`). Delivered to Emilee's personal Gmail, not the reed ingest alias.
+- **Action required:** no — marketing promo; no action needed.
+- **Auto-unsubscribe:** NOT performed. Promo/marketing with RFC 8058 one-click endpoint present, but the To address (emileesutliff@gmail.com) does not contain "reed" (case-insensitive), so the auto-unsubscribe recipient-gating condition is not met. No unsubscribe attempted; no unsubscribes.md row.
+- **Related notes:** [[synchrony]] (issuer; account-servicing notices)
