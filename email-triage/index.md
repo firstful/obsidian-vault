@@ -333,6 +333,7 @@ tags: [email-triage, index]
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
 - [chick-fil-a](topics/chick-fil-a.md) — Chick-fil-A mobile ordering/delivery receipts from one@email.chick-fil-a.com (transactional; no List-Unsubscribe)
   - 2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15, order #5965541 (UID 2403), action no → [[chick-fil-a#2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15 (UID 2403)]]
+  - 2026-12-23 — Chick-fil-A mobile ordering receipt: Chick-n-Strips Family Style Meal, $53.55, order #5988853 (UID 2722), action no → [[chick-fil-a#2026-12-23 — Chick-fil-A mobile ordering receipt: Chick-n-Strips Family Style Meal, $53.55 (UID 2722)]]
 - [citi](topics/citi.md) — Citi/Citibank credit card notices (missed payment / late-fee / servicing alerts)
   - 2026-12-03 — Citi Simplicity Card: missed payment noticed (by 2026-11-28), no late fee/penalty rate charged; pay minimum due to avoid credit/card impact, action yes (UID 1831) → [[citi#2026-12-03 — You won’t be charged a late fee (UID 1831)]]
   - 2026-12-04 — Citi Simplicity Card: statement available (Dec 2), balance $346.89, minimum $40.00 due 2026-12-28, action yes (UID 1874) → [[citi#2026-12-04 — Your statement is now available online (UID 1874)]]
