@@ -2386,3 +2386,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2a1a4d1b9-cb56988b-fc69-4a6b-80a3-217e55b26d53-000000@email.amazonses.com>
 - **UID:** 2701 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmation UID 2645)
+
+## 2026-12-23 — Amazon delivered: 1 item (Headphones) — order #112-7412332-5369854, completes shipped UID 2701 (UID 2729)
+
+- **Date:** 2026-12-23T22:38:13Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via ca=ingest=ffilt.us)
+- **Subject:** Delivered 1 item: Headphones
+- **Summary:** Amazon delivery confirmation (Delivered step; transactional order update). "Emilee, your package was delivered!" "Delivered today", "Package was left in a secure location", ship to Emilee - PICKERINGTON, OH. 1 item: Headphones (HTML part item text; plain part carries no item line). Order #112-7412332-5369854; Track-package link orderId = same order (plain shipmentId=Nkb2lRF3j, HTML shipmentId=532377482364301 — same shipment, different encoding, not a discrepancy). No total in the delivered notice. Order # greps to confirmation UID 2645 (2026-12-22, 1 item Headphones, Grand Total $32.01 USD) and shipped UID 2701 (2026-12-23, Total $32.01, full shipment, shipmentId=Nkb2lRF3j) → this completes the chain confirmation → shipped → delivered for the single-item order. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.50 designated; SES client-ip 54.240.13.144), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT.
+- **Action required:** no — informational delivery notice; no Rook action. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") ⇒ no auto-unsubscribe, no unsubscribes row.
+- **Message-ID:** <010001a2a50e1497-a7b8cb85-ca7b-4213-9bd3-63eec3f7b9a6-000000@email.amazonses.com>
+- **UID:** 2729 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation UID 2645, shipped UID 2701)
