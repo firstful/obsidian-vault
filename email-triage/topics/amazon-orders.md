@@ -2375,3 +2375,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a29a773c38-6a517f6a-a922-4803-b4fd-1566e13b38e5-000000@email.amazonses.com>
 - **UID:** 2640 (INBOX)
 - **Related notes:** [[amazon-orders]] (solicitation for order #112-7394584-9615428; same order chain as confirmation UID 2288 $55.04 3 items, partial shipped UID 2310 $22.82, shipped UID 2324 $56.66 with discrepant track link, delivered UID 2413 1 item Electronics / UID 2412 3 items)
+
+## 2026-12-23 — Amazon shipped: 1 item (Headphones) — order #112-7412332-5369854, Total $32.01, full shipment of confirmation UID 2645 (UID 2701)
+
+- **Date:** 2026-12-23T06:44:23Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Headphones
+- **Summary:** Amazon shipping notification (Shipped step; transactional order update). "Emilee, your package was shipped!" Tracker Ordered → Shipped → Out for delivery → Delivered; ship to Emilee - PICKERINGTON, OH. Order #112-7412332-5369854, Total 32.01 USD (plain part "32.01 USD"). Matching-link case: body Order #, Track-package link orderId and invoice link orderID all name #112-7412332-5369854 (shipmentId=Nkb2lRF3j). ETA "Arriving today" (soft relative; no hard date/time window). Order # greps to the prior confirmation UID 2645 (2026-12-22, 1 item Headphones, Grand Total $32.01 USD, "Arriving Wednesday") → this notice is the FULL shipment of that order: 1 item = 1 item and $32.01 = $32.01, no partial remainder. Item-level product name not extractable from the body (alt attrs decorative only, 0 line-item-looking). Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.52 designated; SES client-ip 54.240.13.165), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present. List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") → no auto-unsubscribe, no unsubscribes row.
+- **Action required:** no — informational shipment notice; no Rook action. Soft ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2a1a4d1b9-cb56988b-fc69-4a6b-80a3-217e55b26d53-000000@email.amazonses.com>
+- **UID:** 2701 (INBOX)
+- **Related notes:** [[amazon-orders]] (confirmation UID 2645)
