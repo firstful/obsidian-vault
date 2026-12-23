@@ -18,7 +18,7 @@ Sources: [[Todos]] (handwritten desk inventory 2026-11-17), [[Money]] / money/in
 | Provider | Account / identifier | Last known balance | APR | Payment / due | Source |
 |---|---|---|---|---|---|
 | Chase | credit card (1) | $10,722.16 (08-2026), $20,800 limit | — | past-due alert via Credit Journey (Emilee) | [[Chase]] |
-| Capital One | Quicksilver ...4809 (Reed); inventory says ×3 cards | $242.75 statement (due 2027-01-16, min $119.00) per UID 2716; prior $79.38/min $74 cycle had past-due notices 12-15/12-19 (UIDs 2389/2579); issuer confirmed **officially up to date / out of Collections 2026-11-23** (UID 1373), paid down via 11-17 payments | — | $3,751.74 + $1,262.41 paid 11-17; prior min $157 in collections | [[capital-one]] |
+| Capital One | Quicksilver ...4809 (Reed); inventory says ×3 cards | $242.75 statement (due 2027-01-16, min $119.00) per UID 2716; prior $79.38/min $74 cycle had past-due notices 12-15/12-19/12-23 (UIDs 2389/2579/2720); issuer confirmed **officially up to date / out of Collections 2026-11-23** (UID 1373), paid down via 11-17 payments | — | $3,751.74 + $1,262.41 paid 11-17; prior min $157 in collections | [[capital-one]] |
 | Best Egg | personal loan #1 acct 45680281 | **PAID IN FULL 2026-11-19** | — | $362 autopay 11-26 cancelled; 0 payments remaining | [[best-egg]] |
 | Best Egg | personal loan #2 | $33,301.72 (2026-12-20, after $872.41 payment) | — | $872.41 posted 2026-12-20 (UID 2606) | [[Todos]], [[best-egg]] |
 | Freedom Mortgage | mortgage loan ...0185 | — | — | $3,209.90 ACH debit 11-16 | [[freedom-mortgage]] |
