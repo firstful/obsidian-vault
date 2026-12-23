@@ -5,6 +5,18 @@ tags: [email-triage, rocket-loans, bills]
 
 # Rocket Loans
 
+## 2026-12-23 — Payment processed: $153.61 withdrawn (UID 2717)
+
+- **Date:** 2026-12-23 09:22:24 -0600 (Wed)
+- **Sender:** Rocket Loans <servicing@t.rocketloans.com>
+- **To:** emileesutliff@gmail.com (Delivered-To reed@ffilt.us via ingest forward)
+- **Subject:** Your payment is being processed.
+- **UID:** 2717 (INBOX)
+- **Message-ID:** <464bd097-6d0a-406a-97b8-25620cf036dd@dfw1s10mta0105.xt.local>
+- **Summary:** Transactional payment-confirmation notice: Rocket Loans confirms it withdrew **$153.61** from the bank account on file ending **3792**. Email ID `Email_API_Loans_Servicing_PaymentProcessing_PaymentProcessed` (same template as UID 1359). This settles the modified Dec payment flagged as upcoming in [[2026-12-23 - Rocket Loans payment withdrawal]] (UID 2286 reminder quoted $153.61). No `List-Unsubscribe`; transactional, not marketing — no unsubscribe performed (To has no "reed").
+- **Action required:** no (payment already withdrawn; verify the debit only if it does not clear)
+- **Related notes:** [[2026-12-23 - Rocket Loans payment withdrawal]] (now marked paid), [[2026-12-23 - Rocket Loans - 153.61]] (atomic payment note)
+
 ## 2026-11-23 — Payment processed: $153.61 withdrawn (UID 1359)
 
 - **Date:** 2026-11-23 09:40:31 -0600 (Mon)
