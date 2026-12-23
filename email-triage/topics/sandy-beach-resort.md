@@ -30,3 +30,18 @@ Transactional reservation confirmations and stay notices from Sandy Beach Resort
 - **Action required:** yes - review reservation details; balance due $218.12 (timing not stated in email). Same reservation as UID 1897 (pending-acceptance notice); confirm details/modifications via property if needed (1-800-844-6534).
 - **Classification:** relevant (transactional reservation confirmation; travel/stay)
 - **Related notes:** [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
+
+## 2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (UID 2704)
+
+- **UID:** 2704 (INBOX)
+- **Message-ID:** `<AKiNy_VbQfuoRbvQXTctPQ@geopod-ismtpd-22>`
+- **Date:** 2026-12-23T12:04:29Z
+- **From:** Sandy Beach Resort <surveys@inguest.com>
+- **Reply-To:** sandybeachresortmb@gmail.com
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Did you enjoy your stay with us Emilee?
+- **Auth:** List-Unsubscribe present (revinate.com HTTPS + mailto), List-Unsubscribe-Post: List-Unsubscribe=One-Click; bulk/marketing mail (Revinate ESP).
+- **Summary:** Post-stay feedback request from Sandy Beach Resort (201 S Ocean Blvd, Myrtle Beach, SC 29577) after the Dec 17-20 stay (conf 416767). Says a survey was sent on 2026-12-17 and asks Emilee to take a few minutes to give feedback via a Revinate click-tracked survey link. No amounts, dates, or booking changes stated.
+- **Action required:** no - optional survey feedback only; no reply or decision owed.
+- **Classification:** promo/marketing (feedback solicitation; bulk mail with List-Unsubscribe). To = emilee.sutliff@gmail.com (not a Reed mailbox) => no auto-unsubscribe.
+- **Related notes:** [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
