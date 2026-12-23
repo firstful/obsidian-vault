@@ -10,6 +10,7 @@ tags: [email-triage, index]
   - 2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02, Order# 6a2986ed, action no (UID 2537) → [[starbucks#2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02 (UID 2537)]]
   - 2026-12-19 — Starbucks (order.online) delivery receipt: $36.21, Order# fe147b27, action no (UID 2568) → [[starbucks#2026-12-19 — Starbucks (order.online) delivery receipt: $36.21 (UID 2568)]]
   - 2026-12-22 — Starbucks Card reload: $25.00, Order# 4W0HWU3W3H2DHE559V5H1NS0UC, action no (UID 2664) → [[starbucks#2026-12-22 — Starbucks Card reload: $25.00 (UID 2664)]]
+  - 2026-12-23 — Starbucks (order.online) delivery receipt: $30.66, Order# 630a01ec, action no (UID 2708) → [[starbucks#2026-12-23 — Starbucks (order.online) delivery receipt: $30.66 (UID 2708)]]
 - [aseba-forms](topics/aseba-forms.md) — ASEBA Forms / ASEBA-Informant one-time "access your forms" sign-in links (transactional)
 - [ionos](topics/ionos.md) — IONOS marketing/promotional deal emails (marketing; no List-Unsubscribe header)
   - 2026-12-04 — IONOS: "A deal every day – but only for 24 hours 🎁" (UID 1875), action no → [[ionos#2026-12-04 — "A deal every day – but only for 24 hours 🎁" (UID 1875)]]
