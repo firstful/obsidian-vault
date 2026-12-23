@@ -1165,3 +1165,5 @@ tags: [email-triage, index]
   - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
 - [slowdive](topics/slowdive.md) — Slowdive app marketing / win-back offers (support@slowdive.app; promo, action no)
   - 2026-12-23 — Slowdive: "$49.99 once, until 31 December" lifetime-offer win-back (UID 2705, emileesutliff@gmail.com), action no → [[slowdive#2026-12-23 — Slowdive: "Slowdive without a subscription: $49.99 once, until 31 December" (UID 2705)]]
+- [local-waste-services](topics/local-waste-services.md) — Local Waste Services curbside trash/recycling notices (holiday schedules, delays; automated no-reply)
+  - 2026-12-23 — Local Waste Services: "Holiday Delay - Christmas & New Years Day" — office closed 12/25 & 01/01, Friday pickups slip to Saturday those 2 weeks (UID 2719), action no → [[local-waste-services#2026-12-23 — Holiday Delay - Christmas & New Years Day (UID 2719)]]
