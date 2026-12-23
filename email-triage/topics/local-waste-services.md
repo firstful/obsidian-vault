@@ -5,7 +5,7 @@ tags: [email-triage, local-waste-services]
 
 # Local Waste Services — curbside trash/recycling pickup notices
 
-## 2026-12-23 — Holiday Delay - Christmas & New Years Day
+## 2026-12-23 — Holiday Delay - Christmas & New Years Day (UID 2719)
 
 - **Date:** 2026-12-23T16:15:10Z
 - **Sender:** No Reply Local Waste Services <NO_REPLY_LWS@LocalWasteServices.com> (Microsoft 365 / namprd17)
