@@ -1152,3 +1152,4 @@ tags: [email-triage, index]
   - 2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694, emileesutliff@gmail.com), action no → [[pinterest#2026-12-23 — Pinterest: "Emilee, these ideas are so you" (UID 2694)]]
 - [family](topics/family.md) — Family & personal correspondence (person-to-person mail with household/family members; not marketing)
   - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
+  - 2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (promo/feedback, no action), action no (UID 2704) → [[sandy-beach-resort#2026-12-23 — Post-stay survey follow-up "Did you enjoy your stay with us Emilee?" (UID 2704)]]
