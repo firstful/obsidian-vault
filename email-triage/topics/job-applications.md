@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-23 — Thank you for your interest in joining Reddit (UID 2695)
+
+- **Date:** 2026-12-23T03:46:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse CandidateAutoReply via Mailgun on behalf of Reddit)
+- **To:** sutliff.reed@gmail.com (INBOX/2695; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261223034603.45c724e3d8770c0f@us.greenhouse-mail.io>
+- **UID:** 2695 (INBOX)
+- **Summary:** Greenhouse `CandidateAutoReply` submission acknowledgement for Reed's application to the **Staff Software Engineer - Ingestion Platform** role at **Reddit**. Body: "We want to thank you for your interest in Reddit. We have received your application for our Staff Software Engineer - Ingestion Platform role and are working as fast as we can to review it. If our hiring team sees a match to what they're looking for, we'll be in touch about next steps." Adds Reddit culture links (YouTube "what makes Reddit different", company values, r/RedditEng, news page, LinkedIn, Life at Reddit) and "we strive to get back to you within a few business days", signed by the Reddit Talent Acquisition Team with an explicit "do not reply — unattended mailbox" note. No attachments (14,272 B, multipart/alternative plain + HTML; both parts read and agree). Trust signals: `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables` org_id 2781 / person_id 511340655 / silo_id 1, `X-Jellyfish-No-Auto-Response: 1`; DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass (google.com forward), DMARC pass (p=none), ARC pass (i=2 google.com). The culture-link footer does not make this promo — it is a transactional submission ack. `List-Unsubscribe` header present but EMPTY → no unsubscribe mechanism (and the recipient gate would not apply to a transactional ack anyway even though To contains "reed"); no unsubscribes.md row. No calendar/bills/purchases/money note — no concrete date, deadline, or amount ("within a few business days" is not a date). Dedupe: Message-Id hex tail `45c724e3d8770c0f`, Mailgun 14-digit prefix `20261223034603`, and the bounded UID 2695 field absent repo-wide pre-write → distinct event, own section (dedupe by Message-Id + role named in body, never subject/company). Reddit siblings in this topic are different roles/tracks: the Principal Data Scientist, Ads ack cluster + decision [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]] and the DevPlatform decision [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]; this is the first Ingestion Platform entry. Do not reply (unattended mailbox).
+- **Action required:** no — confirmation only; wait for recruiter follow-up.
+
 ## 2026-12-22 — Thank you for applying to Spark Advisors (UID 2676)
 
 - **Date:** 2026-12-22T19:13:10Z
