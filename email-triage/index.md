@@ -898,6 +898,7 @@ tags: [email-triage, index]
   - 2026-12-15 — Nationwide Children's MyChart automatic payment processed $225.00 (Emilee; UID 2373, action no) → [[medical-appointments#2026-12-15 — Nationwide Children's automatic payment processed (UID 2373)]]
   - 2026-12-15 — New appointment available to schedule for Elijah, earliest 2027-02-16 (Nationwide Children's, Emilee; UID 2392, action YES) → [[medical-appointments#2026-12-15 — New appointment available to schedule in MyChart (Nationwide Children's, Elijah; UID 2392)]]
   - 2026-12-15 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 2394, action YES) → [[medical-appointments#2026-12-15 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 2394)]]
+  - 2026-12-23 — New MyChart message for Gracie (Nationwide Children's, Emilee; UID 2723, action YES) → [[medical-appointments#2026-12-23 — New MyChart message for Gracie (Nationwide Children's, Emilee; UID 2723)]]
 - [mhs-assessments](topics/mhs-assessments.md) — MHS (mhs.com) online assessment invitations/reminders (e.g. Conners EC)
   - 2026-11-19 — Conners EC assessment reminder for Emilee (action YES, ~25 min) → [[mhs-assessments#2026-11-19 — Conners EC assessment reminder (uid 1202)]]
 - [namecheap](topics/namecheap.md) — Namecheap domain-registrar contact verification + account/order/billing (transactional) and Private Email product/marketing mail
