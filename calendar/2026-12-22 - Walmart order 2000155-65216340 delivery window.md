@@ -1,6 +1,6 @@
 ---
 type: reminder
-status: upcoming
+status: done
 date: 2026-12-22
 source: "[[email-triage/topics/walmart-orders]]"
 confirmation: "2000155-65216340"
