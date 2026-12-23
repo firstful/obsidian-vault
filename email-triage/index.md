@@ -378,6 +378,7 @@ tags: [email-triage, index]
   - 2026-12-13 — Harbor Freight store receipt: $209.23, Reynoldsburg OH #423, Transaction #011213260423101835507, action no (UID 2300) → [[harbor-freight#2026-12-13 — Harbor Freight store receipt: $209.23 (Reynoldsburg, OH #423) (UID 2300)]]
 - [lowes](topics/lowes.md) — Lowe's Credit Services (Synchrony) credit-card promos (marketing)
   - 2026-11-26 — Nail your next project with Black Friday deals!, action no (UID 1530) → [[lowes#2026-11-26 — Nail your next project with Black Friday deals! (UID 1530)]]
+  - 2026-12-23 — Choose your next offer, action no (UID 2730) → [[lowes#2026-12-23 — Choose your next offer (UID 2730)]]
 - [dominos](topics/dominos.md) — Domino's Rewards account/legal notices (Terms of Use / Arbitration Agreement updates; transactional/legal)
   - 2026-12-15 — Domino's: "Important Updates to Domino’s Terms of Use and Arbitration Agreement" (UID 2348), action YES (optional 30-day arbitration opt-out) → [[dominos#2026-12-15 — Important Updates to Domino’s Terms of Use and Arbitration Agreement (UID 2348)]]
 - [donations](topics/donations.md) — Charitable donations and receipts (World Team, etc.)
