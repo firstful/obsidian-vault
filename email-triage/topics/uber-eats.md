@@ -1,13 +1,15 @@
 ---
-title: Uber Eats / Food Delivery Receipts
-tags: [email-triage, uber-eats]
+title: Uber Eats / Food Delivery Receipts and Uber legal notices
+description: Uber Eats receipts and promos from noreply@uber.com, plus Uber privacy/legal notices (transactional; never unsubscribe legal stream)
+tags: [email-triage, uber-eats, legal, transactional]
 ---
 
-# Uber Eats / Food Delivery Receipts
+# Uber Eats / Food Delivery Receipts and Uber legal notices
 
 Order receipts from Uber Eats (`noreply@uber.com`, display "Uber Receipts"). Transactional purchase records; no unsubscribe. Also carries marketing blasts from the same address: Uber Eats grocery/delivery promos (display "Uber Eats") and
 Uber One / rides-and-hotel member-deal promotions (display "Uber", e.g. hotel credit + premium airport-ride offers,
 UID 671) — all share `List-Id: <uber-eats.2936635940.uber.com>`; those entries are promo, action-required: no.
+Also carries legal/transactional privacy-policy notices from the same address (display "Uber Eats", e.g. Privacy Notices updates) — never unsubscribe; concrete effective dates get a `calendar/` note.
 
 ## 2026-11-10 - Uber Eats promo: 30% off food/grocery order (UID 649)
 - date: 2026-11-10T15:29:00Z
@@ -107,3 +109,15 @@ UID 671) — all share `List-Id: <uber-eats.2936635940.uber.com>`; those entries
 - **Message-ID:** <f3db354a-5c0e-5797-a574-7050557a8489@mail.uber.com>
 - **Unsubscribe:** n/a — transactional receipt; no List-Unsubscribe header; To address does not contain "reed", so no auto-unsubscribe action.
 - **Related notes:** [[papajohns]] (direct Papa John's order receipts); UID 1393 (pre-tip receipt, $40.91)
+
+## 2026-12-23 — We've updated our Privacy Notices (UID 2732)
+
+- **Date:** 2026-12-23T23:40:24Z
+- **Sender:** Uber Eats <noreply@uber.com> (To: emileesutliff@gmail.com; forwarded via Gmail caf_ ingest → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We've updated our Privacy Notices
+- **Summary:** Uber notice that its Privacy Notices have been updated to provide the latest information on how personal data is collected and used; links to the updated Privacy Notice for Riders and Order Recipients and the Privacy Notice for Drivers and Delivery People (via Uber's Privacy Center). The updates are effective January 1, 2027. HTML-only (44,250 chars html, no text/plain part), 69,832 bytes, no attachments. Auth: DKIM pass (header.d=ibt.uber.com), SPF pass, DMARC pass (policy=quarantine), ARC pass. No List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence: bulk headers.
+- **Classification:** relevant (legal / transactional privacy-policy notice)
+- **Action required:** no (informational; use of the service on/after the effective date is subject to the updated notices; no reply, payment, or decision owed)
+- **Message-ID:** <e4ea1f7f-8366-3d78-8915-3ae79385a04c@mail.uber.com>
+- **Unsubscribe:** n/a — legal/transactional notice; no List-Unsubscribe mechanism present, and To address (emileesutliff@gmail.com) does not contain "reed", so no auto-unsubscribe action.
+- **Related notes:** [[2027-01-01 - Uber Privacy Notices update effective]] (calendar); UID 711/716 and other Uber Eats receipts in this topic

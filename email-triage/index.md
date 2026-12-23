@@ -432,9 +432,10 @@ tags: [email-triage, index]
   - 2026-12-14 — Papa John's password reset requested (Emilee), action YES (UID 2307) → [[papajohns#2026-12-14 — Papa John's password reset requested (UID 2307)]]
   - 2026-12-14 — Papa John's order confirmed #1343358567: delivery (Store #4031 Pickerington), $33.69, action no (UID 2308) → [[papajohns#2026-12-14 — Papa John's order confirmed #1343358567, $33.69 delivery (UID 2308)]]
   - 2026-12-22 — Papa John's order confirmed #1345034759: delivery (Store #4031 Pickerington), $36.02, action no (UID 2680) → [[papajohns#2026-12-22 — Papa John's order confirmed #1345034759, $36.02 delivery (UID 2680)]]
-- [uber-eats](topics/uber-eats.md) — Uber Eats / food delivery receipts (Uber Receipts; transactional purchase records, no unsubscribe)
+- [uber-eats](topics/uber-eats.md) — Uber Eats / food delivery receipts and Uber legal notices (Uber Receipts transactional; Privacy Notices updates; legal stream never unsubscribed)
   - 2026-11-24 — Uber Eats receipt: Papa John's Pizza, $40.91, action no (UID 1393) → [[uber-eats#2026-11-24 - Uber Eats receipt: Papa John's Pizza $40.91 (UID 1393)]]
   - 2026-11-24 — Uber Eats receipt (tip-inclusive re-send): Papa John's Pizza, $46.05, action no (UID 1394) → [[uber-eats#2026-11-24 - Uber Eats receipt: Papa Johns Pizza $46.05 (UID 1394)]]
+  - 2026-12-23 — We've updated our Privacy Notices, effective 2027-01-01, action no (UID 2732) → [[uber-eats#2026-12-23 — We've updated our Privacy Notices (UID 2732)]]
 - [uber-one](topics/uber-one.md) — Uber One membership account notices (payment failures/pauses, renewal/billing notices; transactional)
   - 2026-12-14 — "You still have time to resume your Uber One Membership" (UID 2332), action YES (conditional) → [[uber-one#2026-12-14 — You still have time to resume your Uber One Membership (UID 2332)]]
   - 2026-12-03 — Your Uber One benefits are still paused ⏰, action YES (UID 1837) → [[uber-one#2026-12-03 — Your Uber One benefits are still paused (UID 1837)]]
