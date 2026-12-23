@@ -18,3 +18,17 @@ tags: [email-triage, google-drive, family]
 - **Classification:** relevant (personal/family share requiring review/action)
 - **Unsubscribe:** n/a — transactional/personal Google Drive share notification; no List-Unsubscribe headers; not marketing.
 - **Auth:** DKIM pass (google.com s=20230601), DMARC pass (policy=reject), ARC pass (google.com i=2), SPF pass (gmail forward).
+
+## 2026-12-23 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff, to Emilee) (UID 2725)
+
+- **Date:** 2026-12-23 19:51:12Z
+- **From:** "Peggy Sutliff (via Google Drive)" <drive-shares-dm-noreply@google.com> (reply-to Peggy Sutliff <peggy.sutliff@gmail.com>)
+- **To:** emileesutliff@gmail.com (Delivered-To: reed@ffilt.us)
+- **Subject:** Folder shared with you: "MIMI AND POPPO TONIE PROJECT"
+- **UID:** 2725 (INBOX)
+- **Message-ID:** <autogen-java-a8e43211-40f8-4e51-9763-5a63e77d7e26@google.com>
+- **Summary:** Peggy Sutliff shared the Google Drive folder "MIMI AND POPPO TONIE PROJECT" (https://drive.google.com/drive/folders/1JvzjEyZ3oGafl_oS08ITahKZdN7yvDph?usp=sharing) with Emilee (emileesutliff@gmail.com). Same folder already shared with Reed on 2026-12-05 (UID 1931): ripped MP3s from CDs (partially done), Peggy asked for review of what would be good on a Tonie (or two) for the kids; storytelling recordings expected later. Body has no new instructions beyond the share notice.
+- **Action required:** yes (Emilee to open/accept the folder share; content review already tracked under UID 1931)
+- **Classification:** relevant (personal/family Drive share)
+- **Unsubscribe:** n/a — personal Google Drive share notification; no List-Unsubscribe headers; not marketing.
+- **Auth:** DKIM pass (google.com s=20260707), DMARC pass (policy=reject), ARC pass (google.com i=2), SPF pass (gmail forward).
