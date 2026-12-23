@@ -640,6 +640,7 @@ tags: [email-triage, index]
   - 2026-12-14 — Google Account data shared with prusa3d.com (Sign in with Google), action no (UID 2321) → [[google-account#2026-12-14 — Google Account data shared with prusa3d.com (UID 2321)]]
 - [google-drive-shares](topics/google-drive-shares.md) — Google Drive file/folder shares (personal/family shares requiring review)
   - 2026-12-05 — Folder shared by Peggy Sutliff: "MIMI AND POPPO TONIE PROJECT" (Tonie MP3s/stories), action YES (UID 1931) → [[google-drive-shares#2026-12-05 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff)]]
+  - 2026-12-23 — Folder shared by Peggy Sutliff with Emilee: "MIMI AND POPPO TONIE PROJECT" (same folder as UID 1931), action YES (UID 2725) → [[google-drive-shares#2026-12-23 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff, to Emilee) (UID 2725)]]
 - [google-fi](topics/google-fi.md) — Google Fi Wireless rejoin/win-back offers and plan promos (marketing)
   - 2026-12-17 — Google Fi: "Come back and get 50% off any unlimited phone plan" (UID 2506), action no → [[google-fi#2026-12-17 — Google Fi: "Come back and get 50% off any unlimited phone plan" (UID 2506)]]
   - 2026-12-11 — Google Fi: "Come back and get 50% off any unlimited plan when you bring a Google Pixel phone" (UID 2177), action no → [[google-fi#2026-12-11 — Google Fi: "Come back and get 50% off any unlimited plan when you bring a Google Pixel phone" (UID 2177)]]
