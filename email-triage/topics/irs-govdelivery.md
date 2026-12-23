@@ -19,3 +19,16 @@ Government bulletin/newsletter mail from the Internal Revenue Service via GovDel
 - Classification: promo/marketing (government bulletin-newsletter; GovDelivery subscriber list, RFC 8058 List-Unsubscribe + List-Unsubscribe-Post: One-Click present, footer "Update your subscriptions… stop subscriptions at any time")
 - Unsubscribe: no POST attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire. Logged in [[unsubscribes]] (INBOX/2334, method none, result n/a).
 - Related notes: [[unsubscribes]] · distinct from [[tax-documents]] (Reed's Foxen W-2/1095-C personal tax forms) — no calendar/bills/money note (no concrete dated event or amount due).
+
+## 2026-12-23 — A gift from SpaceX and Elon Musk for your child's Trump Account (UID 2726)
+
+- Date: 2026-12-23T20:14:37Z
+- UID: 2726 (INBOX) · message-id: <010001a2a48a9edd-4f5e0229-46f2-4703-a407-2a5539f96779-000000@us-east-1.messagingfabric.com>
+- Sender: Internal Revenue Service (IRS) <irs@service.govdelivery.com>
+- To: emileesutliff@gmail.com
+- Subject: A gift from SpaceX and Elon Musk for your child's Trump Account
+- Summary: IRS via GovDelivery bulletin promoting Trump Accounts (child investment accounts, S&P 500 invested, for children under 18 with a valid SSN). Body states SpaceX pledged one share of common stock to every eligible child with a claimed Trump Account and Elon Musk personally pledged a matching second share, contingent on a parent/guardian claiming and activating the account. CTA: download the Trump Accounts app (or TrumpAccounts.gov), verify identity/relationship, accept terms. Generic mass bulletin (Granicus footer, 1111 Constitution Ave NW); no household-specific account, amount, or deadline stated.
+- Action required: no
+- Classification: promo/marketing (government bulletin-newsletter; GovDelivery subscriber list, RFC 8058 List-Unsubscribe + List-Unsubscribe-Post: One-Click present, footer "Update your subscriptions… stop subscriptions at any time")
+- Unsubscribe: no POST attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire. Logged in [[unsubscribes]] (INBOX/2726, method none, result n/a).
+- Related notes: [[unsubscribes]] · same sender family as the UID 2334 Trump Accounts bulletin; distinct from [[tax-documents]] (Reed's personal tax forms) — no calendar/bills/money note (no concrete dated event or amount due).
