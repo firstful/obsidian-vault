@@ -442,6 +442,7 @@ tags: [email-triage, index]
   - 2026-12-12 — Tim Hortons delivery order receipt: $28.74, Order# 9208, action no (UID 2252) → [[tim-hortons#2026-12-12 — Tim Hortons delivery order receipt: $28.74 (UID 2252)]]
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices (payment receipts, monthly bill-ready notices; transactional billing)
   - 2026-11-23 — Bill ready: $22.60 due, AutoPay 12/10/2026, acct XXXXX2020, card 4772, action no (UID 1367) → [[t-mobile#2026-11-23 — Your bill is ready (UID 1367)]]
+  - 2026-12-23 — Bill ready: $22.60 due, AutoPay 01/10/2027, acct XXXXX2020, card 4772, action no (UID 2714) → [[t-mobile#2026-12-23 — Your bill is ready (UID 2714)]]
 - [teamviewer](topics/teamviewer.md) — TeamViewer marketing/promo newsletters (Black Friday/sale offers; marketing; auto-unsub one-click returns form page, not confirmed — UIDs 1407, 1720)
   - 2026-11-24 — Black Friday 30% off first year, offer ends 2026-12-04, action no (UID 1407) → [[teamviewer#2026-11-24 — "Black Friday is here. 30% off your real work setup" (UID 1407)]]
   - 2026-12-01 — "Last chance: 30% off ends December 4", offer ends 2026-12-04, action no (UID 1720) → [[teamviewer#2026-12-01 — "Last chance: 30% off ends December 4" (UID 1720)]]
