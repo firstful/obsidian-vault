@@ -21,3 +21,7 @@ tags: [calendar, purchases, walmart]
 - **Action:** none — informational. Verify items on delivery and check final charge when posted.
 
 Source: [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2681, Order 2000155-65216340)]]
+
+## Completed
+
+- Delivery completed Tue, Dec 22, 2026 at 6:41pm by driver Siyera: 13 items arrived ("Shopped as ordered") of the 14 on the confirmation (UID 2690). Card ending 4780 was charged the final total (amount not stated in the delivery notice); the $111.13 temporary hold typically clears in 7 days.
