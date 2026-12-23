@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-23 — GitLab role filled notice: Senior Backend Engineer, Platform Enablement (UID 2718)
+
+- **Date:** 2026-12-23T15:57:54Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse `ScheduledCandidateEmail` via Mailgun on behalf of GitLab)
+- **To:** sutliff.reed@gmail.com (INBOX/2718)
+- **Subject:** Thank you for your interest in the Senior Backend Engineer, Platform Enablement role at GitLab
+- **Message-Id:** <20261223155754.d41a80d079bbb471@us.greenhouse-mail.io>
+- **UID:** 2718 (INBOX)
+- **Summary:** GitLab hiring-status notice for the **Senior Backend Engineer, Platform Enablement** role. Body: "Thank you for applying to the Senior Backend Engineer, Platform Enablement role here at GitLab. Unfortunately, this position is no longer available because we received a number of great applications for this vacancy, and at this time have filled the role. We hope you'll still consider GitLab in the future and will save your profile as part of our talent community to be considered for upcoming opportunities." Follows with optional GitLab social/blog links and signs off from the Talent Acquisition Team. This is the CLOSURE of the earlier submission ack [[job-applications#2026-12-20 — Thank you for applying to GitLab (UID 2610)]] for the same role, not a resend of it. No attachments (13,011 B, multipart/alternative plain + HTML). Authentic: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327 i=2), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables` org_id 4001209002 / person_id 294632675002 / silo_id 2 (same Greenhouse org/person as the other GitLab acks, different Message-Id → distinct event). `X-Mailgun-Tag: ScheduledCandidateEmail` (not CandidateAutoReply). `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism; no `unsubscribes.md` row. No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id hex tail `d41a80d079bbb471`, Mailgun prefix `20261223155754`, and UID 2718 absent repo-wide pre-write (topic/index grep = 0; Discord content scan hits=0).
+- **Action required:** no — informational closure; no reply (unattended mailbox). Note for Reed: this role is off the table.
+
 ## 2026-12-23 — Thank you for your interest in joining Reddit (UID 2695)
 
 - **Date:** 2026-12-23T03:46:03Z
