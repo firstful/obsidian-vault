@@ -2,7 +2,7 @@
 title: Walmart order 2000155-65216340 — accept alternate delivery by 11:20am
 date: 2026-12-22
 type: reminder
-status: upcoming
+status: done
 source: "[[email-triage/topics/walmart-orders]]"
 confirmation: "2000155-65216340"
 payee: Walmart
