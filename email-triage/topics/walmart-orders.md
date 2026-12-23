@@ -342,3 +342,16 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery confirmation / informational)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000155-65216340 delivery window]]
+
+## 2026-12-22 — Walmart order delivered (UID 2691, Order 2000158-04048555)
+
+- **Date:** 2026-12-23T00:01:23Z (7:01pm EST, Tue Dec 22)
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com, forwarded into reed@ffilt.us)
+- **Subject:** Delivered: Dr. Seuss's The Sounds... +3 items
+- **Summary:** Transactional Walmart delivery-complete notice for order #2000158-04048555 (order date Tue, Dec 22, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-22 — Walmart delivery order confirmed (UID 2682, Order 2000158-04048555)|order confirmed UID 2682]]). Driver Calvin completed the delivery from store at 7:01pm on Tue, Dec 22; 4 items arrived, "Shopped as ordered", no unavailable items mentioned. Items named in img alt attrs (3 of 4): Dr Seuss's The Sounds of Grinchmas with 12 Silly Sounds Interactive Board Book (qty 1), tonies Dr Seuss How The Grinch Stole Christmas Audio Play Figurine for Toniebox Small Green (qty 1), Little Debbie Big Pack Christmas Tree Cakes 6 Count (qty 2); the 4th item is not named. Body says to refrigerate perishable items and that returns for refund/replacement can be started from order details. Payment method ending 4780 "has been charged for the final total" (no amount stated in this email); temporary holds typically clear in 7 days. No delivery-proof attachment in this envelope (attachment_count 0). No List-Unsubscribe / List-Unsubscribe-Post headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional). Auth: DKIM pass (ib.transaction.walmart.com), DMARC pass (policy=reject), SPF pass, ARC pass.
+- **Action required:** no (for Emilee) — informational; verify the 4th unnamed item received and check the final charge when posted.
+- **Message-ID:** <259896c2bfea61f69c1b5be03a0c12c967af53cca9b63d239421c993dec648bc@walmart.com>
+- **UID:** 2691 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery confirmation / informational)
+- **Calendar:** [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivered]]
