@@ -75,3 +75,13 @@ tags: [email-triage, starbucks]
 - **Message-ID:** `<ZSSUZZEI5VU4.BJ89TVJEN64@general-email-worker-68ddc6fdc5-pdjkp>`
 - **Auth:** SPF pass (orders@starbucks.com designates 216.71.145.149 via esa.starbucks.iphmx.com), DKIM pass (s=corp), DMARC pass (p=REJECT), ARC pass (google.com i=2); forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us.
 - **Related notes:** [[starbucks]]
+## 2026-12-23 — Starbucks (order.online) delivery receipt: $30.66 (UID 2708)
+
+- **UID:** 2708 (INBOX)
+- **Date:** 2026-12-23T13:51:51Z (Wed, 23 Dec 2026 13:51:51 +0000; estimated delivery Today, Dec 23, 2026 9:13 AM – 9:23 AM local)
+- **Sender:** Starbucks <noreply@order.online> (To: reedsut@gmail.com; forwarded via Gmail → asp-relay-pe.jellyfish.systems → reed@ffilt.us)
+- **Subject:** Your order from Starbucks (order #630a01ec)
+- **Summary:** Transactional delivery order confirmation and receipt for a Starbucks **delivery** order placed via the Starbucks app/website (Olo `order.online` platform, fulfilled by DoorDash; "Thanks for your order, Reed!"). Order #630a01ec, delivery address 12703 Stonecreek Dr, Pickerington, OH 43147, USA. Items: 1× Iced Banana Bread Latte (Grande, Shots, Blonde Espresso, 2% Milk, Ice, Cinnamon Dolce Sprinkles, Banana Syrup, Brown Sugar Cream Cold Foam) $8.55; 1× Iced Pumpkin Spice Latte (Venti, Shots, No Whipped Cream, Signature Espresso, 2% Milk, Light Ice, Pumpkin Spice Topping, Pumpkin Sauce) $12.25. Subtotal $20.80, Delivery fee $1.99, Service fee $3.12, Tip $4.75, **Total charged $30.66** to MasterCard ***4317 on Dec 23, 2026. No attachments. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers — transactional receipt, not marketing. Sibling to UID 2537 (2026-12-18, order #6a2986ed, $36.02) and UID 2568 (2026-12-19, order #fe147b27, $36.21) — same Olo/order.online + DoorDash receipt family, distinct order number + message-id, not a duplicate.
+- **Action required:** no (receipt only; no issue, refund, or follow-up requested)
+- **Message-ID:** `<Gx3TXtoSTHauovGB85c4GQ@geopod-ismtpd-11>`
+- **Related notes:** [[starbucks]]; same Olo/order.online + DoorDash receipt family as UID 2537 ([[starbucks#2026-12-18 — Starbucks (order.online) delivery receipt: 2 lattes, $36.02 (UID 2537)]]) and UID 2568 ([[starbucks#2026-12-19 — Starbucks (order.online) delivery receipt: $36.21 (UID 2568)]]). Distinct from the Starbucks Card reload series (`orders@starbucks.com`) — this is a Starbucks-store purchase receipt, not a card reload.
