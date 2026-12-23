@@ -619,6 +619,7 @@ tags: [email-triage, index]
   - 2026-12-16 — Dependabot bot comment on typescript-group bump PR #18 (closed), firstful/quartz, action no (UID 2478) → [[github-dependabot-pr#2026-12-16 — Dependabot bot comment on typescript-group bump PR #18 (UID 2478)]]
   - 2026-12-16 — Dependabot bot comment on ci-dependencies group PR #16 (closed), firstful/quartz, action no (UID 2476) → [[github-dependabot-pr#2026-12-16 — Dependabot bot comment on ci-dependencies group PR #16 (UID 2476)]]
   - 2026-12-23 — Dependabot bot comment on ci-dependencies group PR #20 (closed), firstful/quartz, action no (UID 2712) → [[github-dependabot-pr#2026-12-23 — Dependabot bot comment on ci-dependencies group PR #20 (UID 2712)]]
+  - 2026-12-23 — Dependabot bot comment on quartz-ecosystem group PR #21 (closed), firstful/quartz, action no (UID 2711) → [[github-dependabot-pr#2026-12-23 — Dependabot bot comment on quartz-ecosystem group PR #21 (UID 2711)]]
 
 - [google-account](topics/google-account.md) — Google Account security alerts, verification notices, and privacy notices (results-about-you)
   - 2026-11-30 — Google Account data shared with drawnames.com (Sign in with Google), action no (UID 1695) → [[google-account#2026-11-30 — Google Account data shared with drawnames.com (UID 1695)]]
