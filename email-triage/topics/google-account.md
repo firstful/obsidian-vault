@@ -189,3 +189,15 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no (informational third-party access grant; review/revoke prusa3d.com access at myaccount.google.com/linkedapps if unexpected)
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google comms prefs) — ignored; no auto-unsubscribe performed.
+
+## 2026-12-24 — Google Account data shared with Sketchfab (UID 2790)
+
+- **Date:** 2026-12-24T21:13:37Z (Thu, 24 Dec 2026 13:13:37 -0800); body clock "December 24 at 4:13 PM" is Eastern (header PST +3h)
+- **From:** Google <noreply-accounts@google.com>
+- **To:** reedsut@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`, Delivered-To reed@ffilt.us)
+- **Subject:** You shared some Google Account data with Sketchfab
+- **UID / Message-ID:** 2790 (INBOX) / <952cb455868bca5d8176f881f4b66c134cfafaee-20376977-337030291@google.com> · 82815 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: reedsut@gmail.com used Sign in with Google to sign in to Sketchfab on 2026-12-24 21:13:37Z (body clock 4:13 PM Eastern), sharing basic profile info (Reed Sutliff, name/profile picture, email address reedsut@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Sketchfab). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (would suppress legitimate account-activity mail; To contains "reed" but ignored per policy). List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy. Same family as prior Google third-party data-sharing notices (Umami/Blizzard/Seamless/Spotify/Pirate Ship/Whatnot/drawnames.com/Airbnb/petco.com/BrightBuddies/Citizen/Notion/prusa3d.com).
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; review/revoke Sketchfab access at myaccount.google.com/linkedapps if unexpected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google comms prefs) — ignored; no auto-unsubscribe performed.
