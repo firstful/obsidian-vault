@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-24 — Thank you for applying to GitLab (UID 2774)
+
+- **Date:** 2026-12-24T15:29:11Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun on behalf of GitLab)
+- **To:** sutliff.reed@gmail.com (INBOX/2774; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to GitLab
+- **Message-Id:** <20261224152911.d94a5544f899eecc@us.greenhouse-mail.io>
+- **UID:** 2774 (INBOX)
+- **Summary:** Greenhouse `CandidateAutoReply` submission acknowledgement for Reed's application to **GitLab** for the **Staff Backend Engineer (Python), AI Platform: Evaluations** role. Body: "Thanks for applying to GitLab! ... we have received your application for the Staff Backend Engineer (Python), AI Platform: Evaluations role." plus team evaluating / will be in touch if a good match / may take some time, GitLab values/team/culture/handbook links, an add @gitlab.com as safe sender note, remote-interview handbook pointer, and Recruitment Privacy Policy footer. Marketing-lite company-culture footer links do NOT make an ack promo. No attachments (14,548 B, multipart/alternative plain 1,742 chars + HTML 2,659 chars, both parts agree). Authentic: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass, DMARC pass (policy=none) header.from=us.greenhouse-mail.io, ARC pass (google.com s=arc-20260327 i=2); `X-Mailgun-Variables` org_id 4001209002 / person_id 294632675002 / silo_id 2 (same Greenhouse org/person as prior GitLab acks, different Message-Id → distinct event). `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional ack, never unsubscribe (no `unsubscribes.md` row). No calendar/bills/purchases/money note — no concrete date, deadline, or amount ("will be in touch" / "may take some time" is not a date). Dedupe by Message-Id + UID + role — never subject/org/person: prior identical-subject GitLab acks are distinct submissions — [[job-applications#2026-12-21 — Thank you for applying to GitLab (UID 2615)]] (Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)), [[job-applications#2026-12-20 — Thank you for applying to GitLab (UID 2610)]] (Senior Backend Engineer, Platform Enablement; closed by UID 2718), [[job-applications#2026-12-18 — Thank you for applying to GitLab (UID 2524)]], [[job-applications#2026-12-16 — Thank you for applying to GitLab (UID 2441)]]. This role (Staff Backend Engineer (Python), AI Platform: Evaluations) is new. Message-Id fragment and UID 2774 absent pre-write (topic/index grep = 0; Discord scan INBOX/2774 hits=0).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-24 — Thank you for applying to Warp (UID 2773)
 
 - **Date:** 2026-12-24T15:16:04Z
