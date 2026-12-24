@@ -207,6 +207,7 @@ tags: [email-triage, index]
   - 2026-12-23 — Amazon shipped: 1 item (Headphones), order #112-7412332-5369854, Total $32.01 (full shipment of confirmation UID 2645), action no (UID 2701) → [[amazon-orders#2026-12-23 — Amazon shipped: 1 item (Headphones) — order #112-7412332-5369854, Total $32.01, full shipment of confirmation UID 2645 (UID 2701)]]
   - 2026-12-23 — Amazon delivered: 1 item (Headphones), order #112-7412332-5369854, completes shipped UID 2701 (confirmation UID 2645 $32.01), action no (UID 2729) → [[amazon-orders#2026-12-23 — Amazon delivered: 1 item (Headphones) — order #112-7412332-5369854, completes shipped UID 2701 (UID 2729)]]
   - 2026-12-24 — Amazon order confirmation: 1 item (Hardware), order #112-9567228-3528219, $9.60, action no (UID 2775) → [[amazon-orders#2026-12-24 — Amazon order confirmation: 1 item (Hardware), order #112-9567228-3528219, $9.60 (UID 2775)]]
+  - 2026-12-24 — Amazon review solicitation: order #112-4617281-8862668, seller Exotic Animal Supply, action no (UID 2780) → [[amazon-orders#2026-12-24 — Amazon review solicitation: order #112-4617281-8862668, seller Exotic Animal Supply (UID 2780)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
