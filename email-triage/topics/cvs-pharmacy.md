@@ -72,3 +72,14 @@ tags: [email-triage, cvs-pharmacy]
 - **Summary:** Reminder for the CVS post-visit survey at 1100 Hill Rd. N, Pickerington, OH ("Hello Emilee, Thanks for visiting the CVS® ... Please tell us about your experience by completing this short survey; it will take about a minute"; plain part shows unrendered "Hello FIRSTNAME", HTML renders "Hello Emilee"). Same survey expiration as the UID 2303 invitation: December 20, 2026 at 2:42 PM. No bill, order, appointment, or required household action. No survey token/URL recorded.
 - **Action required:** no (optional feedback survey; expires 2026-12-20 14:42 — informational only, no calendar/bills/purchases/money note)
 - **Classification:** promo/marketing (survey solicitation with List-Unsubscribe + one-click; same family as UID 2303)
+
+## 2026-12-24 — CVS Medallia post-visit survey invitation (UID 2794)
+
+- **Date:** 2026-12-24T22:48:12Z
+- **Sender:** CVS Pharmacy <cvs@express.medallia.com> (via Medallia express.medallia.com, administered by Medallia on behalf of CVS)
+- **To:** jackson.emileemae@gmail.com (Emilee mailbox, forwarded via Gmail to ingest@ffilt.us / reed@ffilt.us)
+- **Subject:** Thanks for visiting CVS! It only takes 1 minute to let us know how we did.
+- **UID:** 2794 (INBOX, message-id <my25kpoy.riggl6lqi7yt@express.medallia.com>)
+- **Summary:** Marketing/feedback survey solicitation (promo) — Medallia post-visit survey for Emilee's visit to CVS at 1100 Hill Rd. N, Pickerington, OH; ~1-minute survey. Body states invitation expires December 31, 2026 at 2:46 PM. No bill, order, appointment, or required household action; distinct from transactional CVS prescription order confirmations and caregiver-access notice already in this topic. RFC 8058 one-click List-Unsubscribe present (mailto + HTTPS survey.medallia.com reject=yes, List-Unsubscribe-Post: List-Unsubscribe=One-Click), but no auto-unsubscribe performed because envelope To is jackson.emileemae@gmail.com (does not contain "reed") — gate not met, no POST/no mailto sent, no unsubscribes.md row. DKIM/SPF/DMARC/ARC pass (express.medallia.com). No survey token/URL recorded.
+- **Action required:** no (optional 1-minute feedback survey; expires 2026-12-31 14:46 — informational only, no calendar/bills/purchases/money note)
+- **Classification:** promo/marketing (survey solicitation with List-Unsubscribe + one-click header; same family as UID 2303 invitation / UID 2481 reminder)
