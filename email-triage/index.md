@@ -700,6 +700,7 @@ tags: [email-triage, index]
   - 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com), action yes (UID 2655) → [[huntington-bank#2026-12-22 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com)]]
   - 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct HOUCHK, REEDSUT@gmail.com), action yes (UID 2654) → [[huntington-bank#2026-12-22 — 24-Hour Grace® is active (NSF notice, acct HOUCHK, REEDSUT@gmail.com) (UID 2654)]]
   - 2026-12-22 — Huntington (Notice Available) secure message, no detail disclosed, action yes (UID 2658) → [[huntington-bank#2026-12-22 — Huntington (Notice Available) (secure message)]]
+  - 2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BILLS, EMILEESUTLIFF@gmail.com), action yes (UID 2756) → [[huntington-bank#2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BILLS, EMILEESUTLIFF@gmail.com)]]
   - 2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BLLCHK, REEDSUT@gmail.com), action yes (UID 2755) → [[huntington-bank#2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BLLCHK, REEDSUT@gmail.com)]]
 - [idme](topics/idme.md) — ID.me / IDMe Wallet welcome and email-confirmation messages (transactional)
   - 2026-11-24 — Welcome to IDMe: new Wallet sign-up for Emilee, email confirmation required (15-min expiry), action YES (Emilee) (UID 1416) → [[idme#2026-11-24 — Welcome to IDMe (UID 1416)]]
