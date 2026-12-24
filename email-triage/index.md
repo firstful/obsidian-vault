@@ -1113,6 +1113,7 @@ tags: [email-triage, index]
   - 2026-12-17 — Tawnya Jackson paid you $8.00 (note "Food"), action no (UID 2507) → [[venmo#2026-12-17 - Tawnya Jackson paid you $8.00 - UID 2507]]
   - 2026-12-21 — November 2026 transaction history available on Venmo.com, action no (UID 2619) → [[venmo#2026-12-21 - November 2026 transaction history available - UID 2619]]
   - 2026-12-21 — Matthew Jackson paid you $600.00 (note "Cabin"), action no (UID 2648) → [[venmo#2026-12-21 - Matthew Jackson paid you $600.00 - UID 2648]]
+  - 2026-12-24 — Standard transfer initiated: $870.00 to Huntington ····3792, est. arrival 12/29, action no (UID 2733) → [[venmo#2026-12-24 - Standard transfer initiated ($870.00) - UID 2733]]
 
 - [evite](topics/evite.md) — Evite event invitations/RSVPs (transactional; family events)
   - 2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459) → [[evite#2026-11-25 — Evite RSVP confirmation: Kip's First Birthday & Doljanchi (UID 1459)]]
