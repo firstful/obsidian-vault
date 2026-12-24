@@ -436,3 +436,17 @@ tags: [email-triage, billing]
 - **Summary:** New Columbia Gas bill ready. **Current charges due: $102.00**, **due 01/13/2027**, account ****02850010006**. Greeting "Hi Reed Sutliff". HTML-only body; no attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post`, no `Precedence: bulk` — transactional billing notice, not marketing. Received-SPF pass (148.163.159.104 permitted sender for columbiagasohio.com); DKIM-signed. The next bill after the $265.00 bill (UID 1105/1106) paid 2026-11-22.
 - **Action required:** yes — review and pay $102.00 by 2027-01-13 via the Columbia Gas online account (sign in directly, do not reply to the sender). Due date tracked in [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]; account details in [[Columbia Gas of Ohio]].
 - **ledger-note:** no unsubscribe (transactional bill; not marketing). No marketing headers.
+
+## 2026-12-24 — Synchrony/Google Store Financing notice: review statement for account-terms change (UID 2777)
+
+- **Date:** 2026-12-24T16:48:38Z
+- **UID / Message-ID:** 2777 (INBOX) / `<mid-179813063595906da54c9c5f6@emails.synchrony.com>`
+- **Sender:** Synchrony <servicing@emails.synchrony.com> (Reply-To servicing@emails.synchrony.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Review your recent statement to see important changes to your account terms
+- **Classification:** relevant (account-servicing / billing notice — change in terms for Google Store Financing Credit Card account; not marketing despite syf-marketing-prod:broadcast:bme + Precedence bulk; footer states "account servicing information" and "unmonitored email box"; judge on payload+footer, not Feedback-ID)
+- **Summary:** Synchrony notified Emilee ("Hi Emilee") that there has been a change in terms to the Google Store Financing Credit Card account agreement. The email says to review the most recent statement for the changes and to log in to the account Statements page to access the current statement. No specific changed term, amount, or effective date stated in the email body (HTML-only substance; plain part is a wrapper). Identity-theft FTC link included. Credit extended by Synchrony Bank (170 Election Road, Suite 125, Draper, UT 84020-6425). Ref 10399729_GOOGLE_PLCC.
+- **Action required:** yes (review the latest Google Store Financing statement/account terms in the Synchrony account; note any changed APR/fee/term details that affect the acct-2023 balance/due plan)
+- **Auth:** not fully enumerated in this pass (fetched via email.ffilt.us body endpoint; no auth anomaly noted). Feedback-ID: e4c83d2f091bcef0d6d9aeb799d276c2:syf-marketing-prod:broadcast:bme. List-Unsubscribe/One-Click present but NOT used (account-servicing notice; To not a Reed address).
+- **Related notes:** [[billing]], [[synchrony]], [[money/Debt Catalog]], [[calendar/2027-01-05 - Google Store Financing due]]
+- **ledger-note:** no unsubscribe (account-servicing/terms-change notice; footer says servicing emails may be received even if marketing opted out; To is Emilee, not Reed). No calendar note (no concrete new date/amount/event stated beyond "most recent statement").
