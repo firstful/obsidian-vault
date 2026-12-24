@@ -14,3 +14,12 @@ tags: [email-triage, american-express, financial, legal]
 - action-required: no (informational legal notice; review the updated Terms if continued use is intended - notable for the clause restricting AI-agent credential-based access to the account)
 - message-id: <DC.D0.08064.7603EFA6@hpgplmomiw06>
 - unsubscribe: not performed (legal/transactional notice, not marketing - auto-unsubscribe gate does not apply despite To containing "reed"; no unsubscribe mechanism present anyway)
+
+## 2026-12-24 - Your American Express one-time verification code (UID 2797)
+- date: 2026-12-24T23:01:51Z
+- sender: American Express <AmericanExpress@welcome.americanexpress.com> - to reedsut@gmail.com, folder INBOX
+- subject: Your American Express one-time verification code
+- summary: One-time verification (OTP) code email from American Express, sent to reedsut@gmail.com. Metadata-only fetch via email-sync (GET /mail/2797); body/code value deliberately not reproduced in the ledger. Transactional security mail, not marketing — no List-Unsubscribe / List-Unsubscribe-Post headers present, so the auto-unsubscribe gate does not apply. Treat as a sign-in/verification attempt on the account; if Reed did not just request a code, review recent account activity. No calendar/bills note created (no concrete dated event).
+- action-required: no (informational/security notice — action only if the sign-in attempt was not Reed's; the code itself is short-lived and not stored here)
+- message-id: <D4.64.07376.F54AD2B6@hpnplmomiw07>
+- unsubscribe: not performed (transactional OTP, not marketing; no unsubscribe mechanism)
