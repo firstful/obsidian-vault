@@ -116,3 +116,14 @@ tags: [email-triage, ebay]
 - **Action required:** no — offer lapsed; re-offer or buy at $15.29 only if Reed still wants the item.
 - **Message-ID:** <9d92e6db-5962-3a9e-97be-3e01722b7e22@starship>
 - **UID:** 1551
+
+## 2026-12-24 — eBay buyer message from th9fv_19: asks "Do you offer pickup?" (item 267849469808) (UID 2767)
+- **Date:** 2026-12-24T12:25:53Z
+- **Sender:** eBay - th9fv_19 <th9fv1_dyi4708lftg@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** th9fv_19 sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Direct question from new buyer `th9fv_19` (member since May 17, 2026, West Covina, CA, 100% positive feedback) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the earlier lakboh33 thread on the same item, UIDs 1368/1370/1371/1385/1395): "Do you offer pickup?" Body shows Quantity Remaining: 1. Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay messaging whether local pickup is offered for this listing (and, if so, pickup location/terms), since the buyer is asking before committing.
+- **Message-ID:** <bc8afdad-8de4-4513-a3ee-7aae56fc47a0@starship>
+- **UID:** 2767
+- **Folder:** INBOX
