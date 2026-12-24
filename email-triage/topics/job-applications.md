@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-24 — Security code for NinjaOne application (UID 2738)
+
+- **Date:** 2026-12-24T05:45:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun on behalf of NinjaOne)
+- **To:** sutliff.reed@gmail.com (INBOX/2738; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to NinjaOne
+- **Message-Id:** <6b2cb15fcc424_e97114c70199748@prod-jben-web-7cf4f55445-9djgw.mail>
+- **UID:** 2738 (INBOX)
+- **Summary:** Greenhouse one-time security-code notice for Reed's application to **NinjaOne**, third code in the same burst (~3 min after sibling UID 2737, ~9 min after UID 2736). Short HTML-only body (18,316 B, multipart/related, no plain-text part): "Copy and paste this code into the security code field on your application: 19221805. After you enter the code, resubmit your application." No expiry, role title, or deadline stated in the body. One inline PNG (6,756 B, Greenhouse Recruiting logo). Trust signals: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass (google.com forward), DMARC pass (policy=none), ARC pass (google.com s=arc-20260327 i=2); `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe mechanism; transactional OTP, never unsubscribe. No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id fragment `e97114c70199748`, code, and UID absent pre-write → distinct resubmission, own section (dedupe by Message-Id/code, never subject/company). Siblings: [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2737)]] and [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2736)]] (same NinjaOne burst, different Message-Ids/codes).
+- **Action required:** yes — enter code 19221805 into the NinjaOne application security-code field and resubmit. Code is time-sensitive (issued 2026-12-24T05:45:03Z); no expiry stated in body — use promptly. Do not reply (unattended mailbox).
+
 ## 2026-12-24 — Security code for NinjaOne application (UID 2737)
 
 - **Date:** 2026-12-24T05:41:38Z
