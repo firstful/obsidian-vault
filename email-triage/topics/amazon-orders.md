@@ -2397,3 +2397,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2a50e1497-a7b8cb85-ca7b-4213-9bd3-63eec3f7b9a6-000000@email.amazonses.com>
 - **UID:** 2729 (INBOX)
 - **Related notes:** [[amazon-orders]] (confirmation UID 2645, shipped UID 2701)
+
+## 2026-12-24 — Amazon order confirmation: 1 item (Hardware), order #112-9567228-3528219, $9.60 (UID 2775)
+
+- **Date:** 2026-12-24T15:47:35Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Hardware
+- **Summary:** Amazon order confirmation (Ordered step; transactional order update). "Emilee, thanks for your order!" Tracker Ordered → Shipped → Out for delivery → Delivered; ship to Emilee - PICKERINGTON, OH. Order #112-9567228-3528219, Grand Total 9.6 USD (plain part "9.6 USD"; subject names the single item category Hardware). ETA "Arriving Sunday" (soft relative; no hard date/time window). Order Details link orderID = same order #112-9567228-3528219 (confirms the new order; first appearance of this order number in this topic). Item-level product name not extractable — plain part carries no item line (2,257 chars) and HTML item alt text is decorative only, consistent with prior Amazon confirmations. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass via Gmail forwarder relay (asp-relay-pe.jellyfish.systems, 74.125.224.49 designated; SES client-ip 54.240.13.99), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT. Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe (transactional confirmation in any case), no unsubscribes.md row.
+- **Action required:** no — informational order confirmation; no Rook action. Soft ETA ⇒ no calendar/purchase note.
+- **Message-ID:** <010001a2a8bc7e9e-0ca5746c-b2f9-4a42-bc3e-644c62307e60-000000@email.amazonses.com>
+- **UID:** 2775 (INBOX)
+- **Related notes:** [[amazon-orders]] (new order #112-9567228-3528219; no prior confirmation/shipped/delivered entries for this order)
