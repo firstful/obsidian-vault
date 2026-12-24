@@ -889,6 +889,7 @@ tags: [email-triage, index]
   - 2026-12-22 — Spark Advisors Greenhouse JobBoardCandidateImporting ack (Staff Software Engineer; UID 2676), action no → [[job-applications#2026-12-22 — Thank you for applying to Spark Advisors (UID 2676)]]
   - 2026-12-24 — NinjaOne Greenhouse security code (action YES; UID 2736) → [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2736)]]
   - 2026-12-24 — NinjaOne Greenhouse security code, resend (action YES; UID 2737) → [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2737)]]
+  - 2026-12-24 — NinjaOne Greenhouse security code, resend (action YES; UID 2738) → [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2738)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
