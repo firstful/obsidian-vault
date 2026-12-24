@@ -13,6 +13,18 @@ Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SE
 
 ## 2026-12-24 — Narwal verification code (
 
+## 2026-12-24 — Narwal verification code (UID 2783)
+
+- **UID / Message-ID:** 2783 / `<010f01a2a940e30b-19529188-f871-432a-9890-a0a65a68f723-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-24T18:12:11Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (folder INBOX)
+- **Folder:** INBOX
+- **Subject:** Narwal verification code
+- **Summary:** Narwal account verification email. Verification code `837434`, expires 5 minutes after send per body ("This code will expire in 5 minutes. For your security, please do not share this code with anyone. If you did not make this request, you can ignore this email. No account will be created without verification."). HTML-only body (plain absent). No List-Unsubscribe header/links present; transactional account security/verification message. Amazon SES (Feedback-ID present). Not promo/marketing — no unsubscribe attempted. Code `837434` repeats UID 2782's code but this is a separate send (different UID/Message-ID, +~2 min) — recorded as its own entry per UID + Message-ID (not a duplicate).
+- **Action required:** yes — time-sensitive: enter `837434` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
 ## 2026-12-24 — Narwal verification code (UID 2782)
 
 - **UID / Message-ID:** 2782 / `<010f01a2a93f1e0d-8fa72805-c0b5-44c4-88dd-e214df02088f-000000@us-east-2.amazonses.com>`
