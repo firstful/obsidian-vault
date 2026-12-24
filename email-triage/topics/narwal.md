@@ -13,6 +13,18 @@ Transactional account-verification emails from Narwal (iot@narwal.com; Amazon SE
 
 ## 2026-12-24 — Narwal verification code (
 
+## 2026-12-24 — Narwal verification code (UID 2761)
+
+- **UID / Message-ID:** 2761 / `<010f01a2a73c27c7-187e43bc-efe0-4c05-8d55-27eba0671195-000000@us-east-2.amazonses.com>`
+- **Date:** 2026-12-24T08:47:47Z
+- **From:** Narwal <iot@narwal.com>
+- **To:** reedsut@gmail.com (delivered `reed@ffilt.us` via Gmail forward → `ingest@ffilt.us`)
+- **Folder:** INBOX
+- **Subject:** Narwal verification code
+- **Summary:** Narwal account verification email. Verification code `930597`, expires 5 minutes after send per body ("This code will expire in 5 minutes. For your security, please do not share this code with anyone. If you did not make this request, you can ignore this email. No account will be created without verification."). HTML-only body, no List-Unsubscribe/footer links present; transactional account security/verification message. Amazon SES (Feedback-ID present), DKIM pass (narwal.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine), ARC pass via Gmail forward. Not promo/marketing — no unsubscribe attempted. Code `930597` is distinct from the codes in the 2026-12-24 Narwal burst (UIDs 2741-2759) — separate send, recorded per UID + Message-ID.
+- **Action required:** yes — time-sensitive: enter `930597` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
+- **Classification:** relevant — transactional account verification code.
+
 ## 2026-12-24 — Narwal verification code (UID 2759)
 
 - **UID / Message-ID:** 2759 / `<010f01a2a701c485-67edb869-7d05-41d5-8080-eb2cd214b213-000000@us-east-2.amazonses.com>`
