@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-24 — Security code for NinjaOne application (UID 2736)
+
+- **Date:** 2026-12-24T05:36:25Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun on behalf of NinjaOne)
+- **To:** sutliff.reed@gmail.com (INBOX/2736; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to NinjaOne
+- **Message-Id:** <6b2caf599f975_9b4ed04805fb@prod-jben-web-7cf4f55445-jv4hw.mail>
+- **UID:** 2736 (INBOX)
+- **Summary:** Greenhouse one-time security-code notice for Reed's application to **NinjaOne**. Short HTML-only body (18,312 B, multipart/related, no plain-text part): "Copy and paste this code into the security code field on your application: <redacted 8-digit code>. After you enter the code, resubmit your application." No expiry, role title, or deadline stated in the body. One inline PNG (6,756 B, Greenhouse Recruiting logo). Trust signals: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass (google.com forward), DMARC pass (policy=none), ARC pass (google.com s=arc-20260327 i=2); `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe mechanism; transactional OTP, never unsubscribe. No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id fragment `9b4ed04805fb` and UID 2736 absent repo-wide pre-write (topic/index grep = 0) → distinct event, own section (dedupe by Message-Id, never subject/company).
+- **Action required:** yes — enter the code from the original email into the NinjaOne application security-code field and resubmit. Code is time-sensitive (issued 2026-12-24T05:36:25Z); no expiry stated in body — use promptly. Do not reply (unattended mailbox).
+
 ## 2026-12-23 — GitLab role filled notice: Senior Backend Engineer, Platform Enablement (UID 2718)
 
 - **Date:** 2026-12-23T15:57:54Z
