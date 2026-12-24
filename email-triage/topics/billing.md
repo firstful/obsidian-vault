@@ -437,6 +437,19 @@ tags: [email-triage, billing]
 - **Action required:** yes — review and pay $102.00 by 2027-01-13 via the Columbia Gas online account (sign in directly, do not reply to the sender). Due date tracked in [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]; account details in [[Columbia Gas of Ohio]].
 - **ledger-note:** no unsubscribe (transactional bill; not marketing). No marketing headers.
 
+## 2026-12-24 — Nationwide Children's MyChart payment plan modified (acct 5519) (UID 2788)
+
+- **Date:** 2026-12-24T20:01:33Z
+- **UID / Message-ID:** 2788 (INBOX) / `<5ff1dca1-2153-458b-80eb-99ec614c70ee@H1PWEXCHSVR02.childrensroot.net>`
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your payment plan has been modified
+- **Classification:** relevant (transactional medical billing/payment-plan notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** NCH MyChart (account ending 5519, greeted "Hi Reed") notified that the payment plan was updated. Balance: $903.11 (was $753.11). Monthly amount: $225.00 (unchanged). Remaining payments: 5 (was 4). Method: Checking x9145 (unchanged). Day of month: 15th. Next payment date: Jan 15 (was May 15). Final payment date: May 15, 2027 (was Apr 15, 2027).
+- **Action required:** yes (review the modified plan in MyChart — balance increased by $150.00 to $903.11, one extra payment added, and next payment moved up to Jan 15 from May 15; confirm the changes are expected and ensure Checking x9145 has funds for $225.00 on Jan 15). Open MyChart directly rather than clicking emailed links.
+- **Related notes:** [[billing]], [[medical-appointments]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate does not apply.
+
 ## 2026-12-24 — Synchrony/Google Store Financing notice: review statement for account-terms change (UID 2777)
 
 - **Date:** 2026-12-24T16:48:38Z
