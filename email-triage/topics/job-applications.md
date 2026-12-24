@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-24 — Thank you for applying to Warp (UID 2773)
+
+- **Date:** 2026-12-24T15:16:04Z
+- **Sender:** no-reply@warp.dev (Greenhouse JobBoardCandidateImporting via Mailgun on behalf of Warp; gh-mail.warp.dev)
+- **To:** sutliff.reed@gmail.com (INBOX/2773; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Warp
+- **Message-Id:** <20261224151604.a0f939e064dbb794@gh-mail.warp.dev>
+- **UID:** 2773 (INBOX)
+- **Summary:** Greenhouse job-board import acknowledgement for Reed's application to **Warp** (role title not stated in body). Body: "Hi Reed, Thanks for applying to Warp. Your application has been received and we will review it right away! If your application seems like a good fit for the position we will contact you soon. Regards, The Warp Talent Team" with explicit do-not-reply/unattended-mailbox note. No attachments (12,252 B, multipart/alternative plain + HTML; plain 343 chars, html 870 chars, both parts agree). Trust signals: DKIM pass (`gh-mail.warp.dev` s=krs, `mailgun.org` s=mg), SPF pass (Gmail forwarder), DMARC pass (policy=none) header.from=warp.dev, ARC pass (google.com s=arc-20260327 i=2); `X-Mailgun-Tag: action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`, `X-Gh-Messaging-Service-Oidc-Subject: system:serviceaccount:greenhouse:prod-prod-s4-greenhouse`. No `List-Unsubscribe` / `List-Unsubscribe-Post` header → no unsubscribe mechanism; transactional application ack, never unsubscribe (no `unsubscribes.md` row). No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id fragment and UID 2773 absent pre-write (verified on fresh clone of origin/main) → distinct event, own section (dedupe by Message-Id, never subject/company; no prior Warp entries in this topic).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-24 — Security code for NinjaOne application (UID 2738)
 
 - **Date:** 2026-12-24T05:45:03Z
