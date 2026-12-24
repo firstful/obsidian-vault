@@ -550,6 +550,7 @@ tags: [email-triage, index]
   - 2026-11-20 — Mortgage/billing statement now available (UID 1240) → [[freedom-mortgage#2026-11-20 — Freedom Mortgage: mortgage/billing statement now available (UID 1240)]]
   - 2026-12-18 — Mortgage/billing statement now available (loan ...0185, statement date 2026-12-16), action YES (UID 2549) → [[freedom-mortgage#2026-12-18 — Freedom Mortgage: mortgage/billing statement now available (UID 2549)]]
   - 2026-12-16 — ACH payment confirmation (loan ...0185, $3209.9, conf 01642501850021) (UID 2434) → [[freedom-mortgage#2026-12-16 — Freedom Mortgage: ACH payment confirmation (UID 2434)]]
+  - 2026-12-24 — Security education advisory: scams/phishing protection, action no (UID 2795) → [[freedom-mortgage#2026-12-24 — Freedom Mortgage: security education advisory — scams/phishing protection (UID 2795)]]
 - [seamless](topics/seamless.md) — Seamless/Grubhub transactional delivery receipts and account/legal notices
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1778), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1778)]]
   - 2026-12-02 — Grubhub: "We're updating our Terms of Use" (UID 1780, emileesutliff@gmail.com), action no → [[seamless#2026-12-02 — Grubhub Terms of Use update (UID 1780)]]
