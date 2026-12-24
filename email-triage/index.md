@@ -676,6 +676,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Google Account data shared with Citizen (Sign in with Google), action no (UID 2230) → [[google-account#2026-12-11 — Google Account data shared with Citizen (UID 2230)]]
   - 2026-12-13 — Google Account data shared with Notion (Sign in with Google), action no (UID 2282) → [[google-account#2026-12-13 — Google Account data shared with Notion (UID 2282)]]
   - 2026-12-14 — Google Account data shared with prusa3d.com (Sign in with Google), action no (UID 2321) → [[google-account#2026-12-14 — Google Account data shared with prusa3d.com (UID 2321)]]
+  - 2026-12-24 — Google Account data shared with Sketchfab (Sign in with Google), action no (UID 2790) → [[google-account#2026-12-24 — Google Account data shared with Sketchfab (UID 2790)]]
 - [google-drive-shares](topics/google-drive-shares.md) — Google Drive file/folder shares (personal/family shares requiring review)
   - 2026-12-05 — Folder shared by Peggy Sutliff: "MIMI AND POPPO TONIE PROJECT" (Tonie MP3s/stories), action YES (UID 1931) → [[google-drive-shares#2026-12-05 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff)]]
   - 2026-12-23 — Folder shared by Peggy Sutliff with Emilee: "MIMI AND POPPO TONIE PROJECT" (same folder as UID 1931), action YES (UID 2725) → [[google-drive-shares#2026-12-23 — Folder shared: "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff, to Emilee) (UID 2725)]]
