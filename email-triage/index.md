@@ -1209,3 +1209,5 @@ tags: [email-triage, index]
   - 2026-12-23 — Slowdive: "$49.99 once, until 31 December" lifetime-offer win-back (UID 2705, emileesutliff@gmail.com), action no → [[slowdive#2026-12-23 — Slowdive: "Slowdive without a subscription: $49.99 once, until 31 December" (UID 2705)]]
 - [local-waste-services](topics/local-waste-services.md) — Local Waste Services curbside trash/recycling notices (holiday schedules, delays; automated no-reply)
   - 2026-12-23 — Local Waste Services: "Holiday Delay - Christmas & New Years Day" — office closed 12/25 & 01/01, Friday pickups slip to Saturday those 2 weeks (UID 2719), action no → [[local-waste-services#2026-12-23 — Holiday Delay - Christmas & New Years Day (UID 2719)]]
+- [lucky-money](topics/lucky-money.md) — Lucky Money free-gift/welcome promos (mail.luckymoney.vip) (marketing)
+  - 2026-12-24 — Lucky Money: Meet Lucky Money—Your Free Welcome Gift Awaits (UID 2765), action no → [[lucky-money#2026-12-24 — Meet Lucky Money—Your Free Welcome Gift Awaits (UID 2765)]]
