@@ -1,0 +1,23 @@
+---
+title: "Airbnb payment update deadline Logan OH (HM3C83929K)"
+date: 2026-12-31
+type: payment
+status: action-needed
+amount: 585.20
+currency: USD
+payee: Airbnb
+source: "[[email-triage/topics/airbnb]]"
+confirmation: "HM3C83929K"
+recurrence: none
+created: 2026-12-24
+tags: [calendar, travel, airbnb]
+---
+
+# Airbnb payment update deadline Logan OH (HM3C83929K)
+
+## Details
+
+- **Stay:** Hocking Hills Family Cabin w/ Theater & Disc Golf! (entire home/apt, host Sarah, room 711665083180847426), Logan, OH — check-in 2027-01-08, check-out 2027-01-10; confirmation HM3C83929K; total $1,107.70 USD.
+- **Failed charge:** $585.20 USD second installment scheduled 2026-12-24 did not go through (UID 2791 stated Mastercard 4317; UID 2800 stated Google Pay).
+- **Deadline:** Update payment details before Dec 31, 2026 to keep the trip on track; after that Airbnb says they will need to cancel the reservation.
+- **Source:** [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2800)]], [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
