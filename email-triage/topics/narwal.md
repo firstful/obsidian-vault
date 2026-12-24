@@ -55,7 +55,7 @@ UID 2744)
 - **Action required:** yes — time-sensitive: enter `436567` in Narwal only if the verification was self-initiated; otherwise ignore (unsolicited code may indicate someone attempted to verify against the account).
 - **Classification:** relevant — transactional account verification code.
 
-2026-12-24 — Narwal verification code (UID 2746)
+## 2026-12-24 — Narwal verification code (UID 2746)
 
 - **UID / Message-ID:** 2746 / `<010f01a2a6dc7bd6-3eba8eac-417f-43c5-986b-b4031aa17bc6-000000@us-east-2.amazonses.com>`
 - **Date:** 2026-12-24T07:03:17Z
