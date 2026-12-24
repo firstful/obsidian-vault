@@ -45,6 +45,7 @@ tags: [email-triage, index]
   - 2026-11-27 — Adirondack: "Adirondack's Annual Black Friday Event Is Live! Huge Offers Inside!" (UID 1545), action no → [[adirondack#2026-11-27 — Adirondack: "Adirondack's Annual Black Friday Event Is Live! Huge Offers Inside!" (UID 1545)]]
 - [american-express](topics/american-express.md) — American Express account legal/servicing notices and verification codes (transactional, not marketing)
   - 2026-12-24 — American Express: "Your American Express one-time verification code" (UID 2797), action no → [[american-express#2026-12-24 — Your American Express one-time verification code (UID 2797)]]
+  - 2026-12-24 — American Express: "You've frozen your Card" (UID 2798), action no → [[american-express#2026-12-24 — You've frozen your Card (UID 2798)]]
 - [atlassian](topics/atlassian.md) — Atlassian / Bitbucket Cloud account & workspace lifecycle notices (transactional; info@e.atlassian.com via SFMC)
   - 2026-12-11 — Atlassian Bitbucket: [Correction] Workspace deletion notice from Dec 9 — deleted workspace reed_sutliff (UID 2220), action no → [[atlassian#2026-12-11 — [Correction] Workspace deletion notice from Dec 9 (UID 2220)]]
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
