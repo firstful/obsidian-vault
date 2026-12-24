@@ -2408,3 +2408,15 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2a8bc7e9e-0ca5746c-b2f9-4a42-bc3e-644c62307e60-000000@email.amazonses.com>
 - **UID:** 2775 (INBOX)
 - **Related notes:** [[amazon-orders]] (new order #112-9567228-3528219; no prior confirmation/shipped/delivered entries for this order)
+
+## 2026-12-24 — Amazon review solicitation: order #112-4617281-8862668, seller Exotic Animal Supply (UID 2780)
+
+- **Date:** 2026-12-24T17:47:54Z
+- **Sender:** no-reply <no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **Summary:** Amazon seller review solicitation (promo/marketing class, paper-trail entry). "Your opinion matters! Seller Exotic Animal Supply requests you to share your experience for your recent order with other Amazon shoppers. Please take a moment to review your recent Amazon purchase." Order #112-4617281-8862668, ASIN B00OV0WIPA (Mazuri Nutritionally Complete Aquatic Turtle Food, per HTML snippet). Review/preferences/unsubscribe links present. No status, payment, delivery, refund, account, or order-total text. Auth (from headers): DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass header.from=amazon.com; Feedback-ID present (AmazonSES). List-Unsubscribe header PRESENT (one-click HTTPS) + List-Unsubscribe-Post: List-Unsubscribe=One-Click; no Precedence/List-Id.
+- **Action required:** no — optional product review request; not a household task, no deadline, no calendar/bills/purchases/money note.
+- **Message-ID:** <010001a2a92aa54b-1fedf2f5-89eb-4f1d-92bf-f2de97f6c176-000000@email.amazonses.com>
+- **UID:** 2780 (INBOX)
+- **Related notes:** [[amazon-orders]] (review solicitation for order #112-4617281-8862668; same order chain as confirmation UID 2691 $15.93 1 item, shipped UID 2699 $31.14 with discrepant track link, delivered UID 2753 1 item Pet Food)
+- **Notes:** Promo/marketing to emilee.sutliff@gmail.com (no "reed" in To) — no auto-unsubscribe POST, no unsubscribes.md row. List-Unsubscribe present (RFC 8058 one-click) recorded; URL not stored.
