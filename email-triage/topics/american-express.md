@@ -15,7 +15,7 @@ tags: [email-triage, american-express, financial, legal]
 - message-id: <DC.D0.08064.7603EFA6@hpgplmomiw06>
 - unsubscribe: not performed (legal/transactional notice, not marketing - auto-unsubscribe gate does not apply despite To containing "reed"; no unsubscribe mechanism present anyway)
 
-## 2026-12-24 - Your American Express one-time verification code (UID 2797)
+## 2026-12-24 — Your American Express one-time verification code (UID 2797)
 - date: 2026-12-24T23:01:51Z
 - sender: American Express <AmericanExpress@welcome.americanexpress.com> - to reedsut@gmail.com, folder INBOX
 - subject: Your American Express one-time verification code
