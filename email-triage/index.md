@@ -292,6 +292,7 @@ tags: [email-triage, index]
   - 2026-12-24 — Narwal verification code (code 853551, 5-min validity), action YES (UID 2743) → [[narwal#2026-12-24 — Narwal verification code (UID 2743)]]
   - 2026-12-24 — Narwal verification code (code 565270, 5-min validity), action YES (UID 2751) → [[narwal#2026-12-24 — Narwal verification code (UID 2751)]]
   - 2026-12-24 — Narwal verification code (code 853551, 5-min validity), action YES (UID 2750) → [[narwal#2026-12-24 — Narwal verification code (UID 2750)]]
+  - 2026-12-24 — Narwal verification code (code 565270, 5-min validity), action YES (UID 2745) → [[narwal#2026-12-24 — Narwal verification code (UID 2745)]]
   - 2026-12-24 — Narwal verification code (code 821593, 5-min validity), action YES (UID 2742) → [[narwal#2026-12-24 — Narwal verification code (UID 2742)]]
 
 - [best-egg](topics/best-egg.md) — Best Egg personal loan autopay notices (transactional)
