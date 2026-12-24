@@ -756,6 +756,7 @@ tags: [email-triage, index]
 - [studentaid](topics/studentaid.md) — StudentAid.gov / U.S. Department of Education Federal Student Aid communications (sender-address notices, aid announcements; government bulk mail)
   - 2026-12-18 — Federal Student Aid: "Updates to Our Email Address" (new sender addresses noreply@login/mail/info.studentaid.gov; whitelist optional), action no (UID 2556) → [[studentaid#2026-12-18 — Updates to Our Email Address (UID 2556)]]
 - [job-alerts](topics/job-alerts.md) — Marketing job-board alerts (ZipRecruiter, etc.)
+  - 2026-12-24 UID 2779 ZipRecruiter "VIS IT Solutions Inc is hiring now" (promo, unsub POST/GET 403) — action no
   - 2026-11-24 — DataAnnotation may want to hire you (UID 1452) → [[job-alerts#2026-11-24 — DataAnnotation may want to hire you (UID 1452)]]
   - 2026-11-25 — DataAnnotation may want to hire you (UID 1494) → [[job-alerts#2026-11-25 — DataAnnotation may want to hire you (UID 1494)]]
   - 2026-11-26 — Full Stack Software Engineer (part-time work from home) - AI Trainer opening at DataAnnotation (UID 1535) → [[job-alerts#2026-11-26 — Full Stack Software Engineer (part-time work from home) - AI Trainer opening at DataAnnotation (UID 1535)]]
