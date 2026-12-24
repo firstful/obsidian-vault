@@ -327,3 +327,15 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest via the standard "Here are today's jobs recommended for you" card deck (135,552 B raw, 0 attachments). Cards: DataAnnotation (AI Trainer, Los Angeles CA, On-site +1, $40-$125/hr), Turing (Los Angeles CA, Remote, $200-$300/hr), Cambridge Consulting Group LLC (Austin TX, Remote, $80-$140/hr), W Group (Greenwich CT, Remote, $25-$35/hr). Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles, employers and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257, 2296, 2340, 2391, 2401, 2446, 2512, 2538, 2581, 2604, 2637, 2670). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech).
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-23, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,853-byte body) — GET fallback also 403 (5,683-byte body); not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+
+## 2026-12-24 — VIS IT Solutions Inc is hiring now. December 24, 2026 (UID 2779)
+
+- **UID:** 2779 (INBOX)
+- **Date:** 2026-12-24T17:45:30Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** VIS IT Solutions Inc is hiring now. December 24, 2026
+- **Message-ID:** `<20261224174530.89593fe980373c8d@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest ("Here are today's jobs recommended for you", 139,585 B, 0 attachments). Featured cards include VIS IT Solutions Inc (Golang Developer, Hartford CT, Remote, 1-Click Apply), Business System Solutions (Application Programmer/Developer, Leesburg VA, Remote), DataAnnotation (Software Engineer/AI Trainer, Culver City CA, On-site +1, $40-$125/hr), Delan Associates (Node.js Developer, Alpharetta GA, Remote, $52.50-$67.75/hr est), plus additional software/dev listings. Marketing/job-board alert, not an application confirmation, recruiter outreach, or offer; named roles/employers/rates are ad copy. Same ZipRecruiter sender family as prior job-alert entries.
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-24, see [[unsubscribes]]); result HTTP 403 (Cloudflare challenge) — GET fallback also HTTP 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences may be required.
