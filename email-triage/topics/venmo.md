@@ -87,3 +87,12 @@ Transaction receipts/notifications from Venmo (venmo@venmo.com) for money sent/r
 - action-required: no (funds credited to Venmo balance; no action needed - transfer to bank if desired)
 - related: [[Venmo - Personal]]
 - message-id: <010001a29b66032c-a27583b3-072e-417d-b5f1-449c3a41c030-000000@email.amazonses.com>
+
+## 2026-12-24 - Standard transfer initiated ($870.00) - UID 2733
+- date: 2026-12-24T02:35:57Z
+- sender: Venmo <venmo@venmo.com> (to reedsut@gmail.com)
+- subject: Your Venmo Standard transfer has been initiated
+- summary: Venmo Standard bank transfer initiated: $870.00, transaction ID 21110904068, initiated Thursday Dec 24 2026, estimated arrival Tuesday Dec 29 2026, destination HUNTINGTON NATIONAL BANK ····3792. Funds moving from Reed's Venmo balance to his Huntington checking; transfer already issued, no action required. Transactional email — "For security reasons, you cannot unsubscribe from transaction emails"; no List-Unsubscribe header/no footer unsubscribe -> do NOT auto-unsubscribe even though To contains "reed". "If you did not make this request" contact Venmo 1-855-812-4430. DKIM/SPF pass for venmo.com via Amazon SES. Venmo is a PayPal service.
+- action-required: no (transfer already initiated; verify the $870.00 deposit in Huntington around 12/29)
+- related: [[Venmo - Personal]], [[calendar/2026-12-29 - Venmo Standard transfer to Huntington expected]]
+- message-id: <010001a2a5e7bbc3-1b327e56-73ce-4d6f-8804-023ee97412c5-000000@email.amazonses.com>
