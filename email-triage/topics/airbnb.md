@@ -55,3 +55,15 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
 - **Classification:** relevant (transactional billing reminder; matches booking UID 1892 payment schedule)
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1; dkim=pass header.d=sendgrid.info header.s=smtpapi; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass. List-Unsubscribe: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (and transactional anyway).
+
+## 2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)
+
+- **Date:** 2026-12-24T21:43:16Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Action needed: Pay for your Logan trip
+- **Summary:** Airbnb payment-failure notice for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (host Sarah, reservation HM3C83929K, Jan 8-10 2027; same booking as UID 1892/2642). Charge of $585.20 USD to Mastercard 4317 did not go through on Thu, 2026-12-24. Airbnb says to update payment details before 2026-12-31 to keep the trip on track; after that they will need to cancel the reservation. Help/contact code: HM3C83929K.
+- **Action required:** yes (Emilee — update Airbnb payment method for HM3C83929K before 2026-12-31 or reservation may be canceled; no Rook action)
+- **UID / Message-ID:** 2791 (INBOX) / <sQyezpA-Ru-4sB4r4Huprw@geopod-ismtpd-103>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=Y1O+lOdV; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=yjcsgRFZ; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.54 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
