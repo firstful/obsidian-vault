@@ -437,6 +437,7 @@ tags: [email-triage, index]
   - 2026-12-16 — McDonald's mobile order receipt: $27.12, Order# PH95 (Pickerington), action no (UID 2482) → [[mcdonalds#2026-12-16 — McDonald's mobile order receipt: $27.12 (UID 2482)]]
   - 2026-12-17 — McDonald's mobile order receipt (details unavailable; body not exposed by API), action no (UID 2491) → [[mcdonalds#2026-12-17 — McDonald's mobile order receipt (UID 2491)]]
   - 2026-12-17 — McDonald's mobile order receipt: $32.03, Order# WB26 (Little River SC / Sports Complex), action no (UID 2514) → [[mcdonalds#2026-12-17 — McDonald's mobile order receipt: $32.03 (UID 2514)]]
+  - 2026-12-25 — McDonald's mobile order receipt: $17.57, Order# JO02 (Pickerington), action no (UID 2820) → [[mcdonalds#2026-12-25 — McDonald's mobile order receipt: $17.57 (UID 2820)]]
 - [meta-legal-notices](topics/meta-legal-notices.md) — Meta legal/compliance notices — Model API sub-processor list updates (transactional/legal, not marketing)
   - 2026-12-02 — Meta Model API sub-processor list updated (UID 1800), action no → [[meta-legal-notices#2026-12-02 — Meta Model API sub-processor list updated (UID 1800)]]
 - [meta-platform-notices](topics/meta-platform-notices.md) — Meta/Facebook platform/product notices (retention/policy changes affecting accounts; transactional, not marketing)
