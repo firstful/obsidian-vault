@@ -767,6 +767,7 @@ tags: [email-triage, index]
   - 2026-12-22 — Run failed: Playwright Tests - main (4018ba5) (UID 2653, run 50974162826) → [[intel-web#2026-12-22 — Run failed: Playwright Tests - main (4018ba5) (UID 2653)]]
   - 2026-12-23 — Run failed: Playwright Tests - main (4018ba5) (UID 2696, run 51241717149) → [[intel-web#2026-12-23 — Run failed: Playwright Tests - main (4018ba5) (UID 2696)]]
   - 2026-12-24 — Run failed: Playwright Tests - main (4018ba5) (UID 2735, run 51504722457) → [[intel-web#2026-12-24 — Run failed: Playwright Tests - main (4018ba5) (UID 2735)]]
+  - 2026-12-25 — Run failed: Playwright Tests - main (4018ba5) (UID 2806, run 51718898064) → [[intel-web#2026-12-25 — Run failed: Playwright Tests - main (4018ba5) (UID 2806)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
   - 2026-12-14 — IRS: "The American Dream starts now – for all American children." (Trump Accounts bulletin, UID 2334), action no → [[irs-govdelivery#2026-12-14 — "The American Dream starts now – for all American children." (UID 2334)]]
   - 2026-12-23 — IRS: "A gift from SpaceX and Elon Musk for your child's Trump Account" (Trump Accounts bulletin, UID 2726), action no → [[irs-govdelivery#2026-12-23 — A gift from SpaceX and Elon Musk for your child's Trump Account (UID 2726)]]
