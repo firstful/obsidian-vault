@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads (UID 2812)
+
+- **Date:** 2026-12-25T17:53:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse CandidateAutoReply via Mailgun on behalf of Reddit)
+- **To:** sutliff.reed@gmail.com (INBOX/2812; routed via Gmail forward to ingest@ffilt.us to reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261225175303.191b06c8b75b74dc@us.greenhouse-mail.io>
+- **UID:** 2812 (INBOX)
+- **Summary:** Greenhouse CandidateAutoReply submission acknowledgement for Reed's application to the **Staff Machine Learning Engineer, Ads** role at **Reddit** — the role IS named in the body ("We have received your application for our Staff Machine Learning Engineer, Ads role"). Plain + HTML agree: application received and under review ("working as fast as we can to review it"), hiring team will be in touch about next steps if there is a match, plus Reddit culture links (YouTube, values, r/RedditEng, news page, LinkedIn, Life at Reddit) and "we strive to get back to you within a few business days", signed by the Reddit Talent Acquisition Team with an explicit do-not-reply / unattended-mailbox note. Culture-link footer does NOT make this promo — transactional submission ack. No attachments (14,251 B, multipart/alternative). Trust signals: X-Mailgun-Tag: CandidateAutoReply, X-Feedback-Id (CandidateAutoReply campaign), X-Mailgun-Variables org_id 2781 / person_id 511340655 / silo_id 1 (same Greenhouse org/person as the UID 2695 Reddit ack — not a dedupe key), X-Jellyfish-No-Auto-Response: 1; DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com i=2). List-Unsubscribe header present but EMPTY (no URL, no List-Unsubscribe-Post) — absent-per-digest but anchored raw scan shows empty header; per gating rules this is no mechanism, never POST. Transactional ack, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). No calendar/bills/purchases/money note — no concrete date, deadline, or amount ("within a few business days" is not a date). Dedupe by Message-Id (hex tail 191b06c8b75b74dc / 14-digit prefix 20261225175303) and UID 2812 — both absent repo-wide pre-write (fresh-clone grep = 0) — distinct event, own section. Same subject as the UID 2695 Reddit ack (Staff Software Engineer - Ingestion Platform), but a DIFFERENT role named only in the body — never dedupe on subject/company. Related: [[job-applications#2026-12-23 — Thank you for your interest in joining Reddit (UID 2695)]] (Staff Software Engineer - Ingestion Platform), [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]], [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]. First Reddit Staff Machine Learning Engineer, Ads entry.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-25 — Thank you for applying to Samsara — Staff Software Engineer (UID 2804)
 
 - **Date:** 2026-12-25T01:16:05Z

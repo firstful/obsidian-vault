@@ -944,6 +944,7 @@ tags: [email-triage, index]
   - 2026-12-24 — NinjaOne Greenhouse security code, resend (action YES; UID 2738) → [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2738)]]
   - 2026-12-24 — Warp Greenhouse JobBoardCandidateImporting application ack (role not stated in body; UID 2773), action no → [[job-applications#2026-12-24 — Thank you for applying to Warp (UID 2773)]]
   - 2026-12-24 — GitLab Greenhouse CandidateAutoReply submission ack (Staff Backend Engineer (Python), AI Platform: Evaluations; UID 2774), action no → [[job-applications#2026-12-24 — Thank you for applying to GitLab (UID 2774)]]
+  - 2026-12-25 — Reddit Greenhouse CandidateAutoReply submission ack (Staff Machine Learning Engineer, Ads; UID 2812), action no → [[job-applications#2026-12-25 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads (UID 2812)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
