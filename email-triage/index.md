@@ -28,6 +28,7 @@ tags: [email-triage, index]
   - 2026-12-01 — Advance Auto Parts: "It's Been a While" (UID 1714), action no → [[advance-auto-parts#2026-12-01 — "It's Been a While" (UID 1714)]]
   - 2026-12-14 — Advance Auto Parts: "Thanks for Creating an Account!" — account created for reedsut@gmail.com (UID 2346), action no → [[advance-auto-parts#2026-12-14 — "Thanks for Creating an Account!" (UID 2346)]]
 - [cloudflare](topics/cloudflare.md) — Cloudflare account notifications — zone activation confirmations, invoices, and service notices (transactional)
+  - 2026-12-25 — Automatic SSL/TLS upgrade: arewefucked.xyz Full → Strict, action no (UID 2807) → [[cloudflare#2026-12-25 — Automatic SSL/TLS upgrades for your domain (arewefucked.xyz) (UID 2807)]]
   - 2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan), action no (UID 1344) → [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]
   - 2026-12-01 — Please update your payment information, action YES (UID 1713) → [[cloudflare#2026-12-01 — Please update your payment information (UID 1713)]]
   - 2026-12-18 — ESA/SSA and Privacy Policy update effective 2027-01-15, action no (UID 2562) → [[cloudflare#2026-12-18 — Cloudflare ESA/SSA and Privacy Policy update (effective 2027-01-15) (UID 2562)]]
