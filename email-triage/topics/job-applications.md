@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Thank you for applying to NinjaOne — Staff Software Engineer, Java Architecture Team (UID 2815)
+
+- **Date:** 2026-12-25T18:18:06Z
+- **Sender:** no-reply@ninjaone.com (Greenhouse via Mimecast; `X-GH-Mailer: Email::CustomSmtpClient::SmtpMailer#send_with_body`, `X-GH-Action: JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`)
+- **To:** sutliff.reed@gmail.com (INBOX/2815; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to NinjaOne | Staff Software Engineer, Java | Architecture Team
+- **Message-Id:** <6b2eb35e349b1_b01bb2490166245ae@prod-s9-greenhouse-sidekiq-mailer-worker-79856b575c-4hkw4.mail>
+- **UID:** 2815 (INBOX)
+- **Summary:** Greenhouse (Mimecast SMTP transport, per-employer domain `ninjaone.com` — do not gate Greenhouse on `@us.greenhouse-mail.io`) application-submission acknowledgement for Reed's application to **Staff Software Engineer, Java | Architecture Team** at **NinjaOne**. Body (plain + HTML agree): application received, recruiting team will carefully review and follow up whether it is a fit or a close call; optional on-demand platform demo link and LinkedIn link; AI-assisted interview note-taking disclosure with reply-to-opt-out instruction (no interview scheduled — boilerplate). Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, deadline, or concrete date ("you'll hear from us" is not a date). No attachments (13,578 B, multipart/alternative). Authentic: DKIM pass (`ninjaone.com` s=mimecast20260804, `dkim.mimecast.org` s=201912), SPF pass, DMARC pass (policy=quarantine), ARC pass (google.com s=arc-20260327), sent from greenhouse.io egress via Mimecast relay; `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header (anchored raw scan — only DKIM `h=` signed-header lists mention it) and no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional submission ack, never unsubscribe (no `unsubscribes.md` row, even though To contains "reed" — recipient gate applies to promo only). No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id fragment `6b2eb35e349b1_b01bb2490166245ae` and UID 2815 absent repo-wide pre-write (fresh-clone topic/index/unsubscribes grep = 0) → distinct event, own section (dedupe by Message-Id + UID, never subject/company). Follows the same-burst NinjaOne security-code flow: [[job-applications#2026-12-25 — Security code for NinjaOne application (UID 2814)]] (18:16:29Z, ~2 min earlier) and the 2026-12-24 burst UIDs 2736/2737/2738 — distinct Message-Ids, this ACK confirms the resubmission landed. First NinjaOne submission-ack entry; sender family is per-employer Greenhouse on `ninjaone.com`.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox; the AI note-taking opt-out in the body applies only if/when an interview is scheduled).
+
 ## 2026-12-25 — Security code for NinjaOne application (UID 2814)
 
 - **Date:** 2026-12-25T18:16:29Z
