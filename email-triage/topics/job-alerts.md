@@ -339,3 +339,15 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest ("Here are today's jobs recommended for you", 139,585 B, 0 attachments). Featured cards include VIS IT Solutions Inc (Golang Developer, Hartford CT, Remote, 1-Click Apply), Business System Solutions (Application Programmer/Developer, Leesburg VA, Remote), DataAnnotation (Software Engineer/AI Trainer, Culver City CA, On-site +1, $40-$125/hr), Delan Associates (Node.js Developer, Alpharetta GA, Remote, $52.50-$67.75/hr est), plus additional software/dev listings. Marketing/job-board alert, not an application confirmation, recruiter outreach, or offer; named roles/employers/rates are ad copy. Same ZipRecruiter sender family as prior job-alert entries.
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-24, see [[unsubscribes]]); result HTTP 403 (Cloudflare challenge) — GET fallback also HTTP 403; not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences may be required.
+
+## 2026-12-25 — Full-Stack Software Engineer (Remote) job in New York, NY (UID 2818)
+
+- **UID:** 2818 (INBOX)
+- **Date:** 2026-12-25T19:08:13Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** Full-Stack Software Engineer (Remote) job in New York, NY
+- **Message-ID:** `<20261225190813.e7d40038326162be@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest via the standard "Here are today's jobs recommended for you" card deck (138,824 B raw, 0 attachments), leading with OpenSea (Full-Stack Software Engineer (Remote), New York NY, Remote), then Dapi (San Francisco CA, Remote), RxSaveCard Inc (Chicago IL, Remote), Spinel Inc (Washington DC, Remote, $68K-$89K/yr), ENOVLAB INC (Montreal QC, Remote, CA$100K-CA$120K/yr), INFINITE CHOICE LLC (Austin TX, Remote), Remarcable Inc (Vancouver BC, Remote, CA$140K-CA$190K/yr), HRSP SOLUTIONS (North Charleston SC, Remote), Vivo HealthStaff (Edmonton AB, Remote, $180K-$220K/yr) and further cards. Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles, employers and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257, 2296, 2340, 2391, 2446, 2512, 2538, 2581, 2604, 2637, 2670, 2721, 2779). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech).
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-25, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,853-byte body) — GET fallback also 403 (5,686-byte body); not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
