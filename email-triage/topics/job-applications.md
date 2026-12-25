@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Thank you for applying to ClickUp — Staff AI Engineer, Multi-Agent Frameworks (UID 2802)
+
+- **Date:** 2026-12-25T00:19:02Z
+- **Sender:** ClickUp No Reply <noreply@clickup.com> (Amazon SES, email.amazonses.com)
+- **To:** sutliff.reed@gmail.com (INBOX/2802; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for applying to ClickUp! 🦄
+- **Message-ID:** <010001a2aa90c011-e71dabd9-b130-4cfd-a138-c1b048ea369b-000000@email.amazonses.com>
+- **UID:** 2802 (INBOX)
+- **Summary:** Application-submission acknowledgement for Reed's application to **ClickUp** for the **Staff AI Engineer - Multi-Agent Frameworks** role. Body (plain + HTML agree): "Thank you for applying to ClickUp! We're excited to have received your application for the Staff AI Engineer - Multi-Agent Frameworks role. Your candidacy is currently under review! If your qualifications align with this position, a member of our team will reach out directly to discuss the next steps." Plus a careers-page pointer (https://clickup.com/careers) for future opportunities and an explicit do-not-reply / unattended-mailbox note. No attachments (14,202 B, multipart plain 816 chars + HTML 2,161 chars). Authentic: DKIM pass (clickup.com s=g766u2zr6bjiwqwkkn667grdqozkdvxn, amazonses.com s=224i4yxa5dv7c2xz3u3womw6peuasteono), SPF pass, DMARC pass (policy=reject) header.from=clickup.com, ARC pass (google.com s=arc-20260327 i=2) on the Gmail-forward path. `List-Unsubscribe` / `List-Unsubscribe-Post` ABSENT → no unsubscribe mechanism; transactional application ack, never unsubscribe (no `unsubscribes.md` row, even though To contains "reed" — recipient gate only applies to promo). No calendar/bills/purchases/money note — no concrete date, deadline, or amount ("under review" / "will reach out" is not a date). Dedupe: Message-ID fragment `e71dabd9-b130-4cfd-a138-c1b048ea369b` and UID 2802 absent pre-write (fresh-clone topic/index grep = 0; Discord scan hits=0) → distinct event, own section (dedupe by Message-Id, never subject). First ClickUp entry in this topic.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-24 — Thank you for applying to GitLab (UID 2774)
 
 - **Date:** 2026-12-24T15:29:11Z
