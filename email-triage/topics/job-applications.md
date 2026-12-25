@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Security code for NinjaOne application (UID 2814)
+
+- **Date:** 2026-12-25T18:16:29Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Greenhouse via Mailgun on behalf of NinjaOne)
+- **To:** sutliff.reed@gmail.com (INBOX/2814; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Security code for your application to NinjaOne
+- **Message-Id:** <6b2eb2fd5130d_2fbf644d50805b4@prod-jben-web-7cf4f55445-22c84.mail>
+- **UID:** 2814 (INBOX)
+- **Summary:** Greenhouse one-time security-code notice for Reed's application to **NinjaOne**, fresh code ~1 day after the 2026-12-24 burst (UIDs 2736/2737/2738). Short HTML-only body (18,320 B, multipart/related, no plain-text part): "Copy and paste this code into the security code field on your application: 76294532. After you enter the code, resubmit your application." No expiry, role title, or deadline stated in the body. One inline PNG (6,756 B, Greenhouse Recruiting logo). Trust signals: DKIM pass (`us.greenhouse-mail.io` s=mailgun, `mailgun.org` s=mg), SPF pass (google.com forward), DMARC pass (policy=none), ARC pass (google.com s=arc-20260327 i=2); `X-Feedback-Id: no-reply@us.greenhouse-mail.io::5ff5c19deab70c1acacf09a2:mailgun`, `X-Jellyfish-No-Auto-Response: 1`. No `List-Unsubscribe` header → no unsubscribe mechanism; transactional OTP, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-Id fragment `2fbf644d50805b4`, code, and UID 2814 absent pre-write (fresh-clone topic/index grep = 0) → distinct resubmission, own section (dedupe by Message-Id/code, never subject/company). Siblings: [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2738)]], [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2737)]], [[job-applications#2026-12-24 — Security code for NinjaOne application (UID 2736)]] (prior-day NinjaOne burst, different Message-Ids/codes).
+- **Action required:** yes — enter code 76294532 into the NinjaOne application security-code field and resubmit. Code is time-sensitive (issued 2026-12-25T18:16:29Z); no expiry stated in body — use promptly. Do not reply (unattended mailbox).
+
 ## 2026-12-25 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (Trust Infra) (UID 2813)
 
 - **Date:** 2026-12-25T18:12:09Z
