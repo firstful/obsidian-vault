@@ -144,3 +144,15 @@ tags: [email-triage, mcdonalds]
 - **Message-ID:** `<010001a286c14c5d-b352cc36-2178-4f57-a54f-a36e5d162c0c-000000@email.amazonses.com>`
 - **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
 - **Related notes:** [[mcdonalds]]
+
+## 2026-12-25 — McDonald's mobile order receipt: $17.57 (UID 2820)
+
+- **UID:** 2820 (INBOX)
+- **Date:** 2026-12-25T20:42:51Z (order placed 12/25/2026 03:42:44 PM local per receipt)
+- **Sender:** McDonald's Account Services <DoNotReply_US@us.mcdonalds.com> (To: reedsut@gmail.com; forwarded via Cloudflare Email Routing → ingest@ffilt.us / reed@ffilt.us; Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Thanks for placing a mobile order!
+- **Summary:** McDonald's Mobile Order & Pay receipt (transactional, HTML-only body). Order# JO02 / Check-In# JO02-RM57LL, 12/25/2026 03:42:44 PM at PCKRTON/S.R. 256, 1091 HILL RD, PICKERINGTON, OH 43147-8886 US (614-759-1007). Items: 2 for $3.50 Mix & Match — McDouble qty 1 $1.75 (NO Mustard / NO Diced Onions / NO American Cheese), McDouble qty 1 $1.75; 6 pc. Chicken McNuggets Happy Meal qty 2 $9.78 (6 pc. Chicken McNuggets, Ketchup Packet, Kids Fry, Extra Kids Fry, Anime x UNO Toy, Honest Kids Organic Apple Juice Drink); Large Iced Mocha qty 1 $4.29 (NO Whipped Cream). Subtotal $17.57, Tax: $0.00, **Total $17.57**, Total Savings $1.88. Paid by MasterCard ending 4772, approved $17.57, authorization/sequence ZW58XM3CM4S8GR69 (12/25/2026 03:42:46 PM), Merchant ID MCD-US-11127, balance $0.00. No attachments; List-Unsubscribe absent. System-generated email ("please do not reply"); receipt notes it will not reflect drive-thru check-in changes. Distinct order number + message-id from prior McDonald's receipts (UIDs 640, 673, 849, 979, 1260, 1648, 1790, 1841, 2266, 2482, 2491, 2514), not a duplicate.
+- **Action required:** no (transactional receipt; no order issue, refund or follow-up requested)
+- **Message-ID:** `<010001a2aef12f03-8f11cb4a-06fd-4b98-8bac-62a53546d3ac-000000@email.amazonses.com>`
+- **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
+- **Related notes:** [[mcdonalds]]
