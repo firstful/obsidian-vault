@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Thank you for Applying to Amplitude — Staff Software Engineer (UID 2803)
+
+- **Date:** 2026-12-25T00:33:34Z
+- **Sender:** Amplitude Hiring Team <no-reply@ashbyhq.com> (Ashby ATS via Amazon SES)
+- **To:** sutliff.reed@gmail.com (INBOX/2803; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for Applying to Amplitude
+- **Message-ID:** <010001a2aa9e0ea9-415c979a-eb4a-47d6-ae66-e812dd2242b2-000000@email.amazonses.com>
+- **UID:** 2803 (INBOX)
+- **Summary:** Ashby ATS application-submission acknowledgement for Reed's application to **Amplitude** for the **Staff Software Engineer** role. Body: "Hi Reed, Thank you for your interest in Amplitude! We received your application for the Staff Software Engineer, and we're delighted that you would consider joining our team. Our team will review your application shortly and will be in touch if your qualifications match our needs for the role. Should you not be selected for this position, we will keep your profile for future opportunities." Plus Amplitude blog/LinkedIn/YouTube links. No attachments (318,508 B on the envelope; multipart/alternative). Authentic: DKIM pass (ashbyhq.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=ashbyhq.com, ARC pass (google.com i=2); `X-Ashby-Stage: a2c57635-3602-4f73-bd6a-77ce45ad906a`, `Feedback-ID: ...:AmazonSES`, `X-SES-Outgoing: 2026.12.25-54.240.78.44`. `List-Unsubscribe` / `List-Unsubscribe-Post` ABSENT → no unsubscribe mechanism; transactional application ack, never unsubscribe (no `unsubscribes.md` row, even though To contains "reed" — recipient gate only applies to promo). No calendar/bills/purchases/money note — no concrete date, deadline, or amount ("review shortly" / "will be in touch" is not a date). Dedupe: Message-ID fragment `415c979a` and stage UUID `a2c57635` and this UID absent pre-write (fresh-clone topic/index grep = 0; Discord scan hits=0) → distinct event, own section (dedupe by Message-Id/stage/UID, never subject — capitalization variant "Thank you for Applying to X" matches Homebound UID 1676). First Amplitude entry in this topic.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-25 — Thank you for applying to ClickUp — Staff AI Engineer, Multi-Agent Frameworks (UID 2802)
 
 - **Date:** 2026-12-25T00:19:02Z
