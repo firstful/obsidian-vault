@@ -156,3 +156,15 @@ tags: [email-triage, mcdonalds]
 - **Message-ID:** `<010001a2aef12f03-8f11cb4a-06fd-4b98-8bac-62a53546d3ac-000000@email.amazonses.com>`
 - **Auth:** DKIM pass (us.mcdonalds.com, amazonses.com), SPF pass, DMARC pass (p=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
 - **Related notes:** [[mcdonalds]]
+
+## 2026-12-25 — McDonald's mobile order canceled: $17.57 refunded, Order# JO02 (UID 2821)
+
+- **UID:** 2821 (INBOX)
+- **Date:** 2026-12-25T20:49:43Z (order 12/25/2026 03:42:44 PM local per receipt)
+- **Sender:** McDonald's Account Services <DoNotReply_US@us.mcdonalds.com> (To: reedsut@gmail.com; forwarded via Cloudflare Email Routing → ingest@ffilt.us / reed@ffilt.us; Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Your order has been canceled
+- **Summary:** Mobile Order Cancelation Receipt (transactional, HTML-only body; plain part absent). Cancellation of Order# JO02 / Check-In# JO02-RM57LL — the same order as UID 2820 — "Your order has been successfully canceled as requested and will be refunded." Store PCKRTON/S.R. 256, 1091 HILL RD, PICKERINGTON, OH 43147-8886 US (614-759-1007). Canceled items (amounts negated as printed): 2 for $3.50 Mix & Match McDouble Qty 1 -$1.75 (NO Mustard / NO Diced Onions / NO American Cheese), McDouble Qty 1 -$1.75; 6 pc. Chicken McNuggets Happy Meal Qty 2 -$9.78 (6 pc. Chicken McNuggets, Ketchup Packet, Kids Fry, Extra Kids Fry, Anime x UNO Toy, Honest Kids Organic Apple Juice Drink); Large Iced Mocha Qty 1 -$4.29 (NO Whipped Cream). Subtotal -$17.57, Tax: -$0.00, **Total -$17.57**, Total Savings -$1.88. Payment Details: MasterCard ending 4772, approved -$17.57, authorization/sequence ZW58XM3CM4S8GR69 (12/25/2026 03:42:46 PM), Merchant ID MCD-US-11127, balance $0.00. Body states: a pending charge may show on the card, typically drops the next business day but could take up to 5 business days based on the bank; contact the bank if not removed after 5 business days; any deals/reward items/bonus offers applied will be reapplied to the McDonald's app based on availability. No attachments; List-Unsubscribe absent. Sibling of UID 2820 — same Order# JO02 / Check-In# JO02-RM57LL / sequence ZW58XM3CM4S8GR69, distinct Message-ID — cancellation counterpart, not a duplicate.
+- **Action required:** no (order canceled as requested and refund pending-drop per body; no reply or follow-up requested — verify the pending charge drops within 5 business days per the body's own window)
+- **Message-ID:** `<010001a2aef776e8-06eac859-f6ea-47e6-b0eb-d198592bfba0-000000@email.amazonses.com>`
+- **Auth:** DKIM pass (us.mcdonalds.com s=juvkue5uy3hqpq7hs5xvhcyqaefxlhkz; also amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=us.mcdonalds.com, ARC pass. AmazonSES relay Feedback-ID present — ESP tell, not a marketing signal. No auto-unsubscribe (transactional; gate is promo-only).
+- **Related notes:** [[mcdonalds]]
