@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-25 — Thank you for applying to Samsara — Staff Software Engineer (UID 2804)
+
+- **Date:** 2026-12-25T01:16:05Z
+- **Sender:** <no-reply@us.greenhouse-mail.io> (Greenhouse via Mailgun)
+- **To:** sutliff.reed@gmail.com (INBOX/2804; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Samsara
+- **Message-ID:** <20261225011605.f8fb2e40737e194c@us.greenhouse-mail.io>
+- **UID:** 2804 (INBOX)
+- **Summary:** Greenhouse application-submission acknowledgement for Reed's application to **Samsara** for the **Staff Software Engineer** role — the role IS named in the body ("Thank you for applying to the Staff Software Engineer role"). Body (plain + HTML agree): recruiters are actively reviewing and will be in touch about next steps if selected to move forward; plus company links (about / values blog / LinkedIn / careers). Warm regards, Samsara's Recruiting Team; "** Please note: Do not reply directly to this email." No attachments (12,188 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none) header.from=us.greenhouse-mail.io, ARC pass (google.com i=2); `List-Unsubscribe:` present but EMPTY (line 137, no URL, no List-Unsubscribe-Post) → no unsubscribe mechanism — empty header is not a broken one; transactional ack, never unsubscribe (no `unsubscribes.md` row, even though To contains "reed" — recipient gate only applies to promo). No calendar/bills/purchases/money note — no concrete date, deadline, or amount. Dedupe: Message-ID fragment `f8fb2e40737e194c` and UID 2804 absent pre-write (fresh-clone topic/index grep = 0; Discord scan INBOX/2804 hits=0) → distinct event, own section. Related: prior Samsara entries UID 1282 (2026-11-21 ack, Staff SWE) and UID 1757 (2026-12-01 hiring decision, not moving forward, Staff Software Engineer) — this is a fresh application for the newly-submitted Staff Software Engineer role, deduped by UID + Message-ID, never subject/body.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended / do-not-reply mailbox).
+
 ## 2026-12-25 — Thank you for Applying to Amplitude — Staff Software Engineer (UID 2803)
 
 - **Date:** 2026-12-25T00:33:34Z
