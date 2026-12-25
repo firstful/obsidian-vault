@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-24
+created: 2026-12-25
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,14 +9,14 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 18 | High: 11 | Medium: 39 | Low: 44
-- Retired as complete: 2
-- Generated: 2026-12-24T06:30:02Z
+- Critical: 18 | High: 13 | Medium: 42 | Low: 47
+- Retired as complete: 0
+- Generated: 2026-12-25T06:34:06Z
 
 ## Critical
 
 - [ ] Maxine vet recheck and drain removal (overdue since 2026-11-05) — overdue vet follow-up; reschedule or confirm done [[2026-11-05 - Maxine vet recheck and drain removal]]
-- [ ] Homeowners premium $2,067.24 (overdue since 2026-11-13, Branch policy 002) — lapse/coverage risk [[2026-11-13 - Homeowners premium due]]
+- [ ] Homeowners premium $2,067.24 (overdue since 2026-11-13, Branch policy 002) — lapse/coverage risk if unpaid [[2026-11-13 - Homeowners premium due]]
 - [ ] Maxine suture removal (overdue since 2026-11-16) — overdue vet follow-up; confirm completed or reschedule [[2026-11-16 - Maxine suture removal]]
 - [ ] OSU Wexner MyChart plan CANCELED (acct 1929): full $1,334.89 due; $158.00 plan item overdue; latest past-due statement $485.08 (UID 2468) — pay/contact 614-293-2100 [[2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
 - [ ] Figo claim 26FP0524357 (Maxine) $1,203.04 — still open (overdue since 2026-11-17); follow up for status/reimbursement [[2026-11-17 - Follow up on Figo claim 26FP0524357]]
@@ -25,10 +25,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Auto insurance installment $119.98 (due 2026-12-19; verify posted or pay) — past due date; confirm payment posted [[2026-12-19 - Auto insurance installment]]
 - [ ] PayPal negative balance $522.00 (due 2026-11-26 passed) — collections referral risk; resolve negative balance [[2026-11-26 - PayPal negative balance payment deadline]]
 - [ ] OSU Wexner past-due $770.47 not on plan (2026-11-30) — $81.00 autopay does not cover it; pay/contact billing [[2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
-- [ ] Nationwide Children's $75.00 past-due off-plan balance (acct 5519) — past-due medical balance; pay or confirm plan [[bills/Nationwide Children's Hospital]]
+- [ ] Nationwide Children's (acct 5519) payment plan modified 2026-12-24 (UID 2788): balance $903.11 (+$150), one extra payment added, next $225.00 due 2027-01-15 (moved up from 2027-05-15, Checking x9145) — prior $75.00 past-due off-plan balance noted; review plan in MyChart, confirm changes expected, ensure funds [[bills/Nationwide Children's Hospital]]
 - [ ] South Central Power $331.00 (due 2026-12-04, overdue) — overdue utility bill; verify paid or pay now [[2026-12-04 - South Central Power electric bill due]]
 - [ ] Chuck E. Cheese FUN PASS $7.99 past due (6th notice; $10 fee threatened) — update card in Recurly to reactivate or cancel [[2026-12-03 - Chuck E. Cheese membership renewal charge]]
-- [ ] Airbnb HM3C83929K (Logan OH): free-cancel window passed; $585.20 charge due 2026-12-24 (today); stay 2027-01-08 ($1,107.70) — confirm funding/card for today's charge or decide on stay [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
+- [ ] Airbnb HM3C83929K (Logan OH) payment FAILED 2026-12-24 (UID 2791): $585.20 to Mastercard 4317 did not go through — update payment method before 2026-12-31 or reservation may be canceled; stay 2027-01-08 ($1,107.70) [[2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]]
 - [ ] T-Mobile $22.60 (due 2026-12-10, overdue) — card 4772 on file expires 2026-12-31; verify posted or pay [[2026-12-10 - T-Mobile bill due]]
 - [ ] Google Store Financing (acct 2023) past due — min $67.00 due 2027-01-05, balance $677.45; pay $22.21 now to stop delinquency [[2027-01-05 - Google Store Financing payment due (acct 2023)]]
 - [ ] Capital One Quicksilver (…4809, Reed) $79.38 (min $74.00) due 2026-12-16 — past-due reminder received 2026-12-23 (UID 2720); verify posted or pay immediately [[2026-12-16 - Quicksilver payment 79.38 due]]
@@ -37,7 +37,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 ## High
 
 - [ ] NCH MyChart: new message for Gracie (UID 2723, 2026-12-23) — log in to MyChart to read/respond [[email-triage/topics/medical-appointments]]
-- [ ] Capital One Quicksilver statement ready (UID 2716): $242.75 balance, min $119.00 due 2027-01-16 — plan payment before due date [[email-triage/topics/capital-one]]
+- [ ] Capital One Quicksilver statement ready (UID 2716): $242.75 balance, min $119.00 due 2027-01-16 — $119.00 scheduled 2026-12-24 (conf U4X6X3Q8, Huntington 3792, UID 2793) but verify it posted; remaining balance still due by 2027-01-16 [[2027-01-16 - Quicksilver payment 242.75 due]]
 - [ ] T-Mobile bill ready (UID 2714): $22.60 AutoPay 2027-01-10 — confirm autopay/card (4772 expires 2026-12-31) [[2027-01-10 - T-Mobile bill due]]
 - [ ] Chase credit card payment $402.00 due 2026-12-28 — upcoming credit card payment; ensure funds/autopay [[2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity minimum $40.00 due 2026-12-28 — upcoming minimum payment; ensure paid [[2026-12-28 - Citi Simplicity Card minimum payment due]]
@@ -45,16 +45,19 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] DoorDash login from Android device 2026-12-11 5:12 PM EST — confirm it was you, else change password and review sessions (linked Gmail reedsut@gmail.com) [[security-alerts]]
 - [ ] Freedom Mortgage one-time verification code (2026-12-11) — only use if you just initiated sign-in; otherwise secure the account [[security-alerts]] [[freedom-mortgage]]
 - [ ] Notion new device login 2026-12-13 (reedsut@gmail.com) — confirm or secure account [[notion]] [[security-alerts]]
+- [ ] Narwal account: 5 verification codes received 2026-12-24 (UIDs 2778/2782/2783/2785/2786) — confirm you initiated; if not, secure the account and review access [[email-triage/topics/narwal]]
 - [ ] South Central Power $252.00 due 2027-01-04 — upcoming utility bill; plan payment [[2027-01-04 - South Central Power electric bill due]]
 - [ ] Sandy Beach Resort stay (conf 416767, $313.73) was pending acceptance 2026-12-17 — verify accepted/charged or follow up [[2026-12-17 - Sandy Beach Resort stay Myrtle Beach area (conf 416767)]]
+- [ ] NCH (acct 5519) next plan payment $225.00 due 2027-01-15 from Checking x9145 (moved up from 2027-05-15 per UID 2788) — ensure funds available [[bills/Nationwide Children's Hospital]]
 
 ## Medium
 
 - [ ] Google Drive share "MIMI AND POPPO TONIE PROJECT" (Peggy Sutliff, UID 2725) — Emilee to open/accept the folder share [[email-triage/topics/google-drive-shares]]
 - [ ] Notion export link expired 2026-12-20 — re-request export if still needed [[2026-12-20 - Notion export download link expires]]
 - [ ] Venmo $195.00 transfer to Huntington expected 2026-11-25 — verify it landed in Huntington [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
+- [ ] Venmo $870.00 Standard transfer to Huntington expected 2026-12-29 — verify it landed in Huntington [[2026-12-29 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact info (arewefucked.xyz) — account hygiene follow-up [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] Gift exchange (drawnames): finish wish list/gifts; exchange 2026-12-25 (3 days left as of 2026-12-22) — holiday deadline [[2026-12-25 - Christmas 2026 gift exchange]]
+- [ ] Gift exchange (drawnames): finish wish list/gifts; exchange 2026-12-25 (today) — holiday deadline [[2026-12-25 - Christmas 2026 gift exchange]]
 - [ ] Replit personal projects deletion deadline 2027-01-11 — back up/export if needed [[2027-01-11 - Replit personal projects deletion deadline]]
 - [ ] Columbia Gas $102.00 due 2027-01-13 — upcoming utility bill [[2027-01-13 - Columbia Gas of Ohio bill due]]
 - [ ] Water/Sewage expected $349.99 around 2027-01-15 — budget for expected bill [[2027-01-15 - Water Sewage next expected issue]]
@@ -89,6 +92,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Clean microwave — household chore [[Todos]]
 - [ ] Dumpster for basement? — household cleanup decision [[Todos]]
 - [ ] Walmart order 2000158-04048555 delivered 2026-12-22 — verify 4th item and final charge (card 4780) [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivered]]
+- [ ] Quicksilver $119.00 scheduled 2026-12-24 (conf U4X6X3Q8, UID 2793) — verify payment posted in Capital One app [[2026-12-24 - Quicksilver payment 119.00 scheduled]]
+- [ ] Google Store Financing (Synchrony) terms change notice (UID 2777) — review if desired; no action required [[email-triage/topics/billing]]
 
 ## Low
 
@@ -119,6 +124,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Bright Echoes Therapy make-up slot 08:30 ET 2026-12-22 (respond to confirm if not done) — past slot; confirm whether attended [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]]
 - [ ] Pixel Care+ renewal $5.40 2026-12-27 — upcoming renewal; confirm keep/cancel [[2026-12-27 - Pixel Care+ renewal charge]]
 - [ ] Foxen 2027 benefits plan year begins 2027-01-01 — benefits reminder [[2027-01-01 - Foxen 2027 benefits plan year begins]]
+- [ ] Uber Privacy Notices update effective 2027-01-01 — informational; review if desired [[2027-01-01 - Uber Privacy Notices update effective]]
 - [ ] Airbnb check-in — Hocking Hills cabin 2027-01-08 — upcoming stay reminder [[2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - [ ] Airbnb stay Logan OH (HM3C83929K) 2027-01-08 ($1,107.70) — upcoming stay reminder [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
 - [ ] OpenRouter DPA update 2027-01-10 — review sensitive-data routing if relevant [[2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
@@ -135,9 +141,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Auto policy renewal review 2027-05-13 — review renewal/coverage [[2027-05-13 - Auto policy renewal review]]
 - [ ] Pet insurance renewal review (Suki) 2027-08-31 — review renewal/coverage [[2027-08-31 - Pet insurance renewal review (Suki)]]
 - [ ] Homeowners policy renewal review 2027-11-13 — review renewal/coverage [[2027-11-13 - Homeowners policy renewal review]]
+- [ ] Google Sketchfab data-share notice (UID 2790) — review/revoke access if unexpected [[email-triage/topics/google-account]]
+- [ ] AmEx one-time verification code (UID 2797) — no action unless sign-in wasn't yours [[email-triage/topics/american-express]]
 - [ ] Acknowledge you saw (acknowledgment request, not a task) — no action unless still needed [[Todos]]
 
 ## Retired this run
 
-- Rocket Loans payment $153.61 (2026-12-23) — payment processed/confirmed (UID 2717); paid note added and calendar closed [[2026-12-23 - Rocket Loans payment withdrawal]]
-- Walmart order 2000155-65216340 delivery window (2026-12-22) — superseded by second delivery completed 2026-12-23 2:42pm (UID 2724); verify final charge if needed [[calendar/2026-12-23 - Walmart order 2000155-65216340 second delivery]]
+- (none confirmed complete from last-24h evidence)
