@@ -53,3 +53,14 @@ Recommendation/marketing mail from `recommendations@inspire.pinterest.com` (Pint
 - **Classification:** promo/marketing (mass recommendation digest; `List-Unsubscribe` mailto + HTTPS on unsubscribe.spmta.com plus `List-Unsubscribe-Post: List-Unsubscribe=One-Click`)
 - **Action required:** no
 - **Unsubscribe:** none attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire (one-click header present but not executed). Not a Reed mailbox; no row in [[unsubscribes]].
+## 2026-12-25 — Pinterest: "Emilee, your taste is excellent" (UID 2805)
+
+- **UID:** 2805 (INBOX) · message-id: <20261225024929.a59231e5611a435b@discover.pinterest.com>
+- **Date:** 2026-12-25T02:49:29Z
+- **Sender:** Pinterest <recommendations@discover.pinterest.com>
+- **To:** "Emilee Sutliff" <emileesutliff@gmail.com>
+- **Subject:** Emilee, your taste is excellent
+- **Summary:** Pinterest engagement/recommendation digest (personalized pin suggestions). Multi-part alternative, 115,902 bytes, 0 attachments; body not fetched beyond metadata (subject/sender sufficient for classification). No amount, order, appointment, or household-specific action.
+- **Classification:** promo/marketing (mass recommendation digest; List-Unsubscribe headers not confirmed via API header endpoint, but consistent with Pinterest marketing stream)
+- **Action required:** no
+- **Unsubscribe:** none attempted — envelope To emileesutliff@gmail.com does not contain "reed", so the auto-unsubscribe gate did not fire. Not a Reed mailbox; no row in [[unsubscribes]].
