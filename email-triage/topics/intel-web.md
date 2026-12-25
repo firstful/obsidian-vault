@@ -464,3 +464,12 @@ tags: [email-triage, intel-web]
 - **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
 - **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5). playwright_tests (16.x) failed with 3 annotations; (14.x) and (18.x) cancelled with 4 annotations each. Duration 1m31s. Run: https://github.com/reedsutliff/intel-web/actions/runs/41577738173. Recurring failure — same commit 4018ba5 failing across multiple runs.
 - **Action required:** yes
+
+## 2026-12-25 — Run failed: Playwright Tests - main (4018ba5) (UID 2806)
+
+- **Date:** 2026-12-25T03:44:03Z
+- **Sender:** Reed Sutliff <notifications@github.com>
+- **To:** reedsutliff/intel-web <intel-web@noreply.github.com>
+- **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
+- **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5). playwright_tests (16.x) failed (2 annotations); (18.x) cancelled (3 annotations); (14.x) failed (2 annotations). Duration 1m21s. Run: https://github.com/reedsutliff/intel-web/actions/runs/51718898064. Recurring failure — same commit 4018ba5 failing across multiple runs (continuing daily pattern).
+- **Action required:** yes (fix Playwright test suite / address failing commit 4018ba5)
