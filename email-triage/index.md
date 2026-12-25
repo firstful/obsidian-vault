@@ -826,6 +826,7 @@ tags: [email-triage, index]
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
   - 2026-11-19 — PlanetScale Greenhouse security code (45477767, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1195)]]
+  - 2026-12-25 — ClickUp application ack, Staff AI Engineer - Multi-Agent Frameworks, action no (UID 2802) → [[job-applications#2026-12-25 — Thank you for applying to ClickUp — Staff AI Engineer, Multi-Agent Frameworks (UID 2802)]]
   - 2026-11-19 — PlanetScale Greenhouse security code (72859400, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1197)]]
   - 2026-11-19 — PlanetScale Greenhouse security code resubmission (44158183, action YES) → [[job-applications#2026-11-19 — Security code for PlanetScale application (uid 1198)]]
   - 2026-11-19 — Reddit hiring decision, not moving forward (Staff SWE, DevPlatform; uid 1212) → [[job-applications#2026-11-19 — Reddit hiring decision (not moving forward): Staff Software Engineer, DevPlatform (uid 1212)]]
