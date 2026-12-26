@@ -19,9 +19,11 @@ tags:
 
 Scheduled automatic charge for the Airbnb stay "Hocking Hills Family Cabin w/ Theater and Disc Golf!" in Logan, OH (Jan 8-10, 2027). Confirmation code HM3C83929K, host Sarah.
 
-## Payment failure (2026-12-24)
+## Payment failure (2026-12-24 to 2026-12-26)
 
 - **2026-12-24:** Airbnb notice (UID 2791, automated@airbnb.com) — $585.20 USD charge to Mastercard 4317 did **not go through** on Thu 2026-12-24.
+- **2026-12-24:** Airbnb notice (UID 2800, automated@airbnb.com, Message-ID <5kTU0d1JSIuRGE_Vyup6OA@geopod-ismtpd-116>) — $585.20 USD to Google Pay did **not go through** on Thu 2026-12-24 (same reservation/amount/deadline; distinct notice from UID 2791).
+- **2026-12-26:** Airbnb notice (UID 2823, automated@airbnb.com, Message-ID <L8kvDdUXRdCLEZTCb-gEUA@geopod-ismtpd-15>) — $585.20 USD to Google Pay did **not go through** (attempt shown as Fri, 2026-12-25). Same reservation/amount/deadline; distinct notice from UID 2791/2800.
 - **Action required (Emilee):** Update payment details before **2026-12-31** to keep the trip on track. After that Airbnb says they will need to cancel the reservation.
 - **Help code:** HM3C83929K
 
@@ -32,7 +34,7 @@ Scheduled automatic charge for the Airbnb stay "Hocking Hills Family Cabin w/ Th
 - **Guests:** 1 adult
 - **Confirmation code:** HM3C83929K
 - **Total price:** $1,107.70 USD ($1,045.00 + $62.70 taxes)
-- **Payment schedule:** $522.50 paid 2026-12-04 (Mastercard 4317); **$585.20 scheduled charge 2026-12-24** (Mastercard 4317, automatic) — **FAILED 2026-12-24 per UID 2791; update payment by 2026-12-31 or reservation may be canceled**
+- **Payment schedule:** $522.50 paid 2026-12-04 (Mastercard 4317); **$585.20 scheduled charge 2026-12-24** (Mastercard 4317, automatic) — **FAILED (UID 2791 Mastercard 4317; UID 2800 Google Pay; UID 2823 Google Pay, attempt shown 2026-12-25); update payment by 2026-12-31 or reservation may be canceled**
 - **Cancellation:** free cancellation before 4:00 PM 2026-12-09; partial refund before 4:00 PM 2027-01-01
-- **Source:** email-triage ledger UID 1892 (2026-12-04), UID 2642 reminder (2026-12-21), UID 2791 payment-failed notice (2026-12-24)
+- **Source:** email-triage ledger UID 1892 (2026-12-04), UID 2642 reminder (2026-12-21), UID 2791/2800/2823 payment-failed notices (2026-12-24 to 2026-12-26)
 - **Related:** [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
