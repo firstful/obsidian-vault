@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-26 — Thank you for applying to Elastic — Principal Software Engineer I - CI/CD - Platform Engineering Productivity (UID 2850)
+
+- **Date:** 2026-12-26T20:21:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Elastic; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2850; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Elastic!
+- **Message-Id:** <20261226202105.88777e5289d68ade@us.greenhouse-mail.io>
+- **UID:** 2850 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Principal Software Engineer I - CI/CD - Platform Engineering Productivity** at **Elastic**. Body (plain + HTML agree): "Thank you for your interest in Elastic! We appreciate the time you took to apply for Principal Software Engineer I - CI/CD - Platform Engineering Productivity role and are glad you've joined our talent community." + "We'll review your application and reach out with next steps if there's a potential match for this role. We'll also keep your information on file for future opportunities." + Elastic Search/Observability/Security boilerplate and careers/platform/customer-story links. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (16,471 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327); `X-Mailgun-Variables` org_id 4010 / person_id 520937461 / silo_id 1, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe:` header present but EMPTY (anchored raw scan) with no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional submission ack, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). Dedupe: Message-Id `<20261226202105.88777e5289d68ade@us.greenhouse-mail.io>` and UID 2850 absent repo-wide pre-write (fresh-clone topic/index grep = 0) → distinct event, own section. Prior Elastic entry [[job-applications#2026-11-20 — Application received: Principal, Agentic Engineering Platform at Elastic (uid 1225)]] is a different role/Message-Id/date. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-26 — Clover Health Greenhouse CandidateAutoReply application ack: Senior Software Engineer, Agentic AI (UID 2837)
 
 - **Date:** 2026-12-26T11:48:03Z
