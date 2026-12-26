@@ -532,3 +532,14 @@ tags: [email-triage, capital-one]
 - **Summary:** Real-time card-declined alert for Quicksilver Credit Card ...4809 (Reed): a purchase at AIRBNB * HM3C83929K on December 25, 2026 (as stated in body) was declined because the card is not activated. Body instructs to activate the card then retry the purchase if needed. This matches the Airbnb Logan OH reservation HM3C83929K that had payment failures (see [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]] / UID 2800). No amount stated in the alert body. Transactional account/security alert, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence` headers. Authentic: DKIM pass (d=notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay.
 - **Action required:** yes (activate Quicksilver ...4809 and retry the Airbnb HM3C83929K payment if still needed; verify in Capital One app)
 - **Related notes:** [[capital-one]], [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]]
+
+## 2026-12-26 — Did you sign in from a new device? (UID 2847)
+
+- **Date:** 2026-12-26T20:12:12Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Did you sign in from a new device?
+- **UID:** 2847 (INBOX, message-id `<FF.C8.18592.C9F103B6@i-07c8a5c5fa5f7ed02.mta2vrest.sd.prd.sparkpost>`, 38102 bytes, no attachments)
+- **Summary:** Security alert: a new / unrecognized device recently signed in to the Capital One account — when December 26 at 03:12 PM EST; what: Capital One Mobile App on an Android. Body says if this was you, ignore the message; if unsure / have questions, visit the help page to learn more. No account number, IP address, or location stated in body. Transactional security alert, not marketing: no `List-Unsubscribe` headers. Prefer verifying in the Capital One app / official site directly rather than following email links if unrecognized.
+- **Action required:** yes (verify in Capital One app that the Dec 26 15:12 EST Android mobile-app sign-in was Reed; if unrecognized, secure account / contact Capital One)
+- **Related notes:** [[capital-one]], [[security-alerts]]
