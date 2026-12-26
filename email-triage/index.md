@@ -582,6 +582,7 @@ tags: [email-triage, index]
   - 2026-11-26 — Drawnames "new ways to draw names for the holidays" marketing to Reed, action no, auto-unsubscribed (UID 1534) → [[gift-exchange#2026-11-26 — "new ways to draw names for the holidays" marketing to Reed (drawnames.com)]]
   - 2026-12-15 — Drawnames "your gift exchange is in 10 days" countdown, action yes (UID 2406) → [[gift-exchange#2026-12-15 — "Your gift exchange is in 10 days" countdown (drawnames.com)]]
   - 2026-12-22 — Drawnames "only 3 days left" gift-exchange countdown reminder to Emilee, action no (UID 2686) → [[gift-exchange#2026-12-22 — "A friendly reminder Emily, only 3 days left!" (drawnames.com)]]
+  - 2026-12-26 — Drawnames "we'll keep your wish list for your next celebration" marketing to Emilee, action no (UID 2845) → [[gift-exchange#2026-12-26 — "we'll keep your wish list for your next celebration" marketing (drawnames.com)]]
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
