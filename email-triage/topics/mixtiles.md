@@ -257,3 +257,15 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 2770 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope metadata only: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+
+## 2026-12-26 — Mixtiles: "Create Your Year in Review in a few taps" (UID 2842)
+
+- **Date:** 2026-12-26T13:46:59Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** Create Your Year in Review in a few taps
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, known Mixtiles family). Subject invites creating a Year in Review photo product. Promotional/engagement email only — optional shopping, no bill/event/important fact. Classified from envelope/headers (known Mixtiles promo family; List-Unsubscribe present + One-Click but recipient gate OFF).
+- **Action required:** no — promotional email, optional only.
+- **Message-ID:** <88.06.51631.355CF2B6@i-031d8e36b4fb290c9.mta1vrest.sd.prd.sparkpost>
+- **UID:** 2842 (INBOX)
+- **Related notes:** none
+- **Auth:** SPF pass (asp-relay-pe.jellyfish.systems / google.com forwarding context), DKIM pass (team.mixtiles.com, s=scph0625), DMARC pass, ARC pass (per raw headers). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row. List-Unsubscribe HTTPS+mailto present; List-Unsubscribe-Post: One-Click present (not acted on due to recipient gate).

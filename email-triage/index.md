@@ -469,6 +469,7 @@ tags: [email-triage, index]
   - 2026-12-22 — Mixtiles: "More Than a Card: Gift 20 Tiles for Just $99" (UID 2662), action no → [[mixtiles#2026-12-22 — Mixtiles: "More Than a Card: Gift 20 Tiles for Just $99" (UID 2662)]]
   - 2026-12-23 — Mixtiles: "Ends Soon: $76 Off Your Dream Wall" (UID 2706), action no → [[mixtiles#2026-12-23 — Mixtiles: "Ends Soon: $76 Off Your Dream Wall" (UID 2706)]]
 - 2026-12-24 — Mixtiles promo action no (UID 2770) → [[mixtiles#2026-12-24 — Mixtiles: "Last-Minute Magic: Lock In 20 for $99 Now, Upload Later" (UID 2770)]]
+  - 2026-12-26 — Mixtiles: "Create Your Year in Review in a few taps" (UID 2842), action no → [[mixtiles#2026-12-26 — Mixtiles: "Create Your Year in Review in a few taps" (UID 2842)]]
   - 2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702), action no → [[mixtiles#2026-11-30 — Mixtiles: "TODAY: Up to 67% Off Your Dream Wall" (UID 1702)]]
   - 2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576), action no → [[mixtiles#2026-11-27 — Mixtiles: "Today Only: 6 Mixtiles for $30" (UID 1576)]]
 - [halara](topics/halara.md) — Halara (hello@thehalara.com) win-back / free-shipping sale promos (marketing; to Emilee, no unsubscribe)
