@@ -2431,3 +2431,12 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2ae953b95-98421ae3-d5dc-478d-8777-4a9c1e6576c0-000000@email.amazonses.com>
 - **UID:** 2817 (INBOX)
 - **Related notes:** [[amazon-orders]] (return for order #112-0525503-7253823, $36.44; see confirmation UID 1709, shipped UID 1802, delivered UID 1842 for same order)
+
+## 2026-12-26 — Amazon return request confirmed: National Geographic Kids Microscope Toy, order #112-9927733-8331458, est. refund $21.34 (UID 2828)
+
+- **Date:** 2026-12-26T02:02:18Z
+- **Sender:** return@amazon.com (to emilee.sutliff@gmail.com; Delivered-To reed@ffilt.us via Gmail forward)
+- **Subject:** Return request confirmed for National Geographic Kids...
+- **Summary:** Amazon return request confirmed (returns flow, `return@amazon.com`, Feedback-ID AmazonSES). "Hello Emilee, Your return request is confirmed. Most refunds are issued shortly after drop off, with funds available in your Amazon Balance typically within 2-4 hours." Item: National Geographic Kids Microscope Toy (ASIN B0H9Q8F1Z8), qty 1, Order #112-9927733-8331458, Reason for return: Not as Expected. Drop-off: drop off by Mon, Feb 1 (no year printed; 2027-02-01 verified as Monday) at Any Staples location; no shipping box required (keep original manufacturer packaging), show QR code to store associate. Refund summary: subtotal $19.99 + return shipping FREE $0.00 + total tax ~$1.35 = Total estimated refund $21.34 to Amazon Balance (total may vary per Amazon return policy). Inline in-store promos / related-product blocks in body do not affect classification. Same-order chain: confirmation UID 1978 (2026-12-07, 5 items incl. category Learning and Education, $96.63, "Arriving Friday"), shipped UID 2030 (2026-12-08, same order, "Arriving Thursday").
+- **Action required:** yes — Emilee must drop off the return at a Staples location by 2027-02-01 (Mon, Feb 1 as printed) with QR code; keep original manufacturer packaging (no shipping box required). Refund ~$21.34 to Amazon Balance typically 2-4 hrs after drop-off.
+- **UID / Message-ID:** INBOX/2828 / <010001a2b015a6c2-344e4bf3-cd1d-43aa-b280-28c638e17a1c-000000@email.amazonses.com>
