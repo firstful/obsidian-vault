@@ -364,6 +364,7 @@ tags: [email-triage, index]
   - 2026-12-26 — Quicksilver ...4809 declined (AIRBNB * HM3C83929K, 2026-12-25 per body) because card not activated; action YES (UID 2824) → [[capital-one#2026-12-26 — Card declined: Card not activated (UID 2824)]]
   - 2026-12-26 — Capital One security confirmation: passkey saved to 1Password created for Reed's online account 12/26/2026 3:12 p.m. ET (footer PKCRTE, no card/account stated); action no (UID 2848) → [[capital-one#2026-12-26 — Success: Passkey created (UID 2848)]]
   - 2026-12-26 — Capital One new-device sign-in alert (Mobile App on Android, Dec 26 15:12 EST); verify it was Reed; action YES (UID 2847) → [[capital-one#2026-12-26 — Did you sign in from a new device? (UID 2847)]]
+  - 2026-12-26 — Quicksilver ...4809 declined (AIRBNB * HM3C83929K, $585.20, 2026-12-26 4:45 PM per body) because card not activated; action YES (UID 2856) → [[capital-one#2026-12-26 — Card declined: Card not activated (UID 2856)]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
