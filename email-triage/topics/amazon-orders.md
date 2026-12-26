@@ -2461,3 +2461,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2b010d440-e423884f-0c03-4cd8-8821-31a018635f64-000000@email.amazonses.com>
 - **UID:** 2826 (INBOX)
 - **Related notes:** [[amazon-orders]] (same order #112-9167374-1702606 as cancellation UID 2827 "Window Sealing Tape" cancelled successfully, not charged)
+## 2026-12-26 — Amazon partial refund confirmed: 5PC Kids Luggage Set for Boys (Dinosaur), order #112-2132506-1391409, $20.16 to Amazon Balance (UID 2832)
+
+- **Date:** 2026-12-26T04:01:29Z
+- **Sender:** "return@amazon.com" <return@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Partial refund confirmed for 5PC Kids Luggage Set for Boys...
+- **Summary:** Amazon partial-refund confirmation (transactional returns update, `return@amazon.com`). "Hello Emilee, Thanks for accepting the partial refund and keeping the item shown below. Your refund of $20.16 is confirmed and will be issued to the payment method chosen within 7 days." Item kept: 5PC Kids Luggage Set for Boys, Dinosaur... (ASIN B0GLGWCY46), qty 1, Order #112-2132506-1391409, reason for return: Too Small. Refund summary: subtotal $18.89, total tax ~$1.27, Total refund $20.16. Refund method: "Refund is available now in your Amazon Balance." Genuine Amazon mail via SES: Feedback-ID present (AmazonSES); Message-ID @email.amazonses.com. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id headers observed. Envelope `to_addr` is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe (transactional in any case), no unsubscribes.md row.
+- **Action required:** no — partial refund already confirmed ($20.16 to Amazon Balance, available now / issued within 7 days per message); no Rook action. Emilee is keeping the item.
+- **Message-ID:** <010001a2b082c3ac-e5ace7bb-92e4-4458-ac2f-d5b76159054a-000000@email.amazonses.com>
+- **UID:** 2832 (INBOX)
+- **Related notes:** [[amazon-orders]] (partial refund for order #112-2132506-1391409; see confirmation UID 2342 $67.24 1 item Luggage payment-revision-needed, payment declined UID 2341, shipped UID 2435 2 items Luggage+Bags $90.71 for same order)
