@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-26 — Thank you for applying to Databricks — Applied AI Architect (UID 2851)
+
+- **Date:** 2026-12-26T20:32:08Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Databricks; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2851; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Databricks!
+- **Message-Id:** <20261226203208.7ef1e05fe7422e1c@us.greenhouse-mail.io>
+- **UID:** 2851 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Applied AI Architect** at **Databricks**. Body (plain + HTML agree): "Thanks for applying to Databricks! Your application for the Applied AI Architect role has been received. We will review it shortly and reach out if there is a fit." + "Please note that all official communication from Databricks will come from email addresses ending with @databricks.com or @goodtime.io (our meeting tool)." Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (11,175 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327); `X-Mailgun-Variables` org_id 4000137002 / person_id 298528608002 / silo_id 2, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe:` header present but EMPTY (anchored raw scan) with no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional submission ack, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). Dedupe: Message-Id `<20261226203208.7ef1e05fe7422e1c@us.greenhouse-mail.io>` and UID 2851 absent repo-wide pre-write (fresh-clone topic/index grep = 0) → distinct event, own section. No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up from @databricks.com or @goodtime.io. Do not reply (unattended mailbox).
+
 ## 2026-12-26 — Thank you for applying to Elastic — Principal Software Engineer I - CI/CD - Platform Engineering Productivity (UID 2850)
 
 - **Date:** 2026-12-26T20:21:05Z
