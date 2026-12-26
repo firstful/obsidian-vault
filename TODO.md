@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-25
+created: 2026-12-26
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 18 | High: 13 | Medium: 42 | Low: 47
+- Critical: 18 | High: 13 | Medium: 42 | Low: 48
 - Retired as complete: 0
-- Generated: 2026-12-25T06:34:06Z
+- Generated: 2026-12-26T06:45:36Z
 
 ## Critical
 
@@ -127,6 +127,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Uber Privacy Notices update effective 2027-01-01 — informational; review if desired [[2027-01-01 - Uber Privacy Notices update effective]]
 - [ ] Airbnb check-in — Hocking Hills cabin 2027-01-08 — upcoming stay reminder [[2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - [ ] Airbnb stay Logan OH (HM3C83929K) 2027-01-08 ($1,107.70) — upcoming stay reminder [[2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- [ ] Airbnb free cancellation deadline (Logan OH stay HM3C83929K) 2026-12-09 — past deadline; no action unless stay needs changes [[2026-12-09 - Airbnb free cancellation deadline (Logan OH stay HM3C83929K)]]
 - [ ] OpenRouter DPA update 2027-01-10 — review sensitive-data routing if relevant [[2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
 - [ ] Cloudflare policy update 2027-01-15 — informational [[2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]]
 - [ ] Auto insurance installment 2027-01-19 — upcoming payment reminder [[2027-01-19 - Auto insurance installment]]
