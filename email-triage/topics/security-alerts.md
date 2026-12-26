@@ -629,3 +629,16 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Reed recognizes the login (household Pixel 8a in Ohio); yes if unrecognized (change Wyze password, review account security, enable 2FA).
 - **Unsubscribe:** none — transactional security notice; no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]]
+
+## 2026-12-26 — Airbnb new login from Airbnb App using Android (UID 2854)
+
+- **Date:** 2026-12-26T21:44:13Z (email Date Sat, 26 Dec 2026 21:44:13 +0000; body event Sat, Dec 26, 2026, 4:44 PM EST)
+- **UID:** 2854 (INBOX, message-id `<1f28y2bsSIua__JVy7scxA@geopod-ismtpd-40>`, 26,194 B, no attachments)
+- **Sender:** Airbnb <automated@airbnb.com> (SendGrid relay; DKIM pass d=automated.airbnb.com s=s1 + d=sendgrid.info s=smtpapi; DMARC pass (policy=reject) header.from=airbnb.com; SPF pass; ARC pass ("google.com:s=arc-20260327:i=2"))
+- **To:** emileesutliff@gmail.com (forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Account activity: New login from Airbnb App using Android
+- **Classification:** relevant — transactional account-security new-device login alert (not marketing). Distinct from the `automated@airbnb.com` booking/payment family in [[airbnb]] (UID 1892/2642/2791/2800/2823) — same Airbnb security-alert family as UID 1858. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers. To is emileesutliff@gmail.com (no "reed") so no auto-unsubscribe gating; transactional anyway, never unsubscribe.
+- **Summary:** Airbnb (X-Template TRUST_ACCOUNT_ALERT_NEW_DEVICE_LOGIN, X-User-ID 325579391 — same Airbnb account as UID 1858/1860/1891) reports the Airbnb account was logged into from a new device. Event: Sat, Dec 26, 2026, 4:44 PM EST; Pickerington, United States; device Airbnb App using Android. Body asks "DID YOU LOG IN FROM A NEW DEVICE?" and says if this was Emilee she can safely disregard; if not, review her account now via the "Review my account" link. No IP address stated in the body. No attachments. Same-day context: Emilee's Logan OH stay payment had failed (UID 2791/2800/2823, $585.20, update by 2026-12-31) — this Android App login is plausibly her opening the Airbnb app to deal with that payment, but the alert itself states only the new-device login; do not merge the two matters.
+- **Action required:** conditional — no if Emilee initiated the Android App login at 4:44 PM EST Dec 26 (e.g. to address the failed Logan payment); yes if unrecognized (review the Airbnb account immediately, change password, sign out other sessions, review recent bookings/charges).
+- **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
+- **Related notes:** [[security-alerts|Security alerts]], [[airbnb]]
