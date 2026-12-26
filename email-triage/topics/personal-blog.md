@@ -462,3 +462,15 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/51527293406
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 36th recorded failure section in this topic; same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit SHA is a red herring. No unsubscribe (GitHub CI notification, To is noreply address).
+## 2026-12-26 — Run failed: Deploy to Azure Static Web Apps - main (dc6e2e0)
+
+- **Date:** 2026-12-26T06:23:37Z (message date 2026-12-25 22:23:37 -0800; uid 2833, INBOX)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (routed via sutliff.reed+caf_=ingest=ffilt.us@gmail.com -> reed@ffilt.us)
+- **Subject:** [firstful/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (dc6e2e0)
+- **Message-ID:** <firstful/personal-blog/check-suites/CS_kwDOUWGd288AAAAgq1YdDw/1798266196@github.com>
+- **UID:** 2833
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in firstful/personal-blog failed on main (commit dc6e2e062a6fff7efbc0630ec3a25db879eb48df, short dc6e2e0, run 51908647040, run #61, display title "recent-work: 2026-12-26 update", event push, head_branch main). Job "Build & Deploy" failed (2 annotations); step 8 "Deploy to staging" failed with "Process completed with exit code 1." at .github:18. Downstream "Wait for staging to be healthy" and "Deploy to production" skipped; "PR Test" skipped (0 annotations). Annotations: warning "The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4" (.github:2); failure "Process completed with exit code 1." (.github:18). Duration 55.0s (run started 2026-12-26T06:22:21Z, finished 2026-12-26T06:23:16Z UTC). Public API enrichment (run/jobs/check-run annotations) returned 200. Raw job logs require repo admin rights; annotation is best-available detail.
+- **Run:** https://github.com/firstful/personal-blog/actions/runs/51908647040
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 37th recorded failure section in this topic (by fresh-clone section count before append; 36 sections existed). Same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit SHA is a red herring. No unsubscribe (GitHub CI notification, To is noreply address).
