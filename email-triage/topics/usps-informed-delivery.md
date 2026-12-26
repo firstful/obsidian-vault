@@ -591,3 +591,13 @@ Informational only; never action-required.
 - Action required: no
 - Classification: relevant (informational USPS daily digest) — action no
 - Notes: Live triage (inbound trigger event id 2769). Sibling Emilee copy: UID 2768 (2026-12-24T12:46:53Z) already ledgered; same 3 mailpieces / 0 packages / same 5 JPEG filenames+sizes (correlation, never a dedupe signal) — distinct mailbox/message-id, so a distinct entry. No List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed (no unsubscribe performed). Body fetched via MCP email_fetch_body (capped at 200000 chars, truncated=True) and then the host LAN entry point (http://email.ffilt.us/mail/2769/body?folder=INBOX, raw RFC822, 561682 B, untruncated); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-26 12:51 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/26 is ready to view" (Emilee copy)
+
+- **UID:** 2838 (INBOX) · **message-id:** <20261226125136.297719eaaf89f527@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com (Emilee mailbox) — Delivered-To lists both reed@ffilt.us and emileesutliff@gmail.com via Cloudflare ingest; greeting "Hi , EMILEE !" (to_addr is authoritative)
+- **Date:** 2026-12-26T12:51:36Z
+- **Summary:** "You have 4 mailpiece(s) and 0 inbound package(s) arriving soon". Dashboard: "Expected Today 4 item(s) FROM: CVS". Mailpiece senders visible: CVS, Lowe's. No packages (no shipper/tracking spans). 6 mailpiece/scan JPEG attachments (3309199309-012.jpg 84936 B; content-64590.jpg 33162 B; 3309199277-012.jpg 28756 B; content-68781.jpg 14684 B; 3309199399-012.jpg 43326 B; 3309199153-012.jpg 40596 B; message 373029 bytes). No package exceptions, bills, deadlines, or account actions referenced beyond the sender names above (no amounts or due dates stated in the digest body).
+- **Action required:** no
+- **Classification:** relevant (informational USPS daily digest) — action no
+- **Notes:** Live triage (inbound trigger event id 2838). No sibling Reed copy for 12/26 observed at triage time (topic file and index had no 12/26 section on a fresh clone at origin/main 1cbb7c10); a later Reed trigger would be a distinct entry keyed on its own message-id. To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. Body fetched via host LAN entry point (http://email.ffilt.us/mail/2838/body?folder=INBOX, raw RFC822, 373029 B, untruncated); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
