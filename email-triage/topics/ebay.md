@@ -127,3 +127,14 @@ tags: [email-triage, ebay]
 - **Message-ID:** <bc8afdad-8de4-4513-a3ee-7aae56fc47a0@starship>
 - **UID:** 2767
 - **Folder:** INBOX
+
+## 2026-12-26 — eBay buyer message from versusgaming: asks to ship UPS (USPS $150 to FL) (item 267849469808) (UID 2825)
+- **Date:** 2026-12-26T01:43:16Z
+- **Sender:** eBay - versusgaming <ersan1_kxiu6898rfog@members.ebay.com>
+- **To:** reedsut@gmail.com
+- **Subject:** versusgaming sent a message about Narwal Freo Z Ultra - Manufacture Restore - Open Box #267849469808
+- **Summary:** Direct shipping question from new buyer `versusgaming` (member since Nov 30, 1999, Ocoee, FL, 100% positive feedback) on the Narwal Freo Z Ultra — Manufacture Restore / Open Box listing (item 267849469808, the $150.00 self-listed item from [[ebay#2026-11-20 — eBay listing live: Narwal Freo Z Ultra (Manufacture Restore) listed at $150.00 (UID 1263)|UID 1263]], distinct from the earlier lakboh33 thread (UIDs 1368/1370/1371/1385/1395) and th9fv_19 pickup question [[ebay#2026-12-24 — eBay buyer message from th9fv_19: asks "Do you offer pickup?" (item 267849469808) (UID 2767)|UID 2767]] on the same item): "Would be a lot cheaper to ship this UPS if you're able to, USPS wants $150 for shipping to me in FL". Body shows Quantity Remaining: 1. Personally-addressed 1:1 eBay buyer message (Feedback-ID present but no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk) — RELEVANT, not marketing; no unsubscribe action. Do not reply by email; respond via eBay messaging. No sale yet, no money changed hands.
+- **Action required:** yes — reply via eBay messaging whether UPS shipping is possible for this listing and what the shipping cost/terms would be to Ocoee, FL (buyer reports USPS quoted $150).
+- **Message-ID:** <b68fe8e2-cac7-4676-9392-c864973c1a84@starship>
+- **UID:** 2825
+- **Folder:** INBOX
