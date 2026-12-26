@@ -216,6 +216,7 @@ tags: [email-triage, index]
   - 2026-12-24 — Amazon order confirmation: 1 item (Hardware), order #112-9567228-3528219, $9.60, action no (UID 2775) → [[amazon-orders#2026-12-24 — Amazon order confirmation: 1 item (Hardware), order #112-9567228-3528219, $9.60 (UID 2775)]]
   - 2026-12-24 — Amazon review solicitation: order #112-4617281-8862668, seller Exotic Animal Supply, action no (UID 2780) → [[amazon-orders#2026-12-24 — Amazon review solicitation: order #112-4617281-8862668, seller Exotic Animal Supply (UID 2780)]]
   - 2026-12-25 — Amazon return confirmed: 13 Inch Laminator Machine, order #112-0525503-7253823, est. refund $36.44 to Amazon Balance, drop off at Staples by 2027-02-01, action YES (Emilee drop-off) (UID 2817) → [[amazon-orders#2026-12-25 — Amazon return request confirmed: 13 Inch Laminator Machine, order #112-0525503-7253823, est. refund $36.44 (UID 2817)]]
+  - 2026-12-26 — Amazon return request confirmed: National Geographic Kids Microscope Toy, order #112-9927733-8331458, est. refund $21.34, drop off by Mon 2027-02-01 (Staples), action yes (UID 2828) → [[amazon-orders#2026-12-26 — Amazon return request confirmed: National Geographic Kids Microscope Toy, order #112-9927733-8331458, est. refund $21.34 (UID 2828)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
