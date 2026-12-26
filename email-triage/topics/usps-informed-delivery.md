@@ -601,3 +601,14 @@ Informational only; never action-required.
 - **Action required:** no
 - **Classification:** relevant (informational USPS daily digest) — action no
 - **Notes:** Live triage (inbound trigger event id 2838). No sibling Reed copy for 12/26 observed at triage time (topic file and index had no 12/26 section on a fresh clone at origin/main 1cbb7c10); a later Reed trigger would be a distinct entry keyed on its own message-id. To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed. Body fetched via host LAN entry point (http://email.ffilt.us/mail/2838/body?folder=INBOX, raw RFC822, 373029 B, untruncated); counts/senders from QP-decode of the whole message (scripts/parse_usps_digest.py). Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-26 12:56 — USPS Informed Delivery: "Your Daily Digest for Sat, 12/26 is ready to view" (Reed copy)
+
+- **UID:** 2839 (INBOX)
+- **Message-ID:** <20261226125641.3e90153e003bb147@email.informeddelivery.usps.com>
+- **From:** USPS Informed Delivery <USPSInformeddelivery@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com (Delivered-To: reed@ffilt.us, reedsut@gmail.com; greeting: "Hi , Reed !")
+- **Date:** 2026-12-26T12:56:41Z
+- **Summary:** USPS Informed Delivery daily digest for Sat, 12/26 (Reed mailbox). 4 mailpiece(s) and 0 inbound package(s) arriving soon. Expected Today: 4 item(s) from CVS. Dashboard senders: CVS, Lowe's. 6 mailpiece image attachments (3309199309-012.jpg 84936 B, content-64590.jpg 33162 B, 3309199277-012.jpg 28756 B, content-68781.jpg 14684 B, 3309199399-012.jpg 43326 B, 3309199153-012.jpg 40596 B). Message size 372949 B.
+- **Action required:** no
+- **Notes:** Live triage (inbound trigger event id 2839). Emilee sibling for same day already logged as UID 2838 (12:51:36Z, message-id tail 02804618a572ec7a) — distinct mailbox/message-id, same 4 mailpieces/0 packages and same dashboard senders (CVS, Lowe's). To contains "reed" but USPS digests are informational (never marketing) and no List-Unsubscribe/List-Id/Precedence headers present; no unsubscribe performed. Body fetched via host LAN port-forward (http://127.0.0.1:18080/mail/2839/body?folder=INBOX, raw RFC822, 372949 B, untruncated); counts/senders from parse_usps_digest.py. Triage summary posted to #email-triage per inbound trigger.
