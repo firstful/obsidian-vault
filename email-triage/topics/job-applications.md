@@ -5,6 +5,17 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-26 — Clover Health Greenhouse CandidateAutoReply application ack: Senior Software Engineer, Agentic AI (UID 2837)
+
+- **Date:** 2026-12-26T11:48:03Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Clover Health; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2837; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Clover Health!
+- **Message-Id:** <20261226114803.21250bd53aa23c0f@us.greenhouse-mail.io>
+- **UID:** 2837 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Software Engineer, Agentic AI** at **Clover Health**. Body (plain + HTML agree): "We received your application for the Senior Software Engineer, Agentic AI role" + "Our recruiting team is reviewing your application now. If your background looks like a strong match, a recruiter will be in touch about next steps. You don't need to do anything in the meantime." Includes Clover hiring-principles boilerplate and accommodations contact recruiting@cloverhealth.com. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (24,369 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327); `X-Mailgun-Variables` org_id 1868 / person_id 513705373 / silo_id 1, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe:` header present but EMPTY (anchored raw scan) with no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional submission ack, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). Dedupe: Message-Id `<20261226114803.21250bd53aa23c0f@us.greenhouse-mail.io>` and UID 2837 absent repo-wide pre-write (fresh-clone topic/index/unsubscribes grep = 0; Discord INBOX/2837 scan hits=0) → distinct event, own section. Same sender family as [[job-applications#2026-12-16 — Clover Health Greenhouse CandidateAutoReply application ack: Senior Software Engineer, Agentic AI (UID 2440)]] (different UID/Message-Id/date). No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-25 — Thank you for applying to NinjaOne — Staff Software Engineer, Java Architecture Team (UID 2815)
 
 - **Date:** 2026-12-25T18:18:06Z
