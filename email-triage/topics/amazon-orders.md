@@ -2451,3 +2451,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2b01371bd-8f651c49-7655-4467-9be0-79f58c86a8ee-000000@email.amazonses.com>
 - **UID:** 2827 (INBOX)
 - **Related notes:** [[amazon-orders]] (cancellation for order #112-9167374-1702606; no prior confirmation/shipped/delivered entries found for this order in vault at triage time)
+## 2026-12-26 — Amazon order confirmation: 5 items (1 Baby Products, 1 Holiday Storage, and 3 others), order #112-9167374-1702606, $51.18 (UID 2826)
+
+- **Date:** 2026-12-26T01:57:02Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 5 items: Baby Products, Holiday Storage, and more
+- **Summary:** Amazon order confirmation (transactional, auto-confirm@amazon.com). "Emilee, thanks for your order!" / Ordered. 5 items (categories as shown: 1 Baby Products, 1 Holiday Storage, and 3 others; item-level product names not extractable from fetched body). Ship to Emilee - PICKERINGTON, OH. Order #112-9167374-1702606. Grand Total $51.18 USD. ETA "Arriving Monday" (soft relative weekday only; no hard calendar date stated). Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a2b010d440-e423884f-0c03-4cd8-8821-31a018635f64-000000@email.amazonses.com>. No List-Unsubscribe / List-Unsubscribe-Post headers (transactional confirmation). Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe, no unsubscribes.md row.
+- **Action required:** no — informational order confirmation; no Rook action. Soft ETA => no calendar/purchase note.
+- **Message-ID:** <010001a2b010d440-e423884f-0c03-4cd8-8821-31a018635f64-000000@email.amazonses.com>
+- **UID:** 2826 (INBOX)
+- **Related notes:** [[amazon-orders]] (same order #112-9167374-1702606 as cancellation UID 2827 "Window Sealing Tape" cancelled successfully, not charged)
