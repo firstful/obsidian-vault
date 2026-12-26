@@ -1088,6 +1088,7 @@ tags: [email-triage, index]
   - 2026-12-05 — Sport Clips: "Sharp, stylish and all you. Thanks for visiting!" (UID 1925, promo/marketing, unsubscribed), action no → [[sport-clips#2026-12-05 — Sharp, stylish and all you. Thanks for visiting! (UID 1925)]]
   - 2026-12-12 — Sport Clips: "✂️ More than a haircut. We speak your language" (UID 2248, promo/marketing, unsubscribed), action no → [[sport-clips#2026-12-12 — ✂️ More than a haircut. We speak your language (UID 2248)]]
   - 2026-12-19 — Sport Clips: "Look your best between cuts" (UID 2573, promo/marketing, unsubscribed), action no → [[sport-clips#2026-12-19 — Look your best between cuts (UID 2573)]]
+  - 2026-12-26 — Sport Clips: "From Little Leagues to Legends" (UID 2840, promo/marketing, unsubscribed), action no → [[sport-clips#2026-12-26 — From Little Leagues to Legends (UID 2840)]]
 
 - [period-cramp-simulator](topics/period-cramp-simulator.md) — Period Cramp Simulator product-marketing promos (Shopify; marketing)
   - 2026-11-25 — "See it in action" product pitch, action no (UID 1492) → [[period-cramp-simulator#2026-11-25 — "See it in action"]]
