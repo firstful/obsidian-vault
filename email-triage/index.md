@@ -379,6 +379,7 @@ tags: [email-triage, index]
   - 2026-12-19 — Don’t Let Fees Hold You Back!: FUN PASS still paused, $10 fee threatened "within the next few days", action YES (update payment via Recurly, UID 2583) → [[chuck-e-cheese#2026-12-19 — Don’t Let Fees Hold You Back! (UID 2583)]]
 - [chipotle](topics/chipotle.md) — Chipotle Mexican Grill online pickup order confirmations/receipts (transactional)
   - 2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856), action no → [[chipotle#2026-12-03 — Chipotle order confirmation: Chicken Bowl + Carnitas Burrito, $31.15 (UID 1856)]]
+  - 2026-12-26 — Chipotle delivery order confirmation: Carnitas Bowl + Large Fresh Tomato Salsa, $23.92 (UID 2849), action no → [[chipotle#2026-12-26 — Chipotle delivery order confirmation: Carnitas Bowl + Large Fresh Tomato Salsa, $23.92 (UID 2849)]]
 - [chick-fil-a](topics/chick-fil-a.md) — Chick-fil-A mobile ordering/delivery receipts from one@email.chick-fil-a.com (transactional; no List-Unsubscribe)
   - 2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15, order #5965541 (UID 2403), action no → [[chick-fil-a#2026-12-15 — Chick-fil-A mobile ordering receipt: Family Style Meal, $52.15 (UID 2403)]]
   - 2026-12-23 — Chick-fil-A mobile ordering receipt: Chick-n-Strips Family Style Meal, $53.55, order #5988853 (UID 2722), action no → [[chick-fil-a#2026-12-23 — Chick-fil-A mobile ordering receipt: Chick-n-Strips Family Style Meal, $53.55 (UID 2722)]]
