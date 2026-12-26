@@ -505,6 +505,8 @@ tags: [email-triage, index]
   - 2026-12-01 — "Last chance: 30% off ends December 4", offer ends 2026-12-04, action no (UID 1720) → [[teamviewer#2026-12-01 — "Last chance: 30% off ends December 4" (UID 1720)]]
 - [ticketmaster](topics/ticketmaster.md) — Ticketmaster event-marketing newsletters (Salesforce Marketing Cloud; always advertising, never action-required)
 - [tonies](topics/tonies.md) — tonies® direct shop.tonies.com holiday/sale promos (SparkPost; marketing; to Emilee, no unsubscribe)
+- [twilio](topics/twilio.md) — Twilio / SendGrid / Segment platform & security notices (transactional/servicing)
+  - 2026-12-26 — Preparing your connections for post-quantum security (UID 2836), action yes (review PQC/TLS readiness if using Twilio/SendGrid/Segment) → [[twilio#2026-12-26 — Preparing your connections for post-quantum security (UID 2836)]]
   - 2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216), action no → [[tonies#2026-12-11 — tonies: "Stuff their stockings and save" (UID 2216)]]
   - 2026-12-13 — tonies: "Big savings, bigger stories" (UID 2284), action no → [[tonies#2026-12-13 — tonies: "Big savings, bigger stories" (UID 2284)]]
   - 2026-12-13 — tonies: "Our sale ends tomorrow!" (UID 2285), action no → [[tonies#2026-12-13 — tonies: "Our sale ends tomorrow!" (UID 2285)]]
