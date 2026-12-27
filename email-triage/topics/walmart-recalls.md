@@ -25,3 +25,15 @@ Product recall and safety notifications sent by Walmart regarding items that may
 - **UID:** 2469 (INBOX)
 - **Folder:** INBOX
 - **Classification:** relevant (product safety recall; choking hazard; possible prior purchase)
+
+## 2026-12-27 — Kroger recall notice: Malt-O-Meal Berry Cereal (choking hazard) (UID 2870)
+
+- **Date:** 2026-12-27T15:48:21Z
+- **Sender:** Kroger <email@e.krogermail.com> (to emileesutliff@gmail.com)
+- **Subject:** An Item You Purchased May Have Been Recalled
+- **Summary:** Kroger recall alert: an item purchased may have been recalled. Product Name: Malt O Meal Berry Cereal. Recall Reason: CHOKING HAZARD. Kroger states the item can be returned to any Kroger store for a full refund and offers contact channels for questions. No UPC, lot code, or quantity is stated in the email.
+- **Action required:** yes — check pantry for Malt-O-Meal Berry Cereal; do not consume if affected; return to any Kroger store for a full refund. Household action (Emilee/Reed) as applicable.
+- **Message-ID:** <b9454b43-6f07-4aff-96fa-668526fc2759@atl1s07mta1099.xt.local>
+- **UID:** 2870 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (product safety recall; choking hazard; possible prior purchase)
