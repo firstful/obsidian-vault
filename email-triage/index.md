@@ -874,6 +874,7 @@ tags: [email-triage, index]
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
   - 2026-12-26 — Elastic Greenhouse application ack, Principal Software Engineer I - CI/CD - Platform Engineering Productivity, action no (UID 2850) → [[job-applications#2026-12-26 — Thank you for applying to Elastic — Principal Software Engineer I - CI/CD - Platform Engineering Productivity (UID 2850)]]
   - 2026-12-27 — Affirm Greenhouse application ack, Senior Software Engineer, Backend (PBA - Core), action no (UID 2883) → [[job-applications#2026-12-27 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (PBA - Core) (UID 2883)]]
+  - 2026-12-27 — Boulevard Greenhouse application ack, AI Engineer, Customer Experience, action no (UID 2882) → [[job-applications#2026-12-27 — Thank You for Your Application with Boulevard! — AI Engineer, Customer Experience (UID 2882)]]
   - 2026-12-26 — Databricks Greenhouse application ack, Applied AI Architect, action no (UID 2851) → [[job-applications#2026-12-26 — Thank you for applying to Databricks — Applied AI Architect (UID 2851)]]
   - 2026-12-27 — Natera Greenhouse application ack, action no (UID 2884) → [[job-applications#2026-12-27 — Thank you for applying to Natera (UID 2884)]]
   - 2026-11-19 — DataGrail Greenhouse CandidateAutoReply submission ack → [[job-applications#2026-11-19 — DataGrail application submission acknowledgement (uid 1194)]]
