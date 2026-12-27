@@ -21,6 +21,17 @@ tags: [email-triage, job-applications]
 - [[job-applications#2026-12-19 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (AI Enablement) (UID 2587)]]
 - [[job-applications#2026-11-18 — Application received: Senior Software Engineer, Backend (Continuous Delivery) at Affirm (uid 1109)]]
 
+## 2026-12-27 — Thank you for applying to Natera (UID 2884)
+
+- **Date:** 2026-12-27T23:12:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Natera; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2884; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Natera
+- **Message-Id:** <20261227231204.d6badeb131473727@us.greenhouse-mail.io>
+- **UID:** 2884 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Natera**. Body (plain + HTML agree): "Reed, Thank you for applying to Natera. Your application has been received. If your application seems like a good fit for the position a member of the talent acquisition team will be in contact with you. Regards, Natera" plus the standard "Do not reply to this email. This email is sent from an unattended mailbox." note. No specific role named in the email. Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date. No attachments (10,907 B, multipart/alternative). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327); `X-Mailgun-Variables` org_id 4002119004 / person_id 176188794004 / silo_id 4, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe:` header present but EMPTY (anchored raw scan) with no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional submission ack, never unsubscribe (no unsubscribes.md row, even though To contains "reed" — recipient gate applies to promo only). Dedupe: Message-Id and UID 2884 absent repo-wide pre-write (fresh-clone topic/index grep = 0; Discord scan hits=0) → distinct event, own section. Prior Natera entry [[job-applications#2026-11-23 — Application received: Natera (uid 1356)]] is a different Message-Id/person_id/date (new application). No calendar/bills/purchases/money note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-26 — Thank you for applying to Databricks — Applied AI Architect (UID 2851)
 
 - **Date:** 2026-12-26T20:32:08Z
