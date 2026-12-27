@@ -281,3 +281,15 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 2865 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope metadata only: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+
+## 2026-12-27 — Mixtiles: "⌛ Final Hours: Make It a Year to Remember" (UID 2880)
+
+- **Date:** 2026-12-27T22:19:04Z
+- **Sender:** "Mixtiles" <hi@team.mixtiles.com> (to emileesutliff@gmail.com)
+- **Subject:** ⌛ Final Hours: Make It a Year to Remember
+- **Summary:** Mixtiles marketing promo (SparkPost bulk, mta1vrest.sd.prd.sparkpost Message-ID domain, known Mixtiles family). Subject pushes final-hours year-to-remember photo-tile offer. Promotional offer only — optional shopping, no bill/event/important fact. Classified from envelope/metadata (known Mixtiles promo family, UIDs 1576/1702/1820/1954/2232/2250/2260/2278/2297/2371/2494/2508/2531/2575/2598/2609/2627/2641/2662/2706/2770/2842/2865); no body fetch needed.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <05.5A.38314.8DE813B6@i-005a51d87d1b8317a.mta1vrest.sd.prd.sparkpost>
+- **UID:** 2880 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope metadata only: SPF/DKIM expected for team.mixtiles.com SparkPost family; full auth not fetched (promo, no-reed recipient, no unsubscribe action). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
