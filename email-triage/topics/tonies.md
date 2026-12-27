@@ -109,3 +109,16 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[tonies#2026-12-18 — tonies: "The littlest big deal of the year!" (UID 2544)]] (prior direct tonies Toniebox Lite promo, same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
 - **Classification:** promo/marketing.
 - **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (805 chars, HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
+
+## 2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871)
+
+- **Date:** 2026-12-27T17:31:17Z
+- **Sender:** tonies® <hello@shop.tonies.com> (to emilee.sutliff@gmail.com)
+- **Subject:** Start their collection with 50% off these Tonies.
+- **Summary:** Direct tonies promo (SparkPost `mta3vrest.sd.prd.sparkpost`, `clicks.tonies.com` tracking, Reply-To hello@tonies.com). Body: "Our End of Year Sale starts now. Start their listening journey for less. Save up to 50% on select Tonies + get an extra discount when you bundle!" with Creative Tonies and 100-day guarantee CTAs. 51,555 bytes raw, plain ~4,958 chars, HTML ~29,947 chars (raw), no attachments. Marketing only — optional purchase; no order, bill due date, or important household fact; no calendar/bills/purchases note.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <BC.53.24400.56B413B6@i-0e85fb8dc605c3e76.mta3vrest.sd.prd.sparkpost>
+- **UID:** 2871 (INBOX)
+- **Related notes:** [[tonies#2026-12-22 — tonies: "Big imaginations start with listening" (UID 2673)]] (prior direct tonies promo, same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
+- **Classification:** promo/marketing.
+- **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
