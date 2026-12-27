@@ -51,6 +51,8 @@ tags: [email-triage, index]
   - 2026-12-11 — Atlassian Bitbucket: [Correction] Workspace deletion notice from Dec 9 — deleted workspace reed_sutliff (UID 2220), action no → [[atlassian#2026-12-11 — [Correction] Workspace deletion notice from Dec 9 (UID 2220)]]
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
 - [airbnb](topics/airbnb.md) — Airbnb travel mail: booking confirmations/receipts and marketing trip picks (mixed; to Emilee)
+  - (UID 2873) 2026-12-27 — Airbnb confirmation code to Emilee (code not recorded), action YES (time-sensitive if requested; else review account security) → [[airbnb#2026-12-27 — Airbnb confirmation code (UID 2873)]]
+  - (UID 2876) 2026-12-27 — Airbnb receipt RC3SWREAAP: $585.20 paid (MC ••••2838) for Logan OH HM3C83929K (Jan 8-10 2027), action no → [[airbnb#2026-12-27 — Airbnb receipt: $585.20 paid for Logan OH stay (HM3C83929K) (UID 2876)]]
   - 2026-12-21 — Airbnb payment reminder: $585.20 to be charged 2026-12-24 (Logan OH stay, UID 2642), action no → [[airbnb#2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2791) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 Google Pay (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2800) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2800)]]
@@ -222,6 +224,7 @@ tags: [email-triage, index]
   - 2026-12-26 — Amazon return request confirmed: National Geographic Kids Microscope Toy, order #112-9927733-8331458, est. refund $21.34, drop off by Mon 2027-02-01 (Staples), action yes (UID 2828) → [[amazon-orders#2026-12-26 — Amazon return request confirmed: National Geographic Kids Microscope Toy, order #112-9927733-8331458, est. refund $21.34 (UID 2828)]]
   - 2026-12-26 — Amazon partial refund confirmed: 5PC Kids Luggage Set for Boys (Dinosaur), order #112-2132506-1391409, $20.16 to Amazon Balance, action no (UID 2832) → [[amazon-orders#2026-12-26 — Amazon partial refund confirmed: 5PC Kids Luggage Set for Boys (Dinosaur), order #112-2132506-1391409, $20.16 to Amazon Balance (UID 2832)]]
   - 2026-12-26 — Amazon shipped: 4 items (Christmas Tree Storage Bags, Sippy Cup Spouts, and more), order #112-9567228-3528219, Total $40.52, arriving tomorrow, discrepant invoice link (#112-9167374-1702606), action no (UID 2853) → [[amazon-orders#2026-12-26 — Amazon shipped: 4 items (Christmas Tree Storage Bags, Sippy Cup Spouts, and more) — order #112-9567228-3528219, Total $40.52, discrepant invoice link (UID 2853)]]
+  - 2026-12-27 — Amazon shipped: 1 item (Bath Toys), order #112-9167374-1702606, $10.66, arriving tomorrow, action no (UID 2877) → [[amazon-orders#2026-12-27 — Amazon shipped: 1 item (Bath Toys), order #112-9167374-1702606, $10.66, arriving tomorrow (UID 2877)]]
 
 - [walmart-orders](topics/walmart-orders.md) — Walmart.com transactional order/payment, delivery, and cancellation notices
   - 2026-11-19 — Walmart login verification code 862372 for Emilee (action YES, 15-min expiry) → [[security-alerts#2026-11-19 — Walmart verification code / login OTP (Emilee; UID 1203)]]
@@ -367,6 +370,7 @@ tags: [email-triage, index]
   - 2026-12-26 — Capital One security confirmation: passkey saved to 1Password created for Reed's online account 12/26/2026 3:12 p.m. ET (footer PKCRTE, no card/account stated); action no (UID 2848) → [[capital-one#2026-12-26 — Success: Passkey created (UID 2848)]]
   - 2026-12-26 — Capital One new-device sign-in alert (Mobile App on Android, Dec 26 15:12 EST); verify it was Reed; action YES (UID 2847) → [[capital-one#2026-12-26 — Did you sign in from a new device? (UID 2847)]]
   - 2026-12-26 — Quicksilver ...4809 declined (AIRBNB * HM3C83929K, $585.20, 2026-12-26 4:45 PM per body) because card not activated; action YES (UID 2856) → [[capital-one#2026-12-26 — Card declined: Card not activated (UID 2856)]]
+  - 2026-12-27 — New virtual card ending 2838 created for Quicksilver ...4809 (by you); verify if unexpected, action YES (UID 2872) → [[capital-one#2026-12-27 — New virtual card created for Quicksilver ...4809 (UID 2872)]]
 - [chase-credit-card](topics/chase-credit-card.md) — Chase credit card statement/billing notices (transactional)
   - 2026-12-04 — Credit card statement available (...8471), due 2026-12-28, min $402.00, balance $20,194.20, action YES (UID 1867) → [[chase-credit-card#2026-12-04 — Credit card statement available (...8471, due 2026-12-28)]]
 - [chase-credit-journey](topics/chase-credit-journey.md) — Chase Credit Journey credit-report alerts (e.g. past-due balance notices; review in Credit Journey for account-specific details)
@@ -691,6 +695,8 @@ tags: [email-triage, index]
   - 2026-12-16 — Wyze email verification code (code body-only, not recorded; action YES time-sensitive, expires 15 min) (UID 2464) → [[security-alerts#2026-12-16 — Wyze email verification code (UID 2464)]]
   - 2026-12-16 — Wyze new login detected (Pixel 8a, Ohio US; action conditional) (UID 2465) → [[security-alerts#2026-12-16 — Wyze new login detected (UID 2465)]]
   - 2026-12-26 — Airbnb new login from Airbnb App using Android (Pickerington US; action conditional) (UID 2854) → [[security-alerts#2026-12-26 — Airbnb new login from Airbnb App using Android (UID 2854)]]
+  - 2026-12-27 — Airbnb new payment method added (Mastercard 2838, Pickerington US; action conditional) (UID 2875) → [[security-alerts#2026-12-27 — Airbnb new payment method added (Mastercard 2838) (UID 2875)]]
+  - 2026-12-27 — Airbnb new login from Firefox using Linux (Pickerington US; action conditional) (UID 2874) → [[security-alerts#2026-12-27 — Airbnb new login from Firefox using Linux (UID 2874)]]
 - [samsclub](topics/samsclub.md) — Sam's Club member marketing, transactional order confirmations, verification codes & new-device sign-in notices
   - 2026-12-10 — Order delivery delayed, order 8000-0011-8924-681 (next 1-4 days), action no (UID 2129) → [[samsclub#2026-12-10 — Sam's Club order delivery delayed (UID 2129)]]
   - 2026-11-22 — Sign-in from new device (UID 1321) → [[samsclub#2026-11-22 — Sign-in from new device (UID 1321)]]

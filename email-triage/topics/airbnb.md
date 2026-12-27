@@ -103,3 +103,26 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]]
 - **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=WqJlahx5; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=Rf0ycpfu; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.46 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+## 2026-12-27 — Airbnb confirmation code (UID 2873)
+
+- **Date:** 2026-12-27T18:57:33Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Your confirmation code is [redacted]
+- **Summary:** Airbnb account confirmation/verification code email to Emilee. Body states "Here's your Airbnb code" and instructs never to share the code (Airbnb employees will never ask for it). A 6-digit confirmation code is present in subject and body; code not recorded here (no prior Airbnb OTP precedent in ledger). No booking, payment, or travel-change content.
+- **Action required:** yes (time-sensitive if Emilee requested this code; if not Emilee-requested, review Airbnb account security) — no Rook action
+- **UID / Message-ID:** 2873 (INBOX) / <wQ0f-VUBSrKJ_g64Xr-EoA@geopod-ismtpd-44>
+- **Related notes:** [[airbnb]]
+- **Classification:** relevant (transactional account security / verification code)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=WLOV6o3T; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=Q4b9cD35; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.54 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+
+## 2026-12-27 — Airbnb receipt: $585.20 paid for Logan OH stay (HM3C83929K) (UID 2876)
+
+- **Date:** 2026-12-27T19:05:09Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Your receipt from Airbnb
+- **Summary:** Airbnb receipt (RC3SWREAAP, 2026-12-27) for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (entire home/apt, 5 beds, 1 guest, host/listing room 711665083180847426), Jan 8-10 2027 (Fri-Sun, 2 nights), confirmation HM3C83929K. Price: $522.50 x 2 nights = $1,045.00 + $62.70 lodging tax = $1,107.70 USD total. Payment shown: Mastercard •••• 2838 charged $585.20 on 2026-12-27 2:05:02 PM EST; amount paid (USD) $585.20. Cancellation policy shown: cancel before 4:00 PM on January 1 for a partial refund; after that non-refundable. Same reservation as UID 1892/2642/2791/2800/2823/2855; this receipt indicates the previously failed $585.20 installment was paid (card shown as MC 2838, distinct from earlier notices naming MC 4317/Google Pay).
+- **Action required:** no (receipt/informational; confirms $585.20 payment recorded. Emilee may still want to confirm reservation status in Airbnb given prior failure notices.)
+- **UID / Message-ID:** 2876 (INBOX) / <rn7lBYxYSA6Kn82lsDXvZg@geopod-ismtpd-49>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional receipt/payment confirmation for existing booked stay)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=Perc7STx; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=vSc2rnE9; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.49 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).

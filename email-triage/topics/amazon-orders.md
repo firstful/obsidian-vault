@@ -2482,3 +2482,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2b43608a8-2fa469a6-4bf2-4c49-ba54-447c86de7a34-000000@email.amazonses.com>
 - **UID:** 2853 (INBOX)
 - **Related notes:** [[amazon-orders]] (body confirmation UID 2775 $9.60 1 item Hardware for #112-9567228-3528219 — 4 items/$40.52 exceeds it; invoice-link order #112-9167374-1702606 is confirmation UID 2826 / cancellation UID 2827)
+## 2026-12-27 — Amazon shipped: 1 item (Bath Toys), order #112-9167374-1702606, $10.66, arriving tomorrow (UID 2877)
+
+- **Date:** 2026-12-27T19:09:13Z
+- **Sender:** "Amazon.com" <shipment-tracking@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Shipped 1 item: Bath Toys
+- **Summary:** Amazon shipping notification (transactional, shipment-tracking@amazon.com). "Emilee, your package was shipped!" Tracker Ordered → Shipped → Out for delivery → Delivered. Ship to Emilee - PICKERINGTON, OH. Order #112-9167374-1702606. 1 item: Bath Toys (category/name as stated in subject/body; item-level product detail not extractable beyond "Bath Toys"). Total $10.66 USD. ETA "Arriving tomorrow" (soft relative; no hard date/time window stated). Track link references same order #112-9167374-1702606 (shipmentId NHxqRWTVh, packageIndex 0). Same order as confirmation UID 2826 (2026-12-26, 5 items, $51.18, "Arriving Monday") and cancellation UID 2827 (Window Sealing Tape cancelled, not charged) — this is a shipped leg for that order (1 item Bath Toys, $10.66). Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass (google forwarder 74.125.224.44 designated; SES client-ip 54.240.13.39), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a2b8e82dc4-5dd49304-1443-44cb-a288-ecd95e30d7e6-000000@email.amazonses.com>, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT (mail_auth_digest scan). Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe (transactional in any case), no unsubscribes.md row.
+- **Action required:** no — informational shipment notice; no Rook action. Soft ETA => no calendar/purchase note.
+- **Message-ID:** <010001a2b8e82dc4-5dd49304-1443-44cb-a288-ecd95e30d7e6-000000@email.amazonses.com>
+- **UID:** 2877 (INBOX)
+- **Related notes:** [[amazon-orders]] (same order #112-9167374-1702606 as confirmation UID 2826 $51.18 / cancellation UID 2827 "Window Sealing Tape")
