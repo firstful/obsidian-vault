@@ -5,6 +5,18 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-27 — Thank You for Your Application with Boulevard! — AI Engineer, Customer Experience (UID 2882)
+
+- **Date:** 2026-12-27T22:54:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Boulevard; Greenhouse via Mailgun, `X-Mailgun-Tag: action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker-instance=messaging-service/prod/use1/prod-oidc-subject=system:serviceaccount:greenhouse:prod-prod-s6-greenhouse:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Transport: messaging-service`, `X-Gh-Messaging-Service-Client: Greenhouse`)
+- **To:** sutliff.reed@gmail.com (INBOX/2882; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank You for Your Application with Boulevard!
+- **Message-Id:** <20261227225402.2dd49107ccd87f80@us.greenhouse-mail.io>
+- **UID:** 2882 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse application-submission acknowledgement; not promo/marketing, not a hiring decision, no security code, no deadline, no concrete date. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan of fetched headers/body: no `List-Unsubscribe:` header present.
+- **Summary:** Boulevard Recruiting Team acknowledgement for Reed's application to the **AI Engineer, Customer Experience** position. Body (plain + HTML agree): "Hi Reed! We're thrilled that you'd like to join us here at Boulevard! We appreciate your interest and the time you took to apply to the AI Engineer, Customer Experience position. We've received your application and are currently reviewing your experience and qualifications." Talent Acquisition personal review against job-description criteria (relevant experience, commitment, desire to join); if selected, team will reach out to schedule an introductory call; decision email always sent. Encourages following Boulevard LinkedIn (linkedin.com/company/boulevard/). Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327); `X-Gh-Mailer-Variables-Org-Id: 4001020006`, `X-Jellyfish-No-Auto-Response: 1`. No attachments (14,646 B, multipart/alternative). Dedupe: UID 2882, Message-Id fragment, and Boulevard absent from job-applications topic + index pre-write (fresh tip-synced clone dd1d40ba) → distinct event, own section. No calendar/bills/purchases/money companion note — no concrete date, deadline, or amount.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-27 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (PBA - Core) (UID 2883)
 
 - **Date:** 2026-12-27T23:03:05Z
