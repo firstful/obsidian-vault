@@ -14,3 +14,21 @@ tags: [email-triage, american-express, financial, legal]
 - action-required: no (informational legal notice; review the updated Terms if continued use is intended - notable for the clause restricting AI-agent credential-based access to the account)
 - message-id: <DC.D0.08064.7603EFA6@hpgplmomiw06>
 - unsubscribe: not performed (legal/transactional notice, not marketing - auto-unsubscribe gate does not apply despite To containing "reed"; no unsubscribe mechanism present anyway)
+
+## 2026-12-24 — Your American Express one-time verification code (UID 2797)
+- date: 2026-12-24T23:01:51Z
+- sender: American Express <AmericanExpress@welcome.americanexpress.com> - to reedsut@gmail.com, folder INBOX
+- subject: Your American Express one-time verification code
+- summary: One-time verification (OTP) code email from American Express, sent to reedsut@gmail.com. Metadata-only fetch via email-sync (GET /mail/2797); body/code value deliberately not reproduced in the ledger. Transactional security mail, not marketing — no List-Unsubscribe / List-Unsubscribe-Post headers present, so the auto-unsubscribe gate does not apply. Treat as a sign-in/verification attempt on the account; if Reed did not just request a code, review recent account activity. No calendar/bills note created (no concrete dated event).
+- action-required: no (informational/security notice — action only if the sign-in attempt was not Reed's; the code itself is short-lived and not stored here)
+- message-id: <D4.64.07376.F54AD2B6@hpnplmomiw07>
+- unsubscribe: not performed (transactional OTP, not marketing; no unsubscribe mechanism)
+
+## 2026-12-24 — You've frozen your Card (UID 2798)
+- date: 2026-12-24T23:07:27Z
+- sender: American Express <AmericanExpress@welcome.americanexpress.com> - to reedsut@gmail.com, folder INBOX
+- subject: You've frozen your Card
+- summary: Confirmation that Reed froze the American Express Card ending 032001 (account holder REED C SUTLIFF) from December 24, 2026 until December 31, 2026. New charges will be prevented; the Card automatically unfroze/unfreezes in 7 days. Only the selected Card is frozen. Recurring charges (subscriptions/monthly bills) are not impacted, and the Card can still be used for digital wallet transactions and some online purchases at merchants where the Card is on file. Unfreeze via online account if needed sooner; if the Card was lost/stolen, report it in the online account to order a replacement. Transactional account-servicing mail, not marketing: no List-Unsubscribe / List-Unsubscribe-Post / Precedence bulk headers (auth DKIM/SPF/DMARC pass, welcome.americanexpress.com), so no unsubscribe. No calendar note created (freeze window stated in-entry; no separate dated appointment/bill due date).
+- action-required: no (informational confirmation of a freeze Reed initiated; action only to unfreeze early or report lost/stolen)
+- message-id: <17.F2.08038.FA5AD2B6@hpgplmomiw07>
+- unsubscribe: not performed (transactional servicing confirmation, not marketing; no unsubscribe mechanism)

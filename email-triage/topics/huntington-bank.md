@@ -242,3 +242,80 @@ tags: [email-triage, huntington-bank]
 - **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...5864. The message says the statement contains important information, which may include changes to the account. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (Feedback-ID/X-SFMC-Stack/List-Help, second DKIM s1.y.mc.salesforce.com) but content is a transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce fbldkim1), SPF pass, DMARC pass (p=REJECT), ARC pass (google.com). No balance, statement period, or due date disclosed. HTML-only body.
 - **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...5864.
 - **Related:** [[Huntington Bank]] (money/institutions); similar prior statement notices for this account include UID 833 and UID 832 (2026-11-13, account ...5864).
+
+## 2026-12-18 — Statement Available (account ...3792, EMILEESUTLIFF@gmail.com)
+
+- **Date:** 2026-12-18T16:43:55Z (email dated 2026-12-18 10:43:55 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com (delivered to reed@ffilt.us via Cloudflare Email Routing)
+- **Subject:** Statement Available
+- **UID:** 2543 (INBOX, message-id `<dc25a3b8-9513-48f4-99ec-b88f01bd1b35@ind1s01mta0114.xt.local>`)
+- **Summary:** Transactional notice: a new electronic statement is available for the Huntington account ending in ...3792. The message says the statement contains important information, which may include changes to the account. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (Feedback-ID: ...:sfmktgcld, X-SFMC-Stack: 1, X-Job, List-Help only), but content is a transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce s=fbldkim1), SPF pass, DMARC pass (p=REJECT), ARC pass. No balance, statement period, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...3792.
+- **Related:** [[Huntington Bank]] (money/institutions); prior statement notices for this account: UID 1267 (2026-11-21, Emilee) and UID 1268 (2026-11-21, REEDSUT).
+
+## 2026-12-18 — Statement Available (account ...3792, REEDSUT@gmail.com)
+
+- **Date:** 2026-12-18T16:43:54Z (email dated 2026-12-18 10:43:54 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@GMAIL.COM (delivered to reed@ffilt.us via forwarding)
+- **Subject:** Statement Available
+- **UID:** 2542 (INBOX, message-id `<e2a8c5ae-c47a-41e0-9a80-dfb0a7778039@ind1s01mta0114.xt.local>`)
+- **Summary:** Transactional notice: the electronic statement for the Huntington account ending in ...3792 is now available at Huntington Online Banking. The message states the statement contains important information, which may include changes to the account. Review via the Huntington Mobile app or huntington.com. Auto-generated; do not reply. Salesforce Marketing Cloud bulk signals present (X-SFMC-Stack, Feedback-ID, List-Help, second DKIM s1.y.mc.salesforce.com) but the content is a transactional account notice, not marketing; no List-Unsubscribe header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + salesforce fbldkim1), SPF pass, ARC pass (google.com). No statement period, balance, or due date disclosed. HTML-only body.
+- **Action required:** yes — log in to Huntington (app or huntington.com) and review the new statement for account ending ...3792.
+- **Related:** [[Huntington Bank]] (money/institutions); prior statement notices for this account: UID 1267/1268 (2026-11-21, ...3792).
+
+## 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com)
+
+- **Date:** 2026-12-22T07:49:29Z (email dated 2026-12-22 01:49:29 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com (not a Reed mailbox; no unsubscribe gating)
+- **Subject:** 24-Hour Grace® is active.
+- **UID:** 2655 (INBOX, message-id `<a8e71fa6-6d7e-4ffa-b072-62dfe17c9dbe@ind1s01mta0116.xt.local>`)
+- **Summary:** Transactional NSF/overdraft notice: the balance in the account nicknamed GROCER was too low yesterday to cover some check and/or electronic (ACH) transactions promised for payment, so 24-Hour Grace gives extra time to cover them. Huntington asks the customer to log into huntington.com or the app, review the account, and cover the total of possible returned transactions plus any new or pending transactions. Notes the $50 Safety Zone (waives overdraft fees and pays possible returned transactions when overdraw is $50 or less) and that the account will be automatically closed if it stays negative in any amount for 60 days. Also gives the right to change overdraft options under Profile > Overdraft Options, and a support line (800) 480-2265. No amount, account ending, or due date is disclosed. Salesforce Marketing Cloud bulk signals present (x-job, Feedback-ID: ...:sfmktgcld, List-Help only) but the content is a transactional account notice, not marketing; no List-Unsubscribe/List-Unsubscribe-Post header, never unsubscribe. HTML-only body; auto-generated, do not reply.
+- **Action required:** yes — the household needs to log in to Huntington, review the GROCER account, and fund it to cover the returned/NSF transactions today (the 24-hour window is already running), or adjust overdraft options.
+- **Related:** [[Huntington Bank]] (money/institutions); first 24-Hour Grace/NSF notice in this ledger (prior Huntington entries are statement-available and login/2FA notices).
+
+## 2026-12-22 — 24-Hour Grace® is active (NSF notice, acct HOUCHK, REEDSUT@gmail.com) (UID 2654)
+
+- **Date:** 2026-12-22T07:47:59Z (email dated 2026-12-22 01:47:59 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@GMAIL.COM (delivered to reed@ffilt.us via forwarding)
+- **Subject:** 24-Hour Grace® is active.
+- **UID:** 2654 (INBOX, message-id `<4b15f001-a01a-4ef7-8e7d-51de86183db7@ind1s01mta0115.xt.local>`)
+- **Summary:** Transactional NSF/overdraft notice: the balance in the account nicknamed HOUCHK was too low yesterday to cover some check and/or electronic (ACH) transactions promised for payment (returned/NSF), so 24-Hour Grace gives more time to cover them. Huntington asks the customer to log into huntington.com or the app, review the account, and cover the total of possible returned transactions plus any new or pending transactions. Notes the $50 Safety Zone (waives overdraft fees and pays possible returned transactions when overdraw is $50 or less) and that the account will be automatically closed if it stays negative in any amount for 60 days. Also offers overdraft-option changes under Profile > Overdraft Options and a support line (800) 480-2265. No amount, account ending, or due date is disclosed. Salesforce Marketing Cloud bulk envelope (X-SFMC-Stack, x-job, Feedback-ID: ...:sfmktgcld, List-Help) but the content is a transactional account notice, not marketing; no List-Unsubscribe/List-Unsubscribe-Post header, never unsubscribe. Auth: SPF pass (bounce.email.huntington.com), DKIM pass (email.huntington.com s=200608 + s1.y.mc.salesforce.com fbldkim1), ARC pass (google.com). HTML-only body; auto-generated, do not reply.
+- **Action required:** yes — log in to Huntington, review the HOUCHK account, and fund it today to cover the returned/NSF transactions (the 24-hour window is already running), or adjust overdraft options.
+- **Related:** [[Huntington Bank]] (money/institutions); same-campaign companion notice UID 2655 (2026-12-22, acct GROCER, EMILEESUTLIFF@gmail.com).
+
+## 2026-12-22 — Huntington (Notice Available) (secure message)
+
+- **Date:** 2026-12-22T10:05:04Z (email dated 2026-12-22 05:05:04 -0500)
+- **Sender:** HuntingtonOnline@huntington.com
+- **To:** EMILEESUTLIFF@GMAIL.COM (not a Reed mailbox; no unsubscribe gating)
+- **Subject:** Huntington (Notice Available)
+- **UID:** 2658 (INBOX, message-id `<2804c2$1dt8k1@gw3web.dmz.hban.us>`)
+- **Summary:** Transactional secure-message notification: Huntington has sent a secure message regarding the customer's account information. To read it, log in to huntington.com, go to the top of The Hub, and select Messages > Other Messages. Support line (877) 932-2265. No account ending, amount, or topic of the notice is disclosed in the email; the body is boilerplate plus a confidentiality footer. Not marketing; no List-Unsubscribe/List-Unsubscribe-Post header, never unsubscribe. Plain-text body only (single text/plain part, no hrefs). Auto-generated; do not reply.
+- **Action required:** yes -- log in to Huntington (huntington.com or the app), open The Hub > Messages > Other Messages, and read the secure message on the account to see what it says.
+- **Related:** [[Huntington Bank]] (money/institutions); same-day Huntington notices UID 2655 (24-Hour Grace, acct GROCER, EMILEESUTLIFF@gmail.com) and UID 2654 (24-Hour Grace, acct HOUCHK, REEDSUT@gmail.com) -- different subtypes, dedupe by UID/Message-Id.
+
+## 2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BILLS, EMILEESUTLIFF@gmail.com)
+
+- **Date:** 2026-12-24T07:28:43Z (email dated 2026-12-24 01:28:43 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** EMILEESUTLIFF@gmail.com (not a Reed mailbox; no unsubscribe gating)
+- **Subject:** 24-Hour Grace® is active.
+- **UID:** 2756 (INBOX, message-id `<a778dbfe-6957-4e3c-9852-10199aa2eba9@ind1s01mta0115.xt.local>`)
+- **Summary:** Transactional NSF/overdraft notice: the balance in the account nicknamed BILLS was too low yesterday to cover some check and/or electronic (ACH) transactions promised for payment (returned/NSF), so 24-Hour Grace gives more time to cover them. Huntington asks the customer to log into huntington.com or the app, review the account, and cover the total of possible returned transactions plus any new or pending transactions today. Notes the $50 Safety Zone (waives overdraft fees and pays possible returned transactions when overdraw is $50 or less) and that the account will be automatically closed if it stays negative in any amount for 60 days. Also offers overdraft-option changes under Profile > Overdraft Options and a support line (800) 480-2265. No amount, account ending, or due date is disclosed. Salesforce Marketing Cloud bulk envelope (Feedback-ID: ...:sfmktgcld) but the content is a transactional account notice, not marketing; no List-Unsubscribe/List-Unsubscribe-Post header, never unsubscribe. HTML-only body; auto-generated, do not reply.
+- **Action required:** yes — log in to Huntington, review the BILLS account, and fund it today to cover the returned/NSF transactions (the 24-hour window is already running), or adjust overdraft options.
+- **Related:** [[Huntington Bank]] (money/institutions); same-campaign companion notices UID 2655 (2026-12-22, acct GROCER, EMILEESUTLIFF@gmail.com) and UID 2654 (2026-12-22, acct HOUCHK, REEDSUT@gmail.com).
+
+## 2026-12-24 — 24-Hour Grace® is active (NSF notice, acct BLLCHK, REEDSUT@gmail.com)
+
+- **Date:** 2026-12-24T07:28:09Z (email dated 2026-12-24 01:28:09 -0600)
+- **Sender:** Huntington Bank <HuntingtonOnline@email.huntington.com>
+- **To:** REEDSUT@GMAIL.COM (delivered to reed@ffilt.us via forwarding)
+- **Subject:** 24-Hour Grace® is active.
+- **UID:** 2755 (INBOX, message-id `<8e850af2-1adf-431e-a994-ea658dc77566@ind1s01mta0115.xt.local>`)
+- **Summary:** Transactional NSF/overdraft notice: the balance in the account nicknamed BLLCHK was too low yesterday to cover some check and/or electronic (ACH) transactions promised for payment (returned/NSF), so 24-Hour Grace gives more time to cover them. Huntington asks the customer to log into huntington.com or the app today, review the account, and cover the total of possible returned transactions plus any new or pending transactions. Notes the $50 Safety Zone (waives overdraft fees and pays possible returned transactions when overdraw is $50 or less) and that the account will be automatically closed if it stays negative in any amount for 60 days. Also offers overdraft-option changes under Profile > Overdraft Options and a support line (800) 480-2265. No amount, account ending, or due date is disclosed. Salesforce Marketing Cloud bulk envelope (Feedback-ID: 10956480:47102812:207.67.38.53:sfmktgcld) but the content is a transactional account notice, not marketing; no List-Unsubscribe/List-Unsubscribe-Post header, never unsubscribe. Auth: DKIM pass (email.huntington.com s=200608 + s1.y.mc.salesforce.com fbldkim1), SPF pass, DMARC pass (policy=reject), ARC pass (google.com). HTML-only body; auto-generated, do not reply.
+- **Action required:** yes — log in to Huntington today, review the BLLCHK account, and fund it to cover the returned/NSF transactions (the 24-hour window is already running), or adjust overdraft options.
+- **Related:** [[Huntington Bank]] (money/institutions); prior 24-Hour Grace/NSF notices UID 2654 (2026-12-22, acct HOUCHK, REEDSUT@gmail.com) and UID 2655 (2026-12-22, acct GROCER, EMILEESUTLIFF@gmail.com) — same subtype, different account/UID; dedupe by UID/Message-Id.

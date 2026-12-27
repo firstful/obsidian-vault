@@ -23,3 +23,7 @@ tags: [calendar, bills, medical, mychart, osu-wexner]
 - **Prior context:** same account had overdue payment plan notice on 2026-11-16 (UID 995, $158.00 due / $395.08 remaining, autopay suspended) — see [[calendar/2026-11-16 - OSU Wexner payment plan overdue]].
 - **Action:** Review in MyChart; confirm why plan was canceled; pay balance or reinstate/make payment arrangements as needed. Contact: 614-293-2100.
 - **Related:** [[medical-appointments]], [[billing]]
+
+## Updates
+
+- 2026-12-16: MyChart statement past-due notice for account ending 1929: **$485.08 past due** (no due date stated; this is the statement's past-due amount, not the full account balance). Source: UID 2468 → [[billing#2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929) (UID 2468)]].

@@ -42,3 +42,64 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **UID:** 1893 (INBOX)
 - **Related notes:** [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=express.airbnb.com header.s=s1 header.b=PxMtZ7KX; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=ISlf2GDI; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 209.85.128.171 as permitted sender). No List-Unsubscribe/Precedence/List-Id/Feedback-ID. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe.
+
+## 2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)
+
+- **Date:** 2026-12-21T22:26:23Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Reminder: $585.20 will be charged on December 24
+- **Summary:** Airbnb payment reminder for the previously booked Logan, OH stay "Hocking Hills Family Cabin w/ Theater & Disc Golf!" (host Sarah, room 711665083180847426). Second installment of $585.20 scheduled to auto-charge to Mastercard 4317 on 2026-12-24 (first $522.50 paid 2026-12-04; total $1,107.70). Airbnb asks the card be up to date; early payment possible before Dec 24. No new amount, date change, or problem stated.
+- **Action required:** no (automatic charge; only act if card 4317 details change)
+- **Message-ID:** <YA6pxeEqRQikeV19-sUMSg@geopod-ismtpd-126>
+- **UID:** 2642 (INBOX)
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing reminder; matches booking UID 1892 payment schedule)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1; dkim=pass header.d=sendgrid.info header.s=smtpapi; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass. List-Unsubscribe: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (and transactional anyway).
+
+## 2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)
+
+- **Date:** 2026-12-24T21:43:16Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Action needed: Pay for your Logan trip
+- **Summary:** Airbnb payment-failure notice for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (host Sarah, reservation HM3C83929K, Jan 8-10 2027; same booking as UID 1892/2642). Charge of $585.20 USD to Mastercard 4317 did not go through on Thu, 2026-12-24. Airbnb says to update payment details before 2026-12-31 to keep the trip on track; after that they will need to cancel the reservation. Help/contact code: HM3C83929K.
+- **Action required:** yes (Emilee — update Airbnb payment method for HM3C83929K before 2026-12-31 or reservation may be canceled; no Rook action)
+- **UID / Message-ID:** 2791 (INBOX) / <sQyezpA-Ru-4sB4r4Huprw@geopod-ismtpd-103>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=Y1O+lOdV; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=yjcsgRFZ; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.54 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+
+## 2026-12-24 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2800)
+
+- **Date:** 2026-12-24T23:09:32Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Action needed: Pay for your Logan trip
+- **Summary:** Airbnb payment-failure notice for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (entire home/apt hosted by Sarah, room 711665083180847426, reservation HM3C83929K, Jan 8-10 2027; same booking as UID 1892/2642). $585.20 USD did not go through on Thu, 2026-12-24 — this notice states the attempt was to Google Pay (distinct from UID 2791 at 21:43:16Z, which stated Mastercard 4317). Airbnb says "UPDATE YOUR PAYMENT DETAILS OR YOUR TRIP WILL BE CANCELED" and to update before Dec 31, 2026 to keep the trip on track; after that they will need to cancel the reservation. Reservation code HM3C83929K.
+- **Action required:** yes (Emilee — update Airbnb payment details for HM3C83929K before 2026-12-31 or reservation may be canceled; no Rook action)
+- **UID / Message-ID:** 2800 (INBOX) / <5kTU0d1JSIuRGE_Vyup6OA@geopod-ismtpd-116>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=J9l0c+sv; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=JYaWjBjG; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.51 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional anyway).
+
+## 2026-12-26 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2823)
+
+- **Date:** 2026-12-26T01:09:30Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Action needed: Pay for your Logan trip
+- **Summary:** Airbnb payment-failure notice for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (entire home/apt hosted by Sarah, room 711665083180847426, reservation HM3C83929K, Jan 8-10 2027; same booking as UID 1892/2642). $585.20 USD did not go through to Google Pay (attempt shown as Fri, 2026-12-25). Airbnb says "UPDATE YOUR PAYMENT DETAILS OR YOUR TRIP WILL BE CANCELED" and to update before Dec 31, 2026 to keep the trip on track; after that they will need to cancel the reservation. Distinct notice from UID 2791 (2026-12-24, stated Mastercard 4317, failed 2026-12-24) and UID 2800 (2026-12-24, stated Google Pay, failed 2026-12-24) — same reservation/amount/deadline but different UID/Message-ID and different attempt-date wording; not merged.
+- **Action required:** yes (Emilee — update Airbnb payment details for HM3C83929K before 2026-12-31 or reservation may be canceled; no Rook action)
+- **UID / Message-ID:** 2823 (INBOX) / <L8kvDdUXRdCLEZTCb-gEUA@geopod-ismtpd-15>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=sEQpQ2x7; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=nfa5Ib+B; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.45 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+
+## 2026-12-26 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2855)
+
+- **Date:** 2026-12-26T21:45:38Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Action needed: Pay for your Logan trip
+- **Summary:** Airbnb payment-failure notice for Emilee's existing Logan, OH stay "HOCKING HILLS FAMILY CABIN W/ THEATER & DISC GOLF!" (entire home/apt hosted by Sarah, room 711665083180847426, reservation HM3C83929K, Jan 8-10 2027; same booking as UID 1892/2642). $585.20 USD did not go through to Google Pay (unable to process payment on Sat, December 26, 2026). Airbnb says "UPDATE YOUR PAYMENT DETAILS OR YOUR TRIP WILL BE CANCELED" and to update before Dec 31, 2026 to keep the trip on track; after that they will need to cancel the reservation. Distinct notice from UID 2791 (2026-12-24, stated Mastercard 4317), UID 2800 (2026-12-24, stated Google Pay), and UID 2823 (2026-12-26, stated Google Pay, attempt shown Fri 2026-12-25) — same reservation/amount/deadline but different UID/Message-ID and different attempt-date wording; not merged.
+- **Action required:** yes (Emilee — update Airbnb payment details for HM3C83929K before 2026-12-31 or reservation may be canceled; no Rook action)
+- **UID / Message-ID:** 2855 (INBOX) / <-xt_r6KeSXincIJRDvmiow@geopod-ismtpd-51>
+- **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]]
+- **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=WqJlahx5; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=Rf0ycpfu; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.46 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).

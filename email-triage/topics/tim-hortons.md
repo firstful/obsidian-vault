@@ -69,3 +69,16 @@ tags: [email-triage, tim-hortons]
 - **Auth:** DKIM pass (header.d=noreply.timhortons.ca, s=timhortons), SPF pass, DMARC pass (policy=reject) header.from=timhortons.ca, ARC pass (google.com i=2). Forwarded via Gmail → Namecheap relay.
 - **Auto-unsubscribe:** not applicable — classified relevant/transactional; the recipient-based gate does not apply even though To contains "reed". No unsubscribe attempt performed.
 - **Related notes:** [[tim-hortons]], sibling receipts [[tim-hortons#2026-11-19 — Tim Hortons delivery order receipt: $35.90 (UID 1175)]], [[tim-hortons#2026-11-20 — Tim Hortons delivery order receipt: $33.73 (UID 1236)]], [[tim-hortons#2026-11-27 — Tim Hortons delivery order receipt: $30.36 (UID 1562)]] and [[tim-hortons#2026-12-11 — Tim Hortons delivery order receipt: $30.77 (UID 2191)]]
+
+## 2026-12-24 — Tim Hortons delivery order receipt: $24.34 (UID 2776)
+
+- **UID:** 2776 (INBOX)
+- **Date:** 2026-12-24T15:48:49Z (order placed Thu, Dec 24, 2026)
+- **Sender:** Tim Hortons <noreply@noreply.timhortons.ca> (To: reedsut@gmail.com, forwarded via Gmail `caf_=ingest=ffilt.us` → reed@ffilt.us)
+- **Subject:** Thanks for your order
+- **Summary:** Transactional Tims Rewards delivery-order receipt. Order #9168, $24.34, placed 12/24/2026 for delivery to 12703 Stonecreek Drive, Pickerington, OH 43147 (from store 1085 Hill Rd N, Pickerington, OH 43147-8666, 614-660-0082; delivery phone +161****7333 as printed). Items: 1× Donuts Dozen $16.67, 1× Large Iced Coffee Original $4.73 (1.5 Cream $0.00, Extra Cane Sugar Syrup $0.00); Rewards Discount -$4.73; Subtotal $16.67, Delivery Fee $1.99, Service Fee $2.68, Tax $0.00, Tip $3.00 → **Total $24.34**. Bilingual FR/EN body repeats the same receipt several times; no attachments. Carries a Tims Rewards loyalty footer + communication-preference/unsubscribe links (`unsubscribe.promo.timhortons.ca/lp/confirm` landing) but the payload is a genuine itemized order receipt, not marketing copy — same class as the UID 1175/1236/1562/2191/2252 siblings. Transactional receipt, not a promo subscription.
+- **Action required:** no (receipt only; no order issue, refund or follow-up requested)
+- **Message-ID:** `<ozviGYsKfs5yTY5tVnPaeOA2ZxfiiP9R@noreply.timhortons.ca>`
+- **Auth:** DKIM pass (header.d=noreply.timhortons.ca, s=timhortons), SPF pass, DMARC pass (policy=reject) header.from=timhortons.ca, ARC pass (google.com i=2). Forwarded via Gmail → Namecheap relay.
+- **Auto-unsubscribe:** not applicable — classified relevant/transactional; the recipient-based gate does not apply even though To contains "reed". No unsubscribe attempt performed.
+- **Related notes:** [[tim-hortons]], sibling receipts [[tim-hortons#2026-11-19 — Tim Hortons delivery order receipt: $35.90 (UID 1175)]], [[tim-hortons#2026-11-20 — Tim Hortons delivery order receipt: $33.73 (UID 1236)]], [[tim-hortons#2026-11-27 — Tim Hortons delivery order receipt: $30.36 (UID 1562)]], [[tim-hortons#2026-12-11 — Tim Hortons delivery order receipt: $30.77 (UID 2191)]] and [[tim-hortons#2026-12-12 — Tim Hortons delivery order receipt: $28.74 (UID 2252)]]

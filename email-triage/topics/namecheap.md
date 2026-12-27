@@ -6,6 +6,16 @@ tags: [email-triage, namecheap]
 
 # Namecheap — account, domain verification, order/billing & Private Email mail
 
+## 2026-12-22 — Private Email auto-renewal payment failed (ffilt.us) (UID 2659)
+
+- Date: 2026-12-22 11:27 UTC
+- UID: 2659 (INBOX) · message-id: <9g63VcmWSVyx3EwpZvkJBg@geopod-ismtpd-98>
+- Sender: Namecheap Support <support@namecheap.com>
+- To: reedsut+namecheap@gmail.com (delivered to reed@ffilt.us via ingest)
+- Subject: Sorry, we couldn’t auto-renew your subscription
+- Summary: Namecheap says it tried to renew the **Private Email** subscription for **ffilt.us** and could not process the payment. The email asks Reed to update payment details (or renew manually if starting a new plan). Subscription details printed: plan name `Private-launch`, domain `ffilt.us`, expiration date **Jan 16, 2027**, subscribed on Jan 16, 2023, billing period 12 months, renewal price **$14.88** (*applicable fees and taxes may apply). Namecheap states that if the subscription is not renewed manually, it will attempt payment **one more time**. Suggested causes listed: lack of funds in the Namecheap account, outdated card details or insufficient balance, or new RBI regulations for Indian banks. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers, and the links are `mailtrackemailout1.namecheap.com` click trackers — transactional billing notice, so the auto-unsubscribe gate does NOT apply despite the To address containing "reed". Follow-up to the 2026-12-11 expired-card warning (UID 2182); tracked in [[calendar/2026-12-17 - Update Namecheap expired credit card before ffilt.us Private Email auto-renewal]].
+- Action required: yes (Reed must update the card/payment method or renew manually in the Namecheap account before the retry / Jan 16, 2027 expiry; no Rook action)
+
 ## 2026-12-11 — Expired credit card blocks auto-renewal (privateemail-launch for ffilt.us) (UID 2182)
 
 - Date: 2026-12-11 03:03 UTC
@@ -54,3 +64,13 @@ tags: [email-triage, namecheap]
 - Summary: Launch announcement for the new Namecheap Private Email mobile app (iOS + Android) — pitches AI email drafts, customizable swipe actions and offline mode, with App Store / Google Play download links, a "View in browser" header and a 24/7-support footer. No account, billing, renewal, security, or deadline content. Bulk-mail fingerprint (Iterable Feedback-ID 27997872:20959647:9775:iterable) consistent with a marketing blast from Namecheap's ESP.
 - Action required: no (product marketing; nothing to do — no reply, renewal or link needed)
 - Notes: Backfilled 2026-11-11 (message stored 2026-11-10 21:38Z during a triage outage; 48,851 bytes, no attachments, HTML+plain). Distinct campaign from the earlier pesupport "Reminder: Private Email webmail is changing" notice (tracked only in the unsubscribes table) — different subject and message-id. No unsubscribe performed (backfill run).
+
+## 2026-12-23 — Keep your plan active: Private Email grace period ends 2026-12-25 (UID 2728)
+
+- Date: 2026-12-23 21:50 UTC (22:50 +0100)
+- UID: 2728 (INBOX) · message-id: <20261223223915.9971E9BCCFCFC432@noreply.sginet.it>
+- Sender: Renewal Team <notif@noreply.sginet.it>
+- To: reed@ffilt.us
+- Subject: Keep your plan active
+- Summary: Namecheap Private Email subscription notice for the ffilt.us domain. HTML-only body (no plain part; 3,429 bytes HTML) states the current subscription period **ended 25/11/2026** and a **30-day grace period** is active: the mailbox can be renewed **before 25/12/2026**. If the grace period ends without renewal the subscription may enter a **redemption stage**, where restoring service requires contacting support and some items (calendar entries, contacts) may no longer be available; if not restored it is eventually closed and associated data removed. Support contact given as help@namecheap.com. No `List-Unsubscribe` / `List-Unsubscribe-Post` headers and a "This is a service notification about your subscription" footer — transactional servicing notice, so the auto-unsubscribe gate does NOT apply despite the To address containing "reed". Third notice in the same renewal thread as UID 2182 (expired card, 2026-12-11) and UID 2659 (auto-renew payment failed, 2026-12-22); no amount printed in this message. Deadline tracked in [[calendar/2026-12-25 - Renew ffilt.us Private Email before grace period ends]].
+- Action required: yes (Reed must renew/pay the Private Email subscription for ffilt.us before 2026-12-25 or risk redemption-stage recovery with possible loss of calendar entries/contacts; no Rook action)

@@ -27,3 +27,25 @@ tags: [email-triage, cloudflare]
 - Summary: Cloudflare (Stripe) billing notice that the Mastercard ending in **4772** on file expires at the end of December 2026; asks to update the payment method before expiry to avoid interruption. Includes a Stripe billing-session link to update the card. Transactional billing notice (no `List-Unsubscribe`); auth clean (DKIM notify.cloudflare.com + amazonses.com, SPF/DMARC pass). To contains "reed" but the auto-unsubscribe gate does NOT apply to transactional mail — no unsubscribe attempted.
 - Action required: yes — update the card on file via the Cloudflare/Stripe billing portal before the card expires at month end. Deadline tracked in [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]].
 - Related notes: [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
+
+## 2026-12-18 — Cloudflare ESA/SSA and Privacy Policy update (effective 2027-01-15) (UID 2562)
+
+- Date: 2026-12-18 23:44 UTC
+- UID: 2562 (INBOX) · message-id: <oqOrI7XxsuIlj86dnOrUJyPsEx4pYHbAkMNe@notify.cloudflare.com>
+- Sender: Cloudflare <noreply@notify.cloudflare.com>
+- To: reedsut@gmail.com
+- Subject: Updates to our Terms and Privacy Policy
+- Summary: Cloudflare legal notice that the Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy are being updated, effective **2027-01-15**. States the changes won't affect how Reed uses Cloudflare and don't change privacy commitments or personal-data handling; links to the blog post and the updated ESA/SSA/Privacy Policy pages for review. Legal/transactional notice: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` in the raw message; auth clean (DKIM notify.cloudflare.com s=cf-bounce + cloudflare-smtp.com, SPF pass, DMARC pass). To contains "reed" but the auto-unsubscribe gate does NOT apply to transactional mail — no unsubscribe attempted.
+- Action required: no (review optional; no response needed). Effective date tracked in [[calendar/2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]].
+- Related notes: [[calendar/2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]]
+
+## 2026-12-25 — Automatic SSL/TLS upgrades for your domain (arewefucked.xyz) (UID 2807)
+
+- Date: 2026-12-25 04:46 UTC
+- UID: 2807 (INBOX) · message-id: <XrCF9vGUZYRAZaN9CH0Hr15ofQDJNWBAqoKq@notify.cloudflare.com>
+- Sender: Cloudflare <noreply@notify.cloudflare.com>
+- To: reedsut@gmail.com
+- Subject: Automatic SSL/TLS upgrades for your domain
+- Summary: Cloudflare notice that Automatic SSL/TLS upgrades were applied for domain **arewefucked.xyz** (encryption mode upgraded from **Full** to **Strict**). Links to dashboard SSL/TLS page for the zone. Notes automatic upgrades are enabled and can be reviewed/disabled in SSL/TLS settings. Transactional service/security notice; no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk observed. Auth clean (DKIM notify.cloudflare.com cf-bounce + cloudflare-smtp.com, SPF pass, DMARC pass, ARC pass). To contains "reed" but auto-unsubscribe gate does NOT apply to transactional mail — no unsubscribe attempted.
+- Action required: no (informational; confirms stricter origin TLS. Review only if origin cert/SSL mode causes issues).
+- Related notes: [[cloudflare#2026-11-23 — arewefucked.xyz is active on Cloudflare (Free plan) (UID 1344)]]

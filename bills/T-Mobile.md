@@ -18,9 +18,9 @@ Wireless account (account ending 2020). Monthly bill, AutoPay active.
 
 ## Current Bill
 
-- Bill ready: 2026-11-23 (email UID 1367)
+- Bill ready: 2026-12-23 (email UID 2714; prior notice UID 1367)
 - **Amount due:** $22.60 USD
-- **AutoPay withdrawal scheduled:** 2026-12-10 via MasterCard ending 4772
+- **AutoPay withdrawal scheduled:** 2027-01-10 via MasterCard ending 4772
 - **Status:** upcoming autopay; no manual payment required if AutoPay clears
 
 ## Payment

@@ -79,3 +79,28 @@ tags: [email-triage, freedom-mortgage]
 - **Action required:** yes (log in to the Freedom Mortgage portal to review the statement)
 - **Classification:** relevant (transactional statement-available notice, important financial fact) — not promo. Auto-unsubscribe gate does NOT apply: although To contains "reed", this is servicing mail with no unsubscribe mechanism and no marketing payload.
 - **Related notes:** [[freedom-mortgage]]
+
+## 2026-12-18 — Freedom Mortgage: mortgage/billing statement now available (UID 2549)
+
+- **Date:** 2026-12-18T18:54:59Z (header: Fri, 18 Dec 2026 18:54:59 +0000)
+- **Sender:** noreply@email.freedommortgagepaperless.com ("Freedom Mortgage No Reply")
+- **To:** REEDSUT@GMAIL.COM (forwarded: Return-Path `reedsut+caf_=ingest=ffilt.us@gmail.com` → `Delivered-To: reed@ffilt.us`)
+- **Folder/UID:** INBOX/2549
+- **Message-ID:** <YGmFHjOHQ-y2nLyRWHdJnQ@geopod-ismtpd-121>
+- **Subject:** REED, your mortgage statement is ready
+- **Summary:** Transactional notice that the monthly billing statement for the mortgage loan ending in **0185** is now available (statement date **December 16, 2026**). Body: "Please log in to review" / "Your Billing Statement is Now Available", with FAQ / UPDATE MY INFO / LOGIN CTAs (SendGrid tracking links) and customer-care phone 855-690-5900. No amount, due date, escrow figure, or account-specific ask stated. Auth clean (DKIM pass `header.d=email.freedommortgagepaperless.com` + sendgrid.info, SPF pass, DMARC pass); SendGrid relay (`geopod-ismtpd-121`). No `List-Unsubscribe`, `List-Unsubscribe-Post`, `Precedence: bulk`, `List-Id`, or footer unsubscribe link anywhere in the message.
+- **Action required:** yes (log in to the Freedom Mortgage portal to review the statement)
+- **Classification:** relevant (transactional statement-available notice, important financial fact) — not promo. Auto-unsubscribe gate does NOT apply: although To contains "reed", this is servicing mail with no unsubscribe mechanism and no marketing payload.
+- **Related notes:** [[freedom-mortgage]]
+
+## 2026-12-24 — Freedom Mortgage: security education advisory — scams/phishing protection (UID 2795)
+
+- **Date:** 2026-12-24T22:56:44Z (header: Thu, 24 Dec 2026 16:56:44 -0600)
+- **Sender:** marketing.department@email-freedommortgage.com (Freedom Mortgage Corporation)
+- **To:** reedsut+fmort@gmail.com (forwarded; Delivered-To: reed@ffilt.us)
+- **Folder/UID:** INBOX/2795
+- **Message-ID:** <98ba37c7-d6a1-4a86-a7ef-8eee4feb147b@ind1s01mta0338.xt.local>
+- **Subject:** Protect Yourself from Scams and Phishing
+- **Summary:** Security education advisory from the SFMC marketing stream: common scam/phishing tactics (impersonation, requests for personal information, urgent threats), things Freedom Mortgage will NOT ask for (full SSN by email/text, payment via gift cards/pre-loaded debit/bitcoin/PayPal/Venmo/CashApp, online account password), and verification guidance (type freedommortgage.com directly, call 855-690-5900 using a trusted number). No account-specific fact, amount, due date, or servicing action stated. Auth clean: DKIM pass email-freedommortgage.com + s1.y.mc.salesforce.com, DMARC pass (policy=reject), SPF/ARC pass; Feedback-ID 10973840:38632303:13.111.51.229:sfmktgcld. No List-Unsubscribe/List-Unsubscribe-Post/Precedence/List-Id and no footer unsubscribe link in either MIME part.
+- **Action required:** no (informational advisory; follow the stated practice of not sharing sensitive info and verifying via trusted channels)
+- **Classification:** relevant (security education advisory from the mortgage servicer; important fact, action no)

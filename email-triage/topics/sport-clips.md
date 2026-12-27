@@ -51,3 +51,32 @@ Transactional email receipts from Sport Clips (salonultimate.email / Sparkpost).
 - **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com) returned HTTP 200 with 0-byte body — accepted per empty-ack shape (same as UID 1925; classifier landing_not_unsub label not recorded as failure). Logged in [[unsubscribes]].
 - **Auth:** DKIM pass (mkt.sportclips.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine, header.from=mkt.sportclips.com), ARC pass. List-Unsubscribe + List-Unsubscribe-Post: One-Click present; Feedback-ID AmazonSES present.
 - **Related notes:** none
+
+## 2026-12-19 — Look your best between cuts (UID 2573)
+
+- **Date:** 2026-12-19T13:01:35Z
+- **UID:** 2573 (INBOX)
+- **From:** "Sport Clips Haircuts" <no-reply@mkt.sportclips.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Look your best between cuts
+- **Message-ID:** `<010001a28e64b9f9-c4b26f90-9ef5-4217-8fb9-8a7c89488b37-000000@email.amazonses.com>`
+- **Summary:** Marketing/advertisement email from Sport Clips (mkt.sportclips.com / Amazon SES): free neck trims between visits, online check-in, app download pitch; location The Shoppers at Parkway, 172 Clint Drive, Pickerington, Ohio 43147, (614) 575-1090. Footer self-labels "This email is an advertisement sent by Sport Clips, Inc." No bill, appointment, receipt, or actionable request.
+- **Classification:** promo/marketing
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com) returned HTTP 200 (0-byte body) — accepted (same empty-ack shape as UIDs 1925, 2248). Logged in [[unsubscribes]].
+- **Auth:** DKIM signatures present (mkt.sportclips.com + amazonses.com), ARC pass (mx.google.com), Feedback-ID AmazonSES present; List-Unsubscribe + List-Unsubscribe-Post: One-Click present.
+- **Related notes:** none
+## 2026-12-26 — From Little Leagues to Legends (UID 2840)
+
+- **Date:** 2026-12-26T13:01:59Z
+- **UID:** 2840 (INBOX)
+- **From:** "Sport Clips Haircuts" <no-reply@mkt.sportclips.com>
+- **To:** reedsut@gmail.com
+- **Subject:** From Little Leagues to Legends
+- **Message-ID:** `<010001a2b2719b66-783e5c8a-8ee2-41cc-ab14-cb0907b8bb35-000000@email.amazonses.com>`
+- **Summary:** Marketing/advertisement email from Sport Clips (mkt.sportclips.com / Amazon SES): "Raising tomorrow’s MVPs? Start with a fresh look today" promo (haircuts/check-in/app pitch); location The Shoppers at Parkway, 172 Clint Drive, Pickerington, Ohio 43147, (614) 575-1090. No bill, appointment, receipt, or actionable request.
+- **Classification:** promo/marketing
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com) returned HTTP 200 with 0-byte body — accepted (empty-ack shape, same as prior UIDs). Logged in [[unsubscribes]].
+- **Auth:** DKIM pass (mkt.sportclips.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine, header.from=mkt.sportclips.com), ARC pass. List-Unsubscribe + List-Unsubscribe-Post: One-Click present; Feedback-ID AmazonSES present.
+- **Related notes:** none

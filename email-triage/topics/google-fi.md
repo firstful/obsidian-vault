@@ -27,3 +27,14 @@ tags: [email-triage, google-fi]
 - Summary: Win-back / rejoin marketing for Google Fi Wireless. Subject offer: 50% off any unlimited plan when bringing a Google Pixel phone. No Fi account, plan status, balance, bill, outage or lapse notice in the payload — promotion copy only. To address does not contain "reed", so no auto-unsubscribe gating; no unsubscribe performed.
 - Action required: no
 - Notes: Promo win-back (bulk marketing). Addressed to emileesutliff@gmail.com, not a Reed mailbox → no auto-unsubscribe performed. Triaged 2026-12-11.
+
+## 2026-12-17 — Google Fi: "Come back and get 50% off any unlimited phone plan" (UID 2506)
+
+- UID: 2506 (INBOX) · message-id: <ba63d12e44933b0e412714f6663468ea7e9a9283-20431284-111930811@google.com>
+- From: Google Fi Wireless <googlefi-noreply@google.com>
+- To: emileesutliff@gmail.com (Cloudflare Email Routing `caf_=ingest` → delivered to reed@ffilt.us)
+- Date: 2026-12-17T22:04:42Z (mail header 14:04:42 -0800)
+- Size: 60,835 B, no attachments
+- Summary: Win-back / rejoin marketing for Google Fi Wireless. Subject offers 50% off any unlimited phone plan for returning customers. No Fi account, plan status, balance, bill, outage or lapse notice in the payload — promotion copy only.
+- Action required: no
+- Notes: Promo signals — `Precedence: bulk`, `List-Unsubscribe` (myaccount.google.com communication-preferences one-click), `Feedback-ID: P-99-4901:C20431284:M111425250-en:gamma` (campaign blast). DKIM d=google.com. Addressed to emileesutliff@gmail.com, not a Reed mailbox → no auto-unsubscribe gating; no unsubscribe performed. Triaged 2026-12-17.

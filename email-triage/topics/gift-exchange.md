@@ -90,3 +90,26 @@ tags: [email-triage, gift-exchange]
 - **Action required:** yes (soft) — order/check gifts for the drawn member in time for the exchange (~2026-12-25); check off gifted items on the wish list to prevent double gifts. Follow-up to the 2026-11-08 draw/wish-list notices in this topic.
 - **Unsubscribe:** none performed (relevant transactional notice; also To address lacks "reed", so auto-unsubscribe gate does not fire).
 - **Related:** [[2026-12-25 - Christmas 2026 gift exchange]]
+
+## 2026-12-22 — "A friendly reminder Emily, only 3 days left!" (drawnames.com)
+
+- **Date:** 2026-12-22 21:03 UTC
+- **Sender:** service@drawnames.com (From-name "Drawnames")
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** A friendly reminder Emily, only 3 days left!
+- **UID:** 2686 (INBOX, message-id <7aee6057-3755-4c0d-93d0-c42da3ae7f66@mtasv.net>, Postmark `Feedback-ID: s12018484-OQ==:s12018484:a288687:postmark`, 20.7 KB)
+- **Summary:** Countdown nudge for the **Christmas 2026** gift exchange ("With your gift exchange taking place soon… get into the gift-giving spirit"). Payload is generic: only a "Check most popular gifts" gift-finder CTA plus app-store links. It names no drawn member, has no item list, and no payment/account content. Footer keeps the "will not be used for any other purpose" line, but the body ALSO carries a marketing-style unsubscribe link and the message has an RFC 8058 one-click `List-Unsubscribe` pair (drawnames.com HTTPS). Exchange date is not stated verbatim; "only 3 days left" from 2026-12-22 implies ~2026-12-25, consistent with the earlier "in 10 days" notice of 2026-12-15.
+- **Action required:** no (informational nudge; the wish-list/gift work is already tracked on the calendar note)
+- **Unsubscribe:** none performed (To address lacks "reed", so the auto-unsubscribe gate does not fire; also a service notice tied to a live exchange)
+- **Related:** [[2026-12-25 - Christmas 2026 gift exchange]]
+
+## 2026-12-26 — "we'll keep your wish list for your next celebration" marketing (drawnames.com)
+
+- **Date:** 2026-12-26 18:00 UTC
+- **Sender:** service@drawnames.com (From-name "Drawnames")
+- **To:** emilee.sutliff@gmail.com
+- **Subject:** Emily, we'll keep your wish list for your next celebration
+- **UID:** 2845 (INBOX, message-id <010b01a2b383258e-a87b66c6-f8d7-408b-8722-1a38337a4ae7-000000@eu-west-2.amazonses.com>, Amazon SES `Feedback-ID: …:AmazonSES`, 34.5 KB)
+- **Summary:** Post-Christmas drawnames.com marketing/re-engagement blast to Emilee Sutliff — "Christmas 2026 may be over, but your wish list stays right where it is… Now is the perfect time to make them yours" with a "Go to your wish list" CTA and how-to sections (find/choose/add wishes). No drawn member named, no item list, no deadline/order/payment content. Carries RFC 8058 one-click `List-Unsubscribe` + `List-Unsubscribe-Post: List-Unsubscribe=One-Click` and a footer unsubscribe link, but classification is promo/marketing by payload (transport is Amazon SES vs the Postmark service notices; footer keeps the "will not be used for any other purpose" line). Promo/marketing, no actionable content.
+- **Action required:** no
+- **Unsubscribe:** not performed (To address does not contain "reed"; auto-unsubscribe policy not triggered). Ledger entry written per the direct user directive for this email (record in gift-exchange topic; known-family promo is otherwise Discord-only).

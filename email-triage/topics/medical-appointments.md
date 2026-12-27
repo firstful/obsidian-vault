@@ -566,3 +566,26 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Plain-text body (202 bytes): "Hello Emilee Sutliff, There is a new message for Elijah in MyChart. View the message:" with a MyChart login link (postloginurl to /Messaging; token not recorded). HTML greeting "Hello Emilee Sutliff" / "There is a new message for Elijah in MyChart. View message" + "Please call 614-938-3000 if you have any questions." No verification code, appointment, billing detail, or concrete dated event. Patient named in body is Elijah (recipient is Emilee, proxy access). Same plain-notice family as prior NCH "New Message" entries (UIDs 768/847/1142/1239/1560); distinct UID + Message-Id = distinct delivery owing its own entry. Size 19472, 0 attachments.
 - **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to the new message for Elijah)
 - **Related:** [[medical-appointments]]
+
+## 2026-12-23 — New MyChart message for Gracie (Nationwide Children's, Emilee; UID 2723)
+
+- **Date:** 2026-12-23T18:15:48Z (Wed 13:15:48 -0500)
+- **UID:** 2723 (INBOX) · message-id: <c3d5afce-e18a-411a-8f43-8bd523547f47@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital MyChart)
+- **Subject:** New Message
+- **To:** emilee.sutliff@gmail.com (original recipient; forwarded via Gmail ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional MyChart portal notice; no List-Unsubscribe, no bulk marketing signals)
+- **Summary:** Plain-text body: "Hello Reed C Sutliff, There is a new message for Gracie in MyChart. View the message:" with a MyChart login link (postloginurl to /Messaging; token not recorded). No verification code, appointment, billing detail, or concrete dated event. Patient named in body is Gracie (recipient is Emilee's mailbox, greeting Reed, proxy access). Same plain-notice family as prior NCH "New Message" entries (UIDs 768/847/1142/1239/1560/2394); distinct UID + Message-Id = distinct delivery owing its own entry. Size 19478, 0 attachments.
+- **Action required:** yes (log in to Nationwide Children's MyChart to read/respond to the new message for Gracie)
+- **Related:** [[medical-appointments]]
+## 2026-12-27 — Nationwide Children's new statement / payment plan autopay scheduled (UID 2869)
+
+- **Date:** 2026-12-27T14:43:06Z
+- **UID:** 2869 (INBOX) · message-id: <56e9c369-2d77-4d1f-90fd-0290f10b54c8@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** You have a new statement
+- **To:** emilee.sutliff@gmail.com (greeting to Reed)
+- **Classification:** relevant (medical billing / payment-plan statement notice; transactional)
+- **Summary:** Nationwide Children's MyChart new statement for payment plan (account ending 5519, Emilee mailbox). Payment plan due **$225.00**; autopay scheduled to be processed **2027-01-15 (Jan 15)** from **Checking x9145**. Plan details: remaining balance **$903.11**, remaining payments **5**, monthly payment **$225.00**. MyChart links provided to view balance details / message / change communication preferences; billing questions 614-722-2055.
+- **Action required:** yes (ensure Checking x9145 is funded for the $225.00 autopay scheduled 2027-01-15; review statement in MyChart if needed). No unsubscribe (transactional billing notice; To is not a Reed address).
+- **Related notes:** [[bills/Nationwide Children's Hospital]], [[email-triage/topics/billing]]

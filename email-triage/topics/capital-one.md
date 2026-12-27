@@ -401,3 +401,167 @@ tags: [email-triage, capital-one]
 - **Summary:** Capital One security-education notice (not a transaction alert), the same advisory template as UID 2422 sent to Emilee: be thoughtful about what you authorize AI agents/assistants to see or do. Key guidance: never share login credentials (username, password, one-time passcode) with anyone including AI agents; do not allow an AI agent to sign in to capitalone.com or the Capital One Mobile app on your behalf; AI agents can disclose information in unintended ways. States that if you grant a person/tool/AI agent access to your account, card information or payment credentials, you remain responsible for the actions and resulting transactions, even if the agent doesn't follow your instructions. Transactional/servicing notice from notification.capitalone.com (footer: "contains information directly related to your account") — no List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers observed; no auto-unsubscribe. Auth: DKIM pass (notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay.
 - **Action required:** no (informational security guidance; be mindful of what AI-agent access to Capital One credentials is authorized)
 - **Related notes:** [[capital-one#2026-12-16 — Important security tips when using AI agents and assistants (UID 2422)|UID 2422]] (same advisory to Emilee); [[capital-one]] (ongoing Capital One account/security/servicing notices)
+
+## 2026-12-17 — Emilee, your credit score has improved (UID 2513) — +49 points
+
+- **Date:** 2026-12-17T23:53:23Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Emilee, your credit score has improved
+- **UID:** 2513 (INBOX, message-id `<47.E1.24768.3F5742B6@i-005c52404cfd0ba47.mta2vrest.sd.prd.sparkpost>`, 56483 bytes, no attachments)
+- **Summary:** CreditWise from Capital One score-change alert for Emilee — FICO® Score 8 (TransUnion data) **improved by 49 points** over the monitoring window **December 07, 2026 – December 16, 2026**. The delta is the only number in the message: the `text/plain` part shows a bare `[49]` next to "Credit score change", corroborated by the score-change image `alt` value `49` and its tracking param `mi_score=49` (graphic `3100470_creditUp_x2.gif` — upward-change asset); the body contains **no absolute score value** (only a "See my score" smart.link to the CreditWise dashboard). Subject "improved" establishes direction. Emilee's prior score alert: [[capital-one#2026-12-07 — Emilee, your credit score has improved (UID 2007) — +5 points|UID 2007]] (+5, window Dec 01–06); her monthly CreditWise review [[capital-one#2026-12-14 — See your latest review from CreditWise (UID 2337)|UID 2337]] (window Nov 15–Dec 13) is a distinct template. Reed's latest delta alert: [[capital-one#2026-12-06 — Reed, your credit score has improved (UID 1967) — +16 points|UID 1967]] (+16, window Dec 1–4). Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` header — footer requires unenrolling from CreditWise to stop these emails — transactional account alert, never unsubscribe (To is Emilee's mailbox, not a Reed mailbox, so the unsub gate would not fire anyway).
+- **Action required:** no (informational credit-health fact; optional — sign in to CreditWise to view the actual score)
+- **Related notes:** [[capital-one]] (ongoing Capital One servicing/CreditWise entries)
+
+## 2026-12-18 — Reed, a credit account reached $0 (UID 2529)
+
+- **Date:** 2026-12-18T13:11:47Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Reed, a credit account reached $0
+- **UID:** 2529 (INBOX, message-id `<77.FB.13468.311352B6@i-078252ac8972a6001.mta6vrest.sd.prd.sparkpost>`, 56247 bytes, no attachments)
+- **Summary:** CreditWise from Capital One alert notifying Reed that one of his credit accounts reached an outstanding balance of $0.00. Informational/celebratory ("Good news, Reed—one of your credit accounts reached an outstanding balance of $0.00 … Keep it up!") and directs Reed to the Alerts section of CreditWise to review the change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states stopping these emails requires unenrolling from CreditWise, so no auto-unsubscribe despite the Reed mailbox. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. Recurring CreditWise $0-balance alert (compare [[capital-one#2026-12-06 — Reed, a credit account reached $0 (UID 1947)|UID 1947]], [[capital-one#2026-12-02 — Reed, a credit account reached $0 (UID 1767)|UID 1767]]).
+- **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts)
+
+## 2026-12-18 — Emilee, a credit account reached $0 (UID 2546)
+
+- **Date:** 2026-12-18T17:54:15Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Emilee, a credit account reached $0
+- **UID:** 2546 (INBOX, message-id `<F7.1C.12162.743752B6@i-028e9cb7595df1593.mta2vrest.sd.prd.sparkpost>`, 56463 bytes, no attachments)
+- **Summary:** CreditWise from Capital One alert notifying Emilee that one of her credit accounts reached an outstanding balance of $0.00. Informational/celebratory ("Good news, Emilee—one of your credit accounts reached an outstanding balance of $0.00. Whether you've been working on paying down debt, or just keeping up with on-time and in-full payments—we see you. Keep it up!") and directs her to the Alerts section of CreditWise to review the change. No specific creditor, account number, absolute balance beyond $0.00, or score value is exposed in the body; the actual account must be confirmed in CreditWise/Capital One. Transactional account alert — not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; footer states stopping these emails requires unenrolling from CreditWise, so no auto-unsubscribe (and the To is Emilee's mailbox, not a Reed mailbox). Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. Recurring CreditWise $0-balance alert for Emilee (compare [[capital-one#2026-12-02 — Emilee, a credit account reached $0 (UID 1768)|UID 1768]]) and the same-day Reed alert ([[capital-one#2026-12-18 — Reed, a credit account reached $0 (UID 2529)|UID 2529]]).
+- **Action required:** no (informational CreditWise account alert; optional — sign in to CreditWise/Capital One to confirm which account reached $0.00)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts)
+
+## 2026-12-18 — Emilee, your total credit limit decreased (UID 2561)
+
+- **Date:** 2026-12-18T23:33:12Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Emilee, your total credit limit decreased
+- **UID:** 2561 (INBOX, message-id `<00.CF.26097.8B2C52B6@i-060fc0e3dd49016b7.mta2vrest.sd.prd.sparkpost>`, 56542 bytes, no attachments)
+- **Summary:** CreditWise from Capital One alert for Emilee: "Your total credit limit decreased." Deliberately detail-free ("To protect your privacy, we aren’t including any confidential details here") and directs her to the Alerts section of CreditWise to review the recent change and see what actions she can take, adding that staying on top of credit can help defend against potential fraud. No creditor, account number, limit amount, delta or score is exposed in the body; the affected account and limit change must be confirmed in CreditWise/Capital One. Transactional account alert, not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; the footer states stopping these emails requires unenrolling from CreditWise → no auto-unsubscribe (and the To is Emilee's mailbox, not a Reed mailbox, so the unsub gate would not fire). Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. Same-period CreditWise series: [[capital-one#2026-12-17 — Emilee, your credit score has improved (UID 2513) — +49 points|UID 2513]] (+49), [[capital-one#2026-12-18 — Emilee, a credit account reached $0 (UID 2546)|UID 2546]], [[capital-one#2026-12-18 — Reed, a credit account reached $0 (UID 2529)|UID 2529]].
+- **Action required:** no (informational alert; optional — sign in to CreditWise to see which limit changed and whether it was expected, e.g. an issuer decrease or a closed account)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts)
+
+## 2026-12-19 — Emilee, you're current on an account (UID 2569)
+
+- **Date:** 2026-12-19T10:57:08Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | CreditWise)
+- **To:** emileesutliff@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Emilee, you're current on an account
+- **UID:** 2569 (INBOX, message-id `<1E.33.46369.403662B6@i-078252ac8972a6001.mta6vrest.sd.prd.sparkpost>`, 56398 bytes, no attachments)
+- **Summary:** CreditWise from Capital One alert for Emilee: "You're current on an account." Body: "Good news, Emilee—a lender reported that the status of your account is now current. Keeping an account current requires you making at least the minimum payments on time. Keep it up!" and directs her to the Alerts section of CreditWise to review the recent change; preheader adds "Way to go! Review your TransUnion credit report." No creditor, account number, balance or score is named in the mail — the account must be confirmed in CreditWise. Alerts are stated to be based on TransUnion and Experian® credit reports plus dark-web findings; FICO® Score 8 from TransUnion data is the score shown in the tool (not in this mail). Transactional account alert, not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk`/`List-Id` headers; the footer states stopping these emails requires unenrolling from CreditWise → no auto-unsubscribe (and the To is Emilee's mailbox, not a Reed mailbox, so the unsub gate would not fire). Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay. Same-period CreditWise series: [[capital-one#2026-12-17 — Emilee, your credit score has improved (UID 2513) — +49 points|UID 2513]] (+49), [[capital-one#2026-12-18 — Emilee, a credit account reached $0 (UID 2546)|UID 2546]], [[capital-one#2026-12-18 — Emilee, your total credit limit decreased (UID 2561)|UID 2561]], [[capital-one#2026-12-18 — Reed, a credit account reached $0 (UID 2529)|UID 2529]].
+- **Action required:** no (informational alert; optional — sign in to CreditWise to see which account came current)
+- **Related notes:** [[capital-one]] (ongoing Capital One/CreditWise account-status and score alerts)
+
+## 2026-12-19 — Your payment is past due (UID 2579)
+
+- **Date:** 2026-12-19T17:00:02Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | Quicksilver)
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Your payment is past due
+- **UID:** 2579 (INBOX, message-id `<04.12.63175.218B62B6@i-089beb1681bd03423.mta2vrest.sd.prd.sparkpost>`, 61260 bytes, no attachments)
+- **Summary:** Capital One past-due notice for Quicksilver Credit Card ...4809 (Reed): "It looks like you may still owe the minimum payment due on your account. Pay at least $74 to cover your minimum payment as soon as possible. While you may still see a late fee on your next statement, making a payment now means you can get your account caught up as soon as your payment posts." Also pushes AutoPay enrollment and offers an unsubscribe for "debt collection emails". No statement balance, no due date, no pay-from account, no confirmation number in the body; info stated accurate as of 2026-12-17. This is the escalation after the 2026-12-16 due date (bill UID 1309: statement balance $79.38, minimum $74.00) and the 2026-12-15 due-tomorrow reminder (UID 2389) — it indicates no minimum payment has posted. Transactional servicing/collection notice, not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post` headers (the body carries an opt-out link for debt-collection emails only); never auto-unsubscribe despite the Reed mailbox. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`; SparkPost relay (same family as [[capital-one#2026-12-15 — Your payment is due tomorrow, December 16, 2026 (UID 2389)|UID 2389]]).
+- **Action required:** yes (verify in the Capital One app whether a payment is in flight; if not, pay at least the $74 minimum now to stop further late fees/collection activity)
+- **Related notes:** [[capital-one]], [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
+
+## 2026-12-23 — Your Quicksilver Credit Card statement is ready (UID 2716)
+
+- **Date:** 2026-12-23T15:05:12Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Your Quicksilver Credit Card statement is ready
+- **UID:** 2716 (INBOX, message-id `<CB.D2.57808.823EB2B6@i-0dc75b011627e2705.mta2vrest.sd.prd.sparkpost>`, 67905 bytes, no attachments)
+- **Summary:** New statement-ready notice for Quicksilver Credit Card ...4809 (Reed Sutliff). Statement balance **$242.75**, minimum payment **$119.00**, payment due **2027-01-16**. Both plain and HTML parts carry the same figures; no autopay withdrawal date stated in the mail. This supersedes the 2026-12-16 statement (UID 1309: $79.38 / min $74.00) that was followed by the past-due notices (UID 2389, UID 2579) and explains the higher balance/minimum. Transactional servicing notice, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence: bulk` headers (the footer only offers an account-notification preference switch) — never auto-unsubscribe despite the Reed mailbox. Authentic: `dkim=pass header.d=notification.capitalone.com header.s=sp1024sep2015`, `spf=pass`, `dmarc=pass (policy=reject)`, `arc=pass`; SparkPost relay.
+- **Action required:** yes (pay at least the $119.00 minimum by 2027-01-16; the 12-19 past-due minimum may still be owed first — verify in the Capital One app whether the prior $74 was paid and whether AutoPay is active)
+- **Related notes:** [[capital-one]], [[calendar/2026-12-16 - Quicksilver payment 79.38 due]] (prior cycle), [[money/Debt Catalog]]
+
+## 2026-12-23 — Please review your credit card account (UID 2720)
+
+- **Date:** 2026-12-23T17:11:14Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com> (Capital One | Quicksilver)
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** 💳 Please review your credit card account
+- **UID:** 2720 (INBOX, message-id `<E1.FC.33079.2B00C2B6@i-066724f3518b49ed3.mta2vrest.sd.prd.sparkpost>`, 59565 bytes, no attachments)
+- **Summary:** Capital One past-due reminder for Quicksilver Credit Card ...4809 (Reed Sutliff): "Catch up on your past-due payment." / "If you haven't yet made your past-due payment on your Quicksilver Credit Card ending in 4809, now is a good time to check your balance and get caught up." No balance, minimum amount, or due date stated in the body (the plain part's only $ figure is a footer tax-notice "$600 or more" boilerplate, not an account amount); info stated accurate as of 2026-12-21. This is a repeat of the 2026-12-19 past-due notice ([[capital-one#2026-12-19 — Your payment is past due (UID 2579)|UID 2579]], minimum $74 owed) and post-dates the new statement ([[capital-one#2026-12-23 — Your Quicksilver Credit Card statement is ready (UID 2716)|UID 2716]]: balance $242.75, min $119.00, due 2027-01-16). Transactional servicing/collection notice, not marketing. No `List-Unsubscribe`/`List-Unsubscribe-Post` headers (body carries a debt-collection email opt-out link only); never auto-unsubscribe despite the Reed mailbox. Authentic: SparkPost relay, same family as UID 2579.
+- **Action required:** yes (verify in the Capital One app whether a payment is in flight; if not, pay at least the outstanding minimum)
+- **Related notes:** [[capital-one]], [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
+
+## 2026-12-24 — Your Capital One account is eligible for a card change (UID 2766)
+
+- **Date:** 2026-12-24T12:15:43Z
+- **Sender:** Capital One | Quicksilver <features-and-upgrades@message.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Capital One account is eligible for a card change
+- **UID:** 2766 (INBOX, message-id `<D2.FB.08964.FEC0D2B6@i-092a34752009ae680.mta6vrest.sd.prd.sparkpost>`, 60326 bytes, no attachments)
+- **Summary:** Promo/marketing card-change offer for Emilee — change the rewards card (account ending 6099) to a new rewards option with no credit check, no application, same account number/APR/credit line/payment due date, and no credit-score impact; claim the offer by February 07, 2027. Marketing stream, not a servicing notice: List-Unsubscribe present (mailtos withheld) with List-Unsubscribe-Post One-Click, List-Id "Account features and upgrades" (features-and-upgrades.capitalone.com), Reply-To Capital One <no-reply@capitalone.com>. Authentic: DKIM pass (message.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay. To is Emilee's mailbox (no "reed"), so the auto-unsubscribe gate did not fire and no POST was attempted — logged to topics/unsubscribes.md with method none. Distinct from the transactional CreditWise stream (capitalone@notification.capitalone.com); same features-and-upgrades family and account ending 6099 as the balance-transfer promo UID 2240 (see that entry for its offer terms).
+- **Action required:** no (optional card-change/rewards offer; act only if Emilee wants a new rewards card before 2027-02-07 — no household obligation, no calendar/bills note)
+- **Related notes:** [[capital-one]]; [[unsubscribes]] (INBOX/2766 row, method none)
+
+## 2026-12-24 — Your payment of $119.00 is scheduled for Dec. 24, 2026 (UID 2793)
+
+- **Date:** 2026-12-24T22:46:44Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Your payment of $119.00 is scheduled for Dec. 24, 2026
+- **UID:** 2793 (INBOX, message-id `<58.FB.64277.4D0AD2B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`, 74790 bytes, no attachments)
+- **Summary:** PAYSCH scheduling confirmation (footer `PAYSCH 10044 7440950 1057`) for Quicksilver Credit Card ...4809 (Reed Sutliff): one-time payment of **$119.00** scheduled via the mobile app on Dec. 24, 2026, **scheduled date Dec. 24, 2026**, pay-from **HUNTINGTON NATIONAL BANK ******3792**, confirmation number **U4X6X3Q8**. Body says the payment can still be cancelled before processing begins by signing in. Amount matches the new statement minimum (UID 2716: balance $242.75, min $119.00, due 2027-01-16, calendar `2027-01-16 - Quicksilver payment 242.75 due`) — scheduled early (Dec. 24) rather than on the Jan. 16 due date; do not claim the full statement balance is cleared or that this satisfies any separate past-due minimum without app verification. Transactional account alert, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence` headers (footer only offers an account-alert opt-out, `PAYSCH`); never auto-unsubscribe despite the Reed mailbox, no `unsubscribes.md` row. Authentic: DKIM pass `d=notification.capitalone.com s=sp1024sep2015`, SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay.
+- **Action required:** no (scheduled Dec. 24; verify posting in the Capital One app)
+- **Related notes:** [[capital-one]], [[calendar/2026-12-24 - Quicksilver payment 119.00 scheduled]], [[calendar/2027-01-16 - Quicksilver payment 242.75 due]], [[capital-one#2026-12-23 — Your Quicksilver Credit Card statement is ready (UID 2716)|UID 2716]]
+
+## 2026-12-25 — We've received your payment (UID 2819)
+
+- **Date:** 2026-12-25T19:33:48Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** We've received your payment
+- **UID:** 2819 (INBOX, message-id `<7E.AC.32323.C15CE2B6@i-0be7755b705c3124d.mta2vrest.sd.prd.sparkpost>`, 64760 bytes, no attachments)
+- **Summary:** PAYPST payment-received receipt (footer `PAYPST 10002 7216551 1057`) for Quicksilver Credit Card ...4809 (Reed): "Thanks for your payment of $119.00", **payment amount $119.00, posted date December 24, 2026**. This is the post-processing receipt for the same $119.00 payment scheduled in UID 2793 (confirmation U4X6X3Q8, pay-from Huntington ...3792, scheduled Dec. 24, 2026) — one payment, now posted; the receipt does not by itself lift any funds-availability hold and does not clear the full statement balance ($242.75, UID 2716, due 2027-01-16; $119.00 matches that statement minimum). Available credit typically updates within a day of the posted date per the body. Transactional account alert, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence` headers (footer "Unsubscribe with one click" link is an account-alert opt-out, `messageTypeCode=PAYPST`); never auto-unsubscribe despite the Reed mailbox, no `unsubscribes.md` row. Authentic: DKIM pass `d=notification.capitalone.com s=sp1024sep2015`, SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay (mta2vrest).
+- **Action required:** no (payment posted Dec. 24; verify balance/credit in the Capital One app if needed)
+- **Related notes:** [[calendar/2026-12-24 - Quicksilver payment 119.00 scheduled]], [[capital-one#2026-12-24 — Your payment of $119.00 is scheduled for Dec. 24, 2026 (UID 2793)]]
+## 2026-12-26 — Card declined: Card not activated (UID 2824)
+
+- **Date:** 2026-12-26T01:09:36Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Card declined: Card not activated
+- **UID:** 2824 (INBOX, message-id `<55.E1.64277.0D31F2B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`, 56316 bytes, no attachments)
+- **Summary:** Real-time card-declined alert for Quicksilver Credit Card ...4809 (Reed): a purchase at AIRBNB * HM3C83929K on December 25, 2026 (as stated in body) was declined because the card is not activated. Body instructs to activate the card then retry the purchase if needed. This matches the Airbnb Logan OH reservation HM3C83929K that had payment failures (see [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]] / UID 2800). No amount stated in the alert body. Transactional account/security alert, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence` headers. Authentic: DKIM pass (d=notification.capitalone.com, s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay.
+- **Action required:** yes (activate Quicksilver ...4809 and retry the Airbnb HM3C83929K payment if still needed; verify in Capital One app)
+- **Related notes:** [[capital-one]], [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]]
+
+## 2026-12-26 — Did you sign in from a new device? (UID 2847)
+
+- **Date:** 2026-12-26T20:12:12Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Did you sign in from a new device?
+- **UID:** 2847 (INBOX, message-id `<FF.C8.18592.C9F103B6@i-07c8a5c5fa5f7ed02.mta2vrest.sd.prd.sparkpost>`, 38102 bytes, no attachments)
+- **Summary:** Security alert: a new / unrecognized device recently signed in to the Capital One account — when December 26 at 03:12 PM EST; what: Capital One Mobile App on an Android. Body says if this was you, ignore the message; if unsure / have questions, visit the help page to learn more. No account number, IP address, or location stated in body. Transactional security alert, not marketing: no `List-Unsubscribe` headers. Prefer verifying in the Capital One app / official site directly rather than following email links if unrecognized.
+- **Action required:** yes (verify in Capital One app that the Dec 26 15:12 EST Android mobile-app sign-in was Reed; if unrecognized, secure account / contact Capital One)
+- **Related notes:** [[capital-one]], [[security-alerts]]
+
+## 2026-12-26 — Success: Passkey created (UID 2848)
+
+- **Date:** 2026-12-26T20:12:21Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Success: Passkey created
+- **UID:** 2848 (INBOX, message-id `<D0.CF.12632.5AF103B6@i-037eda123569e0beb.mta2vrest.sd.prd.sparkpost>`, 41735 bytes, no attachments)
+- **Summary:** Transactional security confirmation (footer `PKCRTE 49485 9500950` + `TP1001`): "You created a new passkey" — a passkey saved to 1Password was created for Reed's Capital One online account on 12/26/2026 at 3:12 p.m. ET. Body says he is all set if he created it and can use it at next sign-in; passkeys can be created/edited/deleted in Capital One security settings. If he did not create a passkey, the body directs him to the Information Protection Center or to call 800-227-4825. No card number/last-4, amount, or account identifier stated in the mail. Transactional account/security alert, not marketing: no List-Unsubscribe / List-Unsubscribe-Post header present in the fetched headers; never auto-unsubscribe (security notice), no `unsubscribes.md` row. Authentic: DKIM pass `d=notification.capitalone.com s=sp1024sep2015`, SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay (mta2vrest).
+- **Action required:** no (verify in Capital One security settings / app if this passkey creation was not expected — contact number above)
+- **Related notes:** [[capital-one]]
+
+## 2026-12-26 — Card declined: Card not activated (UID 2856)
+
+- **Date:** 2026-12-26T21:45:45Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Card declined: Card not activated
+- **UID:** 2856 (INBOX, message-id `<93.86.11147.985303B6@i-018ef6f311251903f.mta6vrest.sd.prd.sparkpost>`, 56322 bytes, no attachments)
+- **Summary:** Real-time card-declined alert (footer opt-out `messageTypeCode=NADCLN`) for Quicksilver Credit Card ...4809 (Reed): a purchase at AIRBNB * HM3C83929K for **$585.20** on **December 26, 2026 at 4:45 PM** (body: "December 26, 2026 | 4:45 PM") was declined because "your card isn't activated". Body instructs to activate the card, then retry the purchase if needed. This is a second decline for the same $585.20 Airbnb HM3C83929K charge: distinct from UID 2824 (2026-12-26T01:09:36Z, body stated Dec 25 purchase, no amount in that alert) and from the Airbnb-side payment-failure notices UID 2791/2800/2823 — same reservation/amount but a different Capital One attempt on Dec 26 with its own UID/Message-ID; not merged. Transactional account/security alert, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` / `Precedence` headers (footer "Unsubscribe with one click" link is an account-alert opt-out, `messageTypeCode=NADCLN`); never auto-unsubscribe despite the Reed mailbox, no `unsubscribes.md` row. Authentic: DKIM pass `d=notification.capitalone.com s=sp1024sep2015`, SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay (mta6vrest).
+- **Action required:** yes (activate Quicksilver ...4809 and retry the $585.20 Airbnb HM3C83929K payment if still needed — Airbnb deadline 2026-12-31 per UID 2791/2800/2823; verify in Capital One app)
+- **Related notes:** [[capital-one]], [[capital-one#2026-12-26 — Card declined: Card not activated (UID 2824)|UID 2824]], [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]], [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]]

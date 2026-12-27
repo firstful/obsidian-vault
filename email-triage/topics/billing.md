@@ -354,3 +354,112 @@ tags: [email-triage, billing]
 - **Action required:** yes (Reed: pay or arrange assistance for the $485.08 past-due amount on acct 1929 in MyChart). Context: this is the same acct 1929 whose payment plan was canceled on 2026-12-13 with $1,334.89 full balance due (UID 2277) and which had $770.47 not on plan (UID 1682, 2026-11-30) — the $485.08 figure is this statement's past-due amount only, not the full account balance.
 - **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
 - **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-18 — Google Cloud Platform & APIs: credit card expiring soon (Mastercard ••••4309) (UID 2532)
+
+- **Date:** 2026-12-18T14:17:40Z (Fri, 18 Dec 2026 06:17:40 -0800)
+- **UID:** 2532 (INBOX) · message-id: <0b5a0480874e4017a2570b44f93e48832252ed6b-20259933-111307593@google.com> · 52836 B · 0 attachments
+- **Sender:** Google Payments <payments-noreply@google.com> (Reply-To same)
+- **To:** reedsut@gmail.com (contains "reed"; Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`)
+- **Subject:** Google Cloud Platform & APIs: Your credit card is expiring soon
+- **Classification:** relevant (transactional billing/service notice; "mandatory service announcement" per footer). No List-Unsubscribe / List-Unsubscribe-Post header observed in either MIME part; no unsubscribe.
+- **Summary:** Google Payments warns that the credit card used with Google Cloud Platform & APIs is expiring soon. Payment method: Mastercard •••• 4309. Payments profile ID 2792-5076-7035; billing account / GCP customer ID 0180E1-CB4A0F-17CEDD. To keep service running, update the expiration date or add another primary payment method; any outstanding balance may be charged when the payment method is updated. Links: update card, add backup payment method, Help Center, Contact us. Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043.
+- **Action required:** yes (update the expiry or add a new primary payment method for GCP billing acct 0180E1-CB4A0F-17CEDD / profile 2792-5076-7035 before the card expires, or GCP services may be interrupted; confirm whether Mastercard ••••4309 is still the intended primary)
+- **Auth:** dkim=pass (google.com, s=20260707), Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com; Feedback-ID P-58-0:C20259933:M110676811-en-US:gamma
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-18 — Google Store Financing past-due nudge: $67.00 min due 2027-01-05, pay $22.21 to stop further delinquency (acct 2023) (UID 2551)
+
+- **Date:** 2026-12-18T19:00:37Z
+- **UID:** 2551 (INBOX) · message-id: <0.3.15.5E2.1DD8F22119F81BA.0@omp.servicing.synchronyfinancial.com> · 21873 B · 0 attachments
+- **Sender:** Synchrony Bank <notice@servicing.Synchronyfinancial.com> (reply-to reply@servicing.Synchronyfinancial.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** EMILEE, Just checking in
+- **Classification:** relevant (transactional past-due / collection reminder; not marketing). Footer: "This email was sent to you by Synchrony Bank to provide important information about your account. You may receive collection emails even if you have requested not to receive email marketing offers" and "This is an unmonitored email box."
+- **Summary:** Second Synchrony past-due nudge for the **Google Store Financing** account ending **2023**, addressed "Hi EMILEE" (header label still "Untitled Account Ending In 2023"): "A friendly reminder that your Google Store Financing account is past due." Current Balance **$677.45**, Total Minimum Payment Due **$67.00**, Due Date **01/05/2027**; "If you are unable to pay the Total Minimum Payment Due, please pay **$22.21** to prevent your account from going further delinquent." Late fee if the min due is missed by the due date. Debt-collection disclaimer present. HTML-only (no plain part).
+- **Action required:** yes (same account as UID 2466 two days earlier: pay at least $67.00 by 2027-01-05, or $22.21 now to stop further delinquency, at google.syf.com/login; check past-due amount and AutoPay in the portal). Figures match the 2026-12-16 notice exactly, so this is a repeat reminder, not new information.
+- **Auth:** dkim=pass (d=servicing.synchronyfinancial.com s=synchronyfinancial2), spf=pass, dmarc=pass (p=REJECT), arc pass; Feedback-ID 9073:501799182:oraclersys (Oracle Responsys).
+- **Related notes:** [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]], [[billing]], [[money/Debt Catalog]]
+- **ledger-note:** no unsubscribe (transactional servicing/collection mail; not promo/marketing). Carries RFC 8058 one-click `List-Unsubscribe` + `mailto:` fallback but content is account servicing → never unsubscribe; To is Emilee (no "reed") so the recipient gate would not apply anyway. No `unsubscribes.md` row.
+
+## 2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04 (autopay draft; acct 1069805) (UID 2560)
+
+- **Date:** 2026-12-18T23:16:02Z
+- **UID:** 2560 (INBOX) · message-id: <AatRYFylR8-7_tB_XHQ-cw@geopod-ismtpd-11> · 19774 B · 0 attachments
+- **Sender:** southcentralpower@smarthub.coop (Reply-To southcentralpower-no-reply@southcentralpower.com)
+- **To:** reedsut@gmail.com (contains "reed")
+- **Subject:** Your Electric Bill is Available
+- **Classification:** relevant (transactional utility bill notice; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id headers; "Unsubscribe" appears only as an HTML footer link. HTML-only body (no plain part).
+- **Summary:** South Central Power bill for REED SUTLIFF: Account **1069805**, service location 12703 STONECREEK DR LT 373, service Electric. **Amount: $252.00**, **Due Date: Jan 4, 2027**, **Paid With: drafted**, **Draft Date: Jan 4, 2027** (autopay). Visit the site to log in and manage billing.
+- **Action required:** yes (review the bill and make sure funds cover the $252.00 draft on 2027-01-04; no manual payment needed if the draft clears).
+- **Auth:** Received-SPF pass (50.31.62.250, em9967.smarthub.coop); dkim=pass d=smarthub.coop s=s1 and d=sendgrid.info s=smtpapi; dmarc=pass (policy=reject); ARC pass via Google.
+- **Related notes:** [[billing]], [[Electric]], [[calendar/2027-01-04 - South Central Power electric bill due]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-19 — Branch Insurance payment processed for auto policy 334509302-auto-003-BX (UID 2570)
+
+- **Date:** 2026-12-19T11:04:18Z
+- **UID:** 2570 (INBOX) · message-id: <3bW0dQDORQC3xWlwjlSWUw@geopod-ismtpd-17> · 35503 B · 0 attachments
+- **Sender:** Branch <support@c.branch.com> (Reply-To support@ourbranch.com; SendGrid/Iterable relay)
+- **To:** reedsut@gmail.com (contains "reed"; Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`)
+- **Subject:** Your payment is processing
+- **Classification:** relevant (transactional payment-processing notice for an insurance premium; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers; footer has only Privacy Policy + app links. No unsubscribe.
+- **Summary:** Branch Insurance ("Hello, Reed") confirmed it received a payment for policy **334509302-auto-003-BX** (the auto insurance policy in [[Auto Insurance]]), processed **December 19, 2026**. The email states no amount, remaining balance, or next due date. This corresponds to the scheduled monthly auto-insurance installment of **$119.98** (installment 3 of 6) in [[calendar/2026-12-19 - Auto insurance installment]].
+- **Action required:** no (payment received; optionally confirm the $119.98 posting on the Branch account at account.ourbranch.com/billing and that the next installment 2027-01-19 remains scheduled)
+- **Auth:** Received-SPF pass (149.72.202.128, em6119.c.branch.com); DKIM pass d=c.branch.com and d=sendgrid.info; ARC pass via Google; Feedback-ID 11184406:8429665:74654:iterable.
+- **Related notes:** [[Auto Insurance]], [[calendar/2026-12-19 - Auto insurance installment]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional premium-payment notice; not promo/marketing). To contains "reed" but the auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+## 2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (acct 02850010006) (UID 2617)
+
+- **Date:** 2026-12-21T08:03:08Z
+- **UID:** 2617 (INBOX) · message-id: <1187945834.79381.1797840258834@43d99fda1639>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com>
+- **To:** REEDSUT+CGOO@GMAIL.COM (Gmail +tag alias forwarded to reed@ffilt.us; To contains "reed")
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (transactional utility bill-ready notice; HTML-only body). No List-Unsubscribe / List-Unsubscribe-Post headers, no bulk precedence → not marketing.
+- **Summary:** Columbia Gas of Ohio bill is ready to view and pay. Current charges due: **$102.00**. Due on: **01/13/2027**. Account: **\*\*\*\*02850010006**. Sign in at ColumbiaGasOhio.com to view/pay; support 1-800-344-4077. No autopay withdrawal date is stated (autopay status still unconfirmed in the account).
+- **Action required:** yes (view and pay $102.00 by 2027-01-13; confirm in the online account whether AutoPay is active)
+- **Auth:** DKIM pass d=columbiagasohio.com s=key1; DMARC pass (policy=reject) header.from=columbiagasohio.com; SPF pass for the Gmail CAF envelope sender; ARC pass via google.com. Genuine.
+- **Related notes:** [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]], [[Columbia Gas of Ohio]], [[billing]]
+- **ledger-note:** no unsubscribe (transactional bill notice; no opt-out offered). To contains "reed" but the auto-unsubscribe gate applies only to promo/marketing mail.
+
+## 2026-12-21 — Columbia Gas of Ohio bill ready: $102.00 due 2027-01-13 (UID 2618)
+
+- **Date:** 2026-12-21T08:03:08Z
+- **UID:** 2618 (INBOX) · message-id: <645641780.80065.1797840259192@a284895fc6d5>
+- **Sender:** Columbia Gas <myaccount@columbiagasohio.com> ("Do Not Reply" sender; contact via ColumbiaGasOhio.com or 1-800-344-4077)
+- **To:** REEDSUT@GMAIL.COM (forwarded via Cloudflare Email Routing to reed@ffilt.us)
+- **Subject:** Columbia Gas of Ohio Bill Ready
+- **Classification:** relevant (utility bill notice — concrete amount + due date)
+- **Summary:** New Columbia Gas bill ready. **Current charges due: $102.00**, **due 01/13/2027**, account ****02850010006**. Greeting "Hi Reed Sutliff". HTML-only body; no attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post`, no `Precedence: bulk` — transactional billing notice, not marketing. Received-SPF pass (148.163.159.104 permitted sender for columbiagasohio.com); DKIM-signed. The next bill after the $265.00 bill (UID 1105/1106) paid 2026-11-22.
+- **Action required:** yes — review and pay $102.00 by 2027-01-13 via the Columbia Gas online account (sign in directly, do not reply to the sender). Due date tracked in [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]; account details in [[Columbia Gas of Ohio]].
+- **ledger-note:** no unsubscribe (transactional bill; not marketing). No marketing headers.
+
+## 2026-12-24 — Nationwide Children's MyChart payment plan modified (acct 5519) (UID 2788)
+
+- **Date:** 2026-12-24T20:01:33Z
+- **UID / Message-ID:** 2788 (INBOX) / `<5ff1dca1-2153-458b-80eb-99ec614c70ee@H1PWEXCHSVR02.childrensroot.net>`
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Your payment plan has been modified
+- **Classification:** relevant (transactional medical billing/payment-plan notice; not marketing/promo). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** NCH MyChart (account ending 5519, greeted "Hi Reed") notified that the payment plan was updated. Balance: $903.11 (was $753.11). Monthly amount: $225.00 (unchanged). Remaining payments: 5 (was 4). Method: Checking x9145 (unchanged). Day of month: 15th. Next payment date: Jan 15 (was May 15). Final payment date: May 15, 2027 (was Apr 15, 2027).
+- **Action required:** yes (review the modified plan in MyChart — balance increased by $150.00 to $903.11, one extra payment added, and next payment moved up to Jan 15 from May 15; confirm the changes are expected and ensure Checking x9145 has funds for $225.00 on Jan 15). Open MyChart directly rather than clicking emailed links.
+- **Related notes:** [[billing]], [[medical-appointments]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate does not apply.
+
+## 2026-12-24 — Synchrony/Google Store Financing notice: review statement for account-terms change (UID 2777)
+
+- **Date:** 2026-12-24T16:48:38Z
+- **UID / Message-ID:** 2777 (INBOX) / `<mid-179813063595906da54c9c5f6@emails.synchrony.com>`
+- **Sender:** Synchrony <servicing@emails.synchrony.com> (Reply-To servicing@emails.synchrony.com)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Review your recent statement to see important changes to your account terms
+- **Classification:** relevant (account-servicing / billing notice — change in terms for Google Store Financing Credit Card account; not marketing despite syf-marketing-prod:broadcast:bme + Precedence bulk; footer states "account servicing information" and "unmonitored email box"; judge on payload+footer, not Feedback-ID)
+- **Summary:** Synchrony notified Emilee ("Hi Emilee") that there has been a change in terms to the Google Store Financing Credit Card account agreement. The email says to review the most recent statement for the changes and to log in to the account Statements page to access the current statement. No specific changed term, amount, or effective date stated in the email body (HTML-only substance; plain part is a wrapper). Identity-theft FTC link included. Credit extended by Synchrony Bank (170 Election Road, Suite 125, Draper, UT 84020-6425). Ref 10399729_GOOGLE_PLCC.
+- **Action required:** yes (review the latest Google Store Financing statement/account terms in the Synchrony account; note any changed APR/fee/term details that affect the acct-2023 balance/due plan)
+- **Auth:** not fully enumerated in this pass (fetched via email.ffilt.us body endpoint; no auth anomaly noted). Feedback-ID: e4c83d2f091bcef0d6d9aeb799d276c2:syf-marketing-prod:broadcast:bme. List-Unsubscribe/One-Click present but NOT used (account-servicing notice; To not a Reed address).
+- **Related notes:** [[billing]], [[synchrony]], [[money/Debt Catalog]], [[calendar/2027-01-05 - Google Store Financing due]]
+- **ledger-note:** no unsubscribe (account-servicing/terms-change notice; footer says servicing emails may be received even if marketing opted out; To is Emilee, not Reed). No calendar note (no concrete new date/amount/event stated beyond "most recent statement").
