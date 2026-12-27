@@ -103,3 +103,14 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]]
 - **Classification:** relevant (transactional billing/payment failure; deadline 2026-12-31 to avoid cancellation)
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=WqJlahx5; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=Rf0ycpfu; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.46 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+## 2026-12-27 — Airbnb confirmation code (UID 2873)
+
+- **Date:** 2026-12-27T18:57:33Z
+- **Sender:** "Airbnb" <automated@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Your confirmation code is [redacted]
+- **Summary:** Airbnb account confirmation/verification code email to Emilee. Body states "Here's your Airbnb code" and instructs never to share the code (Airbnb employees will never ask for it). A 6-digit confirmation code is present in subject and body; code not recorded here (no prior Airbnb OTP precedent in ledger). No booking, payment, or travel-change content.
+- **Action required:** yes (time-sensitive if Emilee requested this code; if not Emilee-requested, review Airbnb account security) — no Rook action
+- **UID / Message-ID:** 2873 (INBOX) / <wQ0f-VUBSrKJ_g64Xr-EoA@geopod-ismtpd-44>
+- **Related notes:** [[airbnb]]
+- **Classification:** relevant (transactional account security / verification code)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=WLOV6o3T; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=Q4b9cD35; arc=pass ("google.com:s=arc-20260327:i=2"); dmarc=pass (policy=reject) header.from=airbnb.com; spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.54 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).

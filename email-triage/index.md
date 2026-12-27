@@ -51,6 +51,7 @@ tags: [email-triage, index]
   - 2026-12-11 — Atlassian Bitbucket: [Correction] Workspace deletion notice from Dec 9 — deleted workspace reed_sutliff (UID 2220), action no → [[atlassian#2026-12-11 — [Correction] Workspace deletion notice from Dec 9 (UID 2220)]]
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
 - [airbnb](topics/airbnb.md) — Airbnb travel mail: booking confirmations/receipts and marketing trip picks (mixed; to Emilee)
+  - (UID 2873) 2026-12-27 — Airbnb confirmation code to Emilee (code not recorded), action YES (time-sensitive if requested; else review account security) → [[airbnb#2026-12-27 — Airbnb confirmation code (UID 2873)]]
   - 2026-12-21 — Airbnb payment reminder: $585.20 to be charged 2026-12-24 (Logan OH stay, UID 2642), action no → [[airbnb#2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2791) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 Google Pay (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2800) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2800)]]
