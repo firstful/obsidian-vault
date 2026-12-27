@@ -52,6 +52,7 @@ tags: [email-triage, index]
 - [allegiant](topics/allegiant.md) — Allegiant Air fare promos (marketing)
 - [airbnb](topics/airbnb.md) — Airbnb travel mail: booking confirmations/receipts and marketing trip picks (mixed; to Emilee)
   - (UID 2873) 2026-12-27 — Airbnb confirmation code to Emilee (code not recorded), action YES (time-sensitive if requested; else review account security) → [[airbnb#2026-12-27 — Airbnb confirmation code (UID 2873)]]
+  - (UID 2876) 2026-12-27 — Airbnb receipt RC3SWREAAP: $585.20 paid (MC ••••2838) for Logan OH HM3C83929K (Jan 8-10 2027), action no → [[airbnb#2026-12-27 — Airbnb receipt: $585.20 paid for Logan OH stay (HM3C83929K) (UID 2876)]]
   - 2026-12-21 — Airbnb payment reminder: $585.20 to be charged 2026-12-24 (Logan OH stay, UID 2642), action no → [[airbnb#2026-12-21 — Airbnb payment reminder: $585.20 charge on Dec 24 (Logan OH stay) (UID 2642)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2791) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed, HM3C83929K) (UID 2791)]]
   - 2026-12-24 — Airbnb payment FAILED $585.20 Google Pay (Logan OH HM3C83929K, update by 2026-12-31 or canceled), action YES (Emilee) (UID 2800) → [[airbnb#2026-12-24 — Action needed: Pay for your Logan trip (payment failed Google Pay, HM3C83929K) (UID 2800)]]
