@@ -599,6 +599,7 @@ tags: [email-triage, index]
 - [gitea-mirror](topics/gitea-mirror.md) — Gitea mirror GitHub Actions CI failures
   - 2026-12-27 — Run failed: Gitea mirror - main (9d37763), action yes (UID 2863) → [[gitea-mirror#2026-12-27 — Run failed: Gitea mirror - main (9d37763) (UID 2863)]]
   - 2026-12-27 — Run failed: Gitea mirror - main (9d37763) (UID 2867, run 52116866214) → [[gitea-mirror#2026-12-27 — Run failed: Gitea mirror - main (9d37763) (UID 2867)]]
+  - 2026-12-27 — Run failed: Gitea mirror - main (9d37763) (UID 2881, run 52181215621) → [[gitea-mirror#2026-12-27 — Run failed: Gitea mirror - main (9d37763) (UID 2881)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1229)]]
   - 2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256) → [[gitea-mirror#2026-11-20 — Run failed: Gitea mirror - main (9d37763) (UID 1256)]]
   - 2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275) → [[gitea-mirror#2026-11-21 — Run failed: Gitea mirror - main (9d37763) (UID 1275)]]
