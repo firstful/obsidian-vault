@@ -5,6 +5,22 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-27 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (PBA - Core) (UID 2883)
+
+- **Date:** 2026-12-27T23:03:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Affirm Talent Team; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Email-Transport: mailgun`)
+- **To:** sutliff.reed@gmail.com (INBOX/2883; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We’ve received your application for Senior Software Engineer, Backend (PBA - Core) at Affirm
+- **Message-Id:** <20261227230305.b09597823b4c09a0@us.greenhouse-mail.io>
+- **UID:** 2883 (INBOX)
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` application-submission acknowledgement for Reed's application to **Senior Software Engineer, Backend (PBA - Core)** at **Affirm**. Body (plain + HTML agree on the role): "Thank you for applying for the Senior Software Engineer, Backend (PBA - Core) position at Affirm!" + high-volume review caveat ("it may take us some time to review each candidate carefully") and Affirm investor/recruiter/culture/CEO links, signed Affirm Talent Team, plus a recruiting-scam warning (legit mail only from @affirm.com or @us.greenhouse-mail.io; Affirm will never ask for payment or send checks for equipment purchases). Plain submission ACK — NOT a hiring decision/rejection, NOT a security code; no code, no deadline, no concrete date, no next step. Attachment: GM___Immi_one_pager.pdf (application/pdf, 155,634 B; 169,548 B total, multipart/mixed) — the same immigration one-pager that accompanies other Affirm acks. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun, mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass (google.com s=arc-20260327 i=2), relayed via asp-relay-pe.jellyfish.systems; `X-Mailgun-Variables` org_id 4000580003 / person_id 190843093003 / silo_id 3, `X-Jellyfish-No-Auto-Response: 1`. `List-Unsubscribe:` header present but EMPTY (anchored raw scan) with no `List-Unsubscribe-Post` → no unsubscribe mechanism — empty header is not a broken one, never POST/GET (transactional submission ack; recipient-based auto-unsubscribe gate does not apply even though To contains "reed"); no unsubscribes.md row. Dedupe: Message-Id hex tail `b09597823b4c09a0` and UID 2883 absent repo-wide pre-write (fresh-clone topic/index grep = 0) → distinct event, own section (dedupe by Message-Id + UID + role named in body, never subject, never org_id/person_id). Distinct role from prior Affirm acks (UID 2813 Senior Software Engineer, Backend (Trust Infra); UID 2587 Staff Software Engineer, Backend (AI Enablement); UID 1109 Senior Software Engineer, Backend (Continuous Delivery)) → new submission. No calendar/bills/purchases/money note — no concrete date, deadline, or next step.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-25 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (Trust Infra) (UID 2813)]]
+- [[job-applications#2026-12-19 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (AI Enablement) (UID 2587)]]
+- [[job-applications#2026-11-18 — Application received: Senior Software Engineer, Backend (Continuous Delivery) at Affirm (uid 1109)]]
+
 ## 2026-12-26 — Thank you for applying to Databricks — Applied AI Architect (UID 2851)
 
 - **Date:** 2026-12-26T20:32:08Z
