@@ -2492,3 +2492,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2b8e82dc4-5dd49304-1443-44cb-a288-ecd95e30d7e6-000000@email.amazonses.com>
 - **UID:** 2877 (INBOX)
 - **Related notes:** [[amazon-orders]] (same order #112-9167374-1702606 as confirmation UID 2826 $51.18 / cancellation UID 2827 "Window Sealing Tape")
+
+## 2026-12-27 — Amazon delivered: 4 items (Christmas Tree Storage Bags, Sippy Cup Spouts, and more), order #112-9567228-3528219, completes shipped UID 2853 (UID 2879)
+
+- **Date:** 2026-12-27T21:46:37Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 4 items: Christmas Tree Storage Bags, Sippy Cup Spouts, and more
+- **Summary:** Amazon delivered notice (Delivered step; transactional order update). "Emilee, your package was delivered!" / "Delivered today" / "Package was left in a secure location"; ship to Emilee - PICKERINGTON, OH. Body Order #112-9567228-3528219; 4 items: 1 Christmas Tree Storage Bags, 1 Sippy Cup Spouts, and 2 others (item names beyond subject/body categories not stated; HTML alt text decorative). No total in delivered notice (not stated here; do not inherit shipped total). Track-package link orderId = same #112-9567228-3528219 (plain shipmentId=NhcL1d4ff; HTML long numeric 533439702699301 — encoding variants of same shipment, not a discrepancy; compare orderIds first). Completes shipped UID 2853 (2026-12-26, 4 items, Total $40.52, "Arriving tomorrow", discrepant invoice link #112-9167374-1702606) on same order #112-9567228-3528219 — but per UID 2853, 4 items / $40.52 shipped exceeds confirmation UID 2775 (2026-12-24, 1 item Hardware, $9.60) for this order number, so delivered completes the shipped leg, NOT a clean full shipment of UID 2775 alone (possible multi-order/merged shipment behind one tracker; no other confirmation text in delivered body). Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.44 designated; SES client-ip 54.240.13.97), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID @email.amazonses.com, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT (mail_auth_digest scan). Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe (transactional in any case), no unsubscribes.md row.
+- **Action required:** no — informational delivered notice; no Rook action.
+- **Message-ID:** <010001a2b9784692-f17725ae-08c7-4c21-87da-204f03301cb3-000000@email.amazonses.com>
+- **UID:** 2879 (INBOX)
+- **Related notes:** [[amazon-orders]] (completes shipped UID 2853 $40.52 4 items for #112-9567228-3528219; body confirmation UID 2775 $9.60 1 item Hardware for same # — 4 items exceeds it; invoice-link order #112-9167374-1702606 is confirmation UID 2826 / cancellation UID 2827 / shipped UID 2877)
