@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2026-12-26
+created: 2026-12-27
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 18 | High: 13 | Medium: 42 | Low: 48
+- Critical: 18 | High: 14 | Medium: 44 | Low: 48
 - Retired as complete: 0
-- Generated: 2026-12-26T06:45:36Z
+- Generated: 2026-12-27T06:31:29Z
 
 ## Critical
 
@@ -39,6 +39,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] NCH MyChart: new message for Gracie (UID 2723, 2026-12-23) — log in to MyChart to read/respond [[email-triage/topics/medical-appointments]]
 - [ ] Capital One Quicksilver statement ready (UID 2716): $242.75 balance, min $119.00 due 2027-01-16 — $119.00 scheduled 2026-12-24 (conf U4X6X3Q8, Huntington 3792, UID 2793) but verify it posted; remaining balance still due by 2027-01-16 [[2027-01-16 - Quicksilver payment 242.75 due]]
 - [ ] T-Mobile bill ready (UID 2714): $22.60 AutoPay 2027-01-10 — confirm autopay/card (4772 expires 2026-12-31) [[2027-01-10 - T-Mobile bill due]]
+- [ ] Pixel Care+ renewal $5.40 (due 2026-12-27, today) — confirm keep/cancel before renewal charges [[2026-12-27 - Pixel Care+ renewal charge]]
 - [ ] Chase credit card payment $402.00 due 2026-12-28 — upcoming credit card payment; ensure funds/autopay [[2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity minimum $40.00 due 2026-12-28 — upcoming minimum payment; ensure paid [[2026-12-28 - Citi Simplicity Card minimum payment due]]
 - [ ] Cloudflare payment method: Mastercard 4772 expires 2026-12-31 — update card to avoid service interruption [[2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
@@ -57,7 +58,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Venmo $195.00 transfer to Huntington expected 2026-11-25 — verify it landed in Huntington [[2026-11-25 - Venmo Standard transfer to Huntington expected]]
 - [ ] Venmo $870.00 Standard transfer to Huntington expected 2026-12-29 — verify it landed in Huntington [[2026-12-29 - Venmo Standard transfer to Huntington expected]]
 - [ ] Verify Namecheap domain contact info (arewefucked.xyz) — account hygiene follow-up [[2026-12-05 - Verify Namecheap domain contact information (arewefucked.xyz)]]
-- [ ] Gift exchange (drawnames): finish wish list/gifts; exchange 2026-12-25 (today) — holiday deadline [[2026-12-25 - Christmas 2026 gift exchange]]
+- [ ] Gift exchange (drawnames): finish wish list/gifts; exchange was 2026-12-25 (past) — confirm completed or follow up if still pending [[2026-12-25 - Christmas 2026 gift exchange]]
 - [ ] Replit personal projects deletion deadline 2027-01-11 — back up/export if needed [[2027-01-11 - Replit personal projects deletion deadline]]
 - [ ] Columbia Gas $102.00 due 2027-01-13 — upcoming utility bill [[2027-01-13 - Columbia Gas of Ohio bill due]]
 - [ ] Water/Sewage expected $349.99 around 2027-01-15 — budget for expected bill [[2027-01-15 - Water Sewage next expected issue]]
@@ -94,6 +95,8 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Walmart order 2000158-04048555 delivered 2026-12-22 — verify 4th item and final charge (card 4780) [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivered]]
 - [ ] Quicksilver $119.00 scheduled 2026-12-24 (conf U4X6X3Q8, UID 2793) — verify payment posted in Capital One app [[2026-12-24 - Quicksilver payment 119.00 scheduled]]
 - [ ] Google Store Financing (Synchrony) terms change notice (UID 2777) — review if desired; no action required [[email-triage/topics/billing]]
+- [ ] Amazon National Geographic Kids Microscope Toy return drop-off deadline 2027-02-01 (order 112-9927733-8331458, $21.34) — return by deadline to avoid being charged [[2027-02-01 - Amazon National Geographic Kids Microscope Toy return drop-off deadline (order 112-9927733-8331458)]]
+- [ ] Amazon laminator return drop-off deadline 2027-02-01 (order 112-0525503-7253823, $36.44) — return by deadline to avoid being charged [[2027-02-01 - Amazon laminator return drop-off deadline (order 112-0525503-7253823)]]
 
 ## Low
 
@@ -122,7 +125,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Amazon order 112-2132506-1391409 expected delivery $90.71 (2026-12-17) — past expected delivery; verify received [[2026-12-17 - Amazon order 112-2132506-1391409 expected delivery]]
 - [ ] Walmart order 2000159-93534796 delivery window 2026-12-17 — past delivery window; verify received [[2026-12-17 - Walmart order 2000159-93534796 delivery window]]
 - [ ] Bright Echoes Therapy make-up slot 08:30 ET 2026-12-22 (respond to confirm if not done) — past slot; confirm whether attended [[2026-12-22 - Bright Echoes Therapy make-up slot 0830 ET (respond to confirm)]]
-- [ ] Pixel Care+ renewal $5.40 2026-12-27 — upcoming renewal; confirm keep/cancel [[2026-12-27 - Pixel Care+ renewal charge]]
 - [ ] Foxen 2027 benefits plan year begins 2027-01-01 — benefits reminder [[2027-01-01 - Foxen 2027 benefits plan year begins]]
 - [ ] Uber Privacy Notices update effective 2027-01-01 — informational; review if desired [[2027-01-01 - Uber Privacy Notices update effective]]
 - [ ] Airbnb check-in — Hocking Hills cabin 2027-01-08 — upcoming stay reminder [[2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
@@ -132,6 +134,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Cloudflare policy update 2027-01-15 — informational [[2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]]
 - [ ] Auto insurance installment 2027-01-19 — upcoming payment reminder [[2027-01-19 - Auto insurance installment]]
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) 2027-01-19 — upcoming appointment [[2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
+- [ ] Keep Google Voice number (614) 654-1402 active before 2027-01-24 — place a call/text to avoid number reclaim [[2027-01-24 - Keep Google Voice number (614) 654-1402 active]]
 - [ ] Nest app retires 2027-01-25 — migrate to Google Home app if needed [[2027-01-25 - Nest app retires (Google Home app migration)]]
 - [ ] Microsoft Entra SMS/voice auth retirement 2027-02-01 — review auth methods if applicable [[2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline]]
 - [ ] Notion account deletion deadline (Emilee) 2027-02-13 — cancel deletion if account should be kept [[2027-02-13 - Notion account deletion deadline (Emilee)]]
