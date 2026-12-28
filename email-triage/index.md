@@ -1329,3 +1329,5 @@ tags: [email-triage, index]
   - 2026-12-23 — Local Waste Services: "Holiday Delay - Christmas & New Years Day" — office closed 12/25 & 01/01, Friday pickups slip to Saturday those 2 weeks (UID 2719), action no → [[local-waste-services#2026-12-23 — Holiday Delay - Christmas & New Years Day (UID 2719)]]
 - [lucky-money](topics/lucky-money.md) — Lucky Money free-gift/welcome promos (mail.luckymoney.vip) (marketing)
   - 2026-12-24 — Lucky Money: Meet Lucky Money—Your Free Welcome Gift Awaits (UID 2765), action no → [[lucky-money#2026-12-24 — Meet Lucky Money—Your Free Welcome Gift Awaits (UID 2765)]]
+- [alibaba-cloud](topics/alibaba-cloud.md) — Alibaba Cloud transactional system notices from notice.alibabacloud.com (service activation/account lifecycle; transactional, not promo)
+  - 2026-12-28 — Alibaba Cloud: Cloud Governance Center activated in account UID 5421796834205716, action no (UID 2908) → [[alibaba-cloud#2026-12-28 — Alibaba Cloud Cloud Governance Center Service Successfully Created or Activated (UID 2908)]]
