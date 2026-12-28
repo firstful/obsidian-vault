@@ -576,3 +576,13 @@ tags: [email-triage, capital-one]
 - **Summary:** Capital One notice that a new virtual card ending in 2838 was created for Quicksilver Credit Card ...4809 ("created for this account by you"). Virtual card is ready to use for a specific store; actual card number stays hidden. No merchant/amount named. Body states "If this looks right, you're all set. If you didn't do this, give us a call right away at 800-CAPITAL (800-227-4825)." Transactional account/security notice (not marketing): no `List-Unsubscribe` / `List-Unsubscribe-Post` headers observed; no unsubscribe attempted. Authentic: DKIM pass `d=notification.capitalone.com s=sp1024sep2015`, SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay (mta6vrest).
 - **Action required:** yes (verify this virtual card creation was expected; if not, call 800-CAPITAL 800-227-4825 and lock/delete the virtual card in Capital One app)
 - **Related notes:** [[capital-one]]
+## 2026-12-28 — Authorized virtual card creation activity (UID 2895)
+
+- **Date:** 2026-12-28T08:09:11Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Authorized virtual card creation activity
+- **UID:** 2895 (INBOX, message-id `<DB.36.23522.729123B6@i-01affa3559c5199de.mta2vrest.sd.prd.sparkpost>`, 58555 bytes, no attachments)
+- **Summary:** Capital One notice for Quicksilver Credit Card ...4809 (Reed C Sutliff): "Yesterday, one or more virtual cards were created on your account." New virtual card listed: "Reed Sutliff...2838". Body states if this looks right you're all set; if anything looks wrong, call 800-227-4825 right away. No merchant, amount, or virtual-card full number stated (masked to ...2838). Same masked virtual card ending 2838 as UID 2872 (2026-12-27 "new virtual card created") — distinct notification/Message-ID; likely related to same creation event, not merged. Transactional account/security notice, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` headers observed; no unsubscribe attempted.
+- **Action required:** yes (verify the virtual card creation for Quicksilver ...4809 / Reed Sutliff...2838 was expected; if not, call 800-227-4825 immediately and manage/lock/delete the virtual card in the Capital One app/site)
+- **Related notes:** [[capital-one]], [[capital-one#2026-12-27 — New virtual card created for Quicksilver ...4809 (UID 2872)|UID 2872]]
