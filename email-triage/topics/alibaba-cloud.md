@@ -26,3 +26,13 @@ Alibaba Cloud transactional system notices from `notice.alibabacloud.com` (servi
 - **Action required:** no (informational activation confirmation; no unsubscribe performed — transactional notice with no mechanism)
 - **Message-ID:** <16470906703183873@notice.alibabacloud.com>
 - **UID:** 2909
+
+## 2026-12-28 — Alibaba Cloud Security Email Verification for Alibaba Cloud RAM User (UID 2910)
+
+- **Date:** 2026-12-28T21:13:46Z (Date header: Tue, 29 Dec 2026 05:13:46 +0800)
+- **Sender:** Alibaba Cloud <system-sg@notice.alibabacloud.com> (to rook@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Security Email Verification for Alibaba Cloud RAM User
+- **Summary:** System-generated security-email verification (do not reply): rook@ffilt.us has been designated as the security email for Alibaba Cloud RAM user roo***@***.onaliyun.com; confirm via the verification link (tokenized, not reproduced here) within 24 hours, or no action is required if not authorized. 16,667 bytes, 0 attachments, HTML-only body. DKIM/DMARC/SPF pass for notice.alibabacloud.com. List-Unsubscribe and List-Unsubscribe-Post absent.
+- **Action required:** yes (confirm within 24 hours if this RAM security-email designation is authorized; otherwise ignore — no unsubscribe performed, transactional security notice with no mechanism)
+- **Message-ID:** <16470933854748673@notice.alibabacloud.com>
+- **UID:** 2910
