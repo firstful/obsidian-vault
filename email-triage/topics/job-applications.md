@@ -5,6 +5,18 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-28 — Thank you for applying to Ensono — Platform Engineer, Agentic AI (UID 2903)
+
+- **Date:** 2026-12-28T16:27:02Z
+- **Sender:** no-reply@ensono.com (Ensono; Greenhouse ATS via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.ensono.com:CandidateAutoReply:62e00f0e4662b2df2194cb97:mailgun`, `X-Gh-Email-Transport: mailgun`, Message-ID domain gh-mail.ensono.com)
+- **To:** sutliff.reed@gmail.com (INBOX/2903; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for applying to Ensono
+- **Message-Id:** <20261228162702.dfbd429077ce7788@gh-mail.ensono.com>
+- **UID:** 2903 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse `CandidateAutoReply` application-submission acknowledgement; not promo/marketing, not a hiring decision, not a security code, no concrete date/deadline. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan: `List-Unsubscribe:` header present but EMPTY (no `List-Unsubscribe-Post`) → no unsubscribe mechanism.
+- **Summary:** Ensono acknowledgement for Reed's application to the **Platform Engineer, Agentic AI** role. Body (plain + HTML agree): "Thank you for applying to the role of Platform Engineer, Agentic AI at Ensono." + "If your application and experience align with what we're looking for, a Talent Acquisition Specialist will be in touch soon. We will be communicating directly through our recruiting tool Greenhouse. If you haven't heard from us, you may want to check your spam folder." Signed "Good Luck! The Ensono Talent Acquisition Team" (+ Why Ensono YouTube link). No attachments (13,078 B, multipart/alternative, plain + HTML). No concrete date/deadline → no calendar/bills/purchases/money companion note. Dedupe: UID 2903 and Message-Id fragment `dfbd429077ce7788` absent repo-wide pre-write (fresh tip-synced clone b13fc24a); no prior Ensono entry → distinct event, own section (dedupe by Message-Id/UID + role named in body, never subject).
+- **Action required:** no — confirmation only; wait for recruiter follow-up via Greenhouse. Do not reply (unattended mailbox).
+
 ## 2026-12-28 — Thank you for applying to iFIT (UID 2894)
 
 - **Date:** 2026-12-28T07:56:04Z
