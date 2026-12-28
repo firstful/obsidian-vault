@@ -93,3 +93,14 @@ tags: [email-triage, google-play]
 - Subject: Backup payment method used on Dec 24, 2026 for Spotify: Music and Podcasts | Your Google Play Order Receipt
 - Summary: Transactional Google Play order receipt for reedsut@gmail.com — Spotify USA Inc "Premium Individual (Spotify: Music and Podcasts)" auto-renewing subscription ($12.99/month) renewed on Dec 24, 2026 12:51:17 PM EST. Primary Mastercard-4309 could not be charged; backup Mastercard-4809 was charged instead (backup payments enabled). State sales tax $0.75 + local sales tax $0.29 = total $14.03/month. Order number GPA.3364-4324-1477-24201..6. Genuine Google mail (googleplay-noreply@google.com, Message-ID <0b7d03baa6092d68a4d2a4e577adf8a78f3b2a2f-10044049-110294243@google.com>, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional receipt, NOT marketing; no unsubscribe attempted. Same backup-card pattern as UID 1434 (2026-11-24) for this same Spotify subscription; cross-ref [[capital-one]] (Mastercard-4809 Quicksilver) and [[google-account#2026-11-16 — Google Account data shared with Spotify (UID 1018)]].
 - Action required: no (informational receipt; optional: update failed primary Mastercard-4309 in Google Play if Reed wants it used again)
+
+## 2026-12-28 — Google Play notice: Elevate subscription benefits ending soon (UID 2893)
+
+- Date: 2026-12-28T07:53:38Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Your Elevate - Brain Training Games subscription benefits are ending soon
+- Message-ID: <8ce7b60a21dd1330ed85bf9694d4c1eef8990258-20346719-111643532@google.com>
+- Summary: Transactional Google Play subscription notice for emileesutliff@gmail.com stating the Elevate - Brain Training Games (Elevate) subscription will end on Jan 4. After that, access to subscription benefits ends (listed: unlimited access to 40+ games, daily crossword and other puzzles, no ads or interruptions, memory training and more). Email includes a re-subscribe link to Google Play subscriptions. Genuine Google mail (googleplay-noreply@google.com, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional, not marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed").
+- Action required: no (informational; optional re-subscribe via Google Play if Emilee wants to keep Elevate benefits)
+- Related notes: [[calendar/2027-01-04 - Elevate subscription ends (Emilee)]]
