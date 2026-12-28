@@ -5,6 +5,25 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-28 — Thank you for your interest in joining Reddit — Senior Staff Machine Learning Engineer, Ads Ranking (UID 2904)
+
+- **Date:** 2026-12-28T16:37:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Reddit; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables: {"org_id": "2781", "person_id": "511340655", "silo_id": "1", "user_id": ""}`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2904; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261228163705.880b5cfe7496a829@us.greenhouse-mail.io>
+- **UID:** 2904 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse `CandidateAutoReply` application-submission acknowledgement; not promo/marketing, not a hiring decision, not a security code, no concrete date/deadline. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan: `List-Unsubscribe:` header present but EMPTY (no `List-Unsubscribe-Post`) → no unsubscribe mechanism; digest reporting ABSENT does not govern over the anchored raw scan.
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` ack for Reed's application to the **Senior Staff Machine Learning Engineer, Ads Ranking** role at Reddit. Body (plain + HTML agree): "We have received your application for our Senior Staff Machine Learning Engineer, Ads Ranking role and are working as fast as we can to review it. If our hiring team sees a match to what they're looking for, we'll be in touch about next steps." + "within a few business days" + Reddit culture links (YouTube, values, r/RedditEng, press/LinkedIn, Life at Reddit) and unattended-mailbox note. No attachments (14,286 B, multipart/alternative). Auth: DKIM pass (us.greenhouse-mail.io s=mailgun + mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass. No concrete date/deadline ("within a few business days" is not a date) → no calendar/bills/purchases/money companion note. Dedupe: bounded UID field, Message-Id hex fragment, 14-digit prefix and role string all absent pre-write on a fresh tip-synced clone → distinct event, own section (dedupe by Message-Id/UID + role named in body, never subject). Same subject as earlier Reddit tracks (Staff SWE - Ingestion Platform; Staff MLE, Ads; Staff MLE, Ads Measurement) but a different role string in the body → new track, not a duplicate; cross-link siblings below.
+
+### Related notes
+- [[job-applications#2026-12-28 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads Measurement (UID 2892)]]
+- [[job-applications#2026-12-25 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads (UID 2812)]]
+- [[job-applications#2026-12-23 — Thank you for your interest in joining Reddit — Staff Software Engineer - Ingestion Platform (UID 2695)]]
+- [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]]
+
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-28 — Thank you for applying to Ensono — Platform Engineer, Agentic AI (UID 2903)
 
 - **Date:** 2026-12-28T16:27:02Z
