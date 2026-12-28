@@ -2,7 +2,7 @@
 title: Pixel Care+ renewal charge
 date: 2026-12-27
 type: renewal
-status: upcoming
+status: paid
 amount: 5.40
 currency: USD
 payee: Google Store (Pixel Care+)
@@ -25,3 +25,7 @@ tags: [calendar, bills, subscription, google]
 - Manage subscription in Google Store account (open directly, not from email links).
 - Source: [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]] (UID 1759, 2026-12-02, to emileesutliff@gmail.com).
 - No manual payment required if subscription is wanted.
+
+## Completed
+
+- 2026-12-27: charged $5.40 to Mastercard •••• 4780 (Pixel Care+ $5.00 + $0.40 tax). Source: [[google-store#2026-12-28 — Pixel Care+ subscription receipt (UID 2886)]] (UID 2886). Next renewal 2027-01-27: [[2027-01-27 - Pixel Care+ renewal charge]].
