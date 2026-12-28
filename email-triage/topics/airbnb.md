@@ -126,3 +126,16 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** [[calendar/2026-12-24 - Airbnb scheduled charge $585.20 (Logan OH stay HM3C83929K)]], [[calendar/2026-12-31 - Airbnb payment update deadline Logan OH (HM3C83929K)]], [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
 - **Classification:** relevant (transactional receipt/payment confirmation for existing booked stay)
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=automated.airbnb.com header.s=s1 header.b=Perc7STx; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=vSc2rnE9; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.49 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: ABSENT; List-Unsubscribe-Post: ABSENT; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating (transactional).
+
+## 2026-12-28 — Airbnb car rental promo: up to 20% off + $150 credit (UID 2900)
+
+- **Date:** 2026-12-28T14:55:11Z
+- **Sender:** "Airbnb" <discover@airbnb.com> (to emileesutliff@gmail.com)
+- **Subject:** Find car rentals on Airbnb and save up to 20%
+- **Summary:** Airbnb marketing promo for car rentals via preferred partners (Avis, Enterprise, Hertz): up to 20% off a car rental, plus $150 USD Airbnb credit on a first rental (min booking $200 USD excluding taxes/fees/add-ons after discounts). Terms stated in body: book by January 10, 2027; rental must be completed by January 10, 2027; booking via link from Airbnb with limited booking info shared with CarTrawler (CarTrawler responsible for rental/payment); Airbnb Credit expires after two years. No booking, payment, or account action implied.
+- **Action required:** no
+- **Message-ID:** <d65c410gSfmeqyP95DVUXg@geopod-ismtpd-54>
+- **UID:** 2900 (INBOX)
+- **Related notes:** none
+- **Classification:** promo/marketing (discover@airbnb.com marketing family; established series topic entry + index sub-line per send)
+- **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=discover.airbnb.com header.s=s1 header.b=bDgd5fQY; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=U+YklNu9; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.48 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: PRESENT (269 chars, HTTPS callbacks.airbnb.com One-Click); List-Unsubscribe-Post: List-Unsubscribe=One-Click; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating; no unsubscribe POST/GET performed and no unsubscribes.md row (non-Reed gate).
