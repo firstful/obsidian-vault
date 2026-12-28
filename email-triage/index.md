@@ -1303,6 +1303,7 @@ tags: [email-triage, index]
   - 2026-12-24 — Pinterest: "Emilee, you'd vibe with this" (UID 2734, emileesutliff@gmail.com), action no → [[pinterest#2026-12-24 — Pinterest: "Emilee, you'd vibe with this" (UID 2734)]]
   - 2026-12-25 — Pinterest: \"Emilee, your taste is excellent\" (UID 2805, emileesutliff@gmail.com), action no → [[pinterest#2026-12-25 — Pinterest: \"Emilee, your taste is excellent\" (UID 2805)]]
   - 2026-12-27 — Pinterest: "Inspired by Emilee" (UID 2861, emileesutliff@gmail.com), action no → [[pinterest#2026-12-27 — Pinterest: "Inspired by Emilee" (UID 2861)]]
+  - 2026-12-28 — Pinterest: "Emilee, this could be your vibe" (UID 2888, emileesutliff@gmail.com), action no → [[pinterest#2026-12-28 — Pinterest: "Emilee, this could be your vibe" (UID 2888)]]
 - [family](topics/family.md) — Family & personal correspondence (person-to-person mail with household/family members; not marketing)
   - 2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee), action yes (Emilee reply; no Rook action) (UID 2652) → [[family#2026-12-21 — Peggy Sutliff: "Re: Email" (reply to Emilee) (UID 2652)]]
 - [slowdive](topics/slowdive.md) — Slowdive app marketing / win-back offers (support@slowdive.app; promo, action no)
