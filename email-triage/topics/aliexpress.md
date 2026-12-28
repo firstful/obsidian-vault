@@ -81,3 +81,15 @@ tags: [email-triage, aliexpress]
 - **Summary:** Personalized product-recommendation blast ("We've got these picks for you" / match your Computer Peripherals) with slashed-price tiles and popular-categories row. No transactional/order/shipping/refund/account facts. Footer-only unsubscribe (edm-setting form); no RFC 8058 one-click.
 - **Action required:** no
 - **Notes:** Footer GET probe (token-safe, footer_unsub_probe.py) to www.aliexpress.com/p/edm-setting/form.html returned HTTP 400 Bad Request (1160 bytes, 0 redirects, classifier http_error/not confirmed) — repeat of UID 2671/2605/1878 400 flavor; not confirmed unsubscribed. No manual form submission performed.
+
+## 2026-12-28 — To pair with what you purchased (UID 2912)
+
+- **From:** AliExpress <ae-pick-shelf22@deals.aliexpress.com>
+- **To:** reedsut@gmail.com
+- **Date:** 2026-12-28T21:26:06Z (Tue, 29 Dec 2026 05:26:06 +0800)
+- **Subject:** To pair with what you purchased
+- **UID / Message-ID:** 2912 / `<93245c4c075442d0bca7e2603de46c40#7bb6df24-5149-40e1-b1bf-035ddedd67e1#AE_GLOBAL@deals.aliexpress.com>`
+- **Classification:** promo (AliExpress trigger_repurchase cross-sell, Feedback-ID trigger_repurchase-0; "We've got these picks for you / Find items to match your Computer Peripherals"; HTML-only 109,452 chars, 0 attachments, size 127,835; ~21 slashed-price tiles (-1% to -68%, $1.53–$218.59), "Popular categories" row and app-download nudge; no order number/tracking/refund/account/billing fact and no deadline — only order-adjacent wording is the standard "Prices, deals and availability … reflect offers at send time / shipping fees are not included" disclaimer; footer identifies it as marketing ("You are receiving this email because you are a registered member of www.AliExpress.com. If you don't want to receive marketing emails … unsubscribe"); no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence header (footer link only); DKIM/SPF/DMARC pass deals.aliexpress.com)
+- **Summary:** Personalized product-recommendation blast from a new rotating deals sender (ae-pick-shelf22@deals.aliexpress.com). Pure cross-sell marketing; same subject/creative family as UID 2792/2671/2605/2456/2256/1878/1527/630. No transactional facts. Footer-only unsubscribe (edm-setting form); no RFC 8058 one-click.
+- **Action required:** no
+- **Notes:** To reedsut@gmail.com contains "reed" → auto-unsubscribe attempted: token-safe footer GET (footer_unsub_probe.py, href 428 chars) to www.aliexpress.com/p/edm-setting/form.html returned HTTP 400 Bad Request (1,160 bytes, 0 redirects, classifier http_error; CONFIRM/CF/FORM/LANDING all empty) — repeat of UID 2792/2671/2605/1878 400 flavor; not confirmed unsubscribed, no manual form submission performed. Unsubscribe row logged in [[unsubscribes]].
