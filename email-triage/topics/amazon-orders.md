@@ -2503,3 +2503,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2b9784692-f17725ae-08c7-4c21-87da-204f03301cb3-000000@email.amazonses.com>
 - **UID:** 2879 (INBOX)
 - **Related notes:** [[amazon-orders]] (completes shipped UID 2853 $40.52 4 items for #112-9567228-3528219; body confirmation UID 2775 $9.60 1 item Hardware for same # — 4 items exceeds it; invoice-link order #112-9167374-1702606 is confirmation UID 2826 / cancellation UID 2827 / shipped UID 2877)
+
+## 2026-12-28 — Amazon delivered: 1 item (Bath Toys), order #112-9167374-1702606, completes shipped UID 2877 (UID 2915)
+
+- **Date:** 2026-12-28T21:56:20Z
+- **Sender:** "Amazon.com" <order-update@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Delivered 1 item: Bath Toys
+- **Summary:** Amazon delivered notice (Delivered step; transactional order update). "Emilee, your package was delivered!" / "Delivered today" / "Your package was left near the front door or porch."; ship to Emilee - PICKERINGTON, OH. Body Order #112-9167374-1702606; 1 item: Bath Toys (category/name as stated in subject/body; item-level product detail not extractable beyond "Bath Toys"). No total in delivered notice (not stated here; do not inherit shipped total). Track-package link orderId = same #112-9167374-1702606, shipmentId NHxqRWTVh, packageIndex 0 — same shipmentId as shipped UID 2877. Completes shipped UID 2877 (2026-12-27, 1 item Bath Toys, $10.66, "Arriving tomorrow") for this shipment on order #112-9167374-1702606. Same order also has confirmation UID 2826 (2026-12-26, 5 items, $51.18) and cancellation UID 2827 (Window Sealing Tape cancelled, not charged) — delivered completes the Bath Toys shipped leg, not a clean full-order completion. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder 74.125.224.43 designated; SES client-ip 54.240.13.107), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a2bea78a6f-34004cb6-6aef-4776-9258-c78d03f62aa0-000000@email.amazonses.com>, Feedback-ID present (AmazonSES). List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id all ABSENT (mail_auth_digest + anchored raw grep, 0 hits). Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe (transactional in any case), no unsubscribes.md row.
+- **Action required:** no — informational delivered notice; no Rook action.
+- **Message-ID:** <010001a2bea78a6f-34004cb6-6aef-4776-9258-c78d03f62aa0-000000@email.amazonses.com>
+- **UID:** 2915 (INBOX)
+- **Related notes:** [[amazon-orders]] (completes shipped UID 2877 $10.66 1 item Bath Toys for #112-9167374-1702606; same order confirmation UID 2826 $51.18 5 items / cancellation UID 2827 "Window Sealing Tape")

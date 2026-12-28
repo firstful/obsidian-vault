@@ -368,3 +368,29 @@ tags: [email-triage, walmart-orders, purchases]
 - **Folder:** INBOX
 - **Classification:** relevant (transactional delivery confirmation / informational)
 - **Calendar:** [[calendar/2026-12-22 - Walmart order 2000158-04048555 delivered]]
+
+## 2026-12-28 — Walmart delivery order confirmed (UID 2916, Order 2000162-95174564)
+
+- **Date:** 2026-12-28T21:56:58Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com, forwarded into reed@ffilt.us)
+- **Subject:** Thanks for your delivery order, emilee
+- **Summary:** Transactional Walmart delivery order confirmation. Order date Mon, Dec 28, 2026; order number 2000162-95174564 (body prints "#2000162-95174564"). Delivery from store: arrives Mon, Dec 28, 5:16pm - 7:56pm to 12703 Stonecreek Dr, Pickerington, OH, 43147. 23 items (preview "Great Value Colby & Mo..." + 22 items; "See all +20" — 20 further items not named in the email). Named in img alt attrs (3 of 23): Great Value Colby Monterey Jack Cheese Snack 27 oz Bag 36 Cheese Sticks (quantity 1), Fresh Pink Lady Apples 3lb Bag (quantity 1), Fresh Green Seedless Grapes Bag 2 25 lbs Bag Est (alt text as printed, quantity 1). Order total $94.37 (includes all fees, taxes and discounts); saved a total of $10.15. Payment method ending 4780, temporary hold $98.79 (temporary authorization, not the final charge; updated once the order is finalized). No "Make changes until" deadline and no Estimated Walmart Cash stated in this email. Auth: DKIM pass (prod.walmart.com/prodmg and mailgun.org), SPF pass, DMARC pass (policy=reject), ARC pass. No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers; To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional).
+- **Action required:** no — informational order confirmation; verify items on delivery and check the final charge when posted.
+- **Message-ID:** <20261228215658.f2d3a12562452957@prod.walmart.com>
+- **UID:** 2916 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery order confirmation / informational)
+- **Calendar:** [[calendar/2026-12-28 - Walmart order 2000162-95174564 delivery window]]
+
+## 2026-12-28 — Walmart order delivered (UID 2918, Order 2000162-95174564)
+
+- **Date:** 2026-12-28T23:24:35Z
+- **Sender:** Walmart.com <help@walmart.com> (to emilee.sutliff@gmail.com, forwarded into reed@ffilt.us)
+- **Subject:** Delivered: Great Value Colby & Mo... +15 items
+- **Summary:** Transactional Walmart delivery-complete notice for order #2000162-95174564 (order date Mon, Dec 28, 2026; same order as [[email-triage/topics/walmart-orders#2026-12-28 — Walmart delivery order confirmed (UID 2916, Order 2000162-95174564)|order confirmed UID 2916]]). Driver Siorelys completed the delivery from store at 6:24pm on Mon, Dec 28; 16 items arrived, "Shopped as ordered" (+13 shown). Items named in img alt attrs (3 of 16): Great Value Colby Monterey Jack Cheese Snack 27 oz Bag 36 Cheese Sticks (qty 1), Fisher Chef s Naturals Gluten Free No Preservatives Non GMO Chopped Pecans 8 oz Bag (qty 1), Equate Children s Melatonin Dietary Supplement Liquid for Sleep Support Natural Mixed Berry Flavor 1 mg 1 fl oz (qty 1); the other 13 items are not named. NOTE: the UID 2916 confirmation listed 23 items while this notice says 16 items arrived with no unavailable-items section — 7 items from the confirmation are not accounted for here (verify in order details). A delivery-proof photo is attached (deliveryProofLabel, image/jpeg, 29,898 bytes). Body says to refrigerate perishables and that returns for refund/replacement can be started from order details. Payment method ending 4780 "has been charged for the final total" (no dollar amount stated in this email; the confirmation showed order total $94.37 and temporary hold $98.79); temporary holds typically clear in 7 days. Auth: DKIM pass (prod.walmart.com/prodmg, mailgun.org), SPF pass, DMARC pass (policy=reject), ARC pass (google.com:s=arc-20260327:i=2). No List-Unsubscribe / List-Unsubscribe-Post / Precedence / List-Id / Feedback-ID headers (footer is a communication-preferences link); To is non-Reed (emilee.sutliff@gmail.com) => no auto-unsubscribe (transactional).
+- **Action required:** no (for Emilee) — informational; verify the 16 items received (7 fewer than the 23-item confirmation) and check the final charge when posted.
+- **Message-ID:** <20261228232435.2a0291ba4cfe6d62@prod.walmart.com>
+- **UID:** 2918 (INBOX)
+- **Folder:** INBOX
+- **Classification:** relevant (transactional delivery confirmation / informational)
+- **Calendar:** [[calendar/2026-12-28 - Walmart order 2000162-95174564 delivered]]

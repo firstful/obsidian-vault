@@ -11,7 +11,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 ## Summary
 - Critical: 19 | High: 18 | Medium: 13 | Low: 12
 - Retired as complete: 1
-- Generated: 2026-12-28T21:46:48Z
+- Generated: 2026-12-28T22:01:14Z
 
 ## Critical
 
