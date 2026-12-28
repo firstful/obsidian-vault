@@ -5,6 +5,24 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-28 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads Measurement (UID 2892)
+
+- **Date:** 2026-12-28T07:36:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Reddit; Greenhouse via Mailgun, `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables: {"org_id": "2781", "person_id": "511340655", "silo_id": "1", "user_id": ""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/2892; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261228073604.a201f5e6188d2fc6@us.greenhouse-mail.io>
+- **UID:** 2892 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse `CandidateAutoReply` application-submission acknowledgement; not promo/marketing, not a hiring decision, not a security code, no concrete date/deadline. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan: `List-Unsubscribe:` header present but EMPTY (no `List-Unsubscribe-Post`) → no unsubscribe mechanism.
+- **Summary:** Greenhouse (Mailgun) `CandidateAutoReply` ack for Reed's application to the **Staff Machine Learning Engineer, Ads Measurement** role at Reddit. Body (plain + HTML agree): "We have received your application for our Staff Machine Learning Engineer, Ads Measurement role..." + review in progress + "within a few business days" if a match, plus Reddit culture links (YouTube, values, r/RedditEng, press/LinkedIn, Life at Reddit) and unattended-mailbox note. No attachments (14,283 B, multipart/alternative). No concrete date/deadline (\"within a few business days\" is not a date) → no calendar note. Dedupe: UID 2892 and Message-Id hex tail `a201f5e6188d2fc6` absent repo-wide pre-write (fresh tip-synced clone); distinct event, own section (dedupe by Message-Id/UID + role named in body, never subject). Same subject as UID 2695 (Staff SWE - Ingestion Platform, 2026-12-23) and UID 2812 (Staff MLE, Ads, 2025-12-25) but different role/body → new track, not a duplicate; cross-link siblings. No calendar/bills/purchases/money companion note.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications#2026-12-25 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads (UID 2812)]]
+- [[job-applications#2026-12-23 — Thank you for your interest in joining Reddit — Staff Software Engineer - Ingestion Platform (UID 2695)]]
+- [[job-applications#2026-12-05 — Reddit hiring decision (not moving forward): Principal Data Scientist, Ads (UID 1929)]]
+
+
 ## 2026-12-27 — Thank You for Your Application with Boulevard! — AI Engineer, Customer Experience (UID 2882)
 
 - **Date:** 2026-12-27T22:54:02Z
