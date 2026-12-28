@@ -104,3 +104,13 @@ tags: [email-triage, google-play]
 - Summary: Transactional Google Play subscription notice for emileesutliff@gmail.com stating the Elevate - Brain Training Games (Elevate) subscription will end on Jan 4. After that, access to subscription benefits ends (listed: unlimited access to 40+ games, daily crossword and other puzzles, no ads or interruptions, memory training and more). Email includes a re-subscribe link to Google Play subscriptions. Genuine Google mail (googleplay-noreply@google.com, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID only) — transactional, not marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed").
 - Action required: no (informational; optional re-subscribe via Google Play if Emilee wants to keep Elevate benefits)
 - Related notes: [[calendar/2027-01-04 - Elevate subscription ends (Emilee)]]
+
+## 2026-12-28 — Google Play order receipt: Google One 200 GB renewed (UID 2906)
+
+- Date: 2026-12-28T17:17:10Z
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: emileesutliff@gmail.com
+- Subject: Your Google Play Order Receipt from Dec 28, 2026
+- Message-ID: <15561d3698dcb1d4d4a9c46881e74d4d5e24b8b5-10044049-110294243@google.com>
+- Summary: Transactional Google Play order receipt for emileesutliff@gmail.com — Google LLC "200 GB (Google One)" ($2.99/month, auto-renewing) renewed on Dec 28, 2026 11:17:08 AM CST. State sales tax $0.17 + local sales tax $0.07 = total $3.23/month. Charged to Mastercard-4780 (single charged card; no failed-primary/backup-card scenario in this body). Order number SOP.3382-1237-9497-49994..16. Genuine Google mail (googleplay-noreply@google.com, Gmail-forwarded, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID P-286712824-0:C10044049:M110110518-en-US:gamma only) — transactional receipt, NOT marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed", and receipts are never unsubscribed). Same Google One subscription and same $3.23/month total as UID 1619 (2026-11-28, order ..15, charged via backup Visa-5030 after primary Mastercard-4780 failed); this month the primary Mastercard-4780 charged directly. No calendar/bills companion — completed auto-renewing charge, no future due date stated.
+- Action required: no (informational receipt; review if unexpected)
