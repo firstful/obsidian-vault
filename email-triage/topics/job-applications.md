@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-28 — Thank you for applying to iFIT (UID 2894)
+
+- **Date:** 2026-12-28T07:56:04Z
+- **Sender:** no-reply@us.greenhouse-mail.io (iFIT; Greenhouse ATS, Message-ID domain us.greenhouse-mail.io)
+- **To:** sutliff.reed@gmail.com (INBOX/2894)
+- **Subject:** Thank you for applying to iFIT
+- **Message-Id:** <20261228075604.e497d2c0b53644d0@us.greenhouse-mail.io>
+- **UID:** 2894 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse application-submission acknowledgement; not promo/marketing, not a hiring decision, not a security code, no concrete date/deadline. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan: `List-Unsubscribe:` header present but EMPTY (no `List-Unsubscribe-Post`) → no unsubscribe mechanism.
+- **Summary:** iFIT acknowledgement for Reed's application. Body (plain): "Thanks for applying to iFIT. Your application has been received, and we will review it as soon as possible. If your application seems like a good fit for the position, we will contact you regarding next steps." Signed "Regards, iFIT". Notes unattended mailbox (do not reply) and includes applicant-privacy notice. Attachment: iFIT_-_Applicant_Privacy_Policy_October_3_2025_FINAL.pdf (application/pdf, 319536 B). No role/title named in body/subject beyond "iFIT"; no concrete date/deadline or next step. Dedupe: UID 2894 and Message-Id hex tail `e497d2c0b53644d0` absent repo-wide pre-write (fresh tip-synced clone 110986f8) → distinct event, own section.
+- **Action required:** no — confirmation only; wait for follow-up. Do not reply (unattended mailbox).
+
+
 ## 2026-12-28 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads Measurement (UID 2892)
 
 - **Date:** 2026-12-28T07:36:04Z

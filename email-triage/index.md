@@ -876,6 +876,7 @@ tags: [email-triage, index]
 - [roku](topics/roku.md) — Roku Developers newsletter / platform announcements (marketing; one-click unsub POST 200 not confirmed)
   - 2026-12-21 — Roku Developers: "RSG 2.0 SDK beta, Roku OS 16.1, legacy tool sunset, and more!" (UID 2628), action no → [[roku#2026-12-21 — Roku Developers newsletter: RSG 2.0 SDK beta, Roku OS 16.1, legacy tool sunset (UID 2628)]]
 - [job-applications](topics/job-applications.md) — Job applications and confirmations (Affirm, Reddit, Cresta, Descript, ZoomInfo)
+  - 2026-12-28 — iFIT Greenhouse application ack, action no (UID 2894) → [[job-applications#2026-12-28 — Thank you for applying to iFIT (UID 2894)]]
   - 2026-12-26 — Elastic Greenhouse application ack, Principal Software Engineer I - CI/CD - Platform Engineering Productivity, action no (UID 2850) → [[job-applications#2026-12-26 — Thank you for applying to Elastic — Principal Software Engineer I - CI/CD - Platform Engineering Productivity (UID 2850)]]
   - 2026-12-27 — Affirm Greenhouse application ack, Senior Software Engineer, Backend (PBA - Core), action no (UID 2883) → [[job-applications#2026-12-27 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (PBA - Core) (UID 2883)]]
   - 2026-12-27 — Boulevard Greenhouse application ack, AI Engineer, Customer Experience, action no (UID 2882) → [[job-applications#2026-12-27 — Thank You for Your Application with Boulevard! — AI Engineer, Customer Experience (UID 2882)]]
