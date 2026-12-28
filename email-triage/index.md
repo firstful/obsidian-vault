@@ -812,6 +812,7 @@ tags: [email-triage, index]
   - 2026-12-23 — Run failed: Playwright Tests - main (4018ba5) (UID 2696, run 51241717149) → [[intel-web#2026-12-23 — Run failed: Playwright Tests - main (4018ba5) (UID 2696)]]
   - 2026-12-24 — Run failed: Playwright Tests - main (4018ba5) (UID 2735, run 51504722457) → [[intel-web#2026-12-24 — Run failed: Playwright Tests - main (4018ba5) (UID 2735)]]
   - 2026-12-26 — Run failed: Playwright Tests - main (4018ba5) (UID 2831, run 51891716599) → [[intel-web#2026-12-26 — Run failed: Playwright Tests - main (4018ba5) (UID 2831)]]
+  - 2026-12-28 — Run failed: Playwright Tests - main (4018ba5) (UID 2889, run 52219021321) → [[intel-web#2026-12-28 — Run failed: Playwright Tests - main (4018ba5) (UID 2889)]]
   - 2026-12-27 — Run failed: Playwright Tests - main (4018ba5) (UID 2862, run 52048924714) → [[intel-web#2026-12-27 — Run failed: Playwright Tests - main (4018ba5) (UID 2862)]]
   - 2026-12-25 — Run failed: Playwright Tests - main (4018ba5) (UID 2806, run 51718898064) → [[intel-web#2026-12-25 — Run failed: Playwright Tests - main (4018ba5) (UID 2806)]]
 - [irs-govdelivery](topics/irs-govdelivery.md) — IRS via GovDelivery/Granicus bulletin newsletters (USIRS subscriber list; government program announcements, promo/marketing)
