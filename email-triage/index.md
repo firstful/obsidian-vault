@@ -754,6 +754,7 @@ tags: [email-triage, index]
 - [google-store](topics/google-store.md) — Google Store order/receipt/subscription notices (transactional)
   - 2026-12-02 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2026-12-27, action no (UID 1759) → [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]]
   - 2026-12-03 — Backup payment methods update for Google Store subscriptions, action no (UID 1834) → [[google-store#2026-12-03 — Google Store backup payment methods update (UID 1834)]]
+  - 2026-12-28 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2027-01-27, action no (UID 2886) → [[google-store#2026-12-28 — Pixel Care+ subscription receipt (UID 2886)]]
 - [google-voice](topics/google-voice.md) — Google Voice number/service notices (expiry/reclaim warnings)
   - 2026-12-26 — Google Voice number (614) 654-1402 expires in 30 days; use by 2027-01-24 to keep, action YES (UID 2829) → [[google-voice#2026-12-26 — Google Voice number expiry warning (30 days) (UID 2829)]]
 - [youtube](topics/youtube.md) — YouTube / YouTube Kids marketing newsletters (promo)
