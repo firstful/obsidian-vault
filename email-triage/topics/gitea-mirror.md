@@ -987,3 +987,13 @@ tags: [email-triage, gitea-mirror]
 - **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763), duration 15m35s, finished 2026-12-27 22:43:41 UTC. Job "mirror" failed (2 annotations). Run: https://github.com/firstful/gitea-mirror/actions/runs/52181215621 (check-suite CS_kwDOTzxDUc8AAAAg2Z5IXQ). Recurring stuck-commit failure on unchanged 9d37763; 90th recorded section in this topic (fresh-clone count 89 before append; prior UID 2867, run 52116866214, 2026-12-27 13:47:54Z). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
 - **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
 - **Classification:** relevant — CI failure, recurring mirror breakage
+## 2026-12-28 — Run failed: Gitea mirror - main (9d37763) (UID 2891)
+
+- **UID / Message-ID:** 2891 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAg4-dDWw/1798441533@github.com>`
+- **Date:** 2026-12-28T07:05:53Z (run finished 2026-12-28 07:05:33 UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** gitea-mirror@noreply.github.com (no "reed"; no unsubscribe; folder INBOX)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763), duration 7m44s, finished 2026-12-28 07:05:33 UTC. Job "mirror" failed (2 annotations). Run: https://github.com/firstful/gitea-mirror/actions/runs/52243720630 (run id 52243720630; check-suite CS_kwDOTzxDUc8AAAAg4-dDWw). Recurring stuck-commit failure on unchanged 9d37763; 91st recorded section in this topic (fresh-clone count 90 before append; prior UID 2881, run 52181215621, 2026-12-27T22:44:02Z). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
+- **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
+- **Classification:** relevant — CI failure, recurring mirror breakage
