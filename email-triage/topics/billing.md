@@ -463,3 +463,17 @@ tags: [email-triage, billing]
 - **Auth:** not fully enumerated in this pass (fetched via email.ffilt.us body endpoint; no auth anomaly noted). Feedback-ID: e4c83d2f091bcef0d6d9aeb799d276c2:syf-marketing-prod:broadcast:bme. List-Unsubscribe/One-Click present but NOT used (account-servicing notice; To not a Reed address).
 - **Related notes:** [[billing]], [[synchrony]], [[money/Debt Catalog]], [[calendar/2027-01-05 - Google Store Financing due]]
 - **ledger-note:** no unsubscribe (account-servicing/terms-change notice; footer says servicing emails may be received even if marketing opted out; To is Emilee, not Reed). No calendar note (no concrete new date/amount/event stated beyond "most recent statement").
+
+## 2026-12-28 — OSU Wexner MyChart statement past due: $845.47 not on plan (acct 6016) (UID 2907)
+
+- **Date:** 2026-12-28T17:53:06Z (Mon, 28 Dec 2026 12:53:06 -0500)
+- **UID:** 2907 (INBOX) · message-id: <4dcf4892-25ea-41b6-8f36-37df233d2f12@SVR-EXCH19-VP02.OSUMC.EDU>
+- **Sender:** MyChart_DoNotReply@osumc.edu (OSU Wexner Medical Center / MyChart)
+- **To:** emileesutliff@gmail.com (forwarded to reed@ffilt.us; To does not contain "reed")
+- **Subject:** Action Needed: Your balance is now past due
+- **Classification:** relevant (transactional medical billing/past-due notice; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id observed; no unsubscribe. HTML-only body (no plain part); 38,782 B, 0 attachments.
+- **Summary:** OSU Wexner MyChart new-statement/past-due notice for account ending **6016**, greeted "Hi Emilee": "You have an outstanding balance from your previous statement which is now past due. You have a balance that is not on your payment plan." **Balance Not On Plan: $845.47**. Payment Plan Details: Remaining balance **$2,713.88**, Remaining payments **34**, Monthly payment **$81.00**, Auto pay scheduled for **Jan 15** (Checking x9145). Links to Make a payment / View balance details / Update plan / Manage assistance in MyChart. Questions: 614-293-2100. Footer: OSU Wexner Medical Center, 410 W 10th Ave, Columbus, OH 43210.
+- **Action required:** yes (Emilee/Reed: resolve the $845.47 past-due balance not on the payment plan in MyChart — pay it or fold it into the plan / check financial assistance). Note the $81.00 Jan 15 autopay covers the on-plan balance only; do not assume it clears the $845.47. Open MyChart directly rather than clicking emailed links. Context: acct 6016 is Emilee's account from UID 1682 (2026-11-30, $770.47 not on plan, remaining $2,794.88 / 35 payments) — the not-on-plan figure has grown to $845.47 with 34 payments / $2,713.88 remaining left on plan. Distinct from Reed's acct 1929 past-due notices (UID 2277, UID 2468).
+- **Auth:** dkim=pass (osumc.edu, s=PFPT0725), dmarc=pass (policy=reject), spf=pass; ARC pass.
+- **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo. No new calendar note: the Jan 15 autopay is the recurring on-plan $81 (already noted in UID 1682 context) and the $845.47 past-due balance states no due date — cross-linked to the existing 2026-11-30 note instead of duplicating.
