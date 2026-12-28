@@ -612,3 +612,14 @@ Informational only; never action-required.
 - **Summary:** USPS Informed Delivery daily digest for Sat, 12/26 (Reed mailbox). 4 mailpiece(s) and 0 inbound package(s) arriving soon. Expected Today: 4 item(s) from CVS. Dashboard senders: CVS, Lowe's. 6 mailpiece image attachments (3309199309-012.jpg 84936 B, content-64590.jpg 33162 B, 3309199277-012.jpg 28756 B, content-68781.jpg 14684 B, 3309199399-012.jpg 43326 B, 3309199153-012.jpg 40596 B). Message size 372949 B.
 - **Action required:** no
 - **Notes:** Live triage (inbound trigger event id 2839). Emilee sibling for same day already logged as UID 2838 (12:51:36Z, message-id tail 02804618a572ec7a) — distinct mailbox/message-id, same 4 mailpieces/0 packages and same dashboard senders (CVS, Lowe's). To contains "reed" but USPS digests are informational (never marketing) and no List-Unsubscribe/List-Id/Precedence headers present; no unsubscribe performed. Body fetched via host LAN port-forward (http://127.0.0.1:18080/mail/2839/body?folder=INBOX, raw RFC822, 372949 B, untruncated); counts/senders from parse_usps_digest.py. Triage summary posted to #email-triage per inbound trigger.
+
+## 2026-12-28 12:52 — USPS Informed Delivery: "Your Daily Digest for Mon, 12/28 is ready to view" (Emilee copy)
+
+- **UID:** 2896 (INBOX)
+- **Message-ID:** <20261228125255.c6f213383e11b12a@email.informeddelivery.usps.com>
+- **From:** USPS Informed Delivery <USPSInformeddelivery@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com (Emilee mailbox; Delivered-To: reed@ffilt.us, emileesutliff@gmail.com; greeting: "Hi , EMILEE !")
+- **Date:** 2026-12-28T12:52:55Z
+- **Summary:** USPS Informed Delivery daily digest for Mon, 12/28 (Emilee mailbox). 2 mailpiece(s) and 0 inbound package(s) arriving soon. Expected Today: 2 item(s) from Allstate. Dashboard senders: Allstate, AAA LIFE INSURANCE. 4 mailpiece image attachments (2887078972-010.jpg 25686 B, content-58027.jpg 27180 B, 2887079042-010.jpg 35686 B, content-37030.jpg 23104 B). Message size 233850 B. No package exceptions, bills, deadlines, or account actions referenced beyond the sender names above (no amounts or due dates stated in the digest body).
+- **Action required:** no
+- **Notes:** Live triage (inbound trigger event id 2896). No sibling Reed copy for 12/28 observed at triage time (fresh clone at origin/main 721a3fc0b had no 12/28 section and no UID 2896 entry); a later Reed trigger would be a distinct entry keyed on its own message-id. To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed (no unsubscribe performed). Body fetched via MCP email_fetch_body (capped at 200000 chars, truncated=True); counts/senders from parse_usps_digest.py and attachment filenames/sizes from email_message_meta. Triage summary posted to #email-triage per inbound trigger.
