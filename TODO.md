@@ -9,9 +9,9 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 19 | High: 17 | Medium: 13 | Low: 10
-- Retired as complete: 0
-- Generated: 2026-12-28T06:30:18Z
+- Critical: 19 | High: 18 | Medium: 13 | Low: 12
+- Retired as complete: 1
+- Generated: 2026-12-28T21:46:48Z
 
 ## Critical
 
@@ -24,7 +24,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Auto insurance installment $119.98 (overdue since 2026-11-19; manual pay) — overdue insurance payment; verify posted or pay. [[calendar/2026-11-19 - Auto insurance installment]]
 - [ ] Auto insurance installment $119.98 (due 2026-12-19; verify posted or pay) — past due date; confirm payment posted. [[calendar/2026-12-19 - Auto insurance installment]]
 - [ ] PayPal negative balance $522.00 (due 2026-11-26 passed) — collections referral risk; resolve negative balance. [[calendar/2026-11-26 - PayPal negative balance payment deadline]]
-- [ ] OSU Wexner past-due $770.47 not on plan (2026-11-30) — $81.00 autopay does not cover it; pay/contact billing. [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
+- [ ] OSU Wexner past-due $845.47 not on plan, acct 6016 (updated UID 2907, 2026-12-28; was $770.47 on 2026-11-30) — $81.00 Jan 15 autopay covers the on-plan balance only ($2,713.88 / 34 payments left); pay the $845.47 or fold it into the plan / check financial assistance in MyChart, or contact 614-293-2100. [[email-triage/topics/billing]] [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
 - [ ] Nationwide Children's (acct 5519) payment plan modified 2026-12-24 (UID 2788): balance $903.11 (+$150), one extra payment added, next $225.00 due 2027-01-15 (moved up from 2027-05-15, Checking x9145) — review plan in MyChart, confirm changes expected, ensure funds. [[bills/Nationwide Children's Hospital]]
 - [ ] South Central Power $331.00 (due 2026-12-04, overdue) — overdue utility bill; verify paid or pay now. [[calendar/2026-12-04 - South Central Power electric bill due]]
 - [ ] Chuck E. Cheese FUN PASS $7.99 past due (6th notice; $10 fee threatened) — update card in Recurly to reactivate or cancel. [[calendar/2026-12-03 - Chuck E. Cheese membership renewal charge]]
@@ -38,9 +38,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 ## High
 
 - [ ] NCH MyChart: new message for Gracie (UID 2723, 2026-12-23) — log in to MyChart to read/respond. [[email-triage/topics/medical-appointments]]
+- [ ] Elijah appointment with Abbie at Nationwide Children's, 2027-01-04 12:45 PM EST (UID 2898) — complete online eCheck-in in MyChart before the visit. [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
+- [ ] Capital One virtual card creation on Quicksilver …4809 (UID 2895, 2026-12-28, card …2838; same card as UID 2872) — verify it was expected; if not, call 800-227-4825 right away and lock/delete it in the app. [[email-triage/topics/capital-one]]
 - [ ] Capital One Quicksilver statement (UID 2716): $242.75 balance, min $119.00 due 2027-01-16 — $119.00 scheduled 2026-12-24 (conf U4X6X3Q8, Huntington 3792, UID 2793) but verify posted; remaining balance due by 2027-01-16. [[calendar/2027-01-16 - Quicksilver payment 242.75 due]] [[calendar/2026-12-24 - Quicksilver payment 119.00 scheduled]]
 - [ ] T-Mobile bill ready (UID 2714): $22.60 AutoPay 2027-01-10 — confirm autopay/card (4772 expires 2026-12-31). [[calendar/2027-01-10 - T-Mobile bill due]]
-- [ ] Pixel Care+ renewal $5.40 (due 2026-12-27) — confirm keep/cancel and verify whether charge posted. [[calendar/2026-12-27 - Pixel Care+ renewal charge]]
 - [ ] Chase credit card payment $402.00 due 2026-12-28 (…8471) — ensure funds/autopay posted today. [[calendar/2026-12-28 - Chase credit card payment due]]
 - [ ] Citi Simplicity minimum $40.00 due 2026-12-28 — ensure minimum paid today. [[calendar/2026-12-28 - Citi Simplicity Card minimum payment due]]
 - [ ] Cloudflare payment method: Mastercard 4772 expires 2026-12-31 — update card to avoid service interruption. [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
@@ -82,8 +83,10 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Facebook message requests/Marketplace chats may auto-delete starting 2027-04-05 — save anything important. [[calendar/2027-04-05 - Facebook message requests and Marketplace chats may start auto-deleting]]
 - [ ] Microsoft Entra SMS/voice auth retirement deadline 2027-02-01 — review if any affected accounts. [[calendar/2027-02-01 - Microsoft Entra SMS-voice auth retirement deadline]]
 - [ ] Water/Sewage next expected issue 2027-01-15 (~$349.99) — budget reminder. [[calendar/2027-01-15 - Water Sewage next expected issue]]
+- [ ] Elevate (Brain Training Games) subscription for Emilee ends 2027-01-04 (UID 2893) — benefits end automatically; re-subscribe via Google Play only if she wants to keep it. [[calendar/2027-01-04 - Elevate subscription ends (Emilee)]]
+- [ ] Pixel Care+ next renewal $5.40 due 2027-01-27 (Mastercard 4780) — auto-renews; cancel at least a day before if no longer wanted. [[calendar/2027-01-27 - Pixel Care+ renewal charge]]
 - [ ] Review household errands backlog in [[Todos]] (screen protector, potty button, Suki/Eli nails, clean microwave, fish tanks, subscriptions cleanup, etc.) — low-priority personal chores; triage when time allows.
 
 ## Retired this run
 
-- None (no clear payment/closure evidence in last-24h data).
+- Pixel Care+ renewal $5.40 due 2026-12-27 — retired: calendar note status is now paid, charged 2026-12-27 to Mastercard 4780 (UID 2886). Next renewal 2027-01-27 added to Low instead.

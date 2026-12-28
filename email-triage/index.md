@@ -856,6 +856,7 @@ tags: [email-triage, index]
   - 2026-12-25 — Full-Stack Software Engineer (Remote) job in New York, NY (UID 2818), action no → [[job-alerts#2026-12-25 — Full-Stack Software Engineer (Remote) job in New York, NY (UID 2818)]]
   - 2026-12-26 — DataAnnotation may want to hire you (UID 2846), action no → [[job-alerts#2026-12-26 — DataAnnotation may want to hire you (UID 2846)]]
   - 2026-12-27 — Reed, DataAnnotation may want to hire you (UID 2885), action no → [[job-alerts#2026-12-27 — Reed, DataAnnotation may want to hire you (UID 2885)]]
+  - 2026-12-28 — DataAnnotation has a Frontend Engineer (part-time work from home) - AI Trainer opening now (UID 2913), action no → [[job-alerts#2026-12-28 — DataAnnotation has a Frontend Engineer (part-time work from home) - AI Trainer opening now (UID 2913)]]
 - [recruiter-outreach](topics/recruiter-outreach.md) — Person-to-person recruiter InMails, connection requests/reminders with a real hiring conversation (LinkedIn, Robert Half, etc.)
   - 2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1247) → [[recruiter-outreach#2026-11-20 — LinkedIn InMail: Wesley King (Stafford Technology) — software engineering roles]]
   - 2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology), software engineering roles, action YES (UID 1340) → [[recruiter-outreach#2026-11-23 — LinkedIn InMail REMINDER: Wesley King (Stafford Technology) — software engineering roles (UID 1340)]]
