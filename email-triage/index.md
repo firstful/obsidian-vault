@@ -756,6 +756,7 @@ tags: [email-triage, index]
   - 2026-12-14 — Purchase verification changing to biometrics by default (upcoming, sutliff.reed@gmail.com), action no (UID 2312) → [[google-play#2026-12-14 — Google Play purchase verification changing to biometrics by default (UID 2312)]]
   - 2026-12-24 — Spotify Premium Individual renewed via backup Mastercard-4809 ($14.03, primary -4309 failed), action no (UID 2781) → [[google-play#2026-12-24 — Google Play order receipt: Spotify Premium Individual renewed via backup card (UID 2781)]]
   - 2026-12-28 — Elevate (Brain Training Games) subscription benefits ending 2027-01-04, action no (UID 2893, emileesutliff) → [[google-play#2026-12-28 — Google Play notice: Elevate subscription benefits ending soon (UID 2893)]]
+  - 2026-12-28 — Google One 200 GB renewed to Mastercard-4780 ($3.23), action no (UID 2906, emileesutliff) → [[google-play#2026-12-28 — Google Play order receipt: Google One 200 GB renewed (UID 2906)]]
 - [google-store](topics/google-store.md) — Google Store order/receipt/subscription notices (transactional)
   - 2026-12-02 — Pixel Care+ subscription receipt, $5.40 (MC ••••4780), next renewal 2026-12-27, action no (UID 1759) → [[google-store#2026-12-02 — Pixel Care+ subscription receipt (UID 1759)]]
   - 2026-12-03 — Backup payment methods update for Google Store subscriptions, action no (UID 1834) → [[google-store#2026-12-03 — Google Store backup payment methods update (UID 1834)]]
