@@ -5,6 +5,18 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-28 — Thank you for applying to Rise8 (UID 2905)
+
+- **Date:** 2026-12-28T16:49:02Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Rise8; Greenhouse ATS via Mailgun, `X-Mailgun-Tag: action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:action=JobBoardCandidateImporting::Workers::JobApplicationsImporterWorker-instance=messaging-service/prod/use1/prod-oidc-subject=system:serviceaccount:greenhouse:prod-prod-s7-greenhouse:5ff5c19deab70c1acacf09a2:mailgun`, `X-Gh-Mailer-Variables-Org-Id: 4001264007`, `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2905; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us; Cc: jandrews@rise8.us)
+- **Subject:** Thank you for applying to Rise8
+- **Message-Id:** <20261228164902.3b17e0f8d968c1cf@us.greenhouse-mail.io>
+- **UID:** 2905 (INBOX)
+- **Classification:** relevant, action **no** — Greenhouse application-submission acknowledgement; not promo/marketing, not a hiring decision, not a security code, no concrete date/deadline. No unsubscribe attempted (transactional ack; never unsubscribe — no unsubscribes.md row, even though To contains "reed"; recipient gate applies to promo only). Anchored raw scan: no `List-Unsubscribe:` header present in either MIME part → no unsubscribe mechanism.
+- **Summary:** Rise8 acknowledgement for Reed's application; body states the application "is currently being reviewed" and the recruitment team will be in touch for a chat/interviews if it looks like a good fit. Body (plain + HTML agree) addresses Reed by name; no role/title named in body or subject beyond "Rise8"; unattended-mailbox note (do not reply). No attachments (12,573 B, multipart/alternative). Auth: DKIM pass (us.greenhouse-mail.io s=mailgun + mailgun.org s=mg), SPF pass, DMARC pass (policy=none), ARC pass. No concrete date/deadline → no calendar/bills/purchases/money companion note. Dedupe: UID 2905 and Message-Id fragment absent repo-wide pre-write on a fresh tip-synced clone → distinct event, own section (dedupe by Message-Id/UID, never subject).
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
 ## 2026-12-28 — Thank you for your interest in joining Reddit — Senior Staff Machine Learning Engineer, Ads Ranking (UID 2904)
 
 - **Date:** 2026-12-28T16:37:05Z
