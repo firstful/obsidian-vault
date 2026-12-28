@@ -589,3 +589,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** Nationwide Children's MyChart new statement for payment plan (account ending 5519, Emilee mailbox). Payment plan due **$225.00**; autopay scheduled to be processed **2027-01-15 (Jan 15)** from **Checking x9145**. Plan details: remaining balance **$903.11**, remaining payments **5**, monthly payment **$225.00**. MyChart links provided to view balance details / message / change communication preferences; billing questions 614-722-2055.
 - **Action required:** yes (ensure Checking x9145 is funded for the $225.00 autopay scheduled 2027-01-15; review statement in MyChart if needed). No unsubscribe (transactional billing notice; To is not a Reed address).
 - **Related notes:** [[bills/Nationwide Children's Hospital]], [[email-triage/topics/billing]]
+
+## 2026-12-28 — Check in online before Elijah's upcoming visit (Nationwide Children's, Emilee; UID 2898)
+
+- **Date:** 2026-12-28T14:31:05Z
+- **UID:** 2898 (INBOX) · message-id: <34c92d90-d5b4-4595-b7af-97268b6206ef@H1PWEXCHSVR02.childrensroot.net>
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's MyChart)
+- **Subject:** Check In for Upcoming Visits
+- **To:** emileesutliff@gmail.com
+- **Classification:** relevant (medical appointment eCheck-in reminder; transactional)
+- **Summary:** MyChart notification to Emilee: check in online before Elijah's upcoming visit on **2027-01-04 at 12:45 PM EST with Abbie** (listed as 01/04 in the email). Plain-text eCheck-in link provided. Phone discrepancy: plain text **614-355-8493** vs HTML footer **614-938-3000** — plain text treated as authoritative, both recorded.
+- **Action required:** yes (complete online eCheck-in before the 2027-01-04 12:45 PM EST visit). No unsubscribe (transactional appointment reminder; To is not a Reed address; no List-Unsubscribe).
+- **Related notes:** [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
