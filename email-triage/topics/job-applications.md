@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-29 — Rise8 — Job Posting Application: Platform Engineer III interview invitation (UID 2944)
+
+- **Date:** 2026-12-29T18:56:58Z
+- **Sender:** Darrell Mudd <dmudd@rise8.us> (Talent Acquisition, Rise8; personal Gmail-sent mail via Google Workspace)
+- **To:** sutliff.reed@gmail.com (INBOX/2944; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Rise8 - Job Posting Application
+- **Message-Id:** <CAMCAO24M-8oUj0axoWN=dfSZbSHK9AbXXRz+LPAOWXCkS4mWog@mail.gmail.com>
+- **UID:** 2944 (INBOX)
+- **Classification:** relevant, action **yes** — direct real-person recruiter invitation following Reed's Rise8 application (automated Greenhouse ack UID 2905 on 2026-12-28); not promo/marketing, no bulk List-Unsubscribe mechanism. No concrete dated appointment yet (sender asks Reed to reply with day availability, then sends a separate calendar invite) → no `calendar/` companion note until a date is set.
+- **Summary:** Darrell Mudd (Talent Acquisition) says Rise8 took a close look at Reed's application for the **Platform Engineer III** position, was genuinely impressed, and invites an initial ~30-minute conversation over Google Meet (video optional) to discuss background/skills/team fit. Asks Reed to reply with general availability by day; sender will then send a separate calendar invite. Plain + HTML parts agree. 19,105 B, multipart/alternative, 0 attachments. Auth: DKIM pass (@rise8.us s=google), SPF pass, DMARC pass (policy=reject), ARC pass. Footer notes the message may contain Controlled Unclassified Information (CUI). Dedupe: distinct follow-up from the UID 2905 Greenhouse submission ack (different sender, Message-Id) — dedupe by UID + Message-Id, never by subject.
+- **Action required:** yes — reply to dmudd@rise8.us with day availability for a ~30-min Google Meet; sender will send the calendar invite. (Rook does not reply without Reed approval per the reply-approval gate.)
+
+
 ## 2026-12-28 — Thank you for applying to Rise8 (UID 2905)
 
 - **Date:** 2026-12-28T16:49:02Z

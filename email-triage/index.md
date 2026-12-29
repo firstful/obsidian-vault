@@ -1024,6 +1024,7 @@ tags: [email-triage, index]
   - 2026-12-28 — Reddit Greenhouse CandidateAutoReply submission ack (Staff Machine Learning Engineer, Ads Measurement; UID 2892), action no → [[job-applications#2026-12-28 — Thank you for your interest in joining Reddit — Staff Machine Learning Engineer, Ads Measurement (UID 2892)]]
   - 2026-12-28 — Reddit Greenhouse CandidateAutoReply submission ack (Senior Staff Machine Learning Engineer, Ads Ranking; UID 2904), action no → [[job-applications#2026-12-28 — Thank you for your interest in joining Reddit — Senior Staff Machine Learning Engineer, Ads Ranking (UID 2904)]]
   - 2026-12-28 — Rise8 Greenhouse application ack, action no (UID 2905) → [[job-applications#2026-12-28 — Thank you for applying to Rise8 (UID 2905)]]
+  - 2026-12-29 — Rise8 Platform Engineer III interview invitation, action YES (UID 2944) → [[job-applications#2026-12-29 — Rise8 — Job Posting Application: Platform Engineer III interview invitation (UID 2944)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]
