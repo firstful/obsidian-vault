@@ -83,3 +83,15 @@ tags: [email-triage, cvs-pharmacy]
 - **Summary:** Marketing/feedback survey solicitation (promo) — Medallia post-visit survey for Emilee's visit to CVS at 1100 Hill Rd. N, Pickerington, OH; ~1-minute survey. Body states invitation expires December 31, 2026 at 2:46 PM. No bill, order, appointment, or required household action; distinct from transactional CVS prescription order confirmations and caregiver-access notice already in this topic. RFC 8058 one-click List-Unsubscribe present (mailto + HTTPS survey.medallia.com reject=yes, List-Unsubscribe-Post: List-Unsubscribe=One-Click), but no auto-unsubscribe performed because envelope To is jackson.emileemae@gmail.com (does not contain "reed") — gate not met, no POST/no mailto sent, no unsubscribes.md row. DKIM/SPF/DMARC/ARC pass (express.medallia.com). No survey token/URL recorded.
 - **Action required:** no (optional 1-minute feedback survey; expires 2026-12-31 14:46 — informational only, no calendar/bills/purchases/money note)
 - **Classification:** promo/marketing (survey solicitation with List-Unsubscribe + one-click header; same family as UID 2303 invitation / UID 2481 reminder)
+
+## 2026-12-29 — Prescription order confirmation (CVS Pharmacy) (UID 2937)
+
+- **Date:** 2026-12-29 (Tue 11:03:45 -0600 / 17:03:45Z)
+- **Sender:** "CVS Pharmacy" <CVSPharmacy@alerts.cvs.com>
+- **To:** jackson.emileemae@gmail.com (Emilee's mailbox, forwarded emileesutliff@gmail.com -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Your CVS Order Confirmation
+- **UID:** 2937 (INBOX)
+- **message-id:** <ef726779-8678-47cf-b7d2-f16ffd0729ed@dfw1s10mta1804.xt.local> (tail ef726779)
+- **Auth:** SPF pass, DKIM pass (d=alerts.cvs.com s=10dkim1; second sig d=s10.y.mc.salesforce.com), DMARC pass p=REJECT, ARC pass. `X-Delivery: Transactional`, Feedback-ID 100030864:2650905:13.111.143.86:sfmktgcld.
+- **Summary:** Transactional order confirmation dated December 29, 2026 for Emilee ("Hello EMILEE — We've received your order and will begin processing it shortly."). Rx#***5420 — a new masked Rx, distinct from prior confirmations (UIDs 560/656 Rx#***8392; UID 2200 Rx#***8255; UID 2400 Rx#***2407; UID 2936 Rx#***2392). Pickup at CVS Pharmacy Store #6185, 1100 Hill Rd N, Pickerington, OH 43147. Payment method: payment due at checkout. CVS will call or text when the order is ready for pickup or delivery; no hard ready date/time or amount stated in the body. No `List-Unsubscribe` header; no unsubscribe action.
+- **Action required:** no (informational receipt; the separate ready-for-pickup notice is the actionable one)
