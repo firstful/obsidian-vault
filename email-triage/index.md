@@ -561,9 +561,10 @@ tags: [email-triage, index]
   - 2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black, order #23-15488-54747, USPS, est. Dec 07-12, action no (UID 1838) → [[ebay-orders#2026-12-03 — eBay package with carrier: Victorinox Fibrox Pro Chef's Knife, 8-Inch, Black (UID 1838)]]
 - [email-delivery](topics/email-delivery.md) — Delivery status notifications, bounces, and mail routing failures
   - 2026-11-23 — DSN: ingest@ffilt.us blocked, 554 5.7.1 DMARC policy rejected (Atlas Obscura newsletter forwarded via Gmail), action YES (UID 1343) → [[email-delivery#2026-11-23 | Mail Delivery Subsystem <mailer-daemon@googlemail.com> | Delivery Status Notification (Failure)]]
-- [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription renewal / upcoming shipment notices (marketing/transactional)
+- [ellaola](topics/ellaola.md) — EllaOla order confirmations, subscription/shipping notices, and login codes (transactional/marketing)
   - 2026-11-24 — EllaOla: "Your EllaOla upcoming shipment", subscription renewal (next charge 2026-11-27), action no (UID 1391) → [[ellaola#2026-11-24 — EllaOla: "Your EllaOla upcoming shipment" (UID 1391)]]
   - 2026-12-01 — EllaOla: "Order #2969814 confirmed!", Kids' Essential Multivitamin (Tasteless + Iron), $89.67, order #2969814, action no (UID 1711) → [[ellaola#2026-12-01 — EllaOla: "Order #2969814 confirmed!" (UID 1711)]]
+  - 2026-12-29 — EllaOla: "Your EllaOla login code is 2771 (expires in 10 minutes)", one-time login code via Skio auth, action no (UID 2923) → [[ellaola#2026-12-29 — EllaOla: "Your EllaOla login code is 2771 (expires in 10 minutes)" (UID 2923)]]
 - [exa](topics/exa.md) — Exa product/marketing announcements (marketing; auto-unsubscribed where applicable)
   - 2026-12-02 — Exa: "Introducing Exa Decisions" (UID 1795), action no → [[exa#2026-12-02 — Introducing Exa Decisions (UID 1795)]]
 - [experian](topics/experian.md) — Experian credit-report change and FICO-score alert emails (account-activation teasers; marketing)
