@@ -586,3 +586,13 @@ tags: [email-triage, capital-one]
 - **Summary:** Capital One notice for Quicksilver Credit Card ...4809 (Reed C Sutliff): "Yesterday, one or more virtual cards were created on your account." New virtual card listed: "Reed Sutliff...2838". Body states if this looks right you're all set; if anything looks wrong, call 800-227-4825 right away. No merchant, amount, or virtual-card full number stated (masked to ...2838). Same masked virtual card ending 2838 as UID 2872 (2026-12-27 "new virtual card created") — distinct notification/Message-ID; likely related to same creation event, not merged. Transactional account/security notice, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` headers observed; no unsubscribe attempted.
 - **Action required:** yes (verify the virtual card creation for Quicksilver ...4809 / Reed Sutliff...2838 was expected; if not, call 800-227-4825 immediately and manage/lock/delete the virtual card in the Capital One app/site)
 - **Related notes:** [[capital-one]], [[capital-one#2026-12-27 — New virtual card created for Quicksilver ...4809 (UID 2872)|UID 2872]]
+## 2026-12-29 — Special offer: Earn 90,000 bonus miles with Venture (UID 2948)
+
+- **Date:** 2026-12-29T19:54:25Z
+- **Sender:** Capital One <credit-card-offers@email.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Special offer: Earn 90,000 bonus miles with Venture
+- **UID:** 2948 (INBOX, message-id `<1630463d-ade6-45be-94b0-4397b7af6982@atl1s07mta0824.xt.local>`, 85293 bytes, 0 attachments)
+- **Summary:** Marketing advertisement (body self-label "This email advertisement was sent to emileesutliff@gmail.com...current or potential Capital One customer"). New-card offer to apply for Venture (was 75K, now 90K): 90,000 bonus miles after spending $6,000 in first 6 months, unlimited 2X miles on every purchase, unlimited 5X miles on hotels/vacation rentals/rental cars/activities via Capital One Travel, up to $120 Global Entry/TSA PreCheck credit, $95 annual fee. Offer expires Jan. 28, 2027; reservation number 0079108148202564 and access code printed in body (withheld here). Offer deadline is not a household obligation — no calendar/bills/money note. Headers carry List-Unsubscribe (365 chars) + List-Unsubscribe-Post One-Click and Feedback-ID sfmktgcld; DKIM pass for email.capitalone.com and s7.y.mc.salesforce.com, DMARC pass (policy=reject), SPF pass, ARC pass. Envelope To is Emilee (no "reed"), so no RFC 8058 POST attempted per gating; logged to unsubscribes.md as none/n/a.
+- **Action required:** no
+- **Related notes:** [[capital-one]]
