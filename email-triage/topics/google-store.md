@@ -42,3 +42,17 @@ tags: [email-triage, google-store]
 - **Action required:** no (informational receipt; optional: review/cancel subscription in Google Store before 2027-01-27 if unwanted)
 - **Classification:** relevant (transactional subscription receipt/billing)
 - **Related notes:** [[2027-01-27 - Pixel Care+ renewal charge]]
+
+## 2026-12-30 — Pixel Care+ subscription receipt, 2nd device ($13.88, serial 56290DLCH005VT) (UID 2983)
+
+- **UID:** 2983 (INBOX)
+- **Date:** 2026-12-30T22:32:16Z (Wed, 30 Dec 2026 14:32:16 -0800)
+- **Sender:** Google Store <googlestore-noreply@google.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Pixel Care+ subscription receipt
+- **Message-ID:** <54a83e7e981729cb010f8182ff2ec9ea59f4b249-20156007-110936175@google.com>
+- **Summary:** Transactional Google Store receipt for a Pixel Care+ subscription (Emilee mailbox). Billing date 2026-12-30; next renewal 2027-01-30 (auto-renews until cancelled; cancel at least one day before billing date to avoid charge). Pixel Care+ $13.00, tax $0.88, total $13.88 charged to Mastercard •••• 4780. Device serial 56290DLCH005VT. Auth: dkim=pass header.d=google.com (s=20260707); genuine Google mail. No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk / List-Id header present — footer states "service email to update you about your recent Google Store transaction" → transactional receipt, never unsubscribe. **Distinct subscription from the existing series:** UID 1759 (2026-11-27 billing) and UID 2886 (2026-12-27 billing) are serial 27271JEGR25574 at $5.00+$0.40 tax=$5.40; this one is a different device serial and a higher tier price, and bills on the 30th rather than the 27th — so it is a second Pixel Care+ line item, not a rollover or a repricing of the first. First receipt for this serial in the vault (no prior entry found). Combined monthly Pixel Care+ outlay is now $5.40 + $13.88 = $19.28.
+- **Action required:** no (informational receipt; optional: review/cancel either subscription in the Google Store account before its billing date if unwanted)
+- **Classification:** relevant (transactional subscription receipt/billing)
+- **Related notes:** [[2027-01-30 - Pixel Care+ renewal charge (serial 56290DLCH005VT)]], [[2027-01-27 - Pixel Care+ renewal charge]] (the other, $5.40 device)
+- **ledger-note:** no unsubscribe (transactional receipt; no unsubscribe mechanism present; To is emileesutliff@gmail.com, no "reed", so the auto-unsubscribe gate would not apply even if promo). Calendar note created for the stated 2027-01-30 renewal; the pre-existing `upcoming` 2027-01-27 note was left untouched (different subscription/serial — closing or editing it would be wrong).
