@@ -477,3 +477,16 @@ tags: [email-triage, billing]
 - **Auth:** dkim=pass (osumc.edu, s=PFPT0725), dmarc=pass (policy=reject), spf=pass; ARC pass.
 - **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
 - **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo. No new calendar note: the Jan 15 autopay is the recurring on-plan $81 (already noted in UID 1682 context) and the $845.47 past-due balance states no due date — cross-linked to the existing 2026-11-30 note instead of duplicating.
+## 2026-12-30 — Nationwide Children's MyChart new billing letter (acct 5519) (UID 2968)
+
+- **Date:** 2026-12-30T16:31:04Z
+- **UID / Message-ID:** 2968 (INBOX) / `<a9347142-7075-4825-b7cc-3ff1e563574a@H1PWEXCHSVR02.childrensroot.net>`
+- **Sender:** donotreply@nationwidechildrens.org (Nationwide Children's Hospital / MyChart)
+- **To:** emilee.sutliff@gmail.com (forwarded via Emilee's Gmail → ingest@ffilt.us → reed@ffilt.us; To does not contain "reed")
+- **Subject:** You have a new letter
+- **Classification:** relevant (transactional medical-billing portal notice; not marketing/promo). No List-Unsubscribe / List-Unsubscribe-Post / Precedence: bulk headers → never unsubscribe. Auth: dkim=pass (nationwidechildrens.org), spf=pass (forwarded Gmail path), ARC pass, dmarc=pass (policy=reject) — genuine NCH mail.
+- **Summary:** NCH MyChart "New Letter" notification for account ending **5519**, greeted "Hi Reed": "You have a new letter related to your billing account." with a "View letter" login link. The letter content itself is not in the email (login required) — no amounts, dates, or deadlines stated. HTML-only body (9,791 B), 0 attachments. Questions: 614-722-2055; footer "Change your communication preferences" is a MyChart portal link, not an email unsubscribe. Context: acct 5519 series in this topic — UID 1544 (2026-11-26, $75.00 past due not on plan), UID 2254 (2026-12-12, $225 Dec 15 autopay), UID 2788 (2026-12-24, plan modified: balance $903.11, 5 payments of $225, next Jan 15). A billing letter arriving 6 days after the plan modification most likely documents that change, but unverified — the email prints no subject for the letter.
+- **Account:** patient account ending 5519; plan autopay $225.00 on the 15th from Checking x9145; ongoing plan tracked in [[Nationwide Children's Hospital]]
+- **Action required:** yes — log in to MyChart (open mychart.nationwidechildrens.org directly, not the emailed link) and read the new billing letter; confirm it matches the UID 2788 plan modification and no new balance/demand differs from expectations.
+- **Related notes:** [[billing]], [[bills/Nationwide Children's Hospital]], [[calendar/2027-01-15 - Nationwide Children's Hospital payment plan autopay (acct 5519)]]
+- **ledger-note:** no unsubscribe (transactional medical billing notice, no unsubscribe mechanism present; To is Emilee's mailbox, no "reed", so the auto-unsubscribe gate would not apply even if promo). No calendar note: the letter states no dated fact; the Jan 15 $225 autopay already has a calendar note.

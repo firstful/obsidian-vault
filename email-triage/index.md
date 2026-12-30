@@ -290,6 +290,7 @@ tags: [email-triage, index]
   - 2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929, Reed; UID 2468, action YES) → [[billing#2026-12-16 — OSU Wexner MyChart statement past due: $485.08 due (acct 1929) (UID 2468)]]
   - 2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04, autopay draft (acct 1069805, UID 2560, action YES) → [[billing#2026-12-18 — South Central Power electric bill available: $252.00 due 2027-01-04 (autopay draft; acct 1069805) (UID 2560)]]
   - 2026-12-28 — OSU Wexner MyChart statement past due: $845.47 not on plan (acct 6016, Emilee; UID 2907, action YES) → [[billing#2026-12-28 — OSU Wexner MyChart statement past due: $845.47 not on plan (acct 6016) (UID 2907)]]
+  - 2026-12-30 — Nationwide Children's MyChart new billing letter (acct 5519, Emilee-to; UID 2968, action YES) → [[billing#2026-12-30 — Nationwide Children's MyChart new billing letter (acct 5519) (UID 2968)]]
 - [bandcamp](topics/bandcamp.md) — Bandcamp fan release notifications (marketing)
 - [backblaze](topics/backblaze.md) — Backblaze Privacy Notice / DPA / Cookie Notice / Subprocessor List legal policy updates (transactional, not marketing)
   - 2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (effective 2026-12-01), action no (UID 1255) → [[backblaze#2026-11-20 — Updates to Backblaze's Privacy Notice and Related Policies (UID 1255)]]
