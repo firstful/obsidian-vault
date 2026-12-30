@@ -5,6 +5,20 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-30 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Storage (UID 2980)
+
+- **Date:** 2026-12-30T21:45:33Z
+- **From:** no-reply@honeycomb.io (Honeycomb Talent Team; Greenhouse scheduled candidate email via Mailgun — `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.honeycomb.io:ScheduledCandidateEmail:66c682b2aeedb7b5074187e5:mailgun`, sent from mail-40-96.greenhouse.io, `X-Mailgun-Variables: {"org_id": "4001403008", "person_id": "84565408008", "silo_id": "8", "user_id": ""}` — same org/person vars as Honeycomb ack UID 2483; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2980; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thanks for your interest in Honeycomb
+- **Message-Id:** <20261230214533.e3ad5ecf022a3589@gh-mail.honeycomb.io>
+- **UID:** 2980 (INBOX)
+- **Classification:** relevant, action **no** — automated Greenhouse/Mailgun hiring-decision (rejection) notice closing Reed's **Senior Software Engineer II - Storage** application ("decision not to move forward"); not promo/marketing. `List-Unsubscribe` header present but EMPTY (no HTTPS URL, no `List-Unsubscribe-Post`) → no unsubscribe mechanism; transactional hiring-decision mail is never unsubscribed in any case, so no POST/GET and no `topics/unsubscribes.md` row even though To contains "reed".
+- **Summary:** Plain (1,520 B) + HTML parts agree (same rejection text, no divergence), 15,830 B total, multipart/alternative, 0 attachments. Honeycomb thanks Reed for patience during review, states it will not move forward for the Senior Software Engineer II - Storage role, and offers curated resources: Insight Partners talent network (jobs.insightpartners.com/jobs), Scale Venture Partners talent network (jobs.scalevp.com/jobs), plus its own careers page; closes "Best regards, The Honeycomb Talent Team" + standard company footer. **First vault-wide Honeycomb event naming the Storage role** — distinct from the earlier Agentic Intelligence track (ack UID 1110/2483, rejection UID 1447); no application-ack for this Storage role is in the ledger, so the decision arrives without a prior ack entry. No code, deadline, amount, or concrete date → no `calendar/`, `bills/`, `purchases/`, or `money/` companion note. Auth: DKIM pass (gh-mail.honeycomb.io s=krs + mailgun.org s=mg), Gmail-forward return path via jellyfish.systems relay, `X-Mailgun-Sending-Ip: 69.72.40.96`. Dedupe: UID 2980 + Message-Id hex tail `e3ad5ecf022a3589` (Mailgun timestamp prefix 20261230214533), never subject — "Thanks for your interest in …" is the shared Greenhouse rejection subject shape (cf. Samsara UID 2967).
+- **Action required:** no — application closed; no reply requested (automated candidate-mail transport; do not reply).
+- **Related:** [[job-applications#2026-12-17 — Thank you for applying to Honeycomb! (UID 2483)]] (Agentic Intelligence re-application ack — different role track), [[job-applications#2026-11-24 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Agentic Intelligence (UID 1447)]] (prior Honeycomb closure, same employer, different role)
+
+
 ## 2026-12-29 — Rise8 — Job Posting Application: Platform Engineer III interview invitation (UID 2944)
 
 - **Date:** 2026-12-29T18:56:58Z
