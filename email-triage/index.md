@@ -1031,6 +1031,7 @@ tags: [email-triage, index]
   - 2026-12-28 — Rise8 Greenhouse application ack, action no (UID 2905) → [[job-applications#2026-12-28 — Thank you for applying to Rise8 (UID 2905)]]
   - 2026-12-29 — Rise8 Platform Engineer III interview invitation, action YES (UID 2944) → [[job-applications#2026-12-29 — Rise8 — Job Posting Application: Platform Engineer III interview invitation (UID 2944)]]
   - 2026-12-30 — Honeycomb hiring decision (not moving forward), Senior Software Engineer II - Storage, action no (UID 2980) → [[job-applications#2026-12-30 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Storage (UID 2980)]]
+  - 2026-12-30 — Freenome Greenhouse CandidateAutoReply submission ack (Senior Software Engineer II; UID 2982), action no → [[job-applications#2026-12-30 — Your application to Freenome has been received! (UID 2982)]]
 - [medical-appointments](topics/medical-appointments.md) — Medical appointment reminders, MyChart portal notices & OTPs (Nationwide Children's, OSU Wexner; transactional)
   - 2026-11-20 — New NCH MyChart message for Elijah (Emilee; UID 1239, action YES) → [[medical-appointments#2026-11-20 — New MyChart message for Elijah (Nationwide Children's, Emilee; UID 1239)]]
   - 2026-11-24 — MyChart preregistration reminder for Reed's 11-25 11:35 EST telehealth visit (Emilee; UID 1421, action YES) → [[medical-appointments#2026-11-24 — MyChart appointment reminder, preregister (OSU Wexner, Reed; UID 1421)]]

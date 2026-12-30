@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-30 — Your application to Freenome has been received! (UID 2982)
+
+- **Date:** 2026-12-30T22:08:19Z
+- **From:** no-reply@freenome.com (Freenome Talent Acquisition; Greenhouse/Mailgun transport — `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.freenome.com:CandidateAutoReply:5c05a1edfa609500017b8883:mailgun`, `X-Mailgun-Variables: {"org_id": "4001970002", "person_id": "295951216002", "silo_id": "2", "user_id": ""}` — first vault-wide Freenome event carrying these org/person vars; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2982; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your application to Freenome has been received!
+- **Message-Id:** <20261230220819.2972170c62593ba3@gh-mail.freenome.com>
+- **UID:** 2982 (INBOX)
+- **Classification:** relevant, action **no** — automated Greenhouse/Mailgun submission acknowledgement for Reed's Freenome application; not promo/marketing. `List-Unsubscribe` header present but EMPTY (no HTTPS URL, no `List-Unsubscribe-Post`) → no unsubscribe mechanism; transactional application mail is never unsubscribed in any case, so no POST/GET and no `topics/unsubscribes.md` row even though To contains "reed".
+- **Summary:** Plain (861 B) + HTML (1,339 B) parts, 12,237 B total, multipart/alternative, 0 attachments. Body names the role: "Thank you for taking the time to apply for the **Senior Software Engineer II** position at Freenome… We will review your application and should your qualifications align with our needs, we will be in touch to discuss next steps." Encourages connecting on LinkedIn + Freenome news-resources links; "Please note: Do not reply to this email. This email is sent from an unattended mailbox." No date, deadline, amount, or next-step → no `calendar/`, `bills/`, `purchases/`, or `money/` companion note. Authentic: DKIM pass (gh-mail.freenome.com + mailgun.org), SPF pass, DMARC pass, ARC pass (jellyfish.systems relay). Prior Freenome family: UID 1956 same-subject ack (2026-12-06, Staff Software Engineer role) + UID 1955 security code — this is a NEW application for a different role track. Dedupe: UID 2982 + Message-Id hex tail `2972170c62593ba3` (Mailgun timestamp prefix 20261230220819), never subject — the exact subject repeats across role applications.
+- **Action required:** no — acknowledgement only; recruiter review pending, do not reply (unattended mailbox).
+- **Related:** [[job-applications#2026-12-06 — Your application to Freenome has been received! (UID 1956)]], [[job-applications#2026-12-06 — Security code for your application to Freenome (UID 1955)]]
+
 ## 2026-12-30 — Honeycomb hiring decision (not moving forward): Senior Software Engineer II - Storage (UID 2980)
 
 - **Date:** 2026-12-30T21:45:33Z
