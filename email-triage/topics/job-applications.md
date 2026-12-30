@@ -2573,3 +2573,16 @@ Thank you for your application to Figma (UID 2221)
 ### Related notes
 - [[job-applications]]
 
+## 2026-12-30 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (Batch Infra) (UID 2964)
+
+- **Date:** 2026-12-30T12:05:05Z
+- **Sender:** no-reply@us.greenhouse-mail.io (Affirm via Greenhouse Mailgun; us.greenhouse-mail.io)
+- **To:** sutliff.reed@gmail.com (INBOX/2964; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** We’ve received your application for Senior Software Engineer, Backend (Batch Infra) at Affirm
+- **Message-Id:** <20261230120505.a813c3b2a5578382@us.greenhouse-mail.io>
+- **UID:** 2964 (INBOX)
+- **Summary:** Greenhouse CandidateAutoReply application-submission acknowledgement for Reed's application to **Senior Software Engineer, Backend (Batch Infra)** at **Affirm**. Body: "Thank you for applying for the Senior Software Engineer, Backend (Batch Infra) position at Affirm! We're excited to learn more about you and appreciate your interest in joining our team. Given the high number of applications we receive, it may take us a while to get back to you..." Plain submission ACK — not a hiring decision/rejection, no security code, no deadline, no concrete interview date. 1 PDF attachment (GM___Immi_one_pager.pdf, 155,634 B, application/pdf). No `List-Unsubscribe` / `List-Unsubscribe-Post` headers observed (transactional application ACK) → no auto-unsubscribe. No unsubscribes.md row. Dedupe: UID 2964 / Message-Id not previously in topic/index (repo grep pre-write) → distinct event. Distinct from prior Affirm entry (UID 2883 2026-12-27 Senior Software Engineer, Backend (PBA - Core)) — different role/UID/Message-ID/date.
+- **Action required:** no — confirmation only; wait for recruiter follow-up. Do not reply (unattended mailbox).
+
+### Related notes
+- [[job-applications]]
