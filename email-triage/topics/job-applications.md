@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-31 — Grafana hiring decision (not moving forward): Senior Backend Engineer - Databases Tempo | US | Remote (UID 2994)
+
+- **Date:** 2026-12-31T14:30:05Z
+- **From:** no-reply@grafana.com (Grafana Labs Recruiting Team; Greenhouse scheduled candidate email via Mailgun — `X-Mailgun-Tag: ScheduledCandidateEmail`, `X-Feedback-Id: postmaster@gh-mail.grafana.com:ScheduledCandidateEmail:61c011c84b9889d0f87e625b:mailgun`, sent from mail-40-94.greenhouse.io, `X-Mailgun-Variables: {"org_id": "4003392004", "person_id": "174916951004", "silo_id": "4", "user_id": ""}` — same org/person vars as all prior Grafana sends; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2994; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Your application for Grafana Labs
+- **Message-Id:** <20261231143005.6d5cd38eabf7b007@gh-mail.grafana.com>
+- **UID:** 2994 (INBOX)
+- **Classification:** relevant, action **no** — automated Greenhouse/Mailgun hiring-decision (personalized rejection: "we've decided to not move forward with your candidacy") closing Reed's **Senior Backend Engineer - Databases Tempo | US | Remote** application; NOT promo despite the marketing-lite careers-page/LinkedIn footer, and NOT a submission ack — subject is identical to the ack shape, classification keyed on body outcome sentence + `ScheduledCandidateEmail` tag. `List-Unsubscribe` header present but EMPTY (no HTTPS URL, no `List-Unsubscribe-Post`) → no unsubscribe mechanism; transactional hiring-decision mail is never unsubscribed in any case, so no POST/GET and no `topics/unsubscribes.md` row even though To contains "reed".
+- **Summary:** Plain (607 B) + HTML (1,356 B) parts agree, 12,122 B total, multipart/alternative, 0 attachments. Grafana thanks Reed for exploring opportunities and completing an application, states it will not move forward for the Senior Backend Engineer - Databases Tempo role, and encourages watching the Greenhouse careers page and Grafana's LinkedIn; sign-off "The Grafana Recruiting Team". Role named in body matches submission ack UID 2942 (2026-12-29) exactly — this decision closes that application **2 days after submission**. No code, deadline, amount, or concrete date → no `calendar/`, `bills/`, `purchases/`, or `money/` companion note. Auth: DKIM pass (gh-mail.grafana.com s=smtp + mailgun.org s=mg), SPF pass (mail-40-94.greenhouse.io 69.72.40.94), DMARC pass (policy=quarantine), relay asp-relay-pe.jellyfish.systems (Gmail forward chain), `X-Mailgun-Sending-Ip: 69.72.40.94`. Dedupe: UID 2994 + Message-Id hex tail `6d5cd38eabf7b007` (Mailgun timestamp prefix 20261231143005), never subject/person_id — same subject shared with acks (UID 2263/2555/2599) and same `person_id` 174916951004 across all Grafana submissions.
+- **Action required:** no — application closed; no reply requested (automated candidate-mail transport; do not reply).
+- **Related:** [[job-applications#2026-12-29 — Thank you for applying to Grafana Labs — Senior Backend Engineer - Databases Tempo | US | Remote (UID 2942)]] (submission ack this decision closes), [[job-applications#2026-12-20 — Grafana Labs hiring decision (not moving forward): Senior Backend Software Engineer - Loki (UID 2599)]] (prior Grafana closure, same rejection template, different role track)
+
 ## 2026-12-30 — Your application to Freenome has been received! (UID 2982)
 
 - **Date:** 2026-12-30T22:08:19Z
