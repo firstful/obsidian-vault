@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+
+## 2026-12-31 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (Fraud Decisioning) (UID 3000)
+
+- **Date:** 2026-12-31 (sent 16:50:04 UTC)
+- **From:** no-reply@us.greenhouse-mail.io (Affirm via Greenhouse CandidateAutoReply — `X-Mailgun-Tag: CandidateAutoReply`, `X-Gh-Email-Transport: mailgun`, `X-Mailgun-Variables: {"org_id": "4000580003", "person_id": "190843093003", "silo_id": "3", "user_id": ""}` — same Affirm org/person vars as acks 2587/2813/2883/2921, not a dedupe key)
+- **To:** sutliff.reed@gmail.com (INBOX/3000; routed via Gmail CAF forward → ingest@ffilt.us → reed@ffilt.us, Jellyfish relay asp-relay-pe.jellyfish.systems)
+- **Subject:** We've received your application for Staff Software Engineer, Backend (Fraud Decisioning)  at Affirm
+- **UID:** 3000 (INBOX)
+- **Message-Id:** <20261231165004.edddb44f26666e63@us.greenhouse-mail.io>
+- **Summary:** Automated Greenhouse/Mailgun submission acknowledgement for Reed's Affirm application: "Thank you for applying for the Staff Software Engineer, Backend (Fraud Decisioning) position at Affirm!" — role named in subject and body, distinct from every prior Affirm track (2587 Staff SWE Backend AI Enablement, 2813 Senior SWE Backend Trust Infra, 2883 Senior SWE Backend PBA - Core, 2921 Senior SWE Backend Code Standards) → NEW role track, own section. Not a hiring decision, not promo. 169,568 B, multipart/mixed, attachment `GM___Immi_one_pager.pdf` (application/pdf, 155,634 B — same immigration one-pager accompanying prior Affirm acks). No code, deadline, or concrete date → no calendar/bills/purchases/money note; do not reply (unattended mailbox). `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional application ack is never unsubscribed even though To contains "reed" → no `unsubscribes.md` row. Authentic: DKIM pass (us.greenhouse-mail.io s=mailgun; mailgun.org s=mg), SPF pass, DMARC pass (policy=none). Dedupe: UID 3000 + Message-Id hex tail `edddb44f26666e63` (Mailgun timestamp prefix `20261231165004`), never subject — the family shares subject shape across roles.
+- **Action required:** no — acknowledgement only; recruiter review pending.
+- **Related:** [[job-applications#2026-12-29 — Affirm Greenhouse CandidateAutoReply submission ack: Senior Software Engineer, Backend (Code Standards) (UID 2921)]] (same family, different role track)
+
 ## 2026-12-31 — Thank you for your interest in joining Reddit — Staff Software Engineer, Consumer Engineering (UID 2996)
 
 - **Date:** 2026-12-31T16:00:21Z
