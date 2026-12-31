@@ -26,3 +26,6 @@ tags: [calendar, travel]
 - Scheduled automatic charge 2026-12-24: $585.20 (Mastercard 4317) — no action needed unless canceling/changing payment method
 - Cancellation: free cancellation before 4:00 PM 2026-12-09; cancel before 4:00 PM 2027-01-01 for partial refund (times per listing location)
 - Source: [[airbnb#2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (UID 1892)]]
+
+
+- Reservation reminder received 2026-12-31 (UID 3010, 8 days out): stay confirmed active — self check-in with smart lock, address 31520 Cane Rd, Logan OH 43138, host Sarah, no pets/smoking, exterior security cameras on property. No cancellation language. Source: [[airbnb#2026-12-31 — Airbnb reservation reminder: Logan OH stay Jan 8-10 2027 (HM3C83929K) (UID 3010)]]
