@@ -387,6 +387,7 @@ tags: [email-triage, index]
   - 2026-12-30 — CreditWise "For You" offers-waiting promo to Reed, no terms/deadline printed; action no, auto-unsubscribed POST 204 (UID 2970) → [[capital-one#2026-12-30 — Attention: You may have offers waiting for you (UID 2970)]]
   - 2026-12-30 — CreditWise monthly review for Reed (window Dec 01–29: 11/11 payments on time, 0 new accounts, usage 7%→1%; no absolute score/delta in mail, FICO 8/TransUnion); action no (UID 2978) → [[capital-one#2026-12-30 — See your latest review from CreditWise (UID 2978)]]
   - 2026-12-31 — features-and-upgrades mobile-app re-engagement promo to Emilee ("The mobile app misses you"), no offer terms/amounts/deadlines printed; action no, unsub gate n/a (To=Emilee) (UID 3005) → [[capital-one#2026-12-31 — Emilee, it's been a while... (UID 3005)]]
+  - 2026-12-31 — "You did it, Reed!" — issuer confirms Quicksilver ...4809 officially up to date / out of Collections again, resolving the Dec past-due thread after the $119.00 payment posted 12-24; $242.75 statement still due 2027-01-16; action no (UID 3011) → [[capital-one#2026-12-31 — "You did it, Reed!" — account officially up to date / out of Collections again (UID 3011)]]
 - [carta](topics/carta.md) — Carta equity notices (option vesting/grant updates; transactional)
   - 2026-12-31 — Foxen Holdings, Inc.: 29 options newly vested as of 2026-12-31 (85.4% vested; fully vested 2027-07-31), action no (UID 2990) → [[carta#2026-12-31 — Newly vested Foxen Holdings, Inc. options (UID 2990)]]
 
