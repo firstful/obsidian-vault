@@ -541,6 +541,8 @@ tags: [email-triage, index]
   - 2026-12-11 — Tim Hortons delivery order receipt: $30.77, Order# 9054, action no (UID 2191) → [[tim-hortons#2026-12-11 — Tim Hortons delivery order receipt: $30.77 (UID 2191)]]
   - 2026-12-12 — Tim Hortons delivery order receipt: $28.74, Order# 9208, action no (UID 2252) → [[tim-hortons#2026-12-12 — Tim Hortons delivery order receipt: $28.74 (UID 2252)]]
   - 2026-12-24 — Tim Hortons delivery order receipt: $24.34, Order# 9168, action no (UID 2776) → [[tim-hortons#2026-12-24 — Tim Hortons delivery order receipt: $24.34 (UID 2776)]]
+- [texas-roadhouse](topics/texas-roadhouse.md) — Texas Roadhouse dine-in e-receipts via Ziosk (receipt@ziosk.com; transactional)
+  - 2026-12-31 — Texas Roadhouse Check #30047, $112.52 paid, action no (UID 3012) → [[texas-roadhouse#2026-12-31 — Texas Roadhouse dine-in receipt, Check #30047, $112.52 paid (UID 3012)]]
 - [t-mobile](topics/t-mobile.md) — T-Mobile wireless account notices (payment receipts, monthly bill-ready notices; transactional billing)
   - 2026-11-23 — Bill ready: $22.60 due, AutoPay 12/10/2026, acct XXXXX2020, card 4772, action no (UID 1367) → [[t-mobile#2026-11-23 — Your bill is ready (UID 1367)]]
   - 2026-12-23 — Bill ready: $22.60 due, AutoPay 01/10/2027, acct XXXXX2020, card 4772, action no (UID 2714) → [[t-mobile#2026-12-23 — Your bill is ready (UID 2714)]]
