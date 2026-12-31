@@ -596,3 +596,13 @@ tags: [email-triage, capital-one]
 - **Summary:** Marketing advertisement (body self-label "This email advertisement was sent to emileesutliff@gmail.com...current or potential Capital One customer"). New-card offer to apply for Venture (was 75K, now 90K): 90,000 bonus miles after spending $6,000 in first 6 months, unlimited 2X miles on every purchase, unlimited 5X miles on hotels/vacation rentals/rental cars/activities via Capital One Travel, up to $120 Global Entry/TSA PreCheck credit, $95 annual fee. Offer expires Jan. 28, 2027; reservation number 0079108148202564 and access code printed in body (withheld here). Offer deadline is not a household obligation — no calendar/bills/money note. Headers carry List-Unsubscribe (365 chars) + List-Unsubscribe-Post One-Click and Feedback-ID sfmktgcld; DKIM pass for email.capitalone.com and s7.y.mc.salesforce.com, DMARC pass (policy=reject), SPF pass, ARC pass. Envelope To is Emilee (no "reed"), so no RFC 8058 POST attempted per gating; logged to unsubscribes.md as none/n/a.
 - **Action required:** no
 - **Related notes:** [[capital-one]]
+## 2026-12-31 — Emilee, it's been a while... (UID 3005)
+
+- **Date:** 2026-12-31T18:13:42Z
+- **Sender:** Capital One <features-and-upgrades@message.capitalone.com>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Emilee, it's been a while...
+- **UID:** 3005 (INBOX, message-id `<67.16.39746.65B963B6@i-0cdb33ea4f7df9770.mta2vrest.sd.prd.sparkpost>`, 58016 bytes, 0 attachments)
+- **Summary:** Marketing re-engagement blast ("The mobile app misses you") urging Emilee to sign in to the Capital One Mobile app; lists generic app features (face/fingerprint sign-in, balance/transactions, payments/money movement, text 80101 to download). No specific offer terms, amounts, account numbers, or deadlines printed. Same features-and-upgrades stream as UID 2240 (balance-transfer promo) and UID 2766 (card-change offer); SparkPost relay, Reply-To no-reply@capitalone.com, advertisement footer present. Headers: List-Unsubscribe present (526 chars, mailto + HTTPS URLs withheld) + List-Unsubscribe-Post: One-Click + List-Id "Account features and upgrades". Envelope To is Emilee (no "reed"), so no RFC 8058 POST attempted per gating; logged to unsubscribes.md as none/n/a (chain Delivered-To reed@ffilt.us via Gmail CAF forward does not open the gate). Promo deadline-free; no calendar/bills/money note.
+- **Action required:** no
+- **Related notes:** [[capital-one]], [[unsubscribes]], [[capital-one#2026-12-24 — Your Capital One account is eligible for a card change (UID 2766)]]
