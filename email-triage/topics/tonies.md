@@ -122,3 +122,15 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[tonies#2026-12-22 — tonies: "Big imaginations start with listening" (UID 2673)]] (prior direct tonies promo, same sender family); prior Reed-mailbox unsubscribe census row INBOX/465 in [[unsubscribes]].
 - **Classification:** promo/marketing.
 - **Auth:** DKIM pass (shop.tonies.com s=scph0323), DMARC pass (policy=none) header.from=shop.tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` present (HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`. Envelope `to_addr` = emilee.sutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF despite `Delivered-To: reed@ffilt.us` in the forwarding chain; no unsubscribe performed and no unsubscribes.md row for this UID (per recipient-based gating policy).
+## 2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)
+
+- **Date:** 2026-12-31T17:16:16Z
+- **Sender:** tonies® <hello@tonies.com> (to emileesutliff@gmail.com)
+- **Subject:** Confirmed: Your tonies® order #7512991329
+- **Summary:** Shopify order confirmation (Message-ID @shopify.com, `Feedback-ID` ct_…:shopify) — a transactional stream distinct from this family's SparkPost promo mail (hello@shop.tonies.com). Six items, qty 1 each, as printed: Tonieplay Controller $14.99; Tonieplay Disney Winnie the Pooh: Tigger's Mix-Up Fix-Up Game $17.49; Tonieplay Monster Talent Search Game $12.50; CoComelon: Cody Tonie $10.00; Wonder Tonie $13.99; Leo's Day Routines Tonie $10.00. Discount -$15.79 (nurse discount code printed in body; code value withheld per policy). Subtotal $63.18; OH state tax $3.63 + Fairfield county tax $0.63; shipping $0.00; **total $67.44** charged to Shopify payments card (4780). Ship-to/bill-to: Emilee Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147. Body notes order changes no longer possible and multiple items may ship separately; shipment email to follow, no delivery date stated. 107,770 bytes, plain ~2,765 chars, HTML ~87,147 chars, no attachments.
+- **Action required:** no — order placed and paid; expect shipment notification.
+- **Message-ID:** <E1020004-18F6661D128485AF-A3A44EDE@shopify.com>
+- **UID:** 3002 (INBOX)
+- **Related notes:** [[Tonies Order 7512991329]] (purchase note); [[tonies#2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871)]] (same brand, prior promo stream — this confirmation is transactional, not that family).
+- **Classification:** relevant / transactional order confirmation (receipt).
+- **Auth & unsub gating:** DKIM pass (tonies.com s=zhc; sendgrid.info s=smtpapi), DMARC pass (policy=none) header.from=tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` / `List-Unsubscribe-Post` headers wholly ABSENT and zero unsubscribe/opt-out anchors in both MIME parts; envelope `to_addr` = emileesutliff@gmail.com (no "reed"). Transactional + non-Reed recipient → auto-unsubscribe gate OFF; no unsubscribes.md row.
