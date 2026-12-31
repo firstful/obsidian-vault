@@ -544,6 +544,7 @@ tags: [email-triage, index]
   - 2026-12-22 — tonies: "Big imaginations start with listening" (UID 2673), action no → [[tonies#2026-12-22 — tonies: "Big imaginations start with listening" (UID 2673)]]
 - 2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871), action no → [[tonies#2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871)]]
 - 2026-12-31 — tonies: order #7512991329 confirmed $67.44 (UID 3002), action no → [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]]
+  - 2026-12-31 — tonies: order #7512991329 partial shipment (Controller + Monster Talent Search, GOFO GFUS01092030439426) (UID 3006), action no → [[tonies#2026-12-31 — tonies: order #7512991329 partial shipment via GOFO (UID 3006)]]
   - 2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456) → [[ticketmaster#2026-11-25 — Ticketmaster: "Matt Rife, Jim Gaffigan, Kings of Leon & more near you!" (UID 1456)]]
 - [ebay](topics/ebay.md) — eBay account/listing notices: offers, messages, transactions, and alerts
   - 2026-11-20 — New buyer offer $200.00 for Narwal Freo Z Ultra (item 267822716429) from chubs230, expires Sat Nov 21 10:55 AM, action YES (UID 1245) → [[ebay#2026-11-20 — eBay new offer: $200.00 for Narwal Freo Z Ultra (item 267822716429) (UID 1245)]]

@@ -134,3 +134,15 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[Tonies Order 7512991329]] (purchase note); [[tonies#2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871)]] (same brand, prior promo stream — this confirmation is transactional, not that family).
 - **Classification:** relevant / transactional order confirmation (receipt).
 - **Auth & unsub gating:** DKIM pass (tonies.com s=zhc; sendgrid.info s=smtpapi), DMARC pass (policy=none) header.from=tonies.com, SPF pass via Gmail/Cloudflare forwarding chain, ARC pass. `List-Unsubscribe` / `List-Unsubscribe-Post` headers wholly ABSENT and zero unsubscribe/opt-out anchors in both MIME parts; envelope `to_addr` = emileesutliff@gmail.com (no "reed"). Transactional + non-Reed recipient → auto-unsubscribe gate OFF; no unsubscribes.md row.
+## 2026-12-31 — tonies: order #7512991329 partial shipment via GOFO (UID 3006)
+
+- **Date:** 2026-12-31T18:32:17Z
+- **Sender:** tonies® <hello@tonies.com> (to emileesutliff@gmail.com)
+- **Subject:** Shipped: Your tonies® order #7512991329
+- **Summary:** Shopify shipment notification (Message-ID @shopify.com, `Feedback-ID` ct_…:s_40354316439:shopify) — the expected follow-up to order confirmation UID 3002 placed 76 min earlier, same order #7512991329. PARTIAL shipment as printed: "Some of the items from your order have now been shipped" — this shipment carries Tonieplay Controller x1 and Tonieplay Monster Talent Search Game x1 (2 of the 6 ordered items). Carrier GOFO, tracking GFUS01092030439426 (tracking may take up to 24h to update). Ship-to: Emilee Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147. No delivery date stated. Footer carries referral/app-store marketing blocks but the send itself is transactional. 90,057 bytes, plain ~4,266 chars, HTML ~67,858 chars, no attachments.
+- **Action required:** no — shipment in transit; remaining 4 items expect a further shipment email.
+- **Message-ID:** <E1020004-18F66A4304D246F0-3544E792@shopify.com>
+- **UID:** 3006 (INBOX)
+- **Related notes:** [[Tonies Order 7512991329]] (purchase note, status updated to partial-shipment); [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]] (confirmation of the same order).
+- **Classification:** relevant / transactional shipment notice.
+- **Auth & unsub gating:** `List-Unsubscribe` / `List-Unsubscribe-Post` headers wholly ABSENT (raw grep 0). Envelope `to_addr` = emileesutliff@gmail.com (no "reed"). Transactional + non-Reed recipient → auto-unsubscribe gate OFF; no unsubscribes.md row.
