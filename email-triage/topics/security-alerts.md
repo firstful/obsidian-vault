@@ -668,3 +668,64 @@ tags: [email-triage, security-alerts]
 - **Action required:** conditional — no if Emilee added Mastercard 2838 (e.g. to resolve the failed Logan HM3C83929K payment); yes if unrecognized (review the Airbnb account immediately, remove the unknown payment method, change password, sign out other sessions, review recent bookings/charges).
 - **Unsubscribe:** none — transactional security mail; no List-Unsubscribe header; To has no "reed" so no auto-unsubscribe attempted.
 - **Related notes:** [[security-alerts|Security alerts]], [[airbnb]]
+
+## 2026-12-30 — Freedom Mortgage one-time verification code (UID 2973) — Okta
+
+- **Date:** 2026-12-30T19:42:40Z (email Date per envelope via GET /mail/2973)
+- **UID:** 2973 (INBOX, message-id <2133095593.116740.1798659760462@okta.com>, 82,160 B, no attachments)
+- **Sender:** Freedom Mortgage <authentication@otp.freedommortgage.com> (Message-ID domain okta.com — Okta-fronted one-time verification mail; same sub-family D as UID 2235)
+- **To:** reedsut+fmort@gmail.com (envelope to_addr; +fmort alias so household mortgage-adjacent mail)
+- **Subject:** One-time verification code
+- **Classification:** relevant — transactional account-security one-time verification code (not marketing). No code in subject (body-only). Body not fetched per established sub-family D convention (code deliberately not recorded). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** Second Freedom Mortgage portal OTP in the ledger (first: UID 2235, 2026-12-11). Freedom Mortgage via Okta sent a one-time verification code to reedsut+fmort@gmail.com for account sign-in/verification. The code lives in the body only; it was not fetched and is not recorded here (short-lived bearer secret, sibling convention). Distinct from the SFMC marketing stream (marketing.department@email-freedommortgage.com): otp.freedommortgage.com + @okta.com message-id is the transactional authentication path.
+- **Action required:** yes (time-sensitive) — enter the code at Freedom Mortgage only if Reed initiated this sign-in/verification now; if not requested, treat as a possible account-takeover attempt (change password, review account activity/sessions, enable 2FA if available).
+- **Unsubscribe:** none — transactional verification mail; no auto-unsubscribe attempted (not promo).
+- **Related notes:** [[freedom-mortgage]] · [[security-alerts|Security alerts]] · [[security-alerts#2026-12-11 — Freedom Mortgage one-time verification code (UID 2235) — Okta]]
+## 2026-12-31 — MOVAhome password reset / verification code (UID 2984)
+
+- **Date:** 2026-12-31T01:28:19Z (email Date Thu, 31 Dec 2026 01:28:19 +0000 GMT; Received Wed, 30 Dec 2026 17:28:25 -0800 PST)
+- **UID:** 2984 (INBOX, message-id <738931847.3637.1798680499040@mail.mova-tech.com>, 10,640 B, no attachments)
+- **Sender:** noreply@mail.mova-tech.com (MOVAhome; Aliyun DM relay out196-147.us.a.dm.aliyun.com; DKIM pass d=mail.mova-tech.com s=aliyun-cn-hangzhou; SPF pass; DMARC pass p=none; ARC pass via Gmail)
+- **To:** reedsut@gmail.com (envelope to_addr; forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** MOVAhome Password Reset
+- **Classification:** relevant — transactional account-security password reset / one-time verification code (not marketing). No code in subject (code is body-only). Body was fetched for classification; the verification code is deliberately NOT recorded here (first MOVAhome occurrence, no vault precedent; short-lived bearer secret). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** MOVAhome sent a password-reset verification code for MOVA account S******6 (user SU225846 as printed) to reedsut@gmail.com. The code is body-only and was not recorded. Body states the code is used to retrieve the password and only for the named MOVA account, and warns not to share it. No List-Unsubscribe / marketing footer observed.
+- **Action required:** yes (time-sensitive) — enter the code in MOVAhome only if Reed initiated this password reset now; if not requested, treat as a possible account-takeover attempt (do not use the code, secure the MOVA account/password, review account access).
+- **Unsubscribe:** none — transactional password-reset/verification mail; no List-Unsubscribe header; never auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-31 — MOVAhome account security verification code (UID 2985)
+
+- **Date:** 2026-12-31T01:58:31Z (email Date Thu, 31 Dec 2026 01:58:31 +0000 GMT; Received Wed, 30 Dec 2026 17:58:41 -0800 PST)
+- **UID:** 2985 (INBOX, message-id <928230639.3657.1798682311514@mail.mova-tech.com>, 10,553 B, no attachments)
+- **Sender:** noreply@mail.mova-tech.com (MOVAhome; Aliyun DM relay out196-147.us.a.dm.aliyun.com; DKIM pass d=mail.mova-tech.com s=aliyun-cn-hangzhou; SPF pass; DMARC pass p=none; ARC pass via Gmail)
+- **To:** reedsut@gmail.com (envelope to_addr; forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** MOVAhome Account Security Verification
+- **Classification:** relevant — transactional account-security verification / one-time code (not marketing). No code in subject (code is body-only). Body was fetched for classification; the verification code is deliberately NOT recorded here (MOVAhome sibling UID 2984 established no-code-record convention; short-lived bearer secret). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** MOVAhome sent an account security verification code to reedsut@gmail.com. The code is body-only and was not recorded. Body states not to share the code and to ignore the email if the action was not initiated. No List-Unsubscribe / marketing footer observed.
+- **Action required:** yes (time-sensitive) — enter the code in MOVAhome only if Reed initiated this verification now; if not requested, treat as a possible unauthorized account-access attempt (do not use the code, secure the MOVA account/password, review account access).
+- **Unsubscribe:** none — transactional account-security verification mail; no List-Unsubscribe header; never auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-31 — MOVAhome password reset / verification code (UID 2987)
+
+- **Date:** 2026-12-31T02:50:18Z (email Date Thu, 31 Dec 2026 02:50:18 +0000; Received Wed, 30 Dec 2026 18:50:21 -0800 PST per envelope/headers)
+- **UID:** 2987 (INBOX, message-id <1613299759.3629.1798685418298@mail.mova-tech.com>, 10,645 B, no attachments)
+- **Sender:** noreply@mail.mova-tech.com (MOVAhome; Aliyun DM relay; DKIM pass d=mail.mova-tech.com s=aliyun-cn-hangzhou; SPF/DMARC pass per auth headers; ARC pass via Gmail)
+- **To:** reedsut@gmail.com (envelope to_addr; forwarded via Gmail/Cloudflare Email Routing to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** MOVAhome Password Reset
+- **Classification:** relevant — transactional account-security password reset / one-time verification code (not marketing). No code in subject (code is body-only). Body was fetched for classification; the verification code is deliberately NOT recorded here (MOVAhome sibling UIDs 2984/2985 established no-code-record convention; short-lived bearer secret). Even though To contains "reed", transactional security mail is never auto-unsubscribed.
+- **Summary:** MOVAhome sent a password-reset verification code for MOVA account S******6 (user SU225846 as printed) to reedsut@gmail.com. The code is body-only and was not recorded. Body states the code is used to retrieve the password and only for the named MOVA account, and warns not to share it. No List-Unsubscribe / marketing footer observed.
+- **Action required:** yes (time-sensitive) — enter the code in MOVAhome only if Reed initiated this password reset now; if not requested, treat as a possible account-takeover attempt (do not use the code, secure the MOVA account/password, review account access).
+- **Unsubscribe:** none — transactional password-reset/verification mail; no List-Unsubscribe header; never auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2026-12-31 — Carta login attempt from untrusted device (UID 2999)
+
+- **Date:** 2026-12-31T16:34:58Z (email Date Thu, 31 Dec 2026 16:34:58 +0000)
+- **UID:** 2999 (INBOX, message-id <010001a2ccf4633b-6e0fbb7a-45f2-4899-807f-74c4ff0aadee-000000@email.amazonses.com>, 26,092 B, no attachments)
+- **Sender:** no-reply@carta.com (Carta/eShares Inc.; Amazon SES transport, @email.amazonses.com message-id)
+- **To:** reedsut@gmail.com (envelope to_addr; Return-Path reedsut+caf_=ingest=ffilt.us@gmail.com)
+- **Subject:** Carta Alert: Login attempt from an untrusted device detected
+- **Classification:** relevant — transactional account-security alert (not marketing; no List-Unsubscribe / List-Unsubscribe-Post header present). HTML-only body (plain part absent).
+- **Summary:** Carta detected a login attempt on the reedsut@gmail.com Carta account at 2026-12-31 11:34:57 AM EST from device "Linux Firefox", IP 76.73.229.106, geo "Near Columbus, US". Notably 76.73.229.106 matches the household's current outbound WAN IP (verified via egress check at triage time), so the attempt is consistent with a local device; Carta states 2FA may have blocked it. Carta advises resetting the password if unrecognized and marking the device trusted on next login if it was Reed's.
+- **Action required:** no, conditional — if the login was Reed's own local Firefox session, no action (optionally mark device trusted next login); if not recognized, reset the Carta password and review account sessions.
+- **Unsubscribe:** none — transactional security alert; never auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]] · [[carta#2026-12-31 — Newly vested Foxen Holdings, Inc. options (UID 2990)]]

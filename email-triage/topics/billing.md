@@ -477,6 +477,7 @@ tags: [email-triage, billing]
 - **Auth:** dkim=pass (osumc.edu, s=PFPT0725), dmarc=pass (policy=reject), spf=pass; ARC pass.
 - **Related notes:** [[billing]], [[medical-appointments]], [[calendar/2026-11-30 - OSU Wexner MyChart balance past due (not on plan)]]
 - **ledger-note:** no unsubscribe (transactional medical billing notice; not promo/marketing). To is Emilee (no "reed") so auto-unsubscribe gate would not apply even if promo. No new calendar note: the Jan 15 autopay is the recurring on-plan $81 (already noted in UID 1682 context) and the $845.47 past-due balance states no due date — cross-linked to the existing 2026-11-30 note instead of duplicating.
+
 ## 2026-12-30 — Nationwide Children's MyChart new billing letter (acct 5519) (UID 2968)
 
 - **Date:** 2026-12-30T16:31:04Z

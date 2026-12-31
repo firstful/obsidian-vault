@@ -35,3 +35,12 @@ tags: [email-triage, google-health]
 - **Classification:** promo / newsletter (routine automated fitness digest)
 - **Action required:** no (informational weekly stats; no unsubscribe performed — recipient is Emilee's mailbox)
 
+## 2026-12-29 — Weekly progress report from Google Health (UID 2934)
+- **Date:** 2026-12-29 15:43:40Z (Tue, 29 Dec 2026 07:43:40 -0800)
+- **From:** Google Health <google-health-noreply@google.com>
+- **To:** emileesutliff@gmail.com (forwarded via Cloudflare Email Routing: Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com, Delivered-To reed@ffilt.us + emileesutliff@gmail.com)
+- **Subject:** Your weekly progress report from Google Health
+- **UID / Message-ID:** 2934 / <UQYS2wn8Xjg8DLj8PfJSjA@notifications.google.com>
+- **Summary:** Automated Google Health / Fit weekly activity digest for Emilee ("Hi, Emilee S.!"), covering Dec 19 – Dec 25: 21,857 total steps; best day Mon with 8,561 steps; avg 3,122 steps/day; 771 more than last week; total floors 0 (same as previous week); total distance 9.40 miles (same as previous week); avg 2,097 calories burned (1 fewer than last week); 0 active zone minutes; 0h 0m restful sleep; avg 2 of 9h with 250+ steps (1hr lower than last week); 0 bpm avg resting heart rate; avg weight 206.0 lb. No Google Health Premium upsell block in this week's send (0 "Premium" mentions in either MIME part; contrast UID 670 which carried one). No appointments, bills, prescriptions, lab results, health warnings, deadlines or account-security content anywhere in the ~77 KB message (multipart/alternative; the ~1.8 KB text/plain part carries every fact, HTML part is the same payload styled; DKIM/SPF/DMARC all pass, google.com). Carries an RFC 8058 one-click List-Unsubscribe footer to myaccount.google.com communication preferences — not acted on: envelope To is Emilee's mailbox, not a Reed mailbox, so the auto-unsubscribe gate does not fire. 0 attachments. Prior entries in this weekly series: UID 670 (2026-11-10), UID 1065 (2026-11-17), UID 1440 (2026-11-24); this UID 2934 is the latest send.
+- **Classification:** promo / newsletter (routine automated fitness digest)
+- **Action required:** no (informational weekly stats; no unsubscribe performed — recipient is Emilee's mailbox)

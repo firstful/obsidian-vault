@@ -29,3 +29,14 @@ Transactional pickup-order confirmations/receipts from Chipotle Mexican Grill (`
 - **Action required:** no (receipt only; no order issue, refund, or follow-up requested)
 - **Auth:** DKIM pass (header.d=email.chipotle.com, s11.y.mc.salesforce.com), SPF pass, DMARC pass (p=REJECT), ARC pass.
 - **Related notes:** [[purchases/Chipotle Order RW2-YA2]]
+
+## 2026-12-29 — Chipotle credit posted to Quicksilver ...4809 — $23.92 (UID 2935)
+
+- **Date:** 2026-12-29T16:14:55Z (credit posted Dec. 28, 2026 per body)
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com> (To: reedsut@gmail.com; forwarded via Gmail CAF → reed@ffilt.us)
+- **Subject:** You have a credit from CHIPOTLE MEX GR ONLINE
+- **UID:** 2935 (INBOX, message-id `<E2.50.21248.F7CD33B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`)
+- **Classification:** relevant (transactional merchant-credit notice completing the order/receipt chain) — action-required: **no**
+- **Summary:** Issuer alert that CHIPOTLE MEX GR ONLINE credited $23.92 to Quicksilver Credit Card ...4809 on Dec. 28, 2026 ("+$23.92 added to your available credit"). Amount matches the 2026-12-26 Chipotle delivery order #RW2-YA2 total $23.92 (UID 2849, paid via Google Pay ending 4809) → the merchant refunded that order to the card. Sender is Capital One (notification family), not chipotle@email.chipotle.com; no refund reason stated in mail. No List-Unsubscribe header (transactional alert; footer opt-out is for the alert type — never unsubscribe).
+- **Action required:** no (informational; refund completes receipt chain UID 2849)
+- **Related notes:** [[purchases/Chipotle Order RW2-YA2]], [[capital-one#2026-12-29 — You have a credit from CHIPOTLE MEX GR ONLINE (UID 2935)]]

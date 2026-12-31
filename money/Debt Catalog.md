@@ -21,7 +21,7 @@ Sources: [[Todos]] (handwritten desk inventory 2026-11-17), [[Money]] / money/in
 | Capital One | Quicksilver ...4809 (Reed); inventory says ×3 cards | $242.75 statement (due 2027-01-16, min $119.00) per UID 2716; prior $79.38/min $74 cycle had past-due notices 12-15/12-19/12-23 (UIDs 2389/2579/2720); issuer confirmed **officially up to date / out of Collections 2026-11-23** (UID 1373), paid down via 11-17 payments | — | $3,751.74 + $1,262.41 paid 11-17; prior min $157 in collections | [[capital-one]] |
 | Best Egg | personal loan #1 acct 45680281 | **PAID IN FULL 2026-11-19** | — | $362 autopay 11-26 cancelled; 0 payments remaining | [[best-egg]] |
 | Best Egg | personal loan #2 | $33,301.72 (2026-12-20, after $872.41 payment) | — | $872.41 posted 2026-12-20 (UID 2606) | [[Todos]], [[best-egg]] |
-| Freedom Mortgage | mortgage loan ...0185 | — | — | $3,209.90 ACH debit 11-16 | [[freedom-mortgage]] |
+| Freedom Mortgage | mortgage loan ...0185 | $383,781.62 principal (2026-12-15 stmt) | **5.990% fixed** | $3,209.90/mo, next due 2027-01-01 | [[Freedom Mortgage Loan 0185]] |
 | Rocket Loans | Cross River Bank servicing | — | — | $153.61 withdrawal 11-23 | [[rocket-loans]] |
 | Synchrony | Google Store Financing ...2023 | $677.45 (12-2026), min $67.00, due 2027-01-05 (past-due notices 12-16, 12-18) | — | $67.00 min due 01-05-2027 | [[billing]] |
 | U.S. Bank | credit card (1), $500 limit | $323.09 (08-2026) | — | — | [[U.S. Bank]] |

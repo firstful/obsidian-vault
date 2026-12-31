@@ -26,3 +26,4 @@ tags:
 - Billing questions: 614-722-2055.
 - Source: [[email-triage/topics/medical-appointments#2026-12-27 — Nationwide Children's new statement / payment plan autopay scheduled (UID 2869)]] (UID 2869, 2026-12-27).
 - Bill: [[bills/Nationwide Children's Hospital]]
+- 2026-12-30 update: a new NCH billing letter arrived for acct 5519 (UID 2968) 6 days after the plan modification — letter content requires MyChart login, no new amount/deadline printed. Read it before 2027-01-15 to confirm the $225.00 autopay is unchanged. Source: [[billing#2026-12-30 — Nationwide Children's MyChart new billing letter (acct 5519) (UID 2968)]]

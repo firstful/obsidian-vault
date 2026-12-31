@@ -586,6 +586,16 @@ tags: [email-triage, capital-one]
 - **Summary:** Capital One notice for Quicksilver Credit Card ...4809 (Reed C Sutliff): "Yesterday, one or more virtual cards were created on your account." New virtual card listed: "Reed Sutliff...2838". Body states if this looks right you're all set; if anything looks wrong, call 800-227-4825 right away. No merchant, amount, or virtual-card full number stated (masked to ...2838). Same masked virtual card ending 2838 as UID 2872 (2026-12-27 "new virtual card created") — distinct notification/Message-ID; likely related to same creation event, not merged. Transactional account/security notice, not marketing: no `List-Unsubscribe` / `List-Unsubscribe-Post` headers observed; no unsubscribe attempted.
 - **Action required:** yes (verify the virtual card creation for Quicksilver ...4809 / Reed Sutliff...2838 was expected; if not, call 800-227-4825 immediately and manage/lock/delete the virtual card in the Capital One app/site)
 - **Related notes:** [[capital-one]], [[capital-one#2026-12-27 — New virtual card created for Quicksilver ...4809 (UID 2872)|UID 2872]]
+
+## 2026-12-29 — You have a credit from CHIPOTLE MEX GR ONLINE (UID 2935)
+
+- **Date:** 2026-12-29T16:14:55Z
+- **Sender:** Capital One | Quicksilver <capitalone@notification.capitalone.com> (To: reedsut@gmail.com; forwarded via Gmail CAF `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** You have a credit from CHIPOTLE MEX GR ONLINE
+- **UID:** 2935 (INBOX, message-id `<E2.50.21248.F7CD33B6@i-0e4dea8a5c606fea8.mta6vrest.sd.prd.sparkpost>`, 54074 bytes, no attachments)
+- **Summary:** Transactional account alert (footer messageTypeCode=SLRACR): CHIPOTLE MEX GR ONLINE credited Quicksilver Credit Card ...4809 **$23.92 on Dec. 28, 2026**; "+$23.92 added to your available credit". Matches the 2026-12-26 Chipotle delivery order $23.92 (UID 2849, order RW2-YA2, paid Google Pay ending 4809) → refund/credit of that purchase. Amount/date exactly as printed. Footer offers a ONE-CLICK-OPT-OUT for this account-alert type, but this is a transactional card credit notification → **never unsubscribe** (per Capital One family policy); no RFC 8058 List-Unsubscribe header present. Authentic: DKIM pass (d=notification.capitalone.com s=sp1024sep2015), SPF pass, DMARC pass (policy=reject), ARC pass; SparkPost relay (mta6vrest).
+- **Action required:** no (informational credit-posted notice; no payment/verification demanded — corroborated by linked order receipt UID 2849)
+- **Related notes:** [[chipotle#2026-12-29 — Chipotle credit posted to Quicksilver ...4809 — $23.92 (UID 2935)]], [[purchases/Chipotle Order RW2-YA2]]
 ## 2026-12-29 — Special offer: Earn 90,000 bonus miles with Venture (UID 2948)
 
 - **Date:** 2026-12-29T19:54:25Z
@@ -596,6 +606,29 @@ tags: [email-triage, capital-one]
 - **Summary:** Marketing advertisement (body self-label "This email advertisement was sent to emileesutliff@gmail.com...current or potential Capital One customer"). New-card offer to apply for Venture (was 75K, now 90K): 90,000 bonus miles after spending $6,000 in first 6 months, unlimited 2X miles on every purchase, unlimited 5X miles on hotels/vacation rentals/rental cars/activities via Capital One Travel, up to $120 Global Entry/TSA PreCheck credit, $95 annual fee. Offer expires Jan. 28, 2027; reservation number 0079108148202564 and access code printed in body (withheld here). Offer deadline is not a household obligation — no calendar/bills/money note. Headers carry List-Unsubscribe (365 chars) + List-Unsubscribe-Post One-Click and Feedback-ID sfmktgcld; DKIM pass for email.capitalone.com and s7.y.mc.salesforce.com, DMARC pass (policy=reject), SPF pass, ARC pass. Envelope To is Emilee (no "reed"), so no RFC 8058 POST attempted per gating; logged to unsubscribes.md as none/n/a.
 - **Action required:** no
 - **Related notes:** [[capital-one]]
+
+## 2026-12-30 — Attention: You may have offers waiting for you (UID 2970)
+
+- **Date:** 2026-12-30T17:21:00Z
+- **Sender:** Capital One <credit-card-offers@offer.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** Attention: You may have offers waiting for you
+- **UID:** 2970 (INBOX, message-id `<CA.06.03596.C7D353B6@i-0250750998375e032.mta2vrest.sd.prd.sparkpost>`, 57090 bytes, no attachments)
+- **Summary:** CreditWise "For You" marketing email (SparkPost/SFMC transport, DKIM/SPF/DMARC pass): invites Reed to check eligibility for credit card/auto offers via the For You tab; satisfaction-survey feedback buttons (Absolutely/Sure/Neutral/Not really) in body; no specific offer terms, amounts, or deadlines printed. Distinct sender domain from the `email.capitalone.com` Venture stream (UID 2948); same `credit-card-offers` marketing family.
+- **Action required:** no (promo; auto-unsubscribed — RFC 8058 one-click POST to unsubscribe.spmta.com returned 204 accepted)
+- **Related notes:** [[capital-one]], [[unsubscribes]]
+
+## 2026-12-30 — See your latest review from CreditWise (UID 2978)
+
+- **Date:** 2026-12-30T20:52:31Z
+- **Sender:** Capital One <capitalone@notification.capitalone.com>
+- **To:** reedsut@gmail.com (forwarded via Gmail `caf_=ingest=ffilt.us` → `Delivered-To: reed@ffilt.us`)
+- **Subject:** See your latest review from CreditWise
+- **UID:** 2978 (INBOX, message-id `<E9.6B.61721.F0F653B6@i-0ac48a1e7c7f87cad.mta2vrest.sd.prd.sparkpost>`, 58261 bytes, no attachments)
+- **Summary:** CreditWise monthly review (transactional notification, SparkPost relay; dkim=pass header.d=notification.capitalone.com, spf=pass, dmarc=pass policy=reject). Highlights of changes from December 01, 2026 to December 29, 2026, verbatim from plain text: Payment history — 11/11 account payments made on time; New accounts — 0 new accounts; Credit usage — 7% → 1% of total credit used. No absolute score or score delta in the mail (this template prints facts in plain text; no `mi_score=`, no bracket-integer placeholder). First Reed-addressed monthly review; cross-link Emilee's prior monthly review (UID 2337, window Nov 15–Dec 13) and Reed's same-period CreditWise series ($0-balance UID 2529; score-delta alerts UIDs 1541/1751/1967). Optional action only: sign in to CreditWise to see the absolute score.
+- **Action required:** no (informational credit-health notice; never auto-unsubscribe — no `List-Unsubscribe`/`List-Unsubscribe-Post`/`Precedence: bulk` headers, footer only offers unenrolling from CreditWise entirely)
+- **Related notes:** [[capital-one]], [[capital-one#2026-12-14 — See your latest review from CreditWise (UID 2337)]]
+
 ## 2026-12-31 — Emilee, it's been a while... (UID 3005)
 
 - **Date:** 2026-12-31T18:13:42Z

@@ -386,3 +386,51 @@ tags: [email-triage, job-alerts]
 - **Summary:** ZipRecruiter bulk job-alert digest via the standard "Here are today's jobs recommended for you" card deck (133,636 B raw, 0 attachments). Cards: DataAnnotation (Venice CA, On-site +1, $40-$125/hr), Business System Solutions (Leesburg VA, Remote), Dapi (San Francisco CA, Remote), RxSaveCard Inc (Chicago IL, Remote), Spinel Inc (Washington DC, Remote, $68K-$89K/yr), INFINITE CHOICE LLC (San Francisco CA, Remote), Remarcable, Inc. (Vancouver BC, Remote, CA$140K-CA$190K/yr), VIRTUOSO TECHNOLOGY CONSULTING (Glenwood MD, Remote, $120K-$130K/yr), Ardmore Home Design Inc (Hacienda Heights CA, $110K/yr), Thundersoft (Toronto ON, Remote, CA$100K/yr (+ commission)), Creative Information Technology, Inc. (Falls Church VA, Remote), Raytheon (Los Angeles CA, $68K-$131K/yr), Anchor Software LLC (Plano TX, Remote, $50.25-$64.50/hr), Trophy Scan (Austin TX, Remote, $110K-$130K/yr), Business System Solutions (Leesburg VA, Remote), and further cards. Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles, employers and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257, 2296, 2340, 2391, 2446, 2512, 2538, 2581, 2604, 2637, 2670, 2721, 2779, 2818, 2846, 2885). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech).
 - **Action required:** no
 - **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-28, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,851-byte body) — GET fallback also 403 (5,683-byte body); not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+## 2026-12-29 — Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 29) (UID 2947)
+
+- **UID:** 2947 (INBOX)
+- **Date:** 2026-12-29T19:29:58Z
+- **Sender:** newcomers@email.intch.org (Intch)
+- **To:** emileesutliff@gmail.com
+- **Subject:** Your Personalized Remote Jobs for Extra Income 🚀 (Dec. 29)
+- **Message-ID:** `<010701a2c347e41b-301e652b-26b6-47e3-bff8-9171a1ecbb75-000000@eu-central-1.amazonses.com>`
+- **Summary:** Intch job-board marketing digest via Amazon SES (26,912 B raw, single HTML part, 0 attachments). Body (HTML-only): "Hey, Emilee! We have lots of new remote job posts targeted at your expertise in Education, Scientist, Call Center and more. Complete the onboarding process to get access to them." CTA is onboarding signup — not an application confirmation, recruiter outreach, or offer. Auth: DKIM pass (email.intch.org, s=b66zdo2ts2dn4ormoe7efb3mkzvzh32t; plus amazonses.com), SPF pass, DMARC pass p=none, ARC pass. No List-Unsubscribe header, no Precedence: bulk (anchored raw header scan: absent); opt-out is a footer link only ("No longer want to receive these emails? You can unsubscribe from email notifications here"). Same Intch campaign/sender family as prior job-alerts entries (UIDs 660, 2401, 2679). Forwarded-chain note: Delivered-To shows the ingest relay (reed@ffilt.us); envelope To is emileesutliff@gmail.com.
+- **Action required:** no
+- **Unsubscribe:** none — promo to a non-Reed address (envelope To emileesutliff@gmail.com, no "reed"), so auto-unsubscribe is gated OFF; no List-Unsubscribe mechanism in any case (footer link only, not RFC 8058). No unsubscribes.md row.
+## 2026-12-29 — DataAnnotation has a Frontend Engineer (part-time work from home) - AI Trainer opening now (UID 2951)
+
+- **UID:** 2951 (INBOX)
+- **Date:** 2026-12-29T22:26:06Z
+- **Sender:** alerts@ziprecruiter.com (ZipRecruiter)
+- **To:** sutliff.reed@gmail.com
+- **Subject:** DataAnnotation has a Frontend Engineer (part-time work from home) - AI Trainer opening now
+- **Message-ID:** `<20261229222606.37043f7b1f2e6997@mg.ziprecruiter.com>`
+- **Summary:** ZipRecruiter bulk job-alert digest via the standard "Here are today's jobs recommended for you" card deck (137,268 B raw, 0 attachments). Cards: DataAnnotation (Venice CA, On-site +1, $40-$125/hr), Business System Solutions (Leesburg VA, Remote), OpenSea (New York NY, Remote), INFINITE CHOICE LLC (San Francisco CA, Remote), Remarcable, Inc. (Vancouver BC, Remote, CA$140K-CA$190K/yr), VIRTUOSO TECHNOLOGY CONSULTING (Glenwood MD, Remote, $120K-$130K/yr), Ardmore Home Design Inc (Hacienda Heights CA, $110K/yr), Procense, Inc. (San Francisco CA, Remote, $150K-$200K/yr), Warehouse & Distribution (Port Washington NY, Remote, $170K-$190K/yr), Thundersoft (Toronto ON, Remote, CA$100K/yr (+ commission)), Creative Information Technology, Inc. (Falls Church VA, Remote), Raytheon (Los Angeles CA, $68K-$131K/yr), Anchor Software LLC (Plano TX, Remote, $50.25-$64.50/hr), Trophy Scan (Austin TX, Remote, $110K-$130K/yr), Moonlight Labs (Manhattan Beach CA, On-site, $140K-$180K/yr), and further cards. Feedback-ID job_alerts:job_alert_candidate_ziprecruiter:mg.ziprecruiter.com:js_ziprecruiter. Marketing/job-board alert, not an application confirmation, recruiter outreach, or an offer; the named roles, employers and rates are ad copy, not a personalized hiring inquiry. Same ZipRecruiter sender family as prior job-alert entries (UIDs 558, 600, 645, 784, 1369, 1452, 1494, 1535, 1565, 1627, 1644, 1724, 1749, 1792, 1823, 1886, 1936, 1958, 1995, 2257, 2296, 2340, 2391, 2446, 2512, 2538, 2581, 2604, 2637, 2670, 2721, 2779, 2818, 2846, 2885, 2913). Distinct from direct DataAnnotation application mail (noreply@mail.dataannotation.tech).
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST attempted (2026-12-29, see [[unsubscribes]]); result 403 (Cloudflare "Just a moment" challenge, 5,841-byte body) — GET fallback also 403 (5,677-byte body); not confirmed unsubscribed; manual unsubscribe via ZipRecruiter account email preferences required.
+## 2026-12-30 — DataAnnotation may want to hire you (UID 2966)
+
+- **Date:** 2026-12-30 14:28:14 UTC
+- **From:** ZipRecruiter <alerts@ziprecruiter.com>
+- **To:** sutliff.reed@gmail.com
+- **Subject:** DataAnnotation may want to hire you
+- **UID:** 2966 (INBOX)
+- **Message-Id:** <20261230142814.55fba6c5afb5fcb7@mg.ziprecruiter.com>
+- **Summary:** ZipRecruiter job-alert promo card deck (Feedback-ID job_alerts:job_alert_candidate_ziprecruiter). 24 cards; lead DataAnnotation (Newport Beach, CA, On-site +1, $40-$125/hr) then Business System Solutions (Leesburg VA Remote), pace systems (Chicago IL Remote $125K-$150K/yr), Hospitality Innovations (Pittsburgh PA Remote $90K-$130K/yr), Sun West Mortgage (Cerritos CA Remote $100K-$200K/yr), BusinessRate (Tempe AZ On-site $60K-$80K/yr), INFINITE CHOICE LLC (SF CA Remote), Remarcable (Vancouver BC Remote CA$140K-CA$190K/yr) and others (rates/locations as printed, not offers). Classification: promo/marketing (no action required).
+- **Action required:** no
+- **Unsubscribe:** Reed To gate satisfied. List-Unsubscribe HTTPS (len 171, no ellipsis) + List-Unsubscribe-Post: One-Click present (www.ziprecruiter.com). POST 403 (5,850 B, cf_challenge); GET fallback 403 (5,685 B, cf_challenge). Not confirmed; manual ZipRecruiter account email-preferences unsubscribe remains standing note.
+- **Dedupe:** message-id <20261230142814.55fba6c5afb5fcb7@mg.ziprecruiter.com> unique; UID 2966 INBOX.
+
+
+## 2026-12-31 — Reed, Dapi may want to hire you (UID 3009)
+
+- **Date:** 2026-12-31 20:22:50 UTC
+- **From:** ZipRecruiter <alerts@ziprecruiter.com>
+- **To:** sutliff.reed@gmail.com
+- **Subject:** Reed, Dapi may want to hire you
+- **UID:** 3009 (INBOX)
+- **Message-Id:** <20261231202250.f95d19876935d3e7@mg.ziprecruiter.com>
+- **Summary:** ZipRecruiter job-alert promo card deck (Feedback-ID job_alerts:job_alert_candidate_ziprecruiter). 140,211 B, 0 attachments. 20 employer cards; lead Dapi (San Francisco CA, Remote, rate not printed), RxSaveCard Inc (Chicago IL Remote), ENOVLAB INC (Montreal QC Remote CA$100K-CA$120K/yr), BusinessRate (Tempe AZ On-site $60K-$80K/yr), INFINITE CHOICE LLC (SF CA Remote), Remarcable Inc (Vancouver BC Remote CA$140K-CA$190K/yr and CA$150K-CA$180K/yr), MountainSeed Appraisal (Atlanta GA On-site $95K-$105K/yr), Vivo HealthStaff (Vancouver BC Remote $180K-$220K/yr), Warehouse & Distribution (Port Washington NY Remote $170K-$190K/yr), CONFIDENTIAL (Torrance CA On-site $217K-$247K/yr) and others (rates/locations as printed, not offers). Subject names Dapi but the Dapi card prints no rate or role detail. Classification: promo/marketing (no action required).
+- **Action required:** no
+- **Unsubscribe:** Reed To gate satisfied. List-Unsubscribe HTTPS (len 171, no ellipsis) + List-Unsubscribe-Post: List-Unsubscribe=One-Click present (www.ziprecruiter.com). POST 403 (5,853 B, cf_challenge); GET fallback 403 (5,683 B, cf_challenge). Not confirmed; manual ZipRecruiter account email-preferences unsubscribe remains standing note.
+- **Dedupe:** message-id <20261231202250.f95d19876935d3e7@mg.ziprecruiter.com> unique; UID 3009 INBOX.

@@ -6,7 +6,10 @@ vendor: Chipotle Mexican Grill
 order_number: "RW2-YA2"
 total: 23.92
 currency: USD
-status: confirmed
+status: refunded
+refund_date: 2026-12-28
+refunded_amount: 23.92
+net_cost: 0.00
 ---
 
 # Chipotle Order RW2-YA2
@@ -19,3 +22,5 @@ status: confirmed
 - **Payment:** Google Pay (ending in 4809) - $23.92
 - **Source:** email UID 2849 (INBOX), subject "Thanks for your order, Reed."
 - **Triage:** [[chipotle#2026-12-26 — Chipotle delivery order confirmation: Carnitas Bowl + Large Fresh Tomato Salsa, $23.92 (UID 2849)]]
+
+- **Refund:** 2026-12-28 — Capital One alert (email UID 2935): CHIPOTLE MEX GR ONLINE credited $23.92 back to Quicksilver ...4809 (full order amount). Refund reason not stated in mail. → [[capital-one#2026-12-29 — You have a credit from CHIPOTLE MEX GR ONLINE (UID 2935)]]

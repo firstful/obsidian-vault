@@ -7,6 +7,7 @@ amount: 13.88
 currency: USD
 payee: Google Store (Pixel Care+)
 source: "[[google-store]]"
+bill: "[[Pixel Care+ (Google Store)]]"
 recurrence: monthly
 created: 2026-12-30
 tags: [calendar, bills, subscription, google]

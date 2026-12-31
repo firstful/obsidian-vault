@@ -1,14 +1,14 @@
 ---
 title: Upcoming
-created: 2026-12-28
+created: 2026-12-31
 tags: [dashboard, generated]
 ---
 
 # Upcoming
 
-_Generated: 2026-12-28 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
+_Generated: 2026-12-31 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
 
-## Overdue & past-due (50)
+## Overdue & past-due (54)
 
 - [ ] **2026-11-05** — Maxine vet recheck and drain removal · reminder · **overdue** [[calendar/2026-11-05 - Maxine vet recheck and drain removal]]
 - [ ] **2026-11-13** — Homeowners premium due (policy 002) ($2,067.24) · payment [[calendar/2026-11-13 - Homeowners premium due]]
@@ -30,29 +30,31 @@ _Generated: 2026-12-28 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2026-12-04** — Amazon Subscribe & Save delivery (Vitamin B Complex) ($21.20) · reminder [[calendar/2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] **2026-12-04** — South Central Power electric bill due ($331.00) · bill-due [[calendar/2026-12-04 - South Central Power electric bill due]]
 - [ ] **2026-12-05** — Google Store Financing payment due (acct 2023) ($22.21) · bill-due [[calendar/2026-12-05 - Google Store Financing payment due]]
-- …and 30 more (see [[Calendar]] → Upcoming view)
+- …and 34 more (see [[Calendar]] → Upcoming view)
 
-## Next 14 days (15)
+## Next 14 days (17)
 
-- [ ] **2026-12-28** — Chase credit card payment due (...8471) ($402.00) · bill [[calendar/2026-12-28 - Chase credit card payment due]]
-- [ ] **2026-12-28** — Citi Simplicity Card minimum payment due ($40.00) · bill-due [[calendar/2026-12-28 - Citi Simplicity Card minimum payment due]]
-- [ ] **2026-12-29** — Venmo Standard transfer to Huntington expected ($870.00) · reminder [[calendar/2026-12-29 - Venmo Standard transfer to Huntington expected]]
 - [ ] **2026-12-31** — Update Cloudflare payment method (Mastercard 4772 expires) · reminder [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
 - [ ] **2027-01-01** — Foxen 2027 benefits plan year begins · reminder [[calendar/2027-01-01 - Foxen 2027 benefits plan year begins]]
+- [ ] **2027-01-01** — Freedom Mortgage payment due $3,209.90 ($3,209.90) · bill-due [[calendar/2027-01-01 - Freedom Mortgage payment due]]
+- [ ] **2027-01-01** — Go in Default renewal charge ($10.00) · renewal [[calendar/2027-01-01 - Go in Default renewal charge]]
 - [ ] **2027-01-01** — Uber Privacy Notices update effective · reminder [[calendar/2027-01-01 - Uber Privacy Notices update effective]]
+- [ ] **2027-01-03** — Chuck E. Cheese membership renewal charge ($7.99) · renewal [[calendar/2027-01-03 - Chuck E. Cheese membership renewal charge]]
 - [ ] **2027-01-04** — Elevate (Brain Training Games) subscription ends (Emilee) · reminder [[calendar/2027-01-04 - Elevate subscription ends (Emilee)]]
 - [ ] **2027-01-04** — Elijah appointment with Abbie (Nationwide Children's) · reminder [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
 - [ ] **2027-01-04** — South Central Power electric bill due ($252.00) · bill-due [[calendar/2027-01-04 - South Central Power electric bill due]]
 - [ ] **2027-01-05** — Google Store Financing payment due (acct 2023) ($677.45) · bill-due [[calendar/2027-01-05 - Google Store Financing payment due (acct 2023)]]
+- [ ] **2027-01-05** — Gracie appointment (Central Ohio Primary Care) · reminder [[calendar/2027-01-05 - Gracie appointment Central Ohio Primary Care]]
 - [ ] **2027-01-08** — Airbnb check-in — Hocking Hills Family Cabin w/ Theater and Disc Golf · reminder [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - [ ] **2027-01-08** — Airbnb stay Logan OH (HM3C83929K) ($1,107.70) · reminder [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
 - [ ] **2027-01-10** — OpenRouter DPA update effective (review sensitive-data routing) · reminder [[calendar/2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
 - [ ] **2027-01-10** — T-Mobile bill due ($22.60) · bill-due [[calendar/2027-01-10 - T-Mobile bill due]]
 - [ ] **2027-01-11** — Replit personal projects deletion deadline · reminder [[calendar/2027-01-11 - Replit personal projects deletion deadline]]
+- [ ] **2027-01-13** — Columbia Gas of Ohio bill due ($102.00) · bill-due [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]
 
-## Money due in next 30 days: $4,416.87
+## Money due in next 30 days: $6,346.64
 
-- 26 dated items with amounts in window (see [[Calendar]] → Payments view).
+- 28 dated items with amounts in window (see [[Calendar]] → Payments view).
 - Bills roster & terms: [[Bills Tracker]] · Payments made: [[Paid Log]]
 
 ## See also

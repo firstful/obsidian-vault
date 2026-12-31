@@ -2514,3 +2514,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2bea78a6f-34004cb6-6aef-4776-9258-c78d03f62aa0-000000@email.amazonses.com>
 - **UID:** 2915 (INBOX)
 - **Related notes:** [[amazon-orders]] (completes shipped UID 2877 $10.66 1 item Bath Toys for #112-9167374-1702606; same order confirmation UID 2826 $51.18 5 items / cancellation UID 2827 "Window Sealing Tape")
+
+## 2026-12-29 — Amazon Kindle+ subscription canceled (UID 2927)
+
+- **Date:** 2026-12-29T05:55:47Z
+- **Sender:** "Amazon.com" <ku-no-reply@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Kindle+ Subscription Cancellation
+- **Summary:** Amazon confirms Kindle+ subscription was canceled "as you requested" (transactional account notice). Notes: you can rejoin/start a paid Kindle+ (Kindle Unlimited) subscription anytime via Amazon's Kindle Unlimited page; Kindle+ titles are automatically removed from your library after cancellation. No order number/amount/due date stated. Genuine Amazon mail via SES: DKIM pass (amazon.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com; Message-ID <010001a2c05e7d1d-735f203d-48cd-4bcf-9ad5-6a68df11bc25-000000@email.amazonses.com>. No List-Unsubscribe header observed (transactional). Envelope to_addr is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe; no unsubscribes.md row.
+- **Action required:** no — cancellation already processed per notice; no Rook action. Re-subscribe only if Emilee wants Kindle+ again.
+- **Message-ID:** <010001a2c05e7d1d-735f203d-48cd-4bcf-9ad5-6a68df11bc25-000000@email.amazonses.com>
+- **UID:** 2927 (INBOX)
+- **Related notes:** [[amazon-orders]]

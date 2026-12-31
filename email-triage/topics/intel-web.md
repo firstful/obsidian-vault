@@ -5,6 +5,30 @@ tags: [email-triage, intel-web]
 
 # Intel Web
 
+## 2026-12-31 — Run failed: Playwright Tests - main (4018ba5) (UID 2988)
+
+- **UID / Message-ID:** 2988 (INBOX) / `<reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAhT_Yx4Q/1798690113@github.com>`
+- **Date:** 2026-12-31T04:08:53Z (run finished 2026-12-31 04:08:33 UTC, duration 1m23s)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** "reedsutliff/intel-web" <intel-web@noreply.github.com> (not a Reed mailbox)
+- **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
+- **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5, run 52898824963, check suite CS_kwDOHov5u88AAAAhT_Yx4Q). Jobs from email: playwright_tests (16.x) cancelled (3 annotations); playwright_tests (14.x) failed (2 annotations); playwright_tests (18.x) cancelled (3 annotations). Duration 1 minute and 23.0 seconds. View: https://github.com/reedsutliff/intel-web/actions/runs/52898824963. Recurring failure — same stuck commit 4018ba5 failing across runs since 2026-11-03 (50th recorded section in intel-web topic; 49 ## headings before append, newest prior section UID 2957 on 2026-12-30). Repo is private; raw logs/annotation details require repo admin access (not fetched; email-body job/annotation counts are the best-available detail). No List-Unsubscribe header; GitHub notifications use List-Id and To is the repo noreply alias (not a Reed mailbox) — no unsubscribe performed.
+- **Action required:** yes (fix Playwright test suite / address failing commit 4018ba5)
+- **Classification:** relevant — CI failure, recurring Playwright breakage
+
+
+## 2026-12-30 — Run failed: Playwright Tests - main (4018ba5) (UID 2957)
+
+- **UID / Message-ID:** 2957 (INBOX) / `<reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAhKxnRbg/1798603154@github.com>`
+- **Date:** 2026-12-30T03:59:34Z (run finished 2026-12-30 03:59:14 UTC, duration 1m12s)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** "reedsutliff/intel-web" <intel-web@noreply.github.com> (not a Reed mailbox)
+- **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
+- **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5, run 52675129905, check suite CS_kwDOHov5u88AAAAhKxnRbg). Jobs from email: playwright_tests (16.x) cancelled (3 annotations); playwright_tests (14.x) cancelled (3 annotations); playwright_tests (18.x) failed (2 annotations). Duration 1 minute and 12.0 seconds. View: https://github.com/reedsutliff/intel-web/actions/runs/52675129905. Recurring failure — same stuck commit 4018ba5 failing across runs since 2026-11-03 (49th recorded section in intel-web topic by live-vault `grep -c '^## '` count of 48 before append; newest prior section UID 2926). Repo is private; raw logs/annotation details require repo admin access (not fetched; email-body job/annotation counts are the best-available detail). No List-Unsubscribe header; GitHub notifications use List-Id and To is the repo noreply alias (not a Reed mailbox) — no unsubscribe performed.
+- **Action required:** yes (fix Playwright test suite / address failing commit 4018ba5)
+- **Classification:** relevant — CI failure, recurring Playwright breakage
+
+
 ## 2026-12-28 — Run failed: Playwright Tests - main (4018ba5) (UID 2889)
 
 - **UID / Message-ID:** 2889 (INBOX) / `<reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAg3-NxQw/1798429525@github.com>`
@@ -504,4 +528,13 @@ tags: [email-triage, intel-web]
 - **To:** reedsutliff/intel-web <intel-web@noreply.github.com>
 - **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
 - **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5). playwright_tests (16.x) failed (2 annotations); (18.x) cancelled (3 annotations); (14.x) failed (2 annotations). Duration 1m21s. Run: https://github.com/reedsutliff/intel-web/actions/runs/51718898064. Recurring failure — same commit 4018ba5 failing across multiple runs (continuing daily pattern).
+- **Action required:** yes (fix Playwright test suite / address failing commit 4018ba5)
+
+## 2026-12-29 — Run failed: Playwright Tests - main (4018ba5) (UID 2926)
+
+- **Date:** 2026-12-29T05:09:16Z
+- **Sender:** Reed Sutliff <notifications@github.com>
+- **To:** reedsutliff/intel-web <intel-web@noreply.github.com>
+- **Subject:** [reedsutliff/intel-web] Run failed: Playwright Tests - main (4018ba5)
+- **Summary:** GitHub Actions workflow "Playwright Tests" in reedsutliff/intel-web failed on main (commit 4018ba5). playwright_tests (18.x) failed (2 annotations); (14.x) cancelled (3 annotations); (16.x) cancelled (3 annotations). Duration 1m14s. Run: https://github.com/reedsutliff/intel-web/actions/runs/52454019457. Recurring failure — same commit 4018ba5 failing across multiple runs (continuing pattern). Message-ID: <reedsutliff/intel-web/check-suites/CS_kwDOHov5u88AAAAhBo9OpQ/1798520956@github.com>.
 - **Action required:** yes (fix Playwright test suite / address failing commit 4018ba5)

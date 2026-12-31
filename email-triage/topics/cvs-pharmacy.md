@@ -84,6 +84,18 @@ tags: [email-triage, cvs-pharmacy]
 - **Action required:** no (optional 1-minute feedback survey; expires 2026-12-31 14:46 — informational only, no calendar/bills/purchases/money note)
 - **Classification:** promo/marketing (survey solicitation with List-Unsubscribe + one-click header; same family as UID 2303 invitation / UID 2481 reminder)
 
+## 2026-12-29 — Prescription order confirmation (CVS Pharmacy) (UID 2936)
+
+- **Date:** 2026-12-29 (Tue 11:03:20 -0600 / 17:03:20Z)
+- **Sender:** "CVS Pharmacy" <CVSPharmacy@alerts.cvs.com>
+- **To:** jackson.emileemae@gmail.com (Emilee's mailbox, forwarded emileesutliff@gmail.com -> ingest@ffilt.us -> reed@ffilt.us)
+- **Subject:** Your CVS Order Confirmation
+- **UID:** 2936 (INBOX)
+- **message-id:** <d747cb8d-9653-47fb-b4e6-9f87869b4c0c@dfw1s10mta1804.xt.local> (tail d747cb8d)
+- **Auth:** SPF pass, DKIM pass (d=alerts.cvs.com s=10dkim1; second sig d=s10.y.mc.salesforce.com), DMARC pass p=REJECT, ARC pass. `X-Delivery: Transactional`, Feedback-ID 100030864:2650905:13.111.143.86:sfmktgcld.
+- **Summary:** Transactional order confirmation dated December 29, 2026 for Emilee ("Hello EMILEE — We've received your order and will begin processing it shortly."). Rx#***2392 — a new masked Rx, distinct from prior confirmations (UIDs 560/656 Rx#***8392; UID 2200 Rx#***8255; UID 2400 Rx#***2407). Pickup at CVS Pharmacy Store #6185, 1100 Hill Rd N, Pickerington, OH 43147. Payment method: payment due at checkout. CVS will call or text when the order is ready for pickup or delivery; no hard ready date/time or amount stated in the body. No `List-Unsubscribe` header; no unsubscribe action.
+- **Action required:** no (informational receipt; the separate ready-for-pickup notice is the actionable one)
+
 ## 2026-12-29 — Prescription order confirmation (CVS Pharmacy) (UID 2937)
 
 - **Date:** 2026-12-29 (Tue 11:03:45 -0600 / 17:03:45Z)

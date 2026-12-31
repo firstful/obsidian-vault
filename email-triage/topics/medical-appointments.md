@@ -601,3 +601,15 @@ tags: [email-triage, medical-appointments]
 - **Summary:** MyChart notification to Emilee: check in online before Elijah's upcoming visit on **2027-01-04 at 12:45 PM EST with Abbie** (listed as 01/04 in the email). Plain-text eCheck-in link provided. Phone discrepancy: plain text **614-355-8493** vs HTML footer **614-938-3000** — plain text treated as authoritative, both recorded.
 - **Action required:** yes (complete online eCheck-in before the 2027-01-04 12:45 PM EST visit). No unsubscribe (transactional appointment reminder; To is not a Reed address; no List-Unsubscribe).
 - **Related notes:** [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
+
+## 2026-12-29 — COPC online check-in for Gracie's 2027-01-05 visit (Emilee; UID 2932)
+
+- **Date:** 2026-12-29T13:50:07Z (Tue 08:50:07 -0500)
+- **UID:** 2932 (INBOX) · message-id: <6b33ba90.21652754.25a680.25baSMTPIN_ADDED_MISSING@mx.google.com>
+- **Sender:** DoNotReply@COPCP.com (Central Ohio Primary Care)
+- **Subject:** Check In For Your Upcoming Visit
+- **To:** emileesutliff@gmail.com (forwarded via Gmail CAF ingest to reed@ffilt.us)
+- **Classification:** relevant (transactional patient-specific appointment check-in reminder; short plain-text body, no List-Unsubscribe, no bulk-marketing signals — distinct from the copcp.com Constant Contact newsletter family already unsubscribed under unsubscribes.md)
+- **Summary:** Plain text (222 B): "Hello Emilee, Gracie has an upcoming visit on 1/5/2027. Please check in online before the visit." + eCheck-in link https://mychart.copcp.com/MyChart/s/HTXAB5EVDEKDLX3QBS6DS3YHOY/echeckin + call 614-899-0000 with questions. Appointment date/time-of-day: date stated 1/5/2027, time not stated. Patient: Gracie. Size 16542, 0 attachments.
+- **Action required:** yes (complete COPC online check-in for Gracie before the 2027-01-05 visit). No unsubscribe (transactional; To is not a Reed address; no List-Unsubscribe header).
+- **Related notes:** [[calendar/2027-01-05 - Gracie appointment Central Ohio Primary Care]]

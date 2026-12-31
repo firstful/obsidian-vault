@@ -1007,24 +1007,45 @@ tags: [email-triage, gitea-mirror]
 - **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 7m58s ("7 minutes and 58.0 seconds" text/plain; HTML job line "Failed in 7 minutes and 49 seconds"), finished 2026-12-28 22:51:24 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52401571720 (run id 52401571720; check-suite token CS_kwDOTzxDUc8AAAAg_eoa6Q). Recurring failure on unchanged commit 9d37763 (failing since 2026-11-08; prior recorded UID 2891, run 52243720630, 2026-12-28 07:05 UTC; 92nd recorded section in this topic, fresh-clone count 91 before append). Stuck-sha case: nothing changed in the commit, the mirror workflow itself remains broken and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private (unauthenticated run/jobs/logs endpoints 404; raw logs need repo admin rights); annotation count (2) is best available. No auto-unsubscribe: To is a noreply GitHub address with no "reed", and this is a transactional GitHub notification.
 - **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
 - **Classification:** relevant — CI failure, recurring mirror breakage
+## 2026-12-30 — Run failed: Gitea mirror - main (9d37763) (UID 2960)
 
-## 2026-12-29 — Run failed: Gitea mirror - main (9d37763) (UID 2929)
-
-- **UID / Message-ID:** 2929 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhCZ8U_Q/1798529537@github.com>`
-- **Date:** 2026-12-29T07:32:37Z (envelope Date; run finished 2026-12-29 07:32:17 UTC)
+- **UID / Message-ID:** 2960 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhLtIpkQ/1798613893@github.com>`
+- **Date:** 2026-12-30T06:58:33Z (envelope Date; run finished 2026-12-30 06:58:13 UTC)
 - **From:** Reed Sutliff <notifications@github.com>
 - **To:** gitea-mirror@noreply.github.com (no "reed"; no unsubscribe; folder INBOX)
 - **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
-- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 7m29s ("7 minutes and 29.0 seconds" text/plain), finished 2026-12-29 07:32:17 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52472538171 (run id 52472538171; check-suite token CS_kwDOTzxDUc8AAAAhCZ8U_Q). Recurring failure on unchanged commit 9d37763 (failing since 2026-11-08; prior recorded UID 2917, run 52401571720, 2026-12-28 22:51:45Z; 93th recorded section in this topic, fresh-clone count 92 before append). Stuck-sha case: nothing changed in the commit, the mirror workflow itself remains broken and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private (unauthenticated run/jobs/logs endpoints 404; raw logs need repo admin rights); annotation count (2) is best available. No auto-unsubscribe: To is a noreply GitHub address with no "reed", and this is a transactional GitHub notification.
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 7m57s ("7 minutes and 57.0 seconds" plain text), finished 2026-12-30 06:58:13 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52697885379 (run id 52697885379; check-suite CS_kwDOTzxDUc8AAAAhLtIpkQ). Recurring stuck-commit failure on unchanged 9d37763 (failing since 2026-11-08; prior recorded UID 2949, run 52603860363, 2026-12-29 20:17:45Z; 95th recorded section by origin/main fresh-clone count before append, 94 sections). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count (2) is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
 - **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
 - **Classification:** relevant — CI failure, recurring mirror breakage
-## 2026-12-29 — Run failed: Gitea mirror - main (9d37763) (UID 2949)
 
-- **UID / Message-ID:** 2949 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhH4LvWQ/1798575444@github.com>`
-- **Date:** 2026-12-29T20:17:45Z (envelope Date header `Tue, 29 Dec 2026 12:17:45 -0800` = 20:17:45 UTC; run finished 2026-12-29 20:17:24 UTC)
+## 2026-12-30 — Run failed: Gitea mirror - main (9d37763) (UID 2977)
+
+- **UID / Message-ID:** 2977 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhRAwmtw/1798661104@github.com>`
+- **Date:** 2026-12-30T20:05:24Z (envelope Date; run finished 2026-12-30 20:05:04 UTC)
 - **From:** Reed Sutliff <notifications@github.com>
 - **To:** gitea-mirror@noreply.github.com (no "reed"; no unsubscribe; folder INBOX)
 - **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
-- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "Gitea mirror / mirror" failed (2 annotations); workflow duration 7m40s ("7 minutes and 40.0 seconds" text/plain; HTML job line "Failed in 7 minutes and 31 seconds"), finished 2026-12-29 20:17:24 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52603860363 (run id 52603860363; check-suite token CS_kwDOTzxDUc8AAAAhH4LvWQ). Recurring failure on unchanged commit 9d37763 (failing since 2026-11-08; prior recorded UID 2929, run 52472538171, 2026-12-29 07:32:37Z; 94th recorded section in this topic, fresh-clone count 93 before append). Stuck-sha case: nothing changed in the commit, the mirror workflow itself remains broken and the mirror is not updating. Failed-step/annotation detail not enriched: repo is private (unauthenticated run/jobs/logs endpoints 404; raw logs need repo admin rights); annotation count (2) is best available. No auto-unsubscribe: To is a noreply GitHub address with no "reed", and this is a transactional GitHub notification.
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 21m30s ("21 minutes and 30.0 seconds" text/plain; HTML job line "Failed in 21 minutes and 21 seconds"), finished 2026-12-30 20:05:04 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52826170167 (run id 52826170167; check-suite CS_kwDOTzxDUc8AAAAhRAwmtw). Recurring stuck-commit failure on unchanged 9d37763 (failing since 2026-11-08; prior recorded UID 2960, run 52697885379, 2026-12-30 06:58:13Z; 94th recorded section, live-vault count 93 before append). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count (2) is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
+- **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
+- **Classification:** relevant — CI failure, recurring mirror breakage
+## 2026-12-31 — Run failed: Gitea mirror - main (9d37763) (UID 2989)
+
+- **UID / Message-ID:** 2989 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhU0j1Aw/1798701766@github.com>`
+- **Date:** 2026-12-31T07:23:06Z (envelope Date; run finished 2026-12-31 07:22:46 UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** gitea-mirror@noreply.github.com (no "reed"; no unsubscribe; folder INBOX)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 31m21s ("31 minutes and 21.0 seconds" text/plain; HTML job line "Failed in 31 minutes and 13 seconds"), finished 2026-12-31 07:22:46 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/52918895411 (run id 52918895411; check-suite CS_kwDOTzxDUc8AAAAhU0j1Aw). Recurring stuck-commit failure on unchanged 9d37763 (failing since 2026-11-08; prior recorded UID 2977, run 52826170167, 2026-12-30 20:05:04Z; 95th recorded section by live-vault section count, 94 sections before append). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count (2) is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
+- **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
+- **Classification:** relevant — CI failure, recurring mirror breakage
+
+## 2026-12-31 — Run failed: Gitea mirror - main (9d37763) (UID 3007)
+
+- **UID / Message-ID:** 3007 / `<firstful/gitea-mirror/check-suites/CS_kwDOTzxDUc8AAAAhZYqpog/1798747676@github.com>`
+- **Date:** 2026-12-31T20:08:16Z (envelope Date `Thu, 31 Dec 2026 12:08:16 -0800` → UTC same day; run finished 2026-12-31 20:07:56 UTC)
+- **From:** Reed Sutliff <notifications@github.com>
+- **To:** gitea-mirror@noreply.github.com (no "reed"; no unsubscribe; folder INBOX)
+- **Subject:** [firstful/gitea-mirror] Run failed: Gitea mirror - main (9d37763)
+- **Summary:** GitHub Actions workflow "Gitea mirror" in firstful/gitea-mirror failed on main (commit 9d37763). Job "mirror" failed (2 annotations); workflow duration 9m4s ("9 minutes and 4.0 seconds" text/plain; HTML job line "Failed in 8 minutes and 59 seconds"), finished 2026-12-31 20:07:56 UTC. Run: https://github.com/firstful/gitea-mirror/actions/runs/53029445844 (run id 53029445844; check-suite CS_kwDOTzxDUc8AAAAhZYqpog). Recurring stuck-commit failure on unchanged 9d37763 (failing since 2026-11-08; prior recorded UID 2989, run 52918895411, 2026-12-31 07:22:46Z; this is the 96th recorded section, 95 sections before append, live-vault count). Mirror still not updating. Private repo: no API enrichment (run/jobs/logs 404 unauth; raw logs need admin); annotation count (2) is best available. No auto-unsubscribe: transactional GitHub notification, To has no "reed".
 - **Action required:** yes (recurring stuck-commit mirror failure; investigate/fix gitea-mirror workflow or upstream cause).
 - **Classification:** relevant — CI failure, recurring mirror breakage

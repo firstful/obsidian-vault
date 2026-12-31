@@ -151,3 +151,39 @@ Transactional GitHub notifications for Dependabot pull-request activity (comment
 - summary: Dependabot left a canned comment on PR [[firstful/quartz#22]] (dev-dependency bump: typescript 5.9.3 → 7.1.2, typescript group). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependency should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/22#issuecomment-7996564659
 - action-required: no (informational bot comment; no review, approval, merge, or code action requested)
 - notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change@noreply.github.com. Labels: dependencies; javascript. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth passes (DKIM d=github.com, DMARC/SPF/ARC) via Gmail forward to reed@ffilt.us. Sibling of UID 2478 (PR #18, same typescript group) and UID 1865 (PR #10) but distinct PR/message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note. PR status closed per headers.
+
+## 2026-12-30 — Dependabot bot comment on ci-dependencies group PR #24 (UID 2974)
+
+- date: 2026-12-30T19:55:55Z (Wed, 30 Dec 2026 11:55:55 -0800)
+- sender: "dependabot[bot]" <notifications@github.com>
+- to: firstful/quartz <quartz@noreply.github.com>
+- subject: Re: [firstful/quartz] chore(deps): bump the ci-dependencies group with 6 updates (PR #24)
+- uid: 2974 (INBOX)
+- message_id: <firstful/quartz/pull/24/c8232870040@github.com>
+- summary: Dependabot left a canned comment on PR [[firstful/quartz#24]] (chore(deps): bump the `ci-dependencies` group with 6 updates). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future pull requests, and points to `ignore` rules in dependabot.yml if the dependencies should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`; `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE/vulnerability, review or approval request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/24#issuecomment-8232870040
+- action-required: no (informational bot comment; no review, approval, merge, or code action requested)
+- notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`, `List-Id: firstful/quartz <quartz.firstful.github.com>`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change <state_change@noreply.github.com>. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; envelope To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Delivered via Gmail forward to reed@ffilt.us (Return-Path sutliff.reed+caf_=ingest=ffilt.us@gmail.com). Continuation of the established firstful/quartz ci-dependencies series (UID 2476 PR #16, UID 2712 PR #20) but a distinct PR/message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note. PR status closed per headers.
+
+## 2026-12-30 — Dependabot bot comment on typescript-group bump PR #26 (UID 2976)
+
+- date: 2026-12-30T19:55:57Z
+- sender: "dependabot[bot]" <notifications@github.com>
+- to: firstful/quartz <quartz@noreply.github.com>
+- subject: Re: [firstful/quartz] chore(deps-dev): bump typescript from 5.9.3 to 7.1.2 in the typescript group (PR #26)
+- uid: 2976 (INBOX)
+- message_id: <firstful/quartz/pull/26/c8232870931@github.com>
+- summary: Dependabot left a canned comment on PR [[firstful/quartz#26]] (dev-dependency bump: typescript 5.9.3 → 7.1.2, typescript group). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependencies should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/26#issuecomment-8232870931
+- action-required: no (informational bot comment; no review, approval, merge, or code action requested)
+- notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change@noreply.github.com; `X-GitHub-Recipient: reedsutliff`. Carries an RFC 8058 one-click `List-Unsubscribe` (HTTPS one-click + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth: DKIM d=github.com, DMARC/SPF/ARC pass, via Gmail forward to reed@ffilt.us. Continuation of the firstful/quartz Dependabot series — same typescript group as UID 2710 (PR #22, also 5.9.3 → 7.1.2, closed) and UID 2478 (PR #18); PR #26 is a fresh PR with distinct message-id. No concrete household date/event → no `calendar/` note; no bill/purchase/money note.
+
+## 2026-12-30 — Dependabot bot comment on quartz-ecosystem group PR #25 (UID 2975)
+
+- date: 2026-12-30T19:55:57Z
+- sender: "dependabot[bot]" <notifications@github.com>
+- to: firstful/quartz <quartz@noreply.github.com>
+- subject: Re: [firstful/quartz] chore(deps): bump the quartz-ecosystem group with 31 updates (PR #25)
+- uid: 2975 (INBOX)
+- message_id: <firstful/quartz/pull/25/c8232870767@github.com>
+- summary: Dependabot left a canned comment on PR [[firstful/quartz#25]] (group bump: quartz-ecosystem, 31 updates). The comment states the PR was built from a group rule, that closing it will not ignore these versions in future PRs, and points to `ignore` rules in dependabot.yml if the dependencies should be excluded. Trigger was a PR open/close state change (`X-GitHub-Reason: state_change`, `X-GitHub-PullRequestStatus: closed`), not a request for action. No CI failure, CVE, review request, or deadline in the body. Link: https://github.com/firstful/quartz/pull/25#issuecomment-8232870767
+- action-required: no (informational bot comment; no review, approval, merge, or code action requested)
+- notes: Transactional GitHub mail (`X-GitHub-Reason: state_change`, `Precedence: list`), Cc Reed Sutliff <sutliff.reed@gmail.com> + State change@noreply.github.com. Carries mailto + HTTPS one-click `List-Unsubscribe` headers, but this is a dev notification, not marketing; To address is `quartz@noreply.github.com` (no "reed") so the auto-unsubscribe gate does not apply — intentionally NOT unsubscribed. Auth: DKIM d=github.com, DMARC/SPF pass, via Gmail forward to reed@ffilt.us. Continuation of the firstful/quartz Dependabot series — same quartz-ecosystem group as UID 2711 (PR #21, closed) and UID 2477 (PR #17); sibling PRs #24 (UID 2974) and #26 (UID 2976) from the same 2026-12-30 close burst are ledgered separately. No concrete household date/event → no `calendar/` note; no bill/purchase/money note.
