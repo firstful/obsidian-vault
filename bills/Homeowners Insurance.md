@@ -60,6 +60,39 @@ Electronic Data Recovery, Increased Fire Department Charges, Fair Rental Income,
 - **Total price:** $1,967.59 ($1,710.95 premium + $0.00 fees + $256.64 surplus)
 - **Documents:** ![[Homeowners Policy (334509302-home-001-BX).pdf]]
 
+## 2026-12 Quote Comparison
+
+Comparison-shopped the renewal against 5 carriers (quote cards saved at
+`~/Desktop/quotes-extracted.json`). Prices as quoted; most quotes understate
+the dwelling vs the in-force $499,000 — re-rate before trusting deltas.
+
+| Carrier | $/yr | vs Branch | Dwelling | Pers. property | Loss of use | Wind/hail ded |
+| --- | --- | --- | --- | --- | --- | --- |
+| National General | 1,599 | −468 | 370K ⚠️ | 185K | 74K | $2.5K |
+| Cincinnati | 1,601 | −466 | 565K | 185K | $0 ⚠️ | 1% (≈5.65K) |
+| Hartford | 1,748 | −319 | 370K ⚠️ | 185K | 74K | 1% (≈3.7K) |
+| Branch (this renewal) | 2,061 | ≈ in force | 562K | 50% | 10% | 0.01% |
+| Travelers | 2,089 | +22 | 370K ⚠️ | 185K | 74K | not shown |
+| Foremost | 2,109 | +42 | 370K ⚠️ | 278K | 148K | 1% (≈3.7K) |
+
+### What switching to Hartford would cost
+
+- Dwelling −$129K (370K vs 499K), personal property −$64.5K, loss of use −$25.8K.
+- Wind/hail deductible worsens: 1% ≈ $3,700 vs $2,500 flat.
+- Quote card does not show: 20% hidden-damage extension (IBSP), roof surfaces
+  extended coverage, water backup $5K, building codes $49.9K — all in force
+  with Branch; get written confirmation from Hartford before switching.
+- Unchanged: liability $300K, guest medical $5K, all-other deductible $2.5K.
+
+### Open actions
+
+- [ ] Re-rate National General + Hartford at $499K dwelling (replace-cost est. $656K).
+- [ ] Ask all carriers for a flat $2,500 wind/hail deductible option.
+- [ ] Hartford: confirm IBSP 20%, roof surfaces, water backup, building codes in writing.
+- [ ] Cincinnati: confirm the $0 loss-of-use is a display error.
+
+Decision window tracks [[2027-11-13 - Homeowners policy renewal review]].
+
 ## Notes
 
 - Renewal term effective 2026-11-13; prior term expired 2026-11-13.
