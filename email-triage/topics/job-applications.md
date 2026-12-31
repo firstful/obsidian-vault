@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2026-12-31 — Thank you for your interest in joining Reddit — Staff Software Engineer, Consumer Engineering (UID 2996)
+
+- **Date:** 2026-12-31T16:00:21Z
+- **From:** no-reply@us.greenhouse-mail.io (Reddit via Greenhouse CandidateAutoReply — `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: no-reply@us.greenhouse-mail.io:CandidateAutoReply:5ff5c19deab70c1acacf09a2:mailgun`, `X-Mailgun-Variables: {"org_id": "2781", "person_id": "511340655", "silo_id": "1", "user_id": ""}` — same org/person vars as Reddit acks 2695/2812/2892/2904/2963/2981; `X-Jellyfish-No-Auto-Response: 1`)
+- **To:** sutliff.reed@gmail.com (INBOX/2996; routed via Gmail forward → ingest@ffilt.us → reed@ffilt.us)
+- **Subject:** Thank you for your interest in joining Reddit
+- **Message-Id:** <20261231160021.077d215baff0e9d4@us.greenhouse-mail.io>
+- **UID:** 2996 (INBOX)
+- **Classification:** relevant, action **no** — automated Greenhouse/Mailgun submission acknowledgement for Reed's Reddit application; not promo/marketing. `List-Unsubscribe` header present but EMPTY (no HTTPS URL, no `List-Unsubscribe-Post`) → no unsubscribe mechanism; transactional application mail is never unsubscribed in any case, so no POST/GET and no `topics/unsubscribes.md` row even though To contains "reed".
+- **Summary:** Plain (1,308 B) + HTML (2,737 B) parts agree (role string present in both; no divergence), 14,274 B total, multipart/alternative, 0 attachments. Body names the role ONLY in the body: "We have received your application for our **Staff Software Engineer, Consumer Engineering** role and are working as fast as we can to review it. If our hiring team sees a match... we'll be in touch about next steps" + Reddit culture links (YouTube, values, r/RedditEng, News, LinkedIn, Life at Reddit) + "within a few business days" + unattended-mailbox note. Role string is distinct from every prior "joining Reddit" track (2695 Ingestion Platform, 2812 Staff MLE Ads, 2892 Staff MLE Ads Measurement, 2904 Senior Staff MLE Ads Ranking, 2963 Full-Stack Signals, 2981 Staff SWE Identity & Access Management) → NEW track, own section. "Within a few business days" is not a date → no `calendar/`, `bills/`, `purchases/`, or `money/` companion note. Dedupe: UID 2996 + Message-Id hex tail 077d215baff0e9d4 (Mailgun timestamp prefix 20261231160021), never subject — byte-identical subject now carries seven distinct role tracks.
+- **Action required:** no — acknowledgement only; recruiter review pending, do not reply (unattended mailbox).
+- **Related:** [[job-applications#2026-12-30 — Thank you for your interest in joining Reddit — Staff Software Engineer, Identity & Access Management (UID 2981)]] (same subject shape, different role), [[job-applications#2026-12-30 — Thank you for your interest in joining Reddit — Full-Stack Software Engineer, Signals (UID 2963)]], [[job-applications#2026-12-23 — Thank you for your interest in joining Reddit (UID 2695)]]
+
 ## 2026-12-31 — Grafana hiring decision (not moving forward): Senior Backend Engineer - Databases Tempo | US | Remote (UID 2994)
 
 - **Date:** 2026-12-31T14:30:05Z
