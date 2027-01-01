@@ -201,3 +201,15 @@ tags: [email-triage, google-account]
 - **Classification:** relevant (transactional Google Account third-party data-sharing notice)
 - **Action required:** no (informational third-party access grant; review/revoke Sketchfab access at myaccount.google.com/linkedapps if unexpected)
 - **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google comms prefs) — ignored; no auto-unsubscribe performed.
+
+## 2027-01-01 — Google Account data shared with Dropbox (UID 3034)
+
+- **Date:** 2027-01-01T23:29:30Z (Fri, 01 Jan 2027 15:29:30 -0800); body clock "January 1 at 6:29 PM" is Eastern
+- **From:** Google <noreply-accounts@google.com>
+- **To:** emileesutliff@gmail.com (Gmail auto-forward via Cloudflare Email Routing `caf_=ingest=ffilt.us`)
+- **Subject:** You shared some Google Account data with Dropbox
+- **UID / Message-ID:** 3034 (INBOX) / <c8378974a8d53ef83c718dcae096779db75403b5-20376977-337030291@google.com> · 82993 B · 0 attachments
+- **Summary:** Google OAuth data-sharing notice: emileesutliff@gmail.com used Sign in with Google to sign in to Dropbox on 2027-01-01 23:29:30Z (body clock 6:29 PM Eastern), sharing basic profile info (Emilee Sutliff, name/profile picture, email address emileesutliff@gmail.com). Google states "There's nothing you need to do right now." Access can be reviewed/revoked at myaccount.google.com/linkedapps (linked apps > Dropbox). Transactional security/privacy account-activity notice, NOT marketing — no auto-unsubscribe (recipient is Emilee, and per policy Google account-activity comms-prefs unsub is never exercised; RFC 8058 List-Unsubscribe/One-Click present, ignored per policy). Same family as Umami/Blizzard/Seamless/Spotify/Pirate Ship/Whatnot/drawnames.com/Airbnb/petco.com/BrightBuddies/Citizen/Notion/prusa3d.com/Sketchfab grants. First grant notice on record for Emilee's own Gmail address.
+- **Classification:** relevant (transactional Google Account third-party data-sharing notice)
+- **Action required:** no (informational third-party access grant; Emilee should confirm the Dropbox sign-in was hers; revoke at myaccount.google.com/linkedapps if unexpected)
+- **Auth:** dkim=pass (google.com, s=20260707), spf=pass, dmarc=pass (policy=reject) header.from=google.com, arc=pass. List-Unsubscribe/One-Click present (Google communications preference) — ignored per policy (transactional account-activity notice).

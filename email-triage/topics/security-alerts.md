@@ -729,3 +729,27 @@ tags: [email-triage, security-alerts]
 - **Action required:** no, conditional — if the login was Reed's own local Firefox session, no action (optionally mark device trusted next login); if not recognized, reset the Carta password and review account sessions.
 - **Unsubscribe:** none — transactional security alert; never auto-unsubscribe.
 - **Related notes:** [[security-alerts|Security alerts]] · [[carta#2026-12-31 — Newly vested Foxen Holdings, Inc. options (UID 2990)]]
+## 2027-01-01 — Dropbox new sign-in notice (UID 3035)
+
+- **Date:** 2027-01-01T23:29:37Z (email Date Fri, 01 Jan 2027 23:29:37 +0000; sign-in event Jan 1, 2027 6:29 pm EST)
+- **UID:** 3035 (INBOX, message-id <010001a2d39661aa-617a2304-cb2c-4f95-b476-46495c764045-000000@email.amazonses.com>, 22,067 B, no attachments)
+- **Sender:** no-reply@dropbox.com (Dropbox; Amazon SES transport, @email.amazonses.com message-id; DKIM pass d=dropbox.com, SPF pass, DMARC pass p=reject, ARC pass)
+- **To:** emileesutliff@gmail.com (envelope to_addr; forwarded via Gmail to ingest@ffilt.us; Delivered-To reed@ffilt.us)
+- **Subject:** Hi Emilee, we noticed a new sign in to your Dropbox account
+- **Classification:** relevant — transactional account-security new-sign-in notice (not marketing; no List-Unsubscribe / List-Unsubscribe-Post / List-Id / Precedence headers; zero unsubscribe/opt-out anchors in body). To contains no "reed" and this is security mail — never auto-unsubscribe.
+- **Summary:** Dropbox notified Emilee that a new web browser signed in to her Dropbox account on Jan 1, 2027 at 6:29 pm (EST) from an "Android" device, offering Is-this-you Yes/No/I'm-not-sure feedback links. No IP/location detail printed.
+- **Action required:** conditional — if Emilee signed in on an Android device around that time, tap Yes / no action; if unrecognized, use Dropbox's "No" path (or sign out of all sessions and change the password directly at dropbox.com, not via email links).
+- **Unsubscribe:** none — transactional security notice; no mechanism; never auto-unsubscribe.
+- **Related notes:** [[security-alerts|Security alerts]]
+## 2027-01-01 — Dropbox new sign-in notice (Emilee) (UID 3036)
+
+- **Date:** 2027-01-01T23:29:39Z (email Date Fri, 01 Jan 2027 23:29:39 +0000; sign-in event printed in body as Jan 1, 2027 at 6:29 pm EST)
+- **UID:** 3036 (INBOX, message-id <010101a2d39668e4-c18429f7-8133-4084-9022-cd15ec7e34c6-000000@us-west-2.amazonses.com>, 22,122 B, no attachments)
+- **Sender:** Dropbox <no-reply@dropbox.com> (Amazon SES transport, @us-west-2.amazonses.com message-id; Received-SPF pass for email.dropbox.com, dual DKIM present)
+- **To:** emileesutliff@gmail.com (envelope to_addr; Return-Path emileesutliff+caf_=ingest=ffilt.us@gmail.com — Gmail->ffilt.us forwarding; Delivered-To reed@ffilt.us)
+- **Subject:** Hi Emilee, we noticed a new sign in to your Dropbox account
+- **Classification:** relevant — transactional account-security new-sign-in alert (not marketing; no List-Unsubscribe / List-Unsubscribe-Post header, no footer opt-out). Emilee-recipient mail reaches the household triage box via her Gmail forwarding, same convention as prior Emilee security entries (UID 2306/2305/2015).
+- **Summary:** Dropbox notified Emilee that a new Android device signed in to her Dropbox (personal) account at Jan 1, 2027 6:29 pm EST, offering Yes / No / I'm-not-sure links. The email itself prints no source IP or geo (IP/geo hidden behind the "I'm not sure" link per Dropbox privacy). Notably, the household's current outbound WAN IP (76.73.229.106, Cleveland OH area) was unchanged at triage time, and the dropbox.com/SES mail-path IPs in the Received chain are all legit Dropbox/SES infrastructure — nothing externally anomalous, but the sign-in device itself can only be confirmed by Emilee. First Dropbox entry in the ledger (no prior Dropbox topic).
+- **Action required:** yes, conditional (Emilee) — Emilee should tap "Yes/this was me" if the Android sign-in was hers; if not recognized, tap "No" (Dropbox security checkup), change the Dropbox password, and review active sessions/devices.
+- **Unsubscribe:** none — transactional security alert; never auto-unsubscribe. (To is Emilee's address regardless, so the Reed-recipient unsub gate would not apply either.)
+- **Related notes:** [[security-alerts|Security alerts]] · [[security-alerts#2027-01-01 — Dropbox new sign-in notice (UID 3035)]] (sibling notice, same minute: web-browser sign-in; UID 3035)
