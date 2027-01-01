@@ -491,3 +491,17 @@ tags: [email-triage, billing]
 - **Action required:** yes — log in to MyChart (open mychart.nationwidechildrens.org directly, not the emailed link) and read the new billing letter; confirm it matches the UID 2788 plan modification and no new balance/demand differs from expectations.
 - **Related notes:** [[billing]], [[bills/Nationwide Children's Hospital]], [[calendar/2027-01-15 - Nationwide Children's Hospital payment plan autopay (acct 5519)]]
 - **ledger-note:** no unsubscribe (transactional medical billing notice, no unsubscribe mechanism present; To is Emilee's mailbox, no "reed", so the auto-unsubscribe gate would not apply even if promo). No calendar note: the letter states no dated fact; the Jan 15 $225 autopay already has a calendar note.
+## 2027-01-01 — Google Cloud Platform & APIs: update your expired card (Mastercard ••••4309) (UID 3025)
+
+- **Date:** 2027-01-01T15:03:35Z
+- **UID:** 3025 (INBOX) · message-id: <0e0f16cc3f3b7dd998cec6cef2518613f49b82ce-20257363-111311479@google.com>
+- **Sender:** Google Payments <payments-noreply@google.com> (reply-to payments-noreply@google.com)
+- **To:** reedsut@gmail.com (forwarded to reed@ffilt.us; contains "reed")
+- **Subject:** Google Cloud Platform & APIs: Update your expired card
+- **Classification:** relevant (transactional billing/service notice; mandatory service announcement). No List-Unsubscribe/Precedence: bulk observed; no unsubscribe.
+- **Summary:** Google Cloud Platform & APIs says the credit card on file has expired and service will stop soon if not updated. Payment method: **Mastercard ••••4309**. Payments profile ID: **2792-5076-7035**. Billing account ID: **0180E1-CB4A0F-17CEDD**. Instructs to update expiration date or add another primary payment method; notes outstanding balance may be charged when updating. Also suggests adding a backup payment method.
+- **Action required:** yes (update/replace expired Mastercard ••••4309 for GCP billing account 0180E1-CB4A0F-17CEDD / payments profile 2792-5076-7035 to prevent service interruption).
+- **Related notes:** [[billing]]
+- **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
+
+
