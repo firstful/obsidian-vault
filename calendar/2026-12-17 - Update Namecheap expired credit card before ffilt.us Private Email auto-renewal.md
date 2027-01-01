@@ -28,3 +28,10 @@ tags: [calendar, bills, namecheap]
 - The auto-renewal attempt **failed**: Namecheap Support (UID 2659, 2026-12-22 11:27 UTC, "Sorry, we couldn’t auto-renew your subscription") says the Private Email payment could not be processed and asks Reed to update payment details or renew manually. Plan `Private-launch`, domain ffilt.us, expiration Jan 16, 2027, renewal price $14.88.
 - Namecheap will attempt payment **one more time** if the subscription is not renewed manually. Status moved to `overdue`.
 - Source: [[email-triage/topics/namecheap#2026-12-22 — Private Email auto-renewal payment failed (ffilt.us) (UID 2659)]]
+
+
+## Update 2027-01-01
+
+- Namecheap sent another auto-renewal failure notice (UID 3019, 2027-01-01 11:26 UTC, "Sorry, we couldn’t auto-renew your subscription", same template as UID 2659). Private Email for ffilt.us still not renewed; plan `Private-launch`, expires Jan 16, 2027, renewal price $14.88. Namecheap again says it will attempt payment one more time if not renewed manually.
+- Action remains: update payment method or renew manually in Namecheap before retry / 2027-01-16 expiry.
+- Source: [[email-triage/topics/namecheap#2027-01-01 — Private Email auto-renewal payment failed again (ffilt.us) (UID 3019)]]
