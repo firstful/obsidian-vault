@@ -20,4 +20,4 @@ ship_to: "Emilee Sutliff, 12703 Stonecreek Dr, Pickerington, OH 43147"
 - **Payment:** Shopify payments (4780): $67.44
 - **Shipping:** partial — 2026-12-31 shipment via GOFO, tracking GFUS01092030439426: Tonieplay Controller x1 + Tonieplay Monster Talent Search Game x1 (email UID 3006). Remaining 4 items: shipment email to follow; no delivery date stated. Confirmation had noted items may ship separately.
 - **Source:** email UIDs 3002 (confirmation) and 3006 (partial shipment notice), INBOX
-- **Triage:** [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]]; [[tonies#2026-12-31 — tonies: order #7512991329 partial shipment via GOFO (UID 3006)]]
+- **Triage:** [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]]; [[tonies#2026-12-31 — tonies: order #7512991329 partial shipment via GOFO (UID 3006)]]; [[shop-app#2027-01-01 — Shop: "Track your tonies® order 📦" (UID 3027)]] (Shop-app side tracking promo, not a tonies send)

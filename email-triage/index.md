@@ -1210,6 +1210,7 @@ tags: [email-triage, index]
 
 - [shop-app](topics/shop-app.md) — Shop app (Shopify) gift-guide and product-recommendation marketing promos (marketing)
   - 2026-12-18 — Shop: "Need last-minute gifts? 👀" last-minute gifting promo, action no (UID 2534) → [[shop-app#2026-12-18 — Shop: "Need last-minute gifts? 👀" (UID 2534)]]
+  - 2027-01-01 — Shop: "Track your tonies® order 📦" order-tracking promo for tonies order #7512991329 (status Fulfilled_partially), action no (UID 3027) → [[shop-app#2027-01-01 — Shop: "Track your tonies® order 📦" (UID 3027)]]
   - 2026-12-17 — Shop: "Your cart? It's saved on Shop ☃️" cart-saved promo, action no (UID 2484) → [[shop-app#2026-12-17 — Shop: "Your cart? It's saved on Shop ☃️" (UID 2484)]]
   - 2026-12-03 — Shop: "Your $20 expires soon ⏳" promo, action no (UID 1826) → [[shop-app#2026-12-03 — Shop: "Your $20 expires soon ⏳" (UID 1826)]]
   - 2026-12-01 — Shop: "Your $20 is waiting 🎁" welcome-gift promo, action no (UID 1728) → [[shop-app#2026-12-01 — Shop: "Your $20 is waiting 🎁" (UID 1728)]]

@@ -108,3 +108,15 @@ tags: [email-triage, shop-app]
 - **Action required:** no
 - **Classification:** promo/marketing.
 - **Auto-unsubscribe:** performed. Envelope to_addr = reedsut@gmail.com (contains "reed") → gate passes. RFC 8058 one-click POST to the shop.app List-Unsubscribe HTTPS URL returned HTTP 200 with a 2-byte body (accepted) — first confirmed acceptance from this sender family after a long run of 404/429s. Logged in `unsubscribes.md`.
+
+## 2027-01-01 — Shop: "Track your tonies® order 📦" (UID 3027)
+
+- **UID / Message-ID:** 3027 (INBOX) / <E1020100-18F6B513FCAD3767-84AEF6AC@shopify.com>
+- **Date:** 2027-01-01T17:23:18Z
+- **From:** Shop <noreply@email.shop.app>
+- **To:** emileesutliff@gmail.com
+- **Subject:** Track your tonies® order 📦
+- **Summary:** Shop app (Shopify) order-tracking notification promo for the household's tonies order — renders the merchant card "tonies®" with status "Fulfilled_partially" and a "Track your order" CTA into the Shop app; body copy "Track every holiday order to your door / See order details, receipts, and tracking for every purchase from millions of stores" plus a "$10 Shop Cash with Shop Pay / Chat with Muse" ad block. Footer states "This email contains promotional or sponsored content" and points at Shopify, 151 O'Connor Street, Ground floor, Ottawa ON, K2P 2L8. 77,636 bytes, HTML-only (no text/plain part — the email walk's "plain" payload is raw HTML; strip `<style>`/tags, usable prose ~1 KB), no attachments. DKIM/DMARC/SPF/ARC pass (verdicts in ARC-Authentication-Results continuation lines; top Authentication-Results truncated). Feedback-ID t_210730:c_28883:e_shopapp:shopify. RFC 8058 one-click List-Unsubscribe present (shop.app/email/unsubscribe) with List-Unsubscribe-Post: List-Unsubscribe=One-Click. Correlates with [[Tonies Order 7512991329]] (transactional partial-shipment notice was UID 3006 from hello@tonies.com; this is the Shop-app side notification, not a tonies send). No new shipment, delivery date, billing, or household action.
+- **Action required:** no
+- **Classification:** promo/marketing.
+- **Auto-unsubscribe:** NOT performed. Envelope to_addr = emileesutliff@gmail.com (no "reed" substring) → recipient gate fails; do not unsubscribe another household member's mail despite List-Unsubscribe being present.
