@@ -72,3 +72,17 @@ Paid OpenCode account billing / tax-policy notices.
 - **Action required:** no — receipt for an already-processed $10.00 charge; no manual action. If the charge is unexpected, review/cancel in OpenCode Console (workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ`, Go plan) and contact help@anoma.ly.
 - **Related notes:** [[billing]], [[calendar/2027-01-01 - Go in Default renewal charge]], [[opencode#2026-12-29 — Go in Default renews on Jan 1 (UID 2940)]], [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
 - **ledger-note:** no unsubscribe (transactional receipt, no unsubscribe offered).
+
+## 2027-01-01 — You reached your weekly Go limit in Default (UID 3032)
+
+- **Date:** 2027-01-01T20:16:04Z
+- **UID:** 3032 (INBOX) · message-id: <010f01a2d2e52d9a-b4b3e5b3-d28d-4260-b5e7-812709b214d0-000000@us-east-2.amazonses.com>
+- **Sender:** OpenCode Console <no-reply@console.opencode.ai>
+- **To:** reedsut@gmail.com
+- **Subject:** You reached your weekly Go limit in Default
+- **Classification:** relevant (subscription service notice — quota exhausted, carries a dated reset)
+- **Summary:** The weekly "Go" allowance in OpenCode Console workspace "Default" is fully used; it **resets 2027-01-04 00:00 UTC** (Sun 7:00 PM EST Jan 3). Options printed: add funds + turn on "Use balance" to keep coding until the reset, or upgrade to **Go Plus ($40/month, 4× weekly allowance)**. Link goes to the console Go page (`?use_balance=1`). HTML+plain, no attachments, no `List-Unsubscribe`/`List-Unsubscribe-Post`/bulk headers, zero footer opt-out anchors — transactional account notice, not marketing. Sent ~2h after the Jan 1 renewal receipt [[opencode#2027-01-01 — Your OpenCode receipt #1632-6382 (UID 3028)]]; the plan itself remains active, only the weekly quota is spent.
+- **Account:** OpenCode Console workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ` ("Default"), plan "Go" ($10/month)
+- **Action required:** yes, conditional — if Reed needs OpenCode Go before 2027-01-04 00:00 UTC, add balance and enable "Use balance" (or upgrade to Go Plus); otherwise no action, quota auto-resets. Repeated weekly-limit hits may signal the $10 Go allowance no longer fits usage — consider Go Plus vs. alternate provider.
+- **Related notes:** [[billing]], [[opencode#2026-12-29 — Go in Default renews on Jan 1 (UID 2940)]], [[opencode#2027-01-01 — Your OpenCode receipt #1632-6382 (UID 3028)]]
+- **ledger-note:** no unsubscribe (transactional quota notice; no mechanism offered; auto-unsub gate N/A for relevant mail).

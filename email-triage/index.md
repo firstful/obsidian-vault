@@ -1137,6 +1137,7 @@ tags: [email-triage, index]
   - 2026-12-13 — Your Notion export is ready (download link expires ~7 days; UID 2283), action YES → [[notion#2026-12-13 - Your Notion export is ready <export-noreply@mail.notion.com>]]
   - 2026-11-15 — Action needed: Log in to keep your Notion account (dormant-account deletion 2027-02-13; UID 918), action YES → [[notion#2026-11-15 - Action needed: Log in to keep your Notion account <notify@updates.notion.com>]]
 - [opencode](topics/opencode.md) — OpenCode (Anomaly) paid-account billing/tax notices and subscription renewals (sales tax/VAT/GST on invoices, Go plan renewals)
+  - 2027-01-01 — Weekly Go limit reached in Default: resets 2027-01-04 00:00 UTC, action yes if OpenCode needed before reset (UID 3032) → [[opencode#2027-01-01 — You reached your weekly Go limit in Default (UID 3032)]]
   - 2027-01-01 — Your OpenCode receipt #1632-6382, $10.00 paid, action no (UID 3028) → [[opencode#2027-01-01 — Your OpenCode receipt #1632-6382 (UID 3028)]]
   - 2026-12-01 — Your OpenCode receipt #1266-7307, $10.00 paid, action no (UID 1733) → [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
   - 2026-12-29 — Go in Default renews on Jan 1: $10.00 charge 2027-01-01 18:14 UTC, action no (cancel-by date if unwanted) (UID 2940) → [[opencode#2026-12-29 — Go in Default renews on Jan 1 (UID 2940)]]
