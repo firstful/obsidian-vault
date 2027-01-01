@@ -11,11 +11,11 @@ _Your front door. Everything below is a live view or a generated snapshot — ed
 ## Right now
 
 <!-- BEGIN GENERATED:now -->
-- **Overdue / past-due:** 54 (see [[Upcoming]])
-- **Next 14 days:** 17 items — next up: [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]] (2026-12-31)
-- **Money due (7 days):** $4,157.34
-- **TODO.md open:** 78 · **Todos.md open:** 31
-- _Generated: 2026-12-31 (obsidian-dashboard-refresh)_
+- **Overdue / past-due:** 55 (see [[Upcoming]])
+- **Next 14 days:** 21 items — next up: [[calendar/2027-01-01 - Foxen 2027 benefits plan year begins]] (2027-01-01)
+- **Money due (7 days):** $5,265.04
+- **TODO.md open:** 84 · **Todos.md open:** 31
+- _Generated: 2027-01-01 (obsidian-dashboard-refresh)_
 <!-- END GENERATED:now -->
 
 ## Open this first

@@ -22,9 +22,10 @@ tags: [calendar, travel]
 - Check-out: 2027-01-10 by 11:00 AM (local)
 - Guests: 1 adult
 - Total: $1,107.70 USD ($1,045.00 lodging + $62.70 taxes)
-- Paid 2026-12-04: $522.50 (Mastercard 4317)
-- Scheduled automatic charge 2026-12-24: $585.20 (Mastercard 4317) — no action needed unless canceling/changing payment method
-- Cancellation: free cancellation before 4:00 PM 2026-12-09; cancel before 4:00 PM 2027-01-01 for partial refund (times per listing location)
+- Paid 2026-12-04: $522.50 deposit (Mastercard 4317) — [[bills/paid/2026-12-04 - Airbnb (Logan OH HM3C83929K deposit) - 522.50]]
+- Final installment $585.20: scheduled 2026-12-24, FAILED repeatedly (MC 4317 / Google Pay; UIDs 2791/2800/2823/2855); PAID 2026-12-27 2:05 PM EST, receipt RC3SWREAAP on Mastercard 2838 (UID 2876) — [[bills/paid/2026-12-27 - Airbnb (Logan OH HM3C83929K installment) - 585.20]]
+- Balance: $0.00 — stay fully paid ($1,107.70 total). Reservation confirmed active by reminder UID 3010 (2026-12-31).
+- Cancellation: free cancellation before 4:00 PM 2026-12-09; cancel before 4:00 PM 2027-01-01 for partial refund (times per listing location); non-refundable after.
 - Source: [[airbnb#2026-12-04 — Airbnb booking confirmed: Logan OH trip Jan 8-10 2027 (UID 1892)]]
 
 

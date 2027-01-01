@@ -114,3 +114,14 @@ tags: [email-triage, google-play]
 - Message-ID: <15561d3698dcb1d4d4a9c46881e74d4d5e24b8b5-10044049-110294243@google.com>
 - Summary: Transactional Google Play order receipt for emileesutliff@gmail.com — Google LLC "200 GB (Google One)" ($2.99/month, auto-renewing) renewed on Dec 28, 2026 11:17:08 AM CST. State sales tax $0.17 + local sales tax $0.07 = total $3.23/month. Charged to Mastercard-4780 (single charged card; no failed-primary/backup-card scenario in this body). Order number SOP.3382-1237-9497-49994..16. Genuine Google mail (googleplay-noreply@google.com, Gmail-forwarded, DKIM/SPF/DMARC/ARC pass); no List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk (Feedback-ID P-286712824-0:C10044049:M110110518-en-US:gamma only) — transactional receipt, NOT marketing; no unsubscribe attempted (To is emileesutliff@gmail.com, no "reed", and receipts are never unsubscribed). Same Google One subscription and same $3.23/month total as UID 1619 (2026-11-28, order ..15, charged via backup Visa-5030 after primary Mastercard-4780 failed); this month the primary Mastercard-4780 charged directly. No calendar/bills companion — completed auto-renewing charge, no future due date stated.
 - Action required: no (informational receipt; review if unexpected)
+## 2027-01-01 — Google Play: Mastercard-4309 expired for Spotify Premium Individual (UID 3020)
+
+- Date: 2027-01-01T11:30:37Z
+- UID / Message-ID: 3020 (INBOX) / `<b74f6a6f81a008e929f49cd08c017792eab80cb3-20298379-111448487@google.com>`
+- Sender: Google Play <googleplay-noreply@google.com>
+- To: reedsut@gmail.com
+- Subject: There's an issue with your Mastercard-4309
+- Classification: relevant (transactional Google Play subscription/payment-method notice; not marketing/promo). No List-Unsubscribe / no List-Unsubscribe-Post / no Precedence: bulk observed (Feedback-ID only) — transactional; no unsubscribe attempted.
+- Summary: Google Play notified Reed that Mastercard-4309 associated with the Spotify: Music and Podcasts (Premium Individual) subscription is expired. Google asked to update the payment method or use a different one to keep the subscription active and avoid interruptions. Update link points to the Google Play subscription fix flow (play.google.com). Genuine Google mail (DKIM/SPF/DMARC/ARC pass per headers). Same subscription/card context as UID 2781/UID 1434 (Spotify Premium Individual; primary Mastercard-4309 previously failed with backup Mastercard-4809 charged).
+- Action required: yes — update/replace expired Mastercard-4309 for the Spotify Premium Individual subscription in Google Play (or confirm a working backup card) to avoid service interruption. Open play.google.com directly; do not rely on emailed links.
+- Related notes: [[google-play]], [[capital-one]]

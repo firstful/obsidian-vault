@@ -2,13 +2,15 @@
 title: Go in Default renewal charge
 date: 2027-01-01
 type: renewal
-status: upcoming
+status: done
 amount: 10.00
 currency: USD
 source: "[[opencode]]"
 payee: OpenCode (Anomaly)
 recurrence: none
 created: 2026-12-29
+completed: 2027-01-01
+confirmation: "1632-6382"
 tags: [calendar, bills, software, subscription]
 ---
 
@@ -25,3 +27,7 @@ tags: [calendar, bills, software, subscription]
 - Prior cycle: [[calendar/2026-12-01 - Go in Default renewal charge]] (UID 1621 notice; paid, receipt #1266-7307, UID 1733).
 - Source email: [[opencode#2026-12-29 — Go in Default renews on Jan 1 (UID 2940)]] — "Go in Default renews on Jan 1" (UID 2940, 2026-12-29, to reedsut@gmail.com).
 - No manual payment required; no action needed if the Go plan is wanted.
+
+## Completed
+
+- 2027-01-01: $10.00 Go in Default renewal charge processed (card ending 4772, 1:15:18 PM EST). Receipt #1632-6382. Source: [[opencode#2027-01-01 — Your OpenCode receipt #1632-6382 (UID 3028)]]. Logged in [[bills/paid/2027-01-01 - OpenCode Go in Default - 10.00]].

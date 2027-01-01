@@ -59,3 +59,16 @@ Paid OpenCode account billing / tax-policy notices.
 - **Action required:** no — the $10.00 charge is automatic; no manual payment. If the Go plan is unwanted, cancel on the Go page before 2027-01-01 18:14 UTC. Charge tracked in [[calendar/2027-01-01 - Go in Default renewal charge]].
 - **Related notes:** [[billing]], [[calendar/2027-01-01 - Go in Default renewal charge]], [[calendar/2026-12-01 - Go in Default renewal charge]], [[opencode#2026-11-28 — Go in Default renews on Dec 1 (UID 1621)]], [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
 - **ledger-note:** no unsubscribe (transactional renewal notice, no unsubscribe offered). Auto-unsubscribe gate does not apply to relevant mail even though To contains "reed".
+
+## 2027-01-01 — Your OpenCode receipt #1632-6382 (UID 3028)
+
+- **Date:** 2027-01-01T18:16:38Z (paid 2027-01-01 13:15:18 EST per receipt body)
+- **UID:** 3028 (INBOX) · message-id: <010001a2d277d66a-287d7ccd-7930-4bbd-90c6-ee743a5a4d72-000000@email.amazonses.com>
+- **Sender:** OpenCode <receipts@anoma.ly> (Reply-To help@anoma.ly)
+- **To:** reedsut@gmail.com (forwarded via Gmail → Cloudflare Email Routing / Namecheap to reed@ffilt.us)
+- **Subject:** Your OpenCode receipt #1632-6382
+- **Classification:** relevant (subscription payment receipt / transactional)
+- **Summary:** Stripe-issued receipt from OpenCode for **$10.00 paid 2027-01-01 13:15:18 EST** (receipt #1632-6382). Payment method: card ending 4772. Summary line: "Payment to OpenCode: $10.00; Amount paid: $10.00". This is the processed charge for the "Go in Default" renewal previously noticed by UID 2940 (same $10.00, same 1:14 PM EST / 18:14 UTC charge time). No attachments; no `List-Unsubscribe`/`List-Unsubscribe-Post` headers. Envelope To is reedsut@gmail.com (contains "reed") but transactional receipt, so auto-unsubscribe gate does not apply.
+- **Action required:** no — receipt for an already-processed $10.00 charge; no manual action. If the charge is unexpected, review/cancel in OpenCode Console (workspace `wrk_01KSNSHF4VD0KQ4VT0F53NX3NZ`, Go plan) and contact help@anoma.ly.
+- **Related notes:** [[billing]], [[calendar/2027-01-01 - Go in Default renewal charge]], [[opencode#2026-12-29 — Go in Default renews on Jan 1 (UID 2940)]], [[opencode#2026-12-01 — Your OpenCode receipt #1266-7307 (UID 1733)]]
+- **ledger-note:** no unsubscribe (transactional receipt, no unsubscribe offered).

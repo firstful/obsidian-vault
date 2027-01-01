@@ -639,6 +639,7 @@ tags: [email-triage, capital-one]
 - **Summary:** Marketing re-engagement blast ("The mobile app misses you") urging Emilee to sign in to the Capital One Mobile app; lists generic app features (face/fingerprint sign-in, balance/transactions, payments/money movement, text 80101 to download). No specific offer terms, amounts, account numbers, or deadlines printed. Same features-and-upgrades stream as UID 2240 (balance-transfer promo) and UID 2766 (card-change offer); SparkPost relay, Reply-To no-reply@capitalone.com, advertisement footer present. Headers: List-Unsubscribe present (526 chars, mailto + HTTPS URLs withheld) + List-Unsubscribe-Post: One-Click + List-Id "Account features and upgrades". Envelope To is Emilee (no "reed"), so no RFC 8058 POST attempted per gating; logged to unsubscribes.md as none/n/a (chain Delivered-To reed@ffilt.us via Gmail CAF forward does not open the gate). Promo deadline-free; no calendar/bills/money note.
 - **Action required:** no
 - **Related notes:** [[capital-one]], [[unsubscribes]], [[capital-one#2026-12-24 — Your Capital One account is eligible for a card change (UID 2766)]]
+
 ## 2026-12-31 — "You did it, Reed!" — account officially up to date / out of Collections again (UID 3011)
 
 - **Date:** 2026-12-31T21:51:25Z

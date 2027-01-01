@@ -76,3 +76,14 @@ tags: [email-triage, playful-pathways, therapy, occupational-therapy]
 - **Action required:** yes (review the shared invoice in Therabyte/clinic portal or via any attached invoice PDF if later retrieved; confirm amount/service/date and pay if due). If you need the invoice body/PDF text, retrieve from the original email in the mailbox or ask Emilee/Reed to forward the PDF.
 - **Classification:** relevant (transactional billing/invoice notice; not marketing/promo)
 - **Related notes:** [[playful-pathways]] (topic). Consider adding/updating a bill note under `bills/` if this is a new payable invoice (amount/service not yet known from available metadata).
+## 2027-01-01 — Happy New Years / schedule notice (Playful Pathways, UID 3024)
+
+- **Date:** 2027-01-01T14:32:47Z (09:32 EST)
+- **UID:** 3024 (INBOX) · message-id: <CAMmJkpJVCSNxDXX3L4pc5tFqO9QZOjghBQJG4g5FCYrvBHE_Vw@mail.gmail.com>
+- **Sender:** "Tonia Messmer" <tonia@ohioplayfulpathways.com> (Playful Pathways Therapy, LLC)
+- **To:** tonia@ohioplayfulpathways.com
+- **Subject:** Happy New Years!
+- **Summary:** New Year message to Playful Pathways family. Tonia Messmer (COTA/L, Playful Pathways Therapy LLC) says she will return to work Jan 4 and will be off Jan 8-15 (her daughter's soccer trip). Contact: tonia@ohioplayfulpathways.com, 614.419.4005 (text friendly), www.ohioplayfulpathways.com. No List-Unsubscribe header; not a Reed-addressed promo.
+- **Action required:** no (informational schedule notice; note provider unavailable Jan 8-15, back Jan 4)
+- **Classification:** relevant (household provider schedule notice; not marketing/promo)
+- **Related notes:** [[calendar/2027-01-08 - Tonia Messmer off (Playful Pathways).md|2027-01-08 Tonia Messmer off Jan 8-15]] · [[playful-pathways]]

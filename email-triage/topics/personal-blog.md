@@ -523,3 +523,15 @@ tags: [email-triage, personal-blog]
 - **Run:** https://github.com/firstful/personal-blog/actions/runs/52698673701
 - **Action required:** yes
 - **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 40th recorded failure section in this topic (by fresh-clone section count before append; 39 sections existed). Same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit SHA is a red herring. No unsubscribe (GitHub CI notification; To personal-blog@noreply.github.com contains no "reed").
+## 2027-01-01 — Run failed: Deploy to Azure Static Web Apps - main (af9b3ee)
+
+- **Date:** 2027-01-01T07:24:01Z (message date 2026-12-31 23:24:01 -0800; uid 3017, INBOX)
+- **Sender:** notifications@github.com (Reed Sutliff)
+- **To:** personal-blog@noreply.github.com (routed via sutliff.reed+caf_=ingest=ffilt.us@gmail.com -> reed@ffilt.us; no "reed" in To)
+- **Subject:** [firstful/personal-blog] Run failed: Deploy to Azure Static Web Apps - main (af9b3ee)
+- **Message-ID:** <firstful/personal-blog/check-suites/CS_kwDOUWGd288AAAAhchBYgw/1798788221@github.com>
+- **UID:** 3017
+- **Summary:** GitHub Actions workflow "Deploy to Azure Static Web Apps" in firstful/personal-blog failed on main (commit af9b3ee14de7c3849201501b296b724d57a93cbc, short af9b3ee, run 53106398847, run #66, display title "recent-work: 2027-01-01 update", event push, actor reedsutliff, head_branch main). Job "Build & Deploy" failed (2 annotations); step 8 "Deploy to staging" failed with "Process completed with exit code 1." at .github:18. Downstream "Wait for staging to be healthy" and "Deploy to production" skipped; "PR Test" skipped (0 annotations). Annotations: warning Node.js 20 deprecation (actions/checkout@v4, actions/setup-node@v4 forced to Node.js 24) .github:2; failure "Process completed with exit code 1." (.github:18). Duration 46.0s (run started 2027-01-01T07:22:55Z, finished 2027-01-01 07:23:41 UTC). Public API enrichment (run/jobs/check-run annotations) returned 200. Raw job logs require repo admin rights; annotation/step status is best-available detail.
+- **Run:** https://github.com/firstful/personal-blog/actions/runs/53106398847
+- **Action required:** yes
+- **Classification:** relevant — CI failure (Azure Static Web Apps deploy). 42nd recorded failure section in this topic (by live-vault section count before append; 41 sections existed). Same "Deploy to staging" step as prior days; broken deploy pipeline, not a flake. Changing commit SHA is a red herring. No unsubscribe (GitHub CI notification; To personal-blog@noreply.github.com contains no "reed").

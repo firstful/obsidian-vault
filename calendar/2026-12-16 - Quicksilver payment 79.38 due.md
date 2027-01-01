@@ -36,6 +36,7 @@ tags: [calendar, bills, capital-one]
 
 - Capital One past-due reminder (email UID 2720, 2026-12-23T17:11:14Z, Quicksilver ...4809): "Catch up on your past-due payment." No statement balance, no minimum amount, no due date in the body; info stated accurate as of **2026-12-21**. Repeat of the 2026-12-19 notice (UID 2579, minimum $74 still owed) and arrives after the new 2027-01-16 statement (UID 2716: balance $242.75, min $119.00).
 - Verify in the Capital One app whether a payment is in flight; if not, pay at least the outstanding minimum. Source: email UID 2720 in [[capital-one]].
+
 ## 2026-12-31 — Resolved: issuer confirms account up to date / out of Collections (UID 3011)
 
 - Capital One "You did it, Reed!" notice (email UID 3011, 2026-12-31T21:51:25Z, Quicksilver ...4809): "With your most recent payment, your account is officially up to date. This means that you are now out of collections."

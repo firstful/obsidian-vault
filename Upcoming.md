@@ -1,14 +1,14 @@
 ---
 title: Upcoming
-created: 2026-12-31
+created: 2027-01-01
 tags: [dashboard, generated]
 ---
 
 # Upcoming
 
-_Generated: 2026-12-31 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
+_Generated: 2027-01-01 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
 
-## Overdue & past-due (54)
+## Overdue & past-due (55)
 
 - [ ] **2026-11-05** — Maxine vet recheck and drain removal · reminder · **overdue** [[calendar/2026-11-05 - Maxine vet recheck and drain removal]]
 - [ ] **2026-11-13** — Homeowners premium due (policy 002) ($2,067.24) · payment [[calendar/2026-11-13 - Homeowners premium due]]
@@ -30,11 +30,10 @@ _Generated: 2026-12-31 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2026-12-04** — Amazon Subscribe & Save delivery (Vitamin B Complex) ($21.20) · reminder [[calendar/2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] **2026-12-04** — South Central Power electric bill due ($331.00) · bill-due [[calendar/2026-12-04 - South Central Power electric bill due]]
 - [ ] **2026-12-05** — Google Store Financing payment due (acct 2023) ($22.21) · bill-due [[calendar/2026-12-05 - Google Store Financing payment due]]
-- …and 34 more (see [[Calendar]] → Upcoming view)
+- …and 35 more (see [[Calendar]] → Upcoming view)
 
-## Next 14 days (17)
+## Next 14 days (21)
 
-- [ ] **2026-12-31** — Update Cloudflare payment method (Mastercard 4772 expires) · reminder [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
 - [ ] **2027-01-01** — Foxen 2027 benefits plan year begins · reminder [[calendar/2027-01-01 - Foxen 2027 benefits plan year begins]]
 - [ ] **2027-01-01** — Freedom Mortgage payment due $3,209.90 ($3,209.90) · bill-due [[calendar/2027-01-01 - Freedom Mortgage payment due]]
 - [ ] **2027-01-01** — Go in Default renewal charge ($10.00) · renewal [[calendar/2027-01-01 - Go in Default renewal charge]]
@@ -51,6 +50,11 @@ _Generated: 2026-12-31 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2027-01-10** — T-Mobile bill due ($22.60) · bill-due [[calendar/2027-01-10 - T-Mobile bill due]]
 - [ ] **2027-01-11** — Replit personal projects deletion deadline · reminder [[calendar/2027-01-11 - Replit personal projects deletion deadline]]
 - [ ] **2027-01-13** — Columbia Gas of Ohio bill due ($102.00) · bill-due [[calendar/2027-01-13 - Columbia Gas of Ohio bill due]]
+- [ ] **2027-01-15** — Cloudflare ESA, SSA and Privacy Policy update effective · reminder [[calendar/2027-01-15 - Cloudflare ESA, SSA and Privacy Policy update effective]]
+- [ ] **2027-01-15** — Discord account emileesutliff6644 scheduled for deletion · reminder [[calendar/2027-01-15 - Discord account emileesutliff6644 scheduled for deletion]]
+- [ ] **2027-01-15** — Homeowners quote re-rate decision · reminder [[calendar/2027-01-15 - Homeowners quote re-rate decision]]
+- [ ] **2027-01-15** — Nationwide Children's Hospital payment plan autopay (acct 5519) ($225.00) · bill-due [[calendar/2027-01-15 - Nationwide Children's Hospital payment plan autopay (acct 5519)]]
+- [ ] **2027-01-15** — Water/Sewage next expected issue ($349.99) · issue [[calendar/2027-01-15 - Water Sewage next expected issue]]
 
 ## Money due in next 30 days: $6,346.64
 

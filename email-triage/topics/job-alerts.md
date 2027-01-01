@@ -434,3 +434,16 @@ tags: [email-triage, job-alerts]
 - **Action required:** no
 - **Unsubscribe:** Reed To gate satisfied. List-Unsubscribe HTTPS (len 171, no ellipsis) + List-Unsubscribe-Post: List-Unsubscribe=One-Click present (www.ziprecruiter.com). POST 403 (5,853 B, cf_challenge); GET fallback 403 (5,683 B, cf_challenge). Not confirmed; manual ZipRecruiter account email-preferences unsubscribe remains standing note.
 - **Dedupe:** message-id <20261231202250.f95d19876935d3e7@mg.ziprecruiter.com> unique; UID 3009 INBOX.
+
+## 2027-01-01 — Reed, AfterQuery Experts has an open position (UID 3030)
+
+- **Date:** 2027-01-01 18:32:53 UTC
+- **From:** ZipRecruiter <alerts@ziprecruiter.com>
+- **To:** sutliff.reed@gmail.com
+- **Subject:** Reed, AfterQuery Experts has an open position
+- **UID:** 3030 (INBOX)
+- **Message-Id:** <20270101183253.644599a38738c934@mg.ziprecruiter.com>
+- **Summary:** ZipRecruiter job-alert promo card deck (Feedback-ID job_alerts:job_alert_candidate_ziprecruiter). 140,804 B, 0 attachments. 26 employer cards; lead AfterQuery Experts (Long Beach CA, Remote, $104/hr), then Turing (Manhattan NY Remote $200-$300/hr), DataAnnotation (Cerritos CA On-site $40-$125/hr), Dapi (San Francisco CA Remote, rate not printed), RxSaveCard Inc (Chicago IL Remote), Hospitality Innovations (Pittsburgh PA Remote), BusinessRate (Tempe AZ On-site), Remarcable Inc (Vancouver BC Remote), Roland DGA Corporation (Irvine CA On-site), Shield AI (San Diego CA Remote), Vivo HealthStaff (Edmonton AB Remote), Ardmore Home Design (Hacienda Heights CA), Warehouse & Distribution (Port Washington NY Remote) and others (rates/locations as printed, not offers). Classification: promo/marketing (no action required).
+- **Action required:** no
+- **Unsubscribe:** Reed To gate satisfied. List-Unsubscribe HTTPS (len 173, no ellipsis) + List-Unsubscribe-Post: List-Unsubscribe=One-Click present (www.ziprecruiter.com). POST 403 (5,857 B, cf_challenge); GET fallback 403 (5,685 B, cf_challenge). Not confirmed; manual ZipRecruiter account email-preferences unsubscribe remains standing note.
+- **Dedupe:** message-id <20270101183253.644599a38738c934@mg.ziprecruiter.com> unique; UID 3030 INBOX.

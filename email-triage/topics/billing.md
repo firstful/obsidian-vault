@@ -18,6 +18,7 @@ tags: [email-triage, billing]
 - **Related notes:** [[billing]]
 - **ledger-note:** no unsubscribe (transactional billing notice; not promo/marketing). To contains "reed" but auto-unsubscribe gate does not apply to relevant/transactional mail.
 
+
 ## 2026-12-14 — Google Store Financing monthly statement ready ($677.45 balance, $66.63 min due 2027-01-05, acct 2023) (UID 2328)
 
 - **Date:** 2026-12-14T15:26:25Z

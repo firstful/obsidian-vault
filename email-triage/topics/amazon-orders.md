@@ -2525,3 +2525,13 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2c05e7d1d-735f203d-48cd-4bcf-9ad5-6a68df11bc25-000000@email.amazonses.com>
 - **UID:** 2927 (INBOX)
 - **Related notes:** [[amazon-orders]]
+## 2027-01-01 — Amazon review solicitation: order #112-7412332-5369854, seller AnkerDirect (UID 3014)
+- **Date:** 2027-01-01T00:41:04Z (UTC)
+- **From:** no-reply <no-reply@amazon.com> (Amazon SES; List-Unsubscribe present + One-Click POST header)
+- **To:** emilee.sutliff@gmail.com (envelope; Delivered-To reed@ffilt.us forwarding artifact)
+- **Subject:** Did your recent Amazon order meet your expectations? Review it on Amazon
+- **UID:** 3014 (INBOX)
+- **Message-ID:** `<010001a2ceb16d48-d8ce79c0-07af-42f9-bcbb-685fb813adad-000000@email.amazonses.com>`
+- **Summary:** Amazon seller review solicitation (promo/marketing). Seller AnkerDirect requests a product review for recent order #112-7412332-5369854 (ASIN B0CRTN7C8C). No order total, no status/payment/delivery/refund/account action in body; plain text is the payload, HTML is nav noise. Auth: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder, SES client-ip 54.240.15.63), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com. List-Unsubscribe present (296 chars) + List-Unsubscribe-Post: List-Unsubscribe=One-Click; no Precedence/List-Id. Envelope To is Emilee (no "reed") so no auto-unsubscribe POST and no unsubscribes.md row. Dedupe by UID + Message-ID (order-number grep hits are chain siblings, not duplicates).
+- **Action required:** no
+- **Related notes:** [[amazon-orders#2026-12-22 — Amazon order confirmation: 1 item (Headphones) (UID 2645)]], [[amazon-orders#2026-12-23 — Amazon shipped: 1 item (Headphones) — order #112-7412332-5369854, Total $32.01, full shipment of confirmation UID 2645 (UID 2701)]], [[amazon-orders#2026-12-23 — Amazon delivered: 1 item (Headphones) — order #112-7412332-5369854, completes shipped UID 2701 (UID 2729)]]

@@ -139,6 +139,8 @@ Marketing items: no action required, no auto-unsubscribe gating (To has no "reed
 - **Related notes:** none
 - **Classification:** promo/marketing (discover@airbnb.com marketing family; established series topic entry + index sub-line per send)
 - **Auth:** asp-relay-pe.jellyfish.systems; dkim=pass header.d=discover.airbnb.com header.s=s1 header.b=bDgd5fQY; dkim=pass header.d=sendgrid.info header.s=smtpapi header.b=U+YklNu9; dmarc=pass (policy=reject) header.from=airbnb.com; arc=pass ("google.com:s=arc-20260327:i=2"); spf=pass (asp-relay-pe.jellyfish.systems: domain of "emileesutliff+caf_=ingest=ffilt.us@gmail.com" designates 74.125.224.48 as permitted sender) smtp.mailfrom="emileesutliff+caf_=ingest=ffilt.us@gmail.com". List-Unsubscribe: PRESENT (269 chars, HTTPS callbacks.airbnb.com One-Click); List-Unsubscribe-Post: List-Unsubscribe=One-Click; Precedence: ABSENT; List-Id: ABSENT; Feedback-ID: ABSENT. To emileesutliff@gmail.com (no "reed") => no auto-unsubscribe gating; no unsubscribe POST/GET performed and no unsubscribes.md row (non-Reed gate).
+
+
 ## 2026-12-31 — Airbnb reservation reminder: Logan OH stay Jan 8-10 2027 (HM3C83929K) (UID 3010)
 
 - **Date:** 2026-12-31T21:22:31Z
