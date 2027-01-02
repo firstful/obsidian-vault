@@ -841,6 +841,7 @@ tags: [email-triage, index]
   - 2026-12-29 — Stay one step ahead of fraud (scam-prevention guidance, EMILEESUTLIFF@gmail.com), action no (UID 2938) → [[huntington-bank#2026-12-29 — Stay one step ahead of fraud (scam-prevention guidance, EMILEESUTLIFF@gmail.com)]]
   - 2026-12-29 — Stay one step ahead of fraud (scam-prevention guidance, REEDSUT@gmail.com), action no (UID 2943) → [[huntington-bank#2026-12-29 — Stay one step ahead of fraud (scam-prevention guidance, REEDSUT@gmail.com)]]
   - 2026-12-30 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com), action yes (UID 2962) → [[huntington-bank#2026-12-30 — 24-Hour Grace® is active (NSF notice, acct GROCER, EMILEESUTLIFF@gmail.com) (UID 2962)]]
+  - 2027-01-02 — Statement Available (account ...3418, REEDSUT@gmail.com), action yes (UID 3052) → [[huntington-bank#2027-01-02 — Statement Available (account ...3418, REEDSUT@gmail.com)]]
 - [idme](topics/idme.md) — ID.me / IDMe Wallet welcome and email-confirmation messages (transactional)
   - 2026-11-24 — Welcome to IDMe: new Wallet sign-up for Emilee, email confirmation required (15-min expiry), action YES (Emilee) (UID 1416) → [[idme#2026-11-24 — Welcome to IDMe (UID 1416)]]
 - [insurance](topics/insurance.md) — Insurance & benefits documents (employer health/dental/vision plan docs, SBCs, policies)
