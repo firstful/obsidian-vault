@@ -56,3 +56,13 @@ Alibaba Cloud transactional system notices from `notice.alibabacloud.com` (servi
 - **Action required:** yes, conditional (enter the code only if Reed initiated an Alibaba Cloud account change now; if not requested, treat as possible unauthorized account access and change the Alibaba Cloud password; no unsubscribe performed — transactional security notice with no mechanism)
 - **Message-ID:** <16534491982725121@notice.alibabacloud.com>
 - **UID:** 2998
+
+## 2027-01-02 — Cloud Governance Center: 1 Critical Risk(s) – Action Required (UID 3039)
+
+- **Date:** 2027-01-02T02:03:48Z (Date header: Sat, 02 Jan 2027 10:03:48 +0800)
+- **Sender:** Alibaba Cloud <system-sg@notice.alibabacloud.com> (to reedsut@gmail.com; Delivered-To reed@ffilt.us)
+- **Subject:** Cloud Governance Center: 1 Critical Risk(s) – Action Required
+- **Summary:** Cloud Governance Center (Alibaba Cloud, account context not printed in body) detected 1 critical risk recommended for immediate remediation: "MFA is disabled for the Alibaba Cloud account" (compliance check result Non-compliant when MFA disabled). Email advises enabling MFA for advanced account security and links to Cloud Governance Center console. System-generated, do not reply. 24,722 bytes, 0 attachments, HTML body. DKIM/DMARC/SPF/ARC pass for notice.alibabacloud.com (Gmail forward). List-Unsubscribe and List-Unsubscribe-Post absent.
+- **Action required:** yes (enable MFA on the Alibaba Cloud account / review Cloud Governance Center risk; verify this is the expected account before acting)
+- **Message-ID:** <16566091257479170@notice.alibabacloud.com>
+- **UID:** 3039
