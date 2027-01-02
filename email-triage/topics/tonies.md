@@ -146,3 +146,16 @@ Marketing / promotional mail sent directly by tonies® from `hello@shop.tonies.c
 - **Related notes:** [[Tonies Order 7512991329]] (purchase note, status updated to partial-shipment); [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]] (confirmation of the same order).
 - **Classification:** relevant / transactional shipment notice.
 - **Auth & unsub gating:** `List-Unsubscribe` / `List-Unsubscribe-Post` headers wholly ABSENT (raw grep 0). Envelope `to_addr` = emileesutliff@gmail.com (no "reed"). Transactional + non-Reed recipient → auto-unsubscribe gate OFF; no unsubscribes.md row.
+
+## 2027-01-02 — tonies: "Next year's milestones start with listening." (UID 3054)
+
+- **Date:** 2027-01-02T17:05:40Z
+- **Sender:** tonies® <hello@shop.tonies.com> (to emileesutliff@gmail.com)
+- **Subject:** Next year's milestones start with listening.
+- **Summary:** Direct tonies New-Year promo (SparkPost `mta3vrest.sd.prd.sparkpost`, `clicks.tonies.com` tracking). Body: "Buy 4, get 1 free" custom-bundle offer, "Best Deals - Tonies up to 50% off", collection CTAs (Content Tonies, Pocket Tonies, Book Tonies, Tonieplay), 100-day guarantee, free shipping on bundles, Shop Now Pay Later, retailer links (Amazon, Target, Walmart). 62,029 bytes, plain ~6,393 chars, HTML ~38,125 chars, no attachments. Marketing only — no order/bill/dated obligation; no calendar/bills/purchases note.
+- **Action required:** no — promotional bundle/discount offer, optional purchase only.
+- **Message-ID:** <F3.FE.31774.46E293B6@i-0516f2e061652c983.mta3vrest.sd.prd.sparkpost>
+- **UID:** 3054 (INBOX)
+- **Related notes:** [[tonies#2026-12-27 — tonies: "Start their collection with 50% off these Tonies." (UID 2871)]] (prior direct tonies promo, same sender family); [[tonies#2026-12-31 — tonies: order #7512991329 confirmed, $67.44 (UID 3002)]] (household's actual tonies order — transactional, distinct from this promo stream).
+- **Classification:** promo/marketing.
+- **Auth & unsub gating:** `List-Unsubscribe` PRESENT (815 chars, HTTPS + mailto) + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`; DKIM/DMARC/SPF pass. Envelope `to_addr` = emileesutliff@gmail.com (no "reed"); `Delivered-To: reed@ffilt.us` is only the forwarding chain → auto-unsubscribe gate OFF; no unsubscribes.md row.

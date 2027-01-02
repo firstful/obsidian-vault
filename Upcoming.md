@@ -1,14 +1,14 @@
 ---
 title: Upcoming
-created: 2027-01-01
+created: 2027-01-02
 tags: [dashboard, generated]
 ---
 
 # Upcoming
 
-_Generated: 2027-01-01 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
+_Generated: 2027-01-02 (obsidian-dashboard-refresh) — auto-generated from `calendar/` frontmatter by `obsidian-dashboard-refresh` — do not edit by hand. Dates/status live only in the calendar notes (see `calendar/AGENTS.md`)._
 
-## Overdue & past-due (55)
+## Overdue & past-due (59)
 
 - [ ] **2026-11-05** — Maxine vet recheck and drain removal · reminder · **overdue** [[calendar/2026-11-05 - Maxine vet recheck and drain removal]]
 - [ ] **2026-11-13** — Homeowners premium due (policy 002) ($2,067.24) · payment [[calendar/2026-11-13 - Homeowners premium due]]
@@ -30,14 +30,10 @@ _Generated: 2027-01-01 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2026-12-04** — Amazon Subscribe & Save delivery (Vitamin B Complex) ($21.20) · reminder [[calendar/2026-12-04 - Amazon Subscribe & Save delivery (Vitamin B Complex)]]
 - [ ] **2026-12-04** — South Central Power electric bill due ($331.00) · bill-due [[calendar/2026-12-04 - South Central Power electric bill due]]
 - [ ] **2026-12-05** — Google Store Financing payment due (acct 2023) ($22.21) · bill-due [[calendar/2026-12-05 - Google Store Financing payment due]]
-- …and 35 more (see [[Calendar]] → Upcoming view)
+- …and 39 more (see [[Calendar]] → Upcoming view)
 
-## Next 14 days (21)
+## Next 14 days (19)
 
-- [ ] **2027-01-01** — Foxen 2027 benefits plan year begins · reminder [[calendar/2027-01-01 - Foxen 2027 benefits plan year begins]]
-- [ ] **2027-01-01** — Freedom Mortgage payment due $3,209.90 ($3,209.90) · bill-due [[calendar/2027-01-01 - Freedom Mortgage payment due]]
-- [ ] **2027-01-01** — Go in Default renewal charge ($10.00) · renewal [[calendar/2027-01-01 - Go in Default renewal charge]]
-- [ ] **2027-01-01** — Uber Privacy Notices update effective · reminder [[calendar/2027-01-01 - Uber Privacy Notices update effective]]
 - [ ] **2027-01-03** — Chuck E. Cheese membership renewal charge ($7.99) · renewal [[calendar/2027-01-03 - Chuck E. Cheese membership renewal charge]]
 - [ ] **2027-01-04** — Elevate (Brain Training Games) subscription ends (Emilee) · reminder [[calendar/2027-01-04 - Elevate subscription ends (Emilee)]]
 - [ ] **2027-01-04** — Elijah appointment with Abbie (Nationwide Children's) · reminder [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
@@ -46,6 +42,7 @@ _Generated: 2027-01-01 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2027-01-05** — Gracie appointment (Central Ohio Primary Care) · reminder [[calendar/2027-01-05 - Gracie appointment Central Ohio Primary Care]]
 - [ ] **2027-01-08** — Airbnb check-in — Hocking Hills Family Cabin w/ Theater and Disc Golf · reminder [[calendar/2027-01-08 - Airbnb check-in Hocking Hills Family Cabin]]
 - [ ] **2027-01-08** — Airbnb stay Logan OH (HM3C83929K) ($1,107.70) · reminder [[calendar/2027-01-08 - Airbnb stay Logan OH (HM3C83929K)]]
+- [ ] **2027-01-08** — Tonia Messmer off (Playful Pathways Therapy) · reminder [[calendar/2027-01-08 - Tonia Messmer off (Playful Pathways)]]
 - [ ] **2027-01-10** — OpenRouter DPA update effective (review sensitive-data routing) · reminder [[calendar/2027-01-10 - OpenRouter DPA update effective (review sensitive-data routing)]]
 - [ ] **2027-01-10** — T-Mobile bill due ($22.60) · bill-due [[calendar/2027-01-10 - T-Mobile bill due]]
 - [ ] **2027-01-11** — Replit personal projects deletion deadline · reminder [[calendar/2027-01-11 - Replit personal projects deletion deadline]]
@@ -55,8 +52,9 @@ _Generated: 2027-01-01 (obsidian-dashboard-refresh) — auto-generated from `cal
 - [ ] **2027-01-15** — Homeowners quote re-rate decision · reminder [[calendar/2027-01-15 - Homeowners quote re-rate decision]]
 - [ ] **2027-01-15** — Nationwide Children's Hospital payment plan autopay (acct 5519) ($225.00) · bill-due [[calendar/2027-01-15 - Nationwide Children's Hospital payment plan autopay (acct 5519)]]
 - [ ] **2027-01-15** — Water/Sewage next expected issue ($349.99) · issue [[calendar/2027-01-15 - Water Sewage next expected issue]]
+- [ ] **2027-01-16** — Quicksilver credit card statement payment due 2027-01-16 ($242.75) · bill-due [[calendar/2027-01-16 - Quicksilver payment 242.75 due]]
 
-## Money due in next 30 days: $6,346.64
+## Money due in next 30 days: $3,184.52
 
 - 28 dated items with amounts in window (see [[Calendar]] → Payments view).
 - Bills roster & terms: [[Bills Tracker]] · Payments made: [[Paid Log]]

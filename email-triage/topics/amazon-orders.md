@@ -2535,3 +2535,13 @@ tags: [email-triage, amazon-orders]
 - **Summary:** Amazon seller review solicitation (promo/marketing). Seller AnkerDirect requests a product review for recent order #112-7412332-5369854 (ASIN B0CRTN7C8C). No order total, no status/payment/delivery/refund/account action in body; plain text is the payload, HTML is nav noise. Auth: DKIM pass (amazon.com + amazonses.com), SPF pass (Gmail forwarder, SES client-ip 54.240.15.63), DMARC pass (policy=quarantine) header.from=amazon.com, ARC pass google.com. List-Unsubscribe present (296 chars) + List-Unsubscribe-Post: List-Unsubscribe=One-Click; no Precedence/List-Id. Envelope To is Emilee (no "reed") so no auto-unsubscribe POST and no unsubscribes.md row. Dedupe by UID + Message-ID (order-number grep hits are chain siblings, not duplicates).
 - **Action required:** no
 - **Related notes:** [[amazon-orders#2026-12-22 — Amazon order confirmation: 1 item (Headphones) (UID 2645)]], [[amazon-orders#2026-12-23 — Amazon shipped: 1 item (Headphones) — order #112-7412332-5369854, Total $32.01, full shipment of confirmation UID 2645 (UID 2701)]], [[amazon-orders#2026-12-23 — Amazon delivered: 1 item (Headphones) — order #112-7412332-5369854, completes shipped UID 2701 (UID 2729)]]
+## 2027-01-02 — Amazon order confirmation: 1 item (Health Care) (UID 3042)
+
+- **Date:** 2027-01-02T03:56:56Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Health Care
+- **Summary:** Amazon order confirmation (transactional). 1 item (Health Care, category/name as stated in subject/body; item-level product detail not extracted beyond category). Order #112-7226121-1707462. Grand Total: 0.0 USD (as stated). Arriving Sunday (per email; send date 2027-01-02 UTC). Ship to Emilee - PICKERINGTON, OH. No List-Unsubscribe / List-Unsubscribe-Post headers observed (transactional). Envelope To is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe; no unsubscribes.md row.
+- **Action required:** no — informational order confirmation; no Rook action.
+- **Message-ID:** <010001a2d48b1e8f-5e8c7be2-176c-47a7-be54-843201f6ad8e-000000@email.amazonses.com>
+- **UID:** 3042 (INBOX)
+- **Related notes:** [[amazon-orders]]

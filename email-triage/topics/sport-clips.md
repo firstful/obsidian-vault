@@ -80,3 +80,16 @@ Transactional email receipts from Sport Clips (salonultimate.email / Sparkpost).
 - **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com) returned HTTP 200 with 0-byte body — accepted (empty-ack shape, same as prior UIDs). Logged in [[unsubscribes]].
 - **Auth:** DKIM pass (mkt.sportclips.com + amazonses.com), SPF pass, DMARC pass (policy=quarantine, header.from=mkt.sportclips.com), ARC pass. List-Unsubscribe + List-Unsubscribe-Post: One-Click present; Feedback-ID AmazonSES present.
 - **Related notes:** none
+## 2027-01-02 — Reed Need a Haircut Now or Later? You Pick the Time. (UID 3049)
+
+- **Date:** 2027-01-02T13:02:21Z
+- **UID:** 3049 (INBOX)
+- **From:** "Sport Clips Haircuts" <no-reply@mkt.sportclips.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Reed Need a Haircut Now or Later? You Pick the Time.
+- **Message-ID:** `<010001a2d67e76f2-f4237ada-2fe5-4639-b159-234091e5800e-000000@email.amazonses.com>`
+- **Summary:** Marketing promo from Sport Clips (mkt.sportclips.com / Amazon SES) pitching app check-in/scheduling ("Choose your time. Choose your stylist. Check in online."). No bill, appointment, or actionable request.
+- **Classification:** promo/marketing
+- **Action required:** no
+- **Unsubscribe:** RFC 8058 one-click POST to List-Unsubscribe HTTPS endpoint (07.emailinboundprocessing.com, List-Unsubscribe-Post: One-Click present) returned HTTP 200 with 0-byte body — accepted (empty-ack shape, consistent with prior UIDs). Logged in [[unsubscribes]].
+- **Related notes:** none

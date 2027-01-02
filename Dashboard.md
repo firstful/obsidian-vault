@@ -11,11 +11,11 @@ _Your front door. Everything below is a live view or a generated snapshot — ed
 ## Right now
 
 <!-- BEGIN GENERATED:now -->
-- **Overdue / past-due:** 55 (see [[Upcoming]])
-- **Next 14 days:** 21 items — next up: [[calendar/2027-01-01 - Foxen 2027 benefits plan year begins]] (2027-01-01)
-- **Money due (7 days):** $5,265.04
-- **TODO.md open:** 84 · **Todos.md open:** 31
-- _Generated: 2027-01-01 (obsidian-dashboard-refresh)_
+- **Overdue / past-due:** 59 (see [[Upcoming]])
+- **Next 14 days:** 19 items — next up: [[calendar/2027-01-03 - Chuck E. Cheese membership renewal charge]] (2027-01-03)
+- **Money due (7 days):** $2,045.14
+- **TODO.md open:** 81 · **Todos.md open:** 31
+- _Generated: 2027-01-02 (obsidian-dashboard-refresh)_
 <!-- END GENERATED:now -->
 
 ## Open this first

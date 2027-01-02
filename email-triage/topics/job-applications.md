@@ -5,6 +5,19 @@ tags: [email-triage, job-applications]
 
 # Job Applications
 
+## 2027-01-02 — Thank You for Applying to ZoomInfo — Senior Software Engineer (UID 3045)
+
+- **Date:** 2027-01-02 (sent 11:19:05 UTC)
+- **From:** no-reply@zoominfo.com (ZoomInfo via Greenhouse CandidateAutoReply — `X-Mailgun-Tag: CandidateAutoReply`, `X-Feedback-Id: postmaster@gh-mail.zoominfo.com:CandidateAutoReply:5c9b93574f41fe000137193c:mailgun`, `X-Mailgun-Variables: {"org_id": "4002132002", "person_id": "299199508002", "silo_id": "2", "user_id": ""}`)
+- **To:** sutliff.reed@gmail.com (INBOX/3045)
+- **Subject:** Thank You for Applying to ZoomInfo
+- **UID:** 3045 (INBOX)
+- **Message-Id:** <20270102111905.c6d4f1ca29ffc181@gh-mail.zoominfo.com>
+- **Summary:** Automated Greenhouse/Mailgun submission acknowledgement for Reed's ZoomInfo application: "Thank you for applying to the position of Senior Software Engineer at ZoomInfo." Application received and under review by talent acquisition; links to ZoomInfo hiring FAQs/careers/how-we-hire/get-to-impact-fast pages; unattended mailbox (do not reply). No role-ID beyond "Senior Software Engineer" named; no code, deadline, or concrete next-step date. 12,316 B, multipart/alternative (plain 1,051 B + HTML 1,360 B), no attachments. Authentic: DKIM pass (gh-mail.zoominfo.com s=k1; mailgun.org s=mg), SPF/DMARC pass per relay headers. `List-Unsubscribe` header present but EMPTY, no `List-Unsubscribe-Post` → no unsubscribe mechanism; transactional application ack is never unsubscribed even though To contains "reed" → no `topics/unsubscribes.md` row. Dedupe: UID 3045 + Message-Id hex tail `c6d4f1ca29ffc181` (Mailgun timestamp prefix `20270102111905`), never subject — distinct from prior ZoomInfo rejection entries (UID 706 Principal Applied AI Engineer - Entity Agents; UID 1827 Principal Data Engineer).
+- **Action required:** no — acknowledgement only; recruiter review pending.
+
+
+
 ## 2026-12-31 — Affirm Greenhouse CandidateAutoReply submission ack: Staff Software Engineer, Backend (Fraud Decisioning) (UID 3000)
 
 - **Date:** 2026-12-31 (sent 16:50:04 UTC)

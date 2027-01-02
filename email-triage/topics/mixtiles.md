@@ -328,3 +328,14 @@ Marketing / promotional mail from `hi@team.mixtiles.com` (Mixtiles, SparkPost bu
 - **UID:** 3022 (INBOX)
 - **Related notes:** none
 - **Auth:** Envelope/headers reviewed (metadata + headers fetch). SPF/DKIM/DMARC/ARC pass per relay headers; DKIM d=team.mixtiles.com (SparkPost). List-Unsubscribe HTTPS+mailto and List-Unsubscribe-Post: One-Click present, but envelope To is emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.
+## 2027-01-02 — Mixtiles: "Start 2027 Off Right - Sale Ends Tomorrow!" (UID 3050)
+- **Date:** 2027-01-02T13:47:11Z
+- **From:** "Mixtiles" <hi@team.mixtiles.com> (Reply-To: hi@mixtiles.com)
+- **To:** emileesutliff@gmail.com
+- **Subject:** Start 2027 Off Right - Sale Ends Tomorrow!
+- **Summary:** Mixtiles New Year promo ("Start 2027 Off Right - Sale Ends Tomorrow!"). Marketing/sale offer; no bill, delivery, or account action indicated from envelope/metadata.
+- **Action required:** no — promotional offer, optional purchase only.
+- **Message-ID:** <2B.3C.50318.FDFF83B6@i-035eb084eed52cf78.mta1vrest.sd.prd.sparkpost>
+- **UID:** 3050 (INBOX)
+- **Related notes:** none
+- **Auth:** Envelope/metadata only (email_message_meta). Mixtiles team.mixtiles.com SparkPost family; full auth not fetched (promo, non-Reed recipient, no unsubscribe action). Envelope `to_addr` = emileesutliff@gmail.com (no "reed") → auto-unsubscribe gate OFF; no unsubscribe performed, no `unsubscribes.md` row.

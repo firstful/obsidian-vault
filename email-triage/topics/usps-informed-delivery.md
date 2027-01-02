@@ -680,3 +680,27 @@ Informational only; never action-required.
 - **Summary:** USPS Informed Delivery daily digest for Thu, 12/31 (Emilee mailbox). 1 mailpiece(s) and 0 inbound package(s) arriving soon. Expected Today: 1 item(s) (no dashboard sender name rendered). 1 mailpiece image attachment (2887620281-010.jpg 63824 B). Message size 145545 B. No package exceptions, bills, deadlines, or account actions referenced (no amounts or due dates stated in the digest body).
 - **Action required:** no
 - **Notes:** Live triage (inbound trigger event id 2992). Reed sibling for same day observed in inbox as UID 2991 (12:35:02Z, message-id tail 112022ee2852aa4e, reedsut@gmail.com) — distinct mailbox/message-id, same 1 mailpiece/0 packages and same 1 JPEG filename/size; sibling not yet in vault at this triage time (will be a distinct entry keyed on its own message-id if/when triggered). To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed (no unsubscribe performed). Body fetched via host LAN ingress (https://email.ffilt.us/mail/2992/body?folder=INBOX, raw RFC822 145545 B, untruncated); counts/senders from parse_usps_digest.py and attachment filename/size from envelope. Triage summary posted to #email-triage per inbound trigger.
+## 2027-01-02 12:53 — USPS Informed Delivery: "Your Daily Digest for Sat, 1/2 is ready to view" (Reed copy)
+
+- **Date:** 2027-01-02 12:53:39 +0000
+- **From:** USPS Informed Delivery <USPSInformeddelivery@email.informeddelivery.usps.com>
+- **To:** reedsut@gmail.com
+- **Subject:** Your Daily Digest for Sat, 1/2 is ready to view
+- **Message-ID:** `<20270102125339.40cd3a4b02b6c993@email.informeddelivery.usps.com>`
+- **UID:** 3047 (INBOX)
+- **Mailpieces:** 1 (dashboard sender names not rendered in parsed digest text)
+- **Inbound packages:** 0
+- **Summary:** USPS Informed Delivery daily digest for Sat 2027-01-02 (Reed mailbox). 1 mailpiece and 0 inbound packages arriving soon; dashboard link provided for mail preview. Routine informational digest, no action required.
+- **Action required:** no
+
+
+## 2027-01-02 13:00 — USPS Informed Delivery: "Your Daily Digest for Sat, 1/2 is ready to view" (Emilee copy)
+
+- **UID:** 3048 (INBOX)
+- **Message-ID:** <20270102130056.61547e98c3d8c1ff@email.informeddelivery.usps.com>
+- **From:** USPS Informed Delivery <USPSInformeddelivery@email.informeddelivery.usps.com>
+- **To:** emileesutliff@gmail.com (Emilee mailbox; Delivered-To: reed@ffilt.us, emileesutliff@gmail.com; greeting: "Hi , EMILEE !")
+- **Date:** 2027-01-02T13:00:56Z
+- **Summary:** USPS Informed Delivery daily digest for Sat, 1/2 (Emilee mailbox). 1 mailpiece(s) and 0 inbound package(s) arriving soon. Expected Today: 1 item(s) (no dashboard sender name rendered). 1 mailpiece image attachment (3309777726-012.jpg 29126 B). Message size 110832 B. No package exceptions, bills, deadlines, or account actions referenced (no amounts or due dates stated in the digest body).
+- **Action required:** no
+- **Notes:** Live triage (inbound trigger event id 3048). Reed sibling for same day already logged as UID 3047 (12:53:39Z, message-id tail 40cd3a4b02b6c993, reedsut@gmail.com) — distinct mailbox/message-id, same 1 mailpiece/0 packages. To does not contain "reed" and no List-Unsubscribe/List-Id/Precedence headers present; USPS digests are informational, never unsubscribed (no unsubscribe performed). Body fetched via host LAN ingress (https://email.ffilt.us/mail/3048/body?folder=INBOX, raw RFC822 110832 B, untruncated); counts/senders from parse_usps_digest.py and attachment filename/size from envelope. Triage summary posted to #email-triage per inbound trigger.

@@ -138,3 +138,25 @@ tags: [email-triage, ebay]
 - **Message-ID:** <b68fe8e2-cac7-4676-9392-c864973c1a84@starship>
 - **UID:** 2825
 - **Folder:** INBOX
+## 2027-01-01 — eBay Developers Program: verify email address for reedsut@gmail.com (UID 3038)
+- **Date:** 2027-01-02T00:37:17Z
+- **Sender:** dev-relations@ebay.com
+- **To:** reedsut@gmail.com
+- **Subject:** Verify your email address with eBay Developers Program
+- **Summary:** eBay Developers Program verification email for reedsut@gmail.com ("You have selected reedsut@gmail.com to register on eBay Developers Program"). Body provides a "Click to Confirm Email" verification link (tokenized; not recorded) that expires 24 hours after the email was sent. Notes developer account access is blocked until verified. No List-Unsubscribe / List-Unsubscribe-Post headers (transactional account-verification notice). No money moved.
+- **Action required:** yes — if Reed initiated eBay Developers Program registration for reedsut@gmail.com, confirm via the email link before it expires (24h from 2027-01-02T00:37:17Z). If not Reed-initiated, do not click the link and treat as unexpected account-registration attempt.
+- **Message-ID:** <1171016950.17265.1798850237659@edpserv22cont-6584798556-tess137-vn6b5>
+- **UID:** 3038
+- **Folder:** INBOX
+
+
+## 2027-01-02 — eBay Developers Program: welcome / developer account created for reedsut@gmail.com (UID 3044)
+- **Date:** 2027-01-02T09:47:51Z
+- **Sender:** dev-relations@ebay.com
+- **To:** reedsut@gmail.com
+- **Subject:** Welcome to the eBay Developers Program!
+- **Summary:** eBay Developers Program welcome notice confirming developer account created for "reedsutliff" (reedsut@gmail.com). Body provides next steps: get API keys and start developing with eBay APIs, review developer resources, use Developer AI Assistant in the developer portal, get a Sandbox token/start listing in Sandbox, review "start listing on eBay" and Application Growth Check before going live, and eBay Partner Network affiliate option. Notes developer username/password are separate from eBay login (eBay login cannot be used on developer.ebay.com) and recommends keeping developer profile email/contact current. System-generated; replies not monitored. No List-Unsubscribe / List-Unsubscribe-Post headers (transactional account/onboarding notice). No money moved. Follow-up to [[ebay#2027-01-01 — eBay Developers Program: verify email address for reedsut@gmail.com (UID 3038)|UID 3038]] (verification/registration).
+- **Action required:** no — informational welcome/onboarding notice; account already created. No action needed unless Reed plans to use the eBay developer account now.
+- **Message-ID:** <1670952525.19864.1798883271150@edpserv22cont-6584798556-tess79-6ccfp>
+- **UID:** 3044
+- **Folder:** INBOX

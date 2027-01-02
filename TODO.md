@@ -1,6 +1,6 @@
 ---
 title: TODO
-created: 2027-01-01
+created: 2027-01-02
 tags: [todo, auto-generated, personal]
 ---
 
@@ -9,12 +9,13 @@ tags: [todo, auto-generated, personal]
 _Auto-generated nightly. Personal money/bills/medical/appointments/errands and follow-ups from the last 24h of vault activity. Work/dev todos are excluded. Do not edit by hand._
 
 ## Summary
-- Critical: 15 | High: 24 | Medium: 20 | Low: 22
-- Retired as complete: 1
-- Generated: 2027-01-01T18:22:49Z
+- Critical: 16 | High: 23 | Medium: 20 | Low: 22
+- Retired as complete: 2
+- Generated: 2027-01-02T00:16:50Z
 
 ## Critical
 
+- [ ] Freedom Mortgage $3,209.90 overdue (due 2027-01-01, 1 day past; loan …0185, per 2026-12-15 statement) — pattern is self-initiated one-time ACH around the 16th, $95.22 late fee if received after 2027-01-16. Confirm the ACH is scheduled/posted now. [Freedom Mortgage login](https://mywebinfo.freedommortgage.com/) · [[calendar/2027-01-01 - Freedom Mortgage payment due]] [[bills/Mortgage]]
 - [ ] Huntington 24-Hour Grace (NSF/overdraft) active on GROCER account (Emilee, UID 2962, 2026-12-30) — balance was too low to cover check/ACH; 24-hour window has expired. Log in now, confirm whether transactions returned, fund GROCER or adjust overdraft options (800-480-2265). [Huntington login](https://www.huntington.com/) · [[email-triage/topics/huntington-bank]]
 - [ ] Homeowners premium $2,067.24 (overdue since 2026-11-13, Branch policy 002) — lapse/coverage risk if unpaid. [Branch](https://www.branch.com/) · [[calendar/2026-11-13 - Homeowners premium due]]
 - [ ] OSU Wexner MyChart plan CANCELED (acct 1929): full $1,334.89 due; $158.00 plan item overdue; latest past-due statement $485.08 (UID 2468) — pay/contact 614-293-2100. [OSU MyChart](https://mychart.osu.edu/) · [[calendar/2026-12-13 - OSU Wexner MyChart payment plan canceled full balance due (acct 1929)]]
@@ -33,7 +34,6 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 
 ## High
 
-- [ ] Freedom Mortgage $3,209.90 due TODAY 2027-01-01 (loan …0185, per 2026-12-15 statement) — pattern is self-initiated one-time ACH around the 16th, $95.22 late fee if received after 2027-01-16. Confirm the ACH is scheduled. [Freedom Mortgage login](https://mywebinfo.freedommortgage.com/) · [[calendar/2027-01-01 - Freedom Mortgage payment due]] [[bills/Mortgage]]
 - [ ] MOVAhome verification codes — THREE to reedsut@gmail.com in ~1.5h (UID 2984 password reset 01:28Z, UID 2985 account-security 01:58Z, UID 2987 password reset 02:50Z; MOVA acct S******6) — repeated password-reset attempts strongly suggest an account-takeover attempt. Do not use the codes unless you initiated them; secure the MOVA account/password and review account access now. No direct action link in email; use the MOVAhome app/site only if you initiated it. [[email-triage/topics/security-alerts]]
 - [ ] Alibaba Cloud sent an account-verification code to reedsut@gmail.com 2026-12-31 16:34 UTC (UID 2998) — the email says after verification the password, login email, and phone can be changed; if you did NOT request this, change the Alibaba Cloud password and review the account/RAM users now (the same thread includes a RAM-user security-email designation to rook@ffilt.us, UID 2910, needing confirmation within 24h). [Alibaba Cloud console](https://account.alibabacloud.com/login/login.htm) · [[email-triage/topics/alibaba-cloud]]
 - [ ] Freedom Mortgage sent a one-time verification code 2026-12-31 19:42 UTC to reedsut+fmort@gmail.com (UID 2973, Okta) — codes are not requested on their own, so someone (possibly Reed, possibly not) tried to sign in. If you did not initiate it, change the Freedom Mortgage password and review the account now; if it was you, no action. [Freedom Mortgage login](https://mywebinfo.freedommortgage.com/) · [[email-triage/topics/security-alerts]]
@@ -42,12 +42,12 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Gracie appointment — Central Ohio Primary Care, 2027-01-05 (time not stated; UID 2932) — complete online check-in before the visit: https://mychart.copcp.com/MyChart/s/HTXAB5EVDEKDLX3QBS6DS3YHOY/echeckin (questions 614-899-0000). [[calendar/2027-01-05 - Gracie appointment Central Ohio Primary Care]]
 - [ ] NCH MyChart: new message for Gracie (UID 2723, 2026-12-23) — log in to MyChart to read/respond. [NCH MyChart](https://www.mychart.nationwidechildrens.org/) · [[email-triage/topics/medical-appointments]]
 - [ ] Elijah appointment with Abbie at Nationwide Children's, 2027-01-04 12:45 PM EST (UID 2898) — complete online eCheck-in in MyChart before the visit. [NCH MyChart](https://www.mychart.nationwidechildrens.org/) · [[calendar/2027-01-04 - Elijah appointment Nationwide Children's (Abbie)]]
-- [ ] Capital One virtual card …2838 on Quicksilver …4809 (UID 2895/2872) — looks legitimate: it was added to Airbnb 2026-12-27 and the $585.20 Logan stay payment posted on it (receipt RC3SWREAAP). Confirm you created it, then this can be closed out. [Capital One](https://www.capitalone.com/) · [[email-triage/topics/capital-one]]
+- [ ] Capital One virtual card …2838 on Quicksilver …4809 (UID 2895/2872) — looks legitimate: it was added to Airbnb 2026-12-27 and the $585.20 Logan stay payment posted on it (receipt RC3SWREAAP; stay now fully paid & confirmed, UID 3010). Only needs your confirmation that you created the card, then it closes out. [Capital One](https://www.capitalone.com/) · [[email-triage/topics/capital-one]]
 - [ ] Capital One Quicksilver statement (UID 2716): $242.75 balance, min $119.00 due 2027-01-16 — the $119.00 scheduled 2026-12-24 is recorded paid (conf U4X6X3Q8, Huntington 3792, UID 2793; [[bills/paid/2026-12-24 - Quicksilver - 119.00]]); verify posted and that the remaining balance is covered by 2027-01-16. [Capital One](https://www.capitalone.com/) · [[calendar/2027-01-16 - Quicksilver payment 242.75 due]] [[calendar/2026-12-24 - Quicksilver payment 119.00 scheduled]]
 - [ ] T-Mobile bill ready (UID 2714): $22.60 AutoPay 2027-01-10 — confirm autopay/card (4772 expires 2026-12-31). [T-Mobile](https://www.t-mobile.com/) · [[calendar/2027-01-10 - T-Mobile bill due]]
 - [ ] Chase card locked after return (UID 2882/2889, 2026-12-27) — if you did NOT return it, call 1-800-290-6574 (Mon–Sat 7am–11pm ET) immediately. Otherwise confirm receipt of replacement and add it to digital wallets / recurring payments. [Chase](https://www.chase.com/) · [[email-triage/topics/chase]]
 - [ ] T-Mobile: card 4772 on file expires 2026-12-31 (UID 2593) — update payment method before 2027-01-10 AutoPay. [T-Mobile](https://www.t-mobile.com/) · [[email-triage/topics/billing]]
-- [ ] Google Play: Mastercard-4309 expired for Spotify Premium Individual (reedsut@gmail.com, UID 3020, 2027-01-01) — update/replace the card or confirm a working backup in Google Play to avoid interruption (backup 4809 was charged previously). [Manage Google Play subscriptions](https://play.google.com/store/account/subscriptions) · [[email-triage/topics/google-play]]
+- [ ] Mastercard ••••4309 expired in TWO places — Google Cloud Platform & APIs billing (service will stop soon; UID 3025, profile 2792-5076-7035) and Google Play Spotify Premium Individual (UID 3020). Update the card once: [Google Cloud billing](https://console.cloud.google.com/billing/) and [Google Play subscriptions](https://play.google.com/store/account/subscriptions) (Google warns an outstanding balance may be charged when the card is updated; backup 4809 was charged previously). · [[calendar/2027-01-01 - Update expired Mastercard 4309 on Google Cloud billing]] [[email-triage/topics/google-play]]
 - [ ] T-Mobile SIM protection reminder (UID 2695) — confirm SIM Protection is enabled for your lines in the T-Life app (recommended). [T-Mobile](https://www.t-mobile.com/) · [[email-triage/topics/t-mobile]]
 - [ ] Cash App: confirm $900 cash deposit (UID 2927, 2026-12-29, $1 fee, Visa Debit *7564) — verify you made this deposit; if not, secure the account. [Cash App](https://cash.app/) · [[email-triage/topics/cash-app]]
 - [ ] Venmo: $870.00 Standard transfer to Huntington initiated 2026-12-27 (UID 2893) — expected 2026-12-29; confirm it landed. [Venmo](https://venmo.com/) · [[calendar/2026-12-29 - Venmo Standard transfer to Huntington expected]]
@@ -74,6 +74,7 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 - [ ] Established Patient Visit (Iziegbe Ehiorobo, MBBS) 2027-01-19 — confirm time/location/prep. [[calendar/2027-01-19 - Established Patient Visit (Iziegbe Ehiorobo, MBBS)]]
 - [ ] Keep Google Voice number (614) 654-1402 active by 2027-01-24 — place a call/text to retain. [Google Voice](https://voice.google.com/) · [[calendar/2027-01-24 - Keep Google Voice number (614) 654-1402 active]]
 - [ ] Update Cloudflare payment method (Mastercard 4772 expires) — overdue (was due 2026-12-31); update now to avoid billing issues. [Cloudflare billing](https://dash.cloudflare.com/?to=/:account/billing) · [[calendar/2026-12-31 - Update Cloudflare payment method (Mastercard 4772 expires)]]
+- [ ] Dropbox: new Android/web sign-in to Emilee's Dropbox 2027-01-01 6:29 PM EST (UIDs 3035/3036) via Sign in with Google (UID 3034) — have Emilee confirm it was her; if not, tap "No", change the Dropbox password and sign out all sessions at dropbox.com (not via email links). [Dropbox](https://www.dropbox.com/) · [[email-triage/topics/security-alerts]]
 - [ ] Amazon: return laminator by 2027-02-01 (drop-off deadline, $36.44). [Amazon returns](https://www.amazon.com/returns) · [[calendar/2027-02-01 - Amazon laminator return drop-off deadline (order 112-0525503-7253823)]]
 - [ ] Amazon: return National Geographic Kids Microscope Toy by 2027-02-01 (drop-off deadline, $21.34). [Amazon returns](https://www.amazon.com/returns) · [[calendar/2027-02-01 - Amazon National Geographic Kids Microscope Toy return drop-off deadline (order 112-9927733-8331458)]]
 - [ ] Post sale items (freezer, 3d printer, microwave) (from Todos). [[Todos]]
@@ -107,4 +108,5 @@ _Auto-generated nightly. Personal money/bills/medical/appointments/errands and f
 
 ## Retired this run
 
-- Go in Default (OpenCode) $10.00 auto-renewal 2027-01-01 — charge processed (receipt #1632-6382, UID 3028; card ••••4772) and calendar note status=done. [OpenCode](https://opencode.ai/) · [[calendar/2027-01-01 - Go in Default renewal charge]] · [[email-triage/topics/opencode]]
+- Go in Default (OpenCode) $10.00 auto-renewal 2027-01-01 — charge processed (receipt #1632-6382, UID 3028; card ••••4772), calendar note status=done, logged in [[bills/paid/2027-01-01 - OpenCode Go in Default - 10.00]]. [OpenCode](https://opencode.ai/) · [[calendar/2027-01-01 - Go in Default renewal charge]]
+- Capital One Quicksilver $79.38 (due 2026-12-16) — issuer confirmed account up to date / out of Collections (UID 3011, 2026-12-31). [Capital One](https://www.capitalone.com/) · [[calendar/2026-12-16 - Quicksilver payment 79.38 due]]
