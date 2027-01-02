@@ -2545,3 +2545,14 @@ tags: [email-triage, amazon-orders]
 - **Message-ID:** <010001a2d48b1e8f-5e8c7be2-176c-47a7-be54-843201f6ad8e-000000@email.amazonses.com>
 - **UID:** 3042 (INBOX)
 - **Related notes:** [[amazon-orders]]
+
+## 2027-01-02 — Amazon order confirmation: 1 item (Baby Products) (UID 3056)
+
+- **Date:** 2027-01-02T17:37:43Z
+- **Sender:** "Amazon.com" <auto-confirm@amazon.com> (to emilee.sutliff@gmail.com; Gmail-forwarded via caf_=ingest=ffilt.us, raw Delivered-To reed@ffilt.us)
+- **Subject:** Ordered 1 item: Baby Products
+- **Summary:** Amazon order confirmation (transactional). 1 item (Baby Products, category/name as stated in subject/body; item-level product detail not extractable beyond category). Order #112-5267855-4272260. Grand Total: $20.27 USD. Arriving Wednesday (per email; send date 2027-01-02 UTC => expected 2027-01-06). Ship to Emilee - PICKERINGTON, OH. Genuine Amazon mail: DMARC pass (policy=quarantine) header.from=amazon.com. No List-Unsubscribe / List-Unsubscribe-Post headers (transactional). Envelope To is emilee.sutliff@gmail.com (no "reed") => no auto-unsubscribe; no unsubscribes.md row.
+- **Action required:** no — informational order confirmation; no Rook action.
+- **Message-ID:** <010001a2d77a91bc-51d85dca-e565-4159-aec7-76eea842ee46-000000@email.amazonses.com>
+- **UID:** 3056 (INBOX)
+- **Related notes:** [[purchases/Amazon 112-5267855-4272260]], [[calendar/2027-01-06 - Amazon order 112-5267855-4272260 expected delivery]]
