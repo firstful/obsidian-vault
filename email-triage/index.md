@@ -1305,7 +1305,6 @@ tags: [email-triage, index]
   - 2026-12-29 — Amazon Kindle+ subscription canceled, action no (UID 2927) → [[amazon-orders#2026-12-29 — Amazon Kindle+ subscription canceled (UID 2927)]]
   - 2027-01-01 — Amazon review solicitation: order #112-7412332-5369854, seller AnkerDirect, action no (UID 3014) → [[amazon-orders#2027-01-01 — Amazon review solicitation: order #112-7412332-5369854, seller AnkerDirect (UID 3014)]]
   - 2027-01-02 — Amazon order confirmation: 1 item (Health Care), order #112-7226121-1707462, $0.00, arriving Sunday, action no (UID 3042) → [[amazon-orders#2027-01-02 — Amazon order confirmation: 1 item (Health Care) (UID 3042)]]
-  - 2027-01-02 — Amazon order confirmation: 1 item (Baby Products), order #112-5267855-4272260, $20.27, arriving Wed 2027-01-06, action no (UID 3056) → [[amazon-orders#2027-01-02 — Amazon order confirmation: 1 item (Baby Products) (UID 3056)]]
   - 2026-11-24 — Tue 11/24 digest, Reed mailbox: 1 mailpiece, 0 packages, action no (UID 1405) → [[usps-informed-delivery#2026-11-24 13:07 — USPS Informed Delivery: "Your Daily Digest for Tue, 11/24 is ready to view"]]
   - 2026-11-25 — Wed 11/25 digest, Emilee mailbox: 1 mailpiece (US Bank), 1 inbound package (SHIPBOB, awaiting from sender), action no (UID 1474) → [[usps-informed-delivery#2026-11-25 12:51 — USPS Informed Delivery: "Your Daily Digest for Wed, 11/25 is ready to view" (Emilee copy)]]
 
@@ -1452,3 +1451,5 @@ tags: [email-triage, index]
   - 2026-12-31 — Alibaba Cloud: account email-verification code sent to reedsut@gmail.com, code not recorded, action YES if not Reed-initiated (secure account), UID 2998 → [[alibaba-cloud#2026-12-31 — Alibaba Cloud Email Verification (UID 2998)]]
 - [dropbox](topics/dropbox.md) — Dropbox transactional account/setup mail for Emilee's Dropbox Basic account (transactional; no unsubscribe mechanism)
   - 2027-01-01 — Dropbox: "Welcome to Dropbox, Emilee! You've pending action items" — Basic-plan onboarding checklist (add content/share/connect devices); same-minute account-creation chain w/ UID 3034/3035/3036 (UID 3037), action no → [[dropbox#2027-01-01 — Welcome to Dropbox, Emilee! You've pending action items (UID 3037)]]
+- [amazon-baby-registry](topics/amazon-baby-registry.md) — Amazon Baby Registry welcome/onboarding + registry lifecycle notices (no-reply@amazon.com, SES; transactional service mail)
+  - 2027-01-02 — Amazon Baby Registry: "Welcome to Amazon Baby Registry!" — registry confirmed created for Emilee; no dated events/deadlines; no unsub mechanism + non-Reed To (UID 3055), action no → [[amazon-baby-registry#2027-01-02 — Welcome to Amazon Baby Registry! (UID 3055)]]
